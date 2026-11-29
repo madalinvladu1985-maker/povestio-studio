@@ -2,27 +2,19 @@
  "id": "AA_20261129_1845_PrizaBirou",
  "voce_id": "JBFqnCBsd6RMkjVDRZzb",
  "voce_masculina": true,
- "potrivire": 0.987,
- "probleme": [
-  {
-   "scris": "atentales",
-   "auzit": "atentaleses",
-   "secunda": 41.46,
-   "p_min": 0.68,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 0.996,
+ "probleme": [],
  "de_ascultat": [
   {
    "cuvant": "n",
    "secunda": 5.14,
-   "p": 0.23
+   "p": 0.29
   },
   {
    "cuvant": "că",
    "secunda": 32.88,
-   "p": 0.17
+   "p": 0.18
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }

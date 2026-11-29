@@ -1,18 +1,18 @@
-[ 0.00- 6.00] Câte prelungitoare sunt sub biroul tău acum, iar a treia soluție aproape nimeni n-o ia în calcul.
-    Câte(0.00,p=0.62) prelungitoare(0.60,p=0.95) sunt(1.40,p=0.99) sub(1.60,p=0.96) biroul(1.80,p=0.74) tău(2.18,p=0.97) acum,(2.42,p=0.98) iar(3.34,p=0.95) a(3.62,p=0.99) treia(3.86,p=0.94) soluție(3.96,p=1.00) aproape(4.38,p=0.94) nimeni(4.80,p=0.99) n(5.14,p=0.23) -o(5.30,p=0.79) ia(5.32,p=0.62) în(5.46,p=0.97) calcul.(5.64,p=0.92)
+[ 0.00- 6.02] Câte prelungitoare sunt sub biroul tău acum, iar a treia soluție aproape nimeni n-o ia în calcul.
+    Câte(0.00,p=0.61) prelungitoare(0.60,p=0.95) sunt(1.40,p=0.99) sub(1.60,p=0.97) biroul(1.80,p=0.77) tău(2.18,p=0.97) acum,(2.42,p=0.98) iar(3.40,p=0.95) a(3.62,p=0.99) treia(3.86,p=0.93) soluție(3.96,p=1.00) aproape(4.38,p=0.95) nimeni(4.80,p=0.99) n(5.14,p=0.29) -o(5.30,p=0.80) ia(5.32,p=0.59) în(5.44,p=0.98) calcul.(5.64,p=0.91)
 [ 6.52-11.20] Prima, în sala de ședințe toate laptopurile se încarcă de la un singur prelungitor.
-    Prima,(6.52,p=0.93) în(7.34,p=0.98) sala(7.50,p=0.99) de(7.72,p=1.00) ședințe(7.92,p=0.97) toate(8.34,p=0.94) laptopurile(8.64,p=0.86) se(9.28,p=0.99) încarcă(9.48,p=0.99) de(9.82,p=1.00) la(9.92,p=1.00) un(10.04,p=0.99) singur(10.20,p=0.99) prelungitor.(10.48,p=0.98)
-[11.70-16.38] A doua, strângi cablurile într-un singur loc, dar tot rămân la vedere.
-    A(11.70,p=0.99) doua,(11.96,p=0.97) strângi(12.70,p=0.96) cablurile(13.04,p=0.96) într(13.64,p=0.95) -un(13.92,p=1.00) singur(14.02,p=1.00) loc,(14.40,p=1.00) dar(15.10,p=1.00) tot(15.32,p=0.98) rămân(15.52,p=0.88) la(15.78,p=1.00) vedere.(15.98,p=0.98)
+    Prima,(6.52,p=0.93) în(7.34,p=0.98) sala(7.50,p=0.99) de(7.72,p=1.00) ședințe(7.90,p=0.97) toate(8.34,p=0.92) laptopurile(8.64,p=0.88) se(9.28,p=1.00) încarcă(9.48,p=0.99) de(9.82,p=1.00) la(9.92,p=1.00) un(10.04,p=0.99) singur(10.20,p=0.99) prelungitor.(10.48,p=0.99)
+[11.68-16.36] A doua, strângi cablurile într-un singur loc, dar tot rămân la vedere.
+    A(11.68,p=0.99) doua,(11.94,p=0.97) strângi(12.70,p=0.96) cablurile(13.04,p=0.95) într(13.66,p=0.97) -un(13.92,p=1.00) singur(14.00,p=1.00) loc,(14.40,p=1.00) dar(15.08,p=1.00) tot(15.30,p=0.98) rămân(15.52,p=0.89) la(15.78,p=1.00) vedere.(15.98,p=0.99)
 [16.86-19.36] Și a treia soluție, priza intră direct în blat.
-    Și(16.86,p=0.95) a(17.00,p=0.98) treia(17.12,p=0.99) soluție,(17.30,p=1.00) priza(18.02,p=0.99) intră(18.28,p=0.93) direct(18.58,p=0.97) în(18.88,p=0.99) blat.(19.12,p=0.95)
+    Și(16.86,p=0.94) a(17.00,p=0.97) treia(17.12,p=0.99) soluție,(17.30,p=1.00) priza(18.04,p=0.99) intră(18.28,p=0.93) direct(18.58,p=0.97) în(18.88,p=0.99) blat.(19.12,p=0.94)
 [20.18-24.10] Trei prize plus un port USB-A și unul USB-C.
-    Trei(20.18,p=0.79) prize(20.52,p=0.99) plus(20.96,p=0.68) un(21.18,p=0.99) port(21.40,p=1.00) USB(21.66,p=0.98) -A(22.10,p=0.90) și(22.58,p=0.98) unul(22.80,p=0.98) USB(23.02,p=0.99) -C.(23.36,p=1.00)
+    Trei(20.18,p=0.81) prize(20.52,p=0.99) plus(20.96,p=0.72) un(21.18,p=0.99) port(21.42,p=1.00) USB(21.66,p=0.98) -A(22.10,p=0.90) și(22.56,p=0.98) unul(22.78,p=0.98) USB(23.02,p=0.99) -C.(23.36,p=1.00)
 [24.22-28.94] Când nu o folosești, pui capacul la loc și masa rămâne liberă, se montează în blat.
-    Când(24.22,p=0.98) nu(24.42,p=1.00) o(24.58,p=0.99) folosești,(24.80,p=0.99) pui(25.38,p=0.99) capacul(25.56,p=0.98) la(26.02,p=1.00) loc(26.14,p=1.00) și(26.34,p=0.96) masa(26.54,p=0.97) rămâne(26.78,p=0.99) liberă,(27.12,p=1.00) se(27.94,p=0.99) montează(28.08,p=0.88) în(28.52,p=0.99) blat.(28.70,p=1.00)
-[28.94-35.48] Legarea la curent o face un electrician autorizat, pentru că biroul fără cabluri pe jos arată altfel.
-    Legarea(28.94,p=0.89) la(29.84,p=1.00) curent(30.06,p=0.92) o(30.40,p=0.99) face(30.62,p=1.00) un(30.78,p=0.99) electrician(30.98,p=0.95) autorizat,(31.50,p=0.99) pentru(32.62,p=1.00) că(32.88,p=0.17) biroul(33.06,p=0.91) fără(33.42,p=0.98) cabluri(33.78,p=0.92) pe(34.16,p=0.99) jos(34.38,p=0.99) arată(34.54,p=0.99) altfel.(35.02,p=0.99)
-[36.12-39.10] La ATENTALES alegem produse care fac ordine.
-    La(36.12,p=1.00) ATENTALES(36.34,p=0.66) alegem(36.98,p=0.82) produse(37.48,p=0.99) care(37.88,p=1.00) fac(38.10,p=0.99) ordine.(38.38,p=0.99)
-[39.54-43.22] Alege prize încorporabile pe www.atentaleses.ro
-    Alege(39.54,p=0.79) prize(39.86,p=0.97) încorporabile(40.38,p=0.90) pe(41.24,p=0.98) www(41.46,p=0.50) .atentaleses(41.46,p=0.68) .ro(42.46,p=1.00)
+    Când(24.22,p=0.99) nu(24.44,p=1.00) o(24.58,p=0.99) folosești,(24.80,p=0.99) pui(25.38,p=0.99) capacul(25.56,p=0.98) la(26.00,p=1.00) loc(26.14,p=1.00) și(26.34,p=0.97) masa(26.54,p=0.96) rămâne(26.78,p=0.99) liberă,(27.12,p=1.00) se(27.94,p=0.99) montează(28.08,p=0.89) în(28.50,p=0.99) blat.(28.72,p=0.99)
+[28.94-35.46] Legarea la curent o face un electrician autorizat, pentru că biroul fără cabluri pe jos arată altfel.
+    Legarea(28.94,p=0.91) la(29.84,p=1.00) curent(30.08,p=0.93) o(30.40,p=1.00) face(30.60,p=1.00) un(30.78,p=0.99) electrician(30.98,p=0.94) autorizat,(31.50,p=0.99) pentru(32.62,p=1.00) că(32.88,p=0.18) biroul(33.06,p=0.89) fără(33.42,p=0.98) cabluri(33.78,p=0.94) pe(34.14,p=0.98) jos(34.38,p=0.98) arată(34.54,p=0.99) altfel.(35.02,p=0.99)
+[36.10-39.04] La ATENTALES alegem produse care fac ordine.
+    La(36.10,p=1.00) ATENTALES(36.34,p=0.73) alegem(36.98,p=0.81) produse(37.48,p=0.99) care(37.88,p=1.00) fac(38.10,p=0.99) ordine.(38.38,p=0.99)
+[39.54-42.82] Alege o priză încorporabilă pe www.atentales.ro.
+    Alege(39.54,p=0.73) o(39.78,p=0.99) priză(39.98,p=0.99) încorporabilă(40.40,p=0.92) pe(41.22,p=0.99) www(41.38,p=0.68) .atentales(41.38,p=0.81) .ro.(42.10,p=1.00)
