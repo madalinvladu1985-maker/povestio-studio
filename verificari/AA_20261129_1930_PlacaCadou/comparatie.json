@@ -1,0 +1,37 @@
+{
+ "id": "AA_20261129_1930_PlacaCadou",
+ "voce_id": "cgSgspJ2msm6clMCkdW9",
+ "voce_masculina": false,
+ "potrivire": 0.967,
+ "probleme": [
+  {
+   "scris": "placi",
+   "auzit": "pleci",
+   "secunda": 11.6,
+   "p_min": 0.91,
+   "blocheaza": false
+  },
+  {
+   "scris": "la",
+   "auzit": "",
+   "secunda": 28.98,
+   "p_min": 0.0,
+   "blocheaza": false
+  },
+  {
+   "scris": "par",
+   "auzit": "pări",
+   "secunda": 33.82,
+   "p_min": 0.89,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "late",
+   "secunda": 11.86,
+   "p": 0.24
+  }
+ ],
+ "verdict": "de_ascultat"
+}

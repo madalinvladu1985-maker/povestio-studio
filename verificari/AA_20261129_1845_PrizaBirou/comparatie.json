@@ -1,0 +1,30 @@
+{
+ "id": "AA_20261129_1845_PrizaBirou",
+ "voce_id": "JBFqnCBsd6RMkjVDRZzb",
+ "voce_masculina": true,
+ "potrivire": 0.969,
+ "probleme": [
+  {
+   "scris": "inchizi",
+   "auzit": "închis",
+   "secunda": 25.4,
+   "p_min": 0.78,
+   "blocheaza": true
+  },
+  {
+   "scris": "birou",
+   "auzit": "biro",
+   "secunda": 33.12,
+   "p_min": 0.28,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "n",
+   "secunda": 5.5,
+   "p": 0.38
+  }
+ ],
+ "verdict": "respins"
+}

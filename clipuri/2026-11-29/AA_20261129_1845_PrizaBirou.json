@@ -30,9 +30,10 @@
  "tinta_caractere_voce": 600,
  "voce_id": "JBFqnCBsd6RMkjVDRZzb",
  "aspect": {
-  "titlu_cutie": true,
-  "pasi_y": 1120,
-  "pauza_max": 0.2
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120
  },
  "scene": [
   {
@@ -102,7 +103,7 @@
    "culoare_eticheta": "albastru",
    "ecran": "Închizi\n*și gata*",
    "marime_ecran": 100,
-   "voce": "Când nu o folosești, închizi capacul și masa rămâne liberă.",
+   "voce": "Când nu o folosești, pui capacul la loc și masa rămâne liberă.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -130,7 +131,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Trimite clipul\n*celui care se ocupă de birou*",
    "marime_ecran": 76,
-   "voce": "Pentru că un birou fără cabluri pe jos arată altfel. La Atent Ales alegem produse care fac ordine.",
+   "voce": "Pentru că biroul fără cabluri pe jos arată altfel. La Atent Ales alegem produse care fac ordine.",
    "pauza": 0.2,
    "decor": "hartie"
   },
@@ -163,7 +164,7 @@
    }
   }
  ],
- "sursa_personaje": "cadre video Pexels + pozele produsului de pe site, întregi (stil mixt)",
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
  "personaj_descriere": "cadre reale Pexels (birou)",
  "varianta": {
   "hook_tip": "recunoastere",
@@ -197,5 +198,6 @@
   },
   "first_comment": "Câte prelungitoare ai tu sub birou? 😅"
  },
- "titlu_scurt": "Câte prelungitoare ai sub birou?"
+ "titlu_scurt": "Câte prelungitoare ai sub birou?",
+ "revizie": "voce-2"
 }

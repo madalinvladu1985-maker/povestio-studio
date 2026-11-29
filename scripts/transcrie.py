@@ -55,3 +55,14 @@ for u in urls:
             pl.paste(im, ((j % 6) * (w + 5), (j // 6) * (h + 5)))
         pl.save(out / f"cadre_{k // 12 + 1}.jpg", quality=85)
     print(nume, "ok", dur)
+
+# comparația cuvânt cu cuvânt cu textul din spec (doar pentru clipurile noastre)
+import sys as _sys
+_sys.path.insert(0, str(RAD))
+from povestio.compara_voce import compara as _compara
+for u in urls:
+    if "tiktok.com" in u or "youtube.com" in u or "youtu.be" in u:
+        continue
+    _r = _compara(u.rsplit("/", 1)[-1].rsplit(".", 1)[0])
+    if _r:
+        print(_r["id"], _r["verdict"], [(p["scris"], p["auzit"]) for p in _r["probleme"]])

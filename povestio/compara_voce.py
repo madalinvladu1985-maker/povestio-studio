@@ -1,0 +1,103 @@
+"""Povestio - compară vocea randată (transcrierea Whisper) cu textul din spec, cuvânt cu cuvânt.
+
+Cerința lui Mădălin (29.11): atenție la vocile de bărbat, care uneori pronunță greșit.
+- voce masculină: ORICE cuvânt înlocuit sau lipsă = clipul nu se publică (se reformulează propoziția și se rerandează);
+- voce feminină: cuvintele înlocuite cu încredere mică (p < 0,6) = nu se publică.
+- cuvintele cu încredere sub 0,5, chiar dacă par corecte, sunt raportate ca „de ascultat”.
+Ieșire: verificari/<id>/comparatie.json
+Folosire: python -m povestio.compara_voce <id>
+"""
+from __future__ import annotations
+
+import difflib
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+RAD = Path(__file__).resolve().parent.parent
+# cuvinte pe care Whisper le scrie altfel decât textul, fără să fie greșeli de pronunție
+IGNORA = {"atentales", "atent", "ales", "attentales", "www", "ro", "punct", "usb", "a", "c", "kit", "atom", "atomkit"}
+
+
+def _norm(w: str) -> str:
+    w = unicodedata.normalize("NFKD", w.lower())
+    w = "".join(c for c in w if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", w)
+
+
+NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "cinci", "6": "sase", "7": "sapte",
+          "8": "opt", "9": "noua", "10": "zece", "12": "doisprezece", "14": "paisprezece", "15": "cincisprezece",
+          "18": "optsprezece", "20": "douazeci", "24": "douazecisipatru", "30": "treizeci", "36": "treizecisisase",
+          "48": "patruzecisiopt", "100": "suta"}
+
+
+def _cuvinte(text: str):
+    text = re.sub(r"(?i)atent\s+ales", "atentales", text)
+    out = []
+    for w in re.split(r"[\s\-.]+", text):
+        n = _norm(w)
+        if n:
+            out.append(NUMERE.get(n, n))
+    return out
+
+
+def _transcriere(cale: Path):
+    out = []
+    for l in cale.read_text(encoding="utf-8").splitlines():
+        if not l.startswith("    "):
+            continue
+        for m in re.finditer(r"(\S+)\(([\d.]+),p=([\d.]+)\)", l):
+            for bucata in re.split(r"[\-.]+", m.group(1)):
+                n = _norm(bucata)
+                if n:
+                    out.append((NUMERE.get(n, n), float(m.group(2)), float(m.group(3)), bucata))
+    return out
+
+
+def _spec(id_: str):
+    for f in sorted((RAD / "clipuri").glob(f"*/{id_}.json")):
+        return json.loads(f.read_text())
+    return None
+
+
+def compara(id_: str):
+    sp = _spec(id_)
+    tr_cale = RAD / "verificari" / id_ / "transcriere.txt"
+    if not sp or not tr_cale.exists():
+        return None
+    br = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
+    masculine = {v["id"] for v in br["voce"]["voci_masculine"]}
+    masc = sp.get("voce_id") in masculine
+    asteptat = _cuvinte(" ".join(sc.get("voce", "") for sc in sp.get("scene", [])))
+    auzit = _transcriere(tr_cale)
+    a_cuv = [x[0] for x in auzit]
+    probleme, de_ascultat = [], []
+    sm = difflib.SequenceMatcher(a=asteptat, b=a_cuv, autojunk=False)
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            for j in range(j1, j2):
+                if auzit[j][2] < 0.5 and auzit[j][0] not in IGNORA:
+                    de_ascultat.append({"cuvant": auzit[j][3], "secunda": auzit[j][1], "p": auzit[j][2]})
+            continue
+        scris = [w for w in asteptat[i1:i2] if w not in IGNORA]
+        spus = [auzit[j] for j in range(j1, j2) if auzit[j][0] not in IGNORA]
+        if not scris and not spus:
+            continue
+        p_min = min([x[2] for x in spus], default=0.0)
+        lipsa_reala = not spus and any(len(w) >= 3 for w in scris)
+        grav = masc or (spus and p_min < 0.6) or lipsa_reala
+        probleme.append({"scris": " ".join(asteptat[i1:i2]), "auzit": " ".join(x[3] for x in spus),
+                         "secunda": spus[0][1] if spus else (auzit[j1 - 1][1] if j1 else 0), "p_min": round(p_min, 2),
+                         "blocheaza": grav})
+    rez = {"id": id_, "voce_id": sp.get("voce_id"), "voce_masculina": masc,
+           "potrivire": round(sm.ratio(), 3), "probleme": probleme, "de_ascultat": de_ascultat,
+           "verdict": "respins" if any(p["blocheaza"] for p in probleme) else ("de_ascultat" if de_ascultat else "ok")}
+    (RAD / "verificari" / id_ / "comparatie.json").write_text(json.dumps(rez, ensure_ascii=False, indent=1), encoding="utf-8")
+    return rez
+
+
+if __name__ == "__main__":
+    for x in sys.argv[1:]:
+        print(json.dumps(compara(x), ensure_ascii=False, indent=1))
