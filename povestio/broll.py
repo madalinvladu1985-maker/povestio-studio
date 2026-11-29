@@ -64,7 +64,7 @@ def imagine_produs(im_cfg, cache):
     return out
 
 
-def imagine_intreaga(im_cfg, cache, latime=880, y=445, fond=(254, 250, 242)):
+def imagine_intreaga(im_cfg, cache, latime=840, y=495, fond=(254, 250, 242)):
     """Poza de pe site, ÎNTREAGĂ, exact cum e expusă acolo (fără decupare, zoom sau estompare; doar micșorată
     proporțional), pe fond crem simplu. Cerut de Mădălin pe 29.11."""
     cache = Path(cache); cache.mkdir(parents=True, exist_ok=True)
