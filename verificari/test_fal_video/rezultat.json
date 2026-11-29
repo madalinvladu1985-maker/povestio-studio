@@ -1,0 +1,15 @@
+{
+ "input_fields": {
+  "KlingVideoV26ProImageToVideoInput": [
+   "duration",
+   "prompt",
+   "end_image_url",
+   "generate_audio",
+   "enable_safety_checker",
+   "negative_prompt",
+   "voice_ids",
+   "start_image_url"
+  ]
+ },
+ "video": "EROARE (vezi logul)"
+}
