@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261129_1930_PlacaCadou",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-29/AA_20261129_1930_PlacaCadou.json",
+  "programare": {
+    "data": "2026-11-29",
+    "ora": "19:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #parfrumos #coafuraacasa #atentales"
+    },
+    "instagram": {
+      "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #parfrumos #coafuraacasa #atentales"
+    },
+    "facebook": {
+      "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro. https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1930_PlacaCadou\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #parfrumos #coafuraacasa #atentales"
+    },
+    "threads": {
+      "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru sora ta: placa care îi ușurează diminețile",
+      "descriere": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro. https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1930_PlacaCadou\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadoul de Crăciun pentru sora care își îndreaptă părul în fiecare dimineață 🎁 Placă cu plăci late, în cutie cadou. Găsește plăci de păr pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1930_PlacaCadou"
+    },
+    "first_comment": "Ce cadou îi faci surorii tale anul ăsta? 🎁"
+  },
+  "produs": {
+    "handle": "placa-de-indreptat-parul-placi-late-2-seruri",
+    "url": "https://atentales.ro/products/placa-de-indreptat-parul-placi-late-2-seruri",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_64adf24353e580c01a34a358c152775a.jpg?v=1795585409",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_64adf24353e580c01a34a358c152775a.jpg?v=1795585409",
+    "fapte_din_fisa": [
+      "plăci late 100 × 45 mm, prind șuvițe mai mari dintr-o singură trecere",
+      "încălzire în aproximativ 30 de secunde",
+      "7 trepte de temperatură, până la 220 °C",
+      "afișaj LCD",
+      "cutie cadou, kit de accesorii, 2 seruri cu biotină"
+    ]
+  },
+  "actualizat": "2026-11-29T15:16:01+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 103 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 39.9,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261129_1930_PlacaCadou.mp4",
+    "jpg": "AA_20261129_1930_PlacaCadou.jpg",
+    "srt": "AA_20261129_1930_PlacaCadou.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_20261129_1930_PlacaCadou.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_20261129_1930_PlacaCadou.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_20261129_1930_PlacaCadou.srt"
+}
