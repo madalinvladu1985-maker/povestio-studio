@@ -54,12 +54,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Iar ceva\n*pentru bucătărie?*",
    "marime_ecran": 90,
-   "efect": "intrebari",
-   "efect_poz": [
-    820,
-    430
-   ],
-   "voce": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Ea vrea două lucruri. Pe al doilea nu-l spune.",
+   "voce": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Mama vrea două lucruri. Pe al doilea nu-l spune.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -116,7 +111,7 @@
    "culoare_eticheta": "albastru",
    "ecran": "Gata\n*de dăruit*",
    "marime_ecran": 100,
-   "voce": "Vine în cutie cadou, cu săculeț din catifea și două seruri cu biotină.",
+   "voce": "Vine într-o cutie pentru cadou, cu săculeț din catifea și două seruri cu biotină.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -155,7 +150,7 @@
     "sus": "Caută o perie cu aer cald",
     "domeniu": "AtentAles.ro"
    },
-   "voce": "Găsește perii cu aer cald pe AtentAles.ro.",
+   "voce": "Găsește peria cu aer cald pe AtentAles.ro.",
    "durata_min": 4.2,
    "studio": {
     "eticheta": "Cadoul din clip",

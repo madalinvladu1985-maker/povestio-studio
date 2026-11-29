@@ -82,14 +82,14 @@
    "culoare_eticheta": "teal",
    "ecran": "Trei cabluri,\n*trei drumuri*",
    "marime_ecran": 96,
-   "voce": "Și a doua? Fiecare cablu are alt drum. Curent, internet, ecran.",
+   "voce": "Și a doua? Cablurile merg pe trei drumuri. Curent, internet, ecran.",
    "pauza": 0.15,
    "decor": "hartie"
   },
   {
    "tip": "explica",
    "imagine": {
-    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7a36076ce91ebb21d42853db1ce2deba.jpg?v=1795130221",
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221",
     "intreaga": true
    },
    "eticheta": "TOTUL ÎNTR-UN LOC",
