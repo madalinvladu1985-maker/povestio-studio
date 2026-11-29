@@ -34,3 +34,10 @@
 - 18:30 prize · Callum `N2lVS1w4EtoT3dr4eOWO`
 - 20:30 cadou · par-perii-stylere · Jessica `cgSgspJ2msm6clMCkdW9`
 Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa 4 în 1, styler 7 în 1, priza în blat 3 prize. Peria rotativă = 17:00.
+
+## Stare după rularea de 20:13 (29.11)
+- Programate în Metricool (Atent Ales 8391098, 5 rețele + Pinterest): 07:00 PerieMama (Alice, ok la v2), 08:30 PrizaSedinta (Charlie, ok la v3).
+- Refăcute pentru voce: PerieMama 1× („perii”→„peri”, „cutie cadou”→„ca două”), PrizaSedinta 2× („fiecare cablu”→„cablul”, „rețea”→„reția”).
+- fal.ai: 403 pe kling-video/v2.6/pro (modelul nepermis pe cheie) → hook-urile au căzut pe Pexels. `video_ai` rămâne în spec (nu consumă credit dacă e refuzat).
+- Sold ElevenLabs: `scripts/sold_elevenlabs.py` primește 401 (cheia nu are permisiunea de citire a abonamentului); bugetul merge pe soldul manual (74 820 înainte de aceste 2 clipuri).
+- Rămân pentru rulările de 00:13, 05:13, 10:13, 15:13: 10:00, 11:30, 13:00, 14:00, 15:30, 18:30, 20:30 (17:00 = peria rotativă, rezervat).
