@@ -419,9 +419,14 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
 
     # 1) vocea pe scene -> cronologie
     scene, audio, t, furn = [], [np.zeros(int(sr * 0.3), np.int16)], 0.3, set()
-    for sc in spec["scene"]:
-        v, f = voce.genereaza(sc["voce"], brand, cache, ordine_voce); furn.add(f)
+    sc_toate = spec["scene"]
+    for i_sc, sc in enumerate(sc_toate):
+        inainte = " ".join(x["voce"] for x in sc_toate[:i_sc])
+        dupa = " ".join(x["voce"] for x in sc_toate[i_sc + 1:])
+        v, f = voce.genereaza(sc["voce"], brand, cache, ordine_voce, inainte, dupa); furn.add(f)
         d = len(v) / sr; pauza = sc.get("pauza", 0.35)
+        if aspect.get("pauza_max") is not None:  # ritm mai alert: pauze scurte între scene
+            pauza = min(pauza, float(aspect["pauza_max"]))
         dur = max(d + pauza, sc.get("durata_min", 0))
         extra = {k: aspect[a] for k, a in (("_cta_y", "cta_y"), ("_pasi_y", "pasi_y"), ("_titlu_cutie", "titlu_cutie"), ("_cta_stil", "cta_stil")) if a in aspect}
         if aspect.get("fundal_ai"):

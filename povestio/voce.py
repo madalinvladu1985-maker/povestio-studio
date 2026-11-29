@@ -35,7 +35,7 @@ def _cache(cache_dir, cheie):
     return Path(cache_dir) / f"voce_{h}.npy"
 
 
-def elevenlabs(text, brand):
+def elevenlabs(text, brand, inainte="", dupa=""):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if not key:
         raise EroareVoce("ELEVENLABS_API_KEY lipsește")
@@ -56,6 +56,12 @@ def elevenlabs(text, brand):
     }
     if "flash" in model or "turbo" in model:
         body["language_code"] = "ro"
+    # continuitate între scene: ElevenLabs ține intonația legată de frazele vecine (cerut de Mădălin pe 29.11)
+    if cfg.get("context", False):
+        if inainte:
+            body["previous_text"] = inainte[-500:]
+        if dupa:
+            body["next_text"] = dupa[:500]
     r = requests.post(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}",
         params={"output_format": "pcm_24000"},
@@ -97,17 +103,21 @@ def estimata(text, brand):
 FURNIZORI = {"elevenlabs": elevenlabs, "azure": azure, "fara": estimata}
 
 
-def genereaza(text, brand, cache_dir, ordine=None):
-    """Încearcă furnizorii în ordine; păstrează rezultatul în cache. Întoarce (samples, furnizor)."""
+def genereaza(text, brand, cache_dir, ordine=None, inainte="", dupa=""):
+    """Încearcă furnizorii în ordine; păstrează rezultatul în cache. Întoarce (samples, furnizor).
+    inainte/dupa = textul scenelor vecine (doar pentru continuitatea intonației, dacă voce.context e activ)."""
     rostit = pentru_voce(text, brand)
+    ctx = brand.get("voce", {}).get("context", False)
+    inainte = pentru_voce(inainte, brand) if ctx else ""
+    dupa = pentru_voce(dupa, brand) if ctx else ""
     ordine = ordine or brand.get("voce", {}).get("ordine", ["elevenlabs", "azure"])
     erori = []
     for nume in ordine:
-        f = _cache(cache_dir, f"{nume}|{rostit}|{brand.get('voce', {})}")
+        f = _cache(cache_dir, f"{nume}|{rostit}|{brand.get('voce', {})}" + (f"|{inainte}|{dupa}" if ctx else ""))
         if f.exists():
             return np.load(f), nume
         try:
-            s = FURNIZORI[nume](rostit, brand)
+            s = (elevenlabs(rostit, brand, inainte, dupa) if nume == "elevenlabs" else FURNIZORI[nume](rostit, brand))
             if nume != "fara":
                 np.save(f, s)
             return s, nume

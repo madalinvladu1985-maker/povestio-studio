@@ -1,0 +1,330 @@
+{
+ "id": "AA_DEMO_20261129_VoceCaldaB",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "cadou de Crăciun pentru mama: ea are grijă de toți, anul ăsta cadoul are grijă de ea; o imagine pe fiecare frază",
+ "stare_emotionala": "recunoștință și grijă pentru mama",
+ "produs": {
+  "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+  "fapte_din_fisa": [
+   "4 accesorii: duză concentratoare, perie pentru îndreptare, perie pentru volum, perie rotundă pentru bucle",
+   "rotație automată, în ambele direcții",
+   "2 trepte de aer cald și aer rece",
+   "design roz-auriu, cutie de prezentare"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o perie rotativă 4 în 1",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-11-29",
+  "ora": "17:00"
+ },
+ "tinta_caractere_voce": 540,
+ "voce_id": "pFZP5JQG7iQjIQuC4Bku",
+ "aspect": {
+  "titlu_cutie": true,
+  "pasi_y": 1120,
+  "pauza_max": 0.15
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Ea are grijă\n*de toată lumea*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.68,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "voce": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea.",
+   "pauza": 0.3,
+   "video": {
+    "pexels": 6185028,
+    "x": 0.22,
+    "start": 0
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "DE CE EA",
+   "culoare_eticheta": "albastru",
+   "ecran": "Rareori își ia\n*ceva doar pentru ea*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.62,
+     1.22
+    ]
+   },
+   "voce": "Pentru că rareori își cumpără singură așa ceva.",
+   "pauza": 0.25,
+   "video": {
+    "pexels": 6127667,
+    "x": 0.6,
+    "start": 3
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "CADOUL BUN",
+   "culoare_eticheta": "teal",
+   "ecran": "Nu stă în dulap.\n*Se folosește zilnic.*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.25
+    ],
+    "la": [
+     0.45,
+     0.6,
+     1.02
+    ]
+   },
+   "voce": "Un cadou bun nu stă în dulap. Îl folosește în fiecare dimineață.",
+   "pauza": 0.25,
+   "video": {
+    "pexels": 12703251,
+    "x": 0.45,
+    "start": 1
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "4 ÎN 1",
+   "culoare_eticheta": "coral",
+   "ecran": "Un singur aparat,\n*patru accesorii*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.2
+    ]
+   },
+   "voce": "Perie, uscător și ondulator, într-un singur aparat.",
+   "pauza": 0.25,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-3.webp?v=1794145959",
+    "intreaga": true
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "SURPRIZA",
+   "culoare_eticheta": "albastru",
+   "ecran": "Se rotește\n*singură*",
+   "marime_ecran": 100,
+   "camera": {
+    "de": [
+     0.5,
+     0.58,
+     1.0
+    ],
+    "la": [
+     0.48,
+     0.52,
+     1.3
+    ]
+   },
+   "voce": "Și partea care o va surprinde? Peria se rotește singură, în ambele direcții.",
+   "pauza": 0.25,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-4.webp?v=1794145959",
+    "intreaga": true
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "BUCLE",
+   "culoare_eticheta": "teal",
+   "ecran": "Ea ține aparatul.\n*Peria face bucla.*",
+   "marime_ecran": 84,
+   "camera": {
+    "de": [
+     0.4,
+     0.5,
+     1.3
+    ],
+    "la": [
+     0.55,
+     0.6,
+     1.05
+    ]
+   },
+   "efect_poz": [
+    560,
+    820
+   ],
+   "voce": "Ea doar ține aparatul. Peria rotundă face bucla. Iar la final, aerul rece fixează coafura.",
+   "pauza": 0.3,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-8.webp?v=1794145959",
+    "intreaga": true
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "SUB BRAD",
+   "culoare_eticheta": "coral",
+   "ecran": "Gata de pus\n*sub brad*",
+   "marime_ecran": 96,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.05
+    ]
+   },
+   "voce": "Vine în cutie de prezentare, gata de pus sub brad.",
+   "pauza": 0.25,
+   "video": {
+    "pexels": 34848391,
+    "x": 0.5,
+    "start": 0
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "E RÂNDUL TĂU",
+   "culoare_eticheta": "teal",
+   "ecran": "Anul ăsta,\n*ai tu grijă de ea*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.18
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Pentru că ea are grijă de toată lumea. Anul ăsta, e rândul tău să ai grijă de ea.",
+   "pauza": 0.3,
+   "video": {
+    "pexels": 6032730,
+    "x": 0.5,
+    "start": 0
+   },
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Cadoul care are\n*grijă de ea.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o perie rotativă 4 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește perii rotative pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "4 accesorii",
+     "rotație automată",
+     "cutie de prezentare"
+    ],
+    "buton": "Găsește-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "cadre video Pexels + pozele produsului de pe site, întregi — demo, nepublicat | test voce B",
+ "personaj_descriere": "mama: ~55 de ani, păr castaniu-roșcat până la umeri, pulover crem; fiica: ~30 de ani, păr negru prins în coadă, pulover verde-smarald",
+ "varianta": {
+  "hook_tip": "cadou_motiv",
+  "text": "v4",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "grija_mama"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+  },
+  "instagram": {
+   "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+  },
+  "facebook": {
+   "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_PexelsCadouPerie2\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+  },
+  "threads": {
+   "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru mama: cel care are grijă de ea în fiecare dimineață",
+   "descriere": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_PexelsCadouPerie2\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadoul de Crăciun care are grijă de ea 🎁 O perie rotativă 4 în 1, roz-auriu, în cutie de prezentare. Găsește perii rotative pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_PexelsCadouPerie2"
+  },
+  "first_comment": "Cui îi faci anul ăsta cadoul care are grijă de ea? ❤️"
+ },
+ "titlu_scurt": "Anul ăsta, ai tu grijă de ea",
+ "voce_setari": {
+  "stabilitate": 0.6,
+  "stil": 0.35,
+  "viteza": 1.08,
+  "context": true,
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
