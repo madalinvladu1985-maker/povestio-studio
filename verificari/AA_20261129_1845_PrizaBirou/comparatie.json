@@ -2,28 +2,28 @@
  "id": "AA_20261129_1845_PrizaBirou",
  "voce_id": "JBFqnCBsd6RMkjVDRZzb",
  "voce_masculina": true,
- "potrivire": 0.969,
+ "potrivire": 0.965,
  "probleme": [
   {
-   "scris": "inchizi",
-   "auzit": "închis",
-   "secunda": 25.4,
-   "p_min": 0.78,
+   "scris": "cea",
+   "auzit": "ce",
+   "secunda": 17.62,
+   "p_min": 0.97,
    "blocheaza": true
   },
   {
-   "scris": "birou",
-   "auzit": "biro",
-   "secunda": 33.12,
-   "p_min": 0.28,
+   "scris": "gaseste",
+   "auzit": "Găsite",
+   "secunda": 39.78,
+   "p_min": 0.83,
    "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "n",
-   "secunda": 5.5,
-   "p": 0.38
+   "secunda": 5.14,
+   "p": 0.24
   }
  ],
  "verdict": "respins"
