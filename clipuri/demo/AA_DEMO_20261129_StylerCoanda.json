@@ -8,6 +8,7 @@
   "handle": "styler-de-par-7-in-1-110-000-rpm-2-seruri",
   "url": "https://atentales.ro/products/styler-de-par-7-in-1-110-000-rpm-2-seruri",
   "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
   "fapte_din_fisa": [
    "2 capete de ondulare automată, stânga și dreapta, cu efect Coandă",
    "7 accesorii: bucle, păr drept sau volum",
@@ -260,7 +261,7 @@
   {
    "tip": "cta",
    "decor": "hartie",
-   "ecran": "Bucle în oglindă,\n*fără să răsucești*",
+   "ecran": "Bucle în oglindă,\n*fără să răsucești.*",
    "marime_ecran": 80,
    "produs": {
     "x": 540,
@@ -274,7 +275,16 @@
     "domeniu": "AtentAles.ro"
    },
    "voce": "Găsește stylere cu efect Coandă pe AtentAles.ro.",
-   "durata_min": 3.0
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Setul din clip",
+    "fapte": [
+     "7 accesorii",
+     "2 capete Coandă",
+     "3 trepte"
+    ],
+    "buton": "Găsește-l pe AtentAles.ro"
+   }
   }
  ],
  "sursa_personaje": "ilustratii AI (Figma) — demo, nepublicat",

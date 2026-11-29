@@ -256,6 +256,11 @@ def construieste(sc, idx, produs_cale):
             p.numar(cx, sc.get("_pasi_y", 1530), k + 1, culori_pasi[k % 4]),
             p.text(cx, sc.get("_pasi_y", 1530) + 70, txt, 44, ancora="ma", greutate=800))))
 
+    if sc.get("tip") == "cta" and sc.get("_cta_stil") == "studio" and sc.get("_poza_principala"):
+        from povestio import cta_studio
+        L["studio"] = cta_studio.construieste(sc, sc["_poza_principala"])
+        L.pop("produs", None); L.pop("titlu", None); L.pop("marker", None); L.pop("eticheta", None)
+        return L
     if sc.get("tip") == "cta":
         cta = sc.get("cta", {})
         y0 = sc.get("_cta_y", 1480)
@@ -305,6 +310,9 @@ def efecte(fr, sc, lt, t):
 
 def deseneaza(L, sc, lt, D, t):
     sc = L.get("sc", sc)
+    if L.get("studio"):
+        from povestio import cta_studio
+        return cta_studio.deseneaza(L["studio"], lt, D)
     if L.get("fundal_ai"):
         # mișcare de cameră peste ilustrație: camera = {"de":[cx,cy,zoom], "la":[cx,cy,zoom]} (centre ca fracții)
         cam = sc.get("camera") or {"de": [0.5, 0.5, 1.0], "la": [0.5, 0.45, 1.07]}
@@ -399,7 +407,7 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
         v, f = voce.genereaza(sc["voce"], brand, cache, ordine_voce); furn.add(f)
         d = len(v) / sr; pauza = sc.get("pauza", 0.35)
         dur = max(d + pauza, sc.get("durata_min", 0))
-        extra = {k: aspect[a] for k, a in (("_cta_y", "cta_y"), ("_pasi_y", "pasi_y"), ("_titlu_cutie", "titlu_cutie")) if a in aspect}
+        extra = {k: aspect[a] for k, a in (("_cta_y", "cta_y"), ("_pasi_y", "pasi_y"), ("_titlu_cutie", "titlu_cutie"), ("_cta_stil", "cta_stil")) if a in aspect}
         if aspect.get("fundal_ai"):
             extra.update(_ai_cfg=aspect["fundal_ai"], _ai_cache=str(cache), _ai_pers=spec.get("personaj_ai", ""), _ai_ref=ref_personaj)
         scene.append(dict(sc, **extra, start=t, end=t + dur, v_end=t + d))
@@ -423,6 +431,17 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
         from povestio.imagine import pregateste
         produs_cale = pregateste(spec["produs"]["imagine_url"], cache, spec["produs"].get("imagine_zona"),
                                  spec["produs"].get("imagine_punct"))
+    if aspect.get("cta_stil") == "studio":
+        # finalul „studio”: poza principală de pe site, întreagă (fără decupaj)
+        from povestio.imagine import descarca
+        url0 = spec["produs"].get("imagine_principala_url") or spec["produs"]["imagine_url"]
+        try:
+            poza0 = descarca(url0, cache)
+            for sc in scene:
+                if sc.get("tip") == "cta":
+                    sc["_poza_principala"] = str(poza0)
+        except Exception as e:  # dacă poza nu se descarcă, rămâne finalul vechi
+            print("cta studio: poza principală indisponibilă:", e)
     straturi = [construieste(sc, i, produs_cale) for i, sc in enumerate(scene)]
 
     # subtitrari: fraze scurte, cronometrate proportional cu lungimea lor

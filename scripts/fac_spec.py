@@ -17,13 +17,18 @@ for s in C["scene"]:
     scene.append(s)
 cta_s = {"tip": "cta", "decor": "hartie", "ecran": C["cta_ecran"], "marime_ecran": 80,
          "produs": {"x": 540, "baza": 1170, "latime": 420, "inaltime_max": 640, "start": 0.2},
-         "cta": {"sus": C["cta_sus"], "domeniu": "AtentAles.ro"}, "voce": C["cta_voce"], "durata_min": 3.0}
+         "cta": {"sus": C["cta_sus"], "domeniu": "AtentAles.ro"}, "voce": C["cta_voce"], "durata_min": 4.2,
+         # finalul „studio” (aprobat 29.11): eticheta mică, cele 3 fapte scurte din fișă, butonul acordat cu produsul
+         "studio": {"eticheta": C.get("cta_eticheta", "Produsul din clip"),
+                    "fapte": C.get("fapte_scurte", []),
+                    "buton": C.get("cta_buton", "Găsește-l pe AtentAles.ro")}}
 if C.get("subtitlu_cta"): cta_s["subtitlu"] = C["subtitlu_cta"]
 scene.append(cta_s)
 AI = "Conținut realizat cu ajutorul AI."
 corp = C["text"]  # hook + sfaturi + CTA (fără AI, fără hashtaguri)
 tags = C["hashtaguri"]
-prod = {"handle": p["handle"], "url": p["url"], "imagine_url": p["imagini"][C.get("poza", 0)], "fapte_din_fisa": C["fapte"]}
+prod = {"handle": p["handle"], "url": p["url"], "imagine_url": p["imagini"][C.get("poza", 0)],
+        "imagine_principala_url": p["imagini"][0], "fapte_din_fisa": C["fapte"]}
 for k in ("imagine_zona", "imagine_punct"):
     if k in C: prod[k] = C[k]
 spec = {
