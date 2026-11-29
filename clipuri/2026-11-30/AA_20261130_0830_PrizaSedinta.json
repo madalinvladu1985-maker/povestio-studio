@@ -96,8 +96,8 @@
    "culoare_eticheta": "coral",
    "ecran": "Totul\n*într-un singur loc*",
    "marime_ecran": 96,
-   "voce": "Priza asta adună totul. Două prize, USB-A și USB-C. Plus rețea și mufă pentru ecran.",
-   "subtitlu": "Priza asta adună totul. 2 prize, USB-A și USB-C. Plus rețea și port HDMI pentru ecran.",
+   "voce": "Priza asta adună totul. Două prize, USB-A și USB-C. Plus mufă de internet și una pentru ecran.",
+   "subtitlu": "Priza asta adună totul. 2 prize, USB-A și USB-C. Plus mufă de internet (rețea) și port HDMI pentru ecran.",
    "pauza": 0.15,
    "decor": "hartie"
   },
