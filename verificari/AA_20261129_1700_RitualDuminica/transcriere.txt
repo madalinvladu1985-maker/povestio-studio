@@ -1,0 +1,20 @@
+[ 0.00- 4.58] Trei reguri pentru ritualul de domenica seara ca săptămâna să înceapă liniștit.
+    Trei(0.00,p=0.56) reguri(0.78,p=0.56) pentru(1.02,p=1.00) ritualul(1.30,p=0.98) de(1.80,p=1.00) domenica(1.94,p=0.65) seara(2.32,p=0.97) ca(2.62,p=0.80) săptămâna(2.82,p=0.97) să(3.32,p=0.98) înceapă(3.52,p=0.97) liniștit.(3.84,p=0.94)
+[ 5.02- 7.44] Regula 1. Pornești mereu de la pielea curată.
+    Regula(5.02,p=0.93) 1.(5.26,p=0.75) Pornești(5.70,p=0.85) mereu(6.08,p=0.97) de(6.38,p=1.00) la(6.46,p=1.00) pielea(6.62,p=0.99) curată.(6.88,p=1.00)
+[ 7.66-10.16] Spălată, ștear săușor, fără machiaj rămas.
+    Spălată,(7.66,p=0.98) ștear(8.34,p=0.88) săușor,(8.56,p=0.79) fără(9.24,p=1.00) machiaj(9.44,p=0.78) rămas.(9.82,p=0.99)
+[10.66-12.88] Regula 2. Nu ai nevoie de produse noi.
+    Regula(10.66,p=0.99) 2.(11.06,p=1.00) Nu(11.52,p=0.99) ai(11.68,p=1.00) nevoie(11.82,p=1.00) de(12.16,p=1.00) produse(12.36,p=0.97) noi.(12.66,p=0.96)
+[13.14-15.56] Folosești serul sau crema pe care le ai deja.
+    Folosești(13.14,p=0.97) serul(13.66,p=0.86) sau(14.06,p=0.99) crema(14.28,p=0.97) pe(14.62,p=0.99) care(14.84,p=1.00) le(15.00,p=1.00) ai(15.14,p=0.97) deja.(15.26,p=1.00)
+[16.16-22.04] Regula 3. La final, cureți ce ai folosit și lași să se usuce ca să fie gata domenica viitoare.
+    Regula(16.16,p=0.99) 3.(16.46,p=1.00) La(16.94,p=1.00) final,(17.14,p=1.00) cureți(17.62,p=0.93) ce(17.94,p=0.96) ai(18.06,p=0.96) folosit(18.22,p=0.99) și(18.66,p=0.99) lași(18.88,p=0.78) să(19.22,p=1.00) se(19.40,p=1.00) usuce(19.54,p=0.90) ca(19.98,p=0.67) să(20.20,p=0.99) fie(20.38,p=1.00) gata(20.56,p=1.00) domenica(20.92,p=0.91) viitoare.(21.38,p=0.99)
+[22.58-23.88] Curat simplu, pus la uscat.
+    Curat(22.58,p=0.67) simplu,(22.82,p=0.82) pus(23.22,p=0.99) la(23.32,p=1.00) uscat.(23.48,p=0.96)
+[24.20-26.36] Trimite clipul prietenei care uită de ea.
+    Trimite(24.20,p=0.91) clipul(24.50,p=0.98) prietenei(24.86,p=0.87) care(25.30,p=0.99) uită(25.42,p=0.78) de(25.62,p=1.00) ea.(25.82,p=1.00)
+[26.54-29.48] Găsește aparate faciale cu role pe atentales.ro.
+    Găsește(26.54,p=0.99) aparate(26.94,p=0.99) faciale(27.36,p=0.85) cu(27.80,p=0.96) role(27.98,p=0.93) pe(28.12,p=0.99) atentales(28.36,p=0.64) .ro.(28.86,p=0.86)
+[30.00-32.58] Vă mulțumim pentru vizionare!
+    Vă(30.00,p=0.24) mulțumim(30.02,p=0.76) pentru(32.58,p=0.36) vizionare!(32.58,p=0.79)

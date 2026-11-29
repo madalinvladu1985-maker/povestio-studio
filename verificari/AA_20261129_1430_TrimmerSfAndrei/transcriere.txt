@@ -1,0 +1,22 @@
+[ 0.00- 3.54] Diseară e petrecerea de Sfântul Andrei și rochia e gata.
+    Diseară(0.00,p=0.57) e(0.80,p=0.90) petrecerea(0.96,p=0.94) de(1.46,p=1.00) Sfântul(1.58,p=0.98) Andrei(1.92,p=0.96) și(2.22,p=0.91) rochia(2.42,p=0.89) e(2.72,p=0.93) gata.(2.92,p=1.00)
+[ 3.76- 6.20] Doar că retușurile rapide vin cu trei mituri.
+    Doar(3.76,p=0.99) că(3.94,p=0.99) retușurile(4.10,p=0.97) rapide(4.64,p=0.94) vin(5.10,p=0.99) cu(5.30,p=0.99) trei(5.50,p=0.86) mituri.(5.82,p=0.99)
+[ 6.78- 9.24] Mitul 1. Apeștare ca să iasă curat.
+    Mitul(6.78,p=0.88) 1.(7.16,p=0.88) Apeștare(7.62,p=0.96) ca(8.22,p=0.97) să(8.40,p=0.98) iasă(8.56,p=0.96) curat.(8.86,p=1.00)
+[ 9.32-12.60] Adevărul. Îl ții ușor, fără apăsare, pe piele curată.
+    Adevărul.(9.32,p=0.90) Îl(10.02,p=0.98) ții(10.20,p=0.97) ușor,(10.38,p=0.98) fără(10.84,p=1.00) apăsare,(11.08,p=1.00) pe(11.64,p=1.00) piele(11.74,p=1.00) curată.(11.98,p=1.00)
+[13.06-15.56] Mitul 2. Un singur cap merge peste tot.
+    Mitul(13.06,p=0.99) 2.(13.40,p=1.00) Un(13.90,p=0.98) singur(14.06,p=0.99) cap(14.44,p=0.99) merge(14.60,p=0.98) peste(14.90,p=1.00) tot.(15.22,p=1.00)
+[15.82-19.56] Adevărul. Pentru față și pentru corp, folosești capete diferite.
+    Adevărul.(15.82,p=0.99) Pentru(16.46,p=1.00) față(16.78,p=0.98) și(17.04,p=0.98) pentru(17.14,p=1.00) corp,(17.46,p=0.99) folosești(18.22,p=0.99) capete(18.56,p=0.98) diferite.(18.92,p=0.99)
+[20.10-22.94] Mitul 3. După folosire, direct în sertar.
+    Mitul(20.10,p=0.99) 3.(20.52,p=1.00) După(21.10,p=1.00) folosire,(21.32,p=1.00) direct(22.10,p=0.98) în(22.32,p=0.85) sertar.(22.50,p=0.71)
+[23.42-26.76] Adevărul. Clătești capul și-l lași să se usuce complet.
+    Adevărul.(23.42,p=0.99) Clătești(24.18,p=0.99) capul(24.62,p=1.00) și(25.18,p=0.97) -l(25.30,p=0.77) lași(25.48,p=0.99) să(25.68,p=1.00) se(25.84,p=1.00) usuce(25.94,p=0.90) complet.(26.26,p=1.00)
+[27.34-29.28] Ușor. Capul potrivit, uscat complet.
+    Ușor.(27.34,p=0.98) Capul(27.78,p=0.99) potrivit,(28.04,p=0.99) uscat(28.52,p=0.99) complet.(28.72,p=1.00)
+[29.28-31.92] Salvează clipul pentru seara de ieșit.
+    Salvează(29.28,p=0.86) clipul(30.16,p=0.93) pentru(30.48,p=0.99) seara(30.74,p=0.96) de(30.98,p=1.00) ieșit.(31.18,p=0.99)
+[32.16-34.74] Găsește trimere 2 în 1 pe www.atentales.ro
+    Găsește(32.16,p=0.99) trimere(32.64,p=0.98) 2(33.00,p=0.51) în(33.20,p=0.54) 1(33.36,p=0.98) pe(33.50,p=0.97) www(33.64,p=0.40) .atentales(33.64,p=0.82) .ro(34.14,p=0.98)

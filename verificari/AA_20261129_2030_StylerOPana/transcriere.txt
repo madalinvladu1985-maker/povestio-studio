@@ -1,0 +1,12 @@
+[ 0.00- 5.82] Ioana are o oră până la petrecere, iar părul ei e încă ud. Uite ce face pas cu pas.
+    Ioana(0.00,p=0.71) are(0.76,p=0.97) o(0.92,p=0.96) oră(1.20,p=0.81) până(1.38,p=0.99) la(1.56,p=0.93) petrecere,(1.74,p=0.97) iar(2.70,p=0.98) părul(2.86,p=0.99) ei(3.16,p=0.97) e(3.40,p=0.87) încă(3.72,p=0.97) ud.(4.02,p=0.98) Uite(4.54,p=0.98) ce(4.72,p=1.00) face(4.90,p=0.98) pas(5.12,p=0.96) cu(5.34,p=0.98) pas.(5.56,p=1.00)
+[ 6.44-11.04] Pasul 1. Începe cu treapta mică de temperatură și crește doar dacă e nevoie.
+    Pasul(6.44,p=0.96) 1.(6.78,p=0.92) Începe(7.38,p=0.98) cu(7.68,p=1.00) treapta(7.84,p=0.97) mică(8.16,p=1.00) de(8.38,p=1.00) temperatură(8.60,p=0.96) și(9.18,p=0.96) crește(9.32,p=0.99) doar(9.68,p=0.99) dacă(9.94,p=0.99) e(10.08,p=0.97) nevoie.(10.20,p=1.00)
+[11.32-16.22] Pasul 2. Împarte părul în șuvițe subțiri, prinse cu clame și lucrează pe rând.
+    Pasul(11.32,p=0.99) 2.(11.68,p=1.00) Împarte(12.28,p=0.95) părul(12.64,p=0.99) în(12.98,p=0.99) șuvițe(13.14,p=0.90) subțiri,(13.52,p=0.96) prinse(14.12,p=0.77) cu(14.34,p=1.00) clame(14.60,p=0.86) și(14.86,p=0.97) lucrează(15.06,p=0.99) pe(15.50,p=0.98) rând.(15.66,p=0.99)
+[16.50-22.24] Pasul 3. Alege capul potrivit pentru ce vrei în seara asta, bucle, păr drept sau volum.
+    Pasul(16.50,p=0.99) 3.(16.86,p=1.00) Alege(17.66,p=0.76) capul(17.96,p=0.99) potrivit(18.34,p=0.99) pentru(18.78,p=0.99) ce(19.08,p=1.00) vrei(19.30,p=1.00) în(19.46,p=0.99) seara(19.64,p=0.94) asta,(19.86,p=1.00) bucle,(20.52,p=0.96) păr(21.12,p=0.96) drept(21.26,p=0.97) sau(21.60,p=0.96) volum.(21.80,p=0.98)
+[22.74-27.82] Treapta mică, șuvițe subțiri, capul potrivit. Salvează clipul pentru următoarea ieșire.
+    Treapta(22.74,p=0.98) mică,(23.12,p=1.00) șuvițe(23.46,p=1.00) subțiri,(23.84,p=0.99) capul(24.40,p=0.99) potrivit.(24.66,p=1.00) Salvează(25.72,p=0.99) clipul(26.20,p=0.98) pentru(26.60,p=1.00) următoarea(26.82,p=1.00) ieșire.(27.32,p=0.99)
+[27.82-31.08] Găsește Styler 7 în unu pe www.atentales.ro
+    Găsește(27.82,p=0.93) Styler(28.80,p=0.62) 7(29.10,p=0.54) în(29.48,p=0.61) unu(29.66,p=0.68) pe(29.88,p=0.95) www(29.98,p=0.38) .atentales(29.98,p=0.65) .ro(30.46,p=0.98)
