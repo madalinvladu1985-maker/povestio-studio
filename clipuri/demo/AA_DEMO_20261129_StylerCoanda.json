@@ -1,0 +1,314 @@
+{
+ "id": "AA_DEMO_20261129_StylerCoanda",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "demo după @masina.explicata: obiect explicat, „nu sunt de decor”, 2 lucruri (al doilea secret), analogie, greșeala, distribuire",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "styler-de-par-7-in-1-110-000-rpm-2-seruri",
+  "url": "https://atentales.ro/products/styler-de-par-7-in-1-110-000-rpm-2-seruri",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+  "fapte_din_fisa": [
+   "2 capete de ondulare automată, stânga și dreapta, cu efect Coandă",
+   "7 accesorii: bucle, păr drept sau volum",
+   "3 trepte de temperatură și 3 de viteză"
+  ],
+  "imagine_zona": [
+   0,
+   0.45,
+   0.95,
+   1
+  ]
+ },
+ "cta": {
+  "sus": "Caută un styler cu 2 capete",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-11-29",
+  "ora": "21:00"
+ },
+ "tinta_caractere_voce": 720,
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "fara_personaj": true,
+   "ecran": "Fantele astea\n*nu sunt de decor*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.3
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.05
+    ]
+   },
+   "efect": "intrebari",
+   "efect_poz": [
+    800,
+    900
+   ],
+   "voce": "Fantele astea de pe stylerul de păr nu sunt de decor. Fac două lucruri, iar pe al doilea aproape nimeni nu-l știe.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/a6e8b3e5-cde4-44b1-a8a4-60d48401f432.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "1",
+   "culoare_eticheta": "coral",
+   "ecran": "Aerul se *lipește*\nde cilindru",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.62,
+     1.25
+    ]
+   },
+   "voce": "Primul îl știi: buclele. Dar știi cum se prinde părul singur? Cu aer. Aerul iese prin fante și se lipește de suprafața rotundă.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/d56294c9-e19a-4128-b6f4-06aa40ffd2ab.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "ecran": "Ca apa\n*pe o lingură*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.55,
+     0.62,
+     1.25
+    ],
+    "la": [
+     0.45,
+     0.6,
+     1.0
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Efectul Coandă",
+     "x": 540,
+     "y": 520,
+     "latime": 480,
+     "accent": true
+    }
+   ],
+   "voce": "La fel ca apa de la robinet, care se prelinge pe dosul unei linguri. Fenomenul are un nume: efectul Coandă.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/84fd0a1c-0b57-4143-869c-e5b1b377d124.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "ecran": "Părul se *înfășoară*\n*singur*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.45,
+     0.58,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.55,
+     1.28
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    480,
+    900
+   ],
+   "voce": "Șuvița e trasă de aer și se înfășoară singură pe cap, fără să o răsucești tu.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/258b2ff4-b24a-47b6-a06d-c9197c70fba6.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "GREȘEALA",
+   "culoare_eticheta": "coral",
+   "ecran": "Șuvița\n*prea groasă*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.3,
+     0.6,
+     1.2
+    ],
+    "la": [
+     0.7,
+     0.6,
+     1.2
+    ]
+   },
+   "etichete": [
+    {
+     "text": "NU: șuviță groasă",
+     "x": 540,
+     "y": 500,
+     "latime": 520
+    },
+    {
+     "text": "DA: șuviță subțire",
+     "x": 540,
+     "y": 620,
+     "latime": 520,
+     "accent": true
+    }
+   ],
+   "voce": "Problema: o șuviță prea groasă nu se mai prinde. Lucrezi cu șuvițe subțiri, una câte una.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/eff25dc4-dbf2-4312-bce8-e24c1df4f9d5.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "2",
+   "culoare_eticheta": "albastru",
+   "ecran": "De ce sunt\n*două capete?*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Stânga + dreapta = bucle în oglindă",
+     "x": 540,
+     "y": 520,
+     "latime": 860,
+     "accent": true
+    }
+   ],
+   "voce": "Și al doilea lucru: de ce sunt două capete la fel? Unul trimite aerul spre stânga, celălalt spre dreapta, ca buclele de pe cele două părți să iasă în oglindă.",
+   "pauza": 0.35,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/2b823207-85e0-4f30-b047-1cd31fc5c43a.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cuiva care credea că e decor*",
+   "marime_ecran": 74,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.15
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    760
+   ],
+   "voce": "Trimite asta prietenei care credea că sunt doar niște găurele.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/19fc3d03-7041-40d1-a5ea-b267e6a378d0.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Bucle în oglindă,\n*fără să răsucești*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un styler cu 2 capete",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește stylere cu efect Coandă pe AtentAles.ro.",
+   "durata_min": 3.0
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma) — demo, nepublicat",
+ "personaj_descriere": "fără protagonistă: obiecte explicate; la final o femeie cu bucle simetrice",
+ "varianta": {
+  "hook_tip": "nu_e_decor",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Fantele astea de pe styler nu sunt de decor 👀\n1: aerul se lipește de cilindru și înfășoară părul singur (efectul Coandă, ca apa pe o lingură).\nGreșeala: șuvițe prea groase. Lucrează cu șuvițe subțiri.\n2: cele două capete trimit aerul în direcții opuse, ca buclele să iasă în oglindă.\nGăsește stylere cu efect Coandă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#efectulcoanda #coafuraacasa #bucle #stiaica #atentales"
+  },
+  "instagram": {
+   "text": "Fantele astea de pe styler nu sunt de decor 👀\n1: aerul se lipește de cilindru și înfășoară părul singur (efectul Coandă, ca apa pe o lingură).\nGreșeala: șuvițe prea groase. Lucrează cu șuvițe subțiri.\n2: cele două capete trimit aerul în direcții opuse, ca buclele să iasă în oglindă.\nGăsește stylere cu efect Coandă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#efectulcoanda #coafuraacasa #bucle #stiaica #atentales"
+  },
+  "facebook": {
+   "text": "Fantele astea de pe styler nu sunt de decor 👀\n1: aerul se lipește de cilindru și înfășoară părul singur (efectul Coandă, ca apa pe o lingură).\nGreșeala: șuvițe prea groase. Lucrează cu șuvițe subțiri.\n2: cele două capete trimit aerul în direcții opuse, ca buclele să iasă în oglindă.\nGăsește stylere cu efect Coandă pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_StylerCoanda\nConținut realizat cu ajutorul AI.\n#efectulcoanda #coafuraacasa #bucle #stiaica #atentales"
+  },
+  "threads": {
+   "text": "Fantele astea de pe styler nu sunt de decor 👀\n1: aerul se lipește de cilindru și înfășoară părul singur (efectul Coandă, ca apa pe o lingură).\nGreșeala: șuvițe prea groase. Lucrează cu șuvițe subțiri.\n2: cele două capete trimit aerul în direcții opuse, ca buclele să iasă în oglindă.\nGăsește stylere cu efect Coandă pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Fantele de pe styler nu sunt de decor: efectul Coandă explicat",
+   "descriere": "Fantele astea de pe styler nu sunt de decor 👀\n1: aerul se lipește de cilindru și înfășoară părul singur (efectul Coandă, ca apa pe o lingură).\nGreșeala: șuvițe prea groase. Lucrează cu șuvițe subțiri.\n2: cele două capete trimit aerul în direcții opuse, ca buclele să iasă în oglindă.\nGăsește stylere cu efect Coandă pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_StylerCoanda\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Fantele de pe styler nu sunt de decor 👀 Cum se înfășoară părul singur și de ce sunt două capete. Găsește stylere cu efect Coandă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_StylerCoanda"
+  },
+  "first_comment": "Știai de ce sunt două capete? 👀"
+ },
+ "titlu_scurt": "Fantele astea nu sunt de decor"
+}

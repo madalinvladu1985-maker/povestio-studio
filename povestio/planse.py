@@ -95,13 +95,17 @@ class Plansa:
         self.d.text(self._p(x, y), s, font=font(f, px, greutate if f == FONT_TITLU else None),
                     fill=culoare, anchor=ancora)
 
-    def titlu(self, y, randuri, px=92, latime=940, marker=True, text=True):
-        """Randuri de titlu; cuvintele intre *...* primesc marcaj galben desenat."""
+    def titlu(self, y, randuri, px=92, latime=940, marker=True, text=True, cutie=False):
+        """Randuri de titlu; cuvintele intre *...* primesc marcaj galben desenat.
+        cutie=True: caseta inchisa in spatele randului si text alb (pentru fundaluri intunecate)."""
         f = font(FONT_TITLU, px, 900)
         for rand in randuri:
             bucati = rand.split("*")
             total = sum(f.getlength(b) for b in bucati) / S
             x = (W - total) / 2
+            if cutie and marker:
+                self.d.rounded_rectangle([self._p(x - 30, y + px * 0.02), self._p(x + total + 30, y + px * 1.2)],
+                                         radius=18 * S, fill=(18, 22, 34))
             for i, b in enumerate(bucati):
                 lw = f.getlength(b) / S
                 if i % 2 == 1 and b and marker:
@@ -109,7 +113,7 @@ class Plansa:
                                     self._p(x + lw + 18, y + px * 1.05), self._p(x - 10, y + px * 1.12)],
                                    fill=GALBEN)
                 if text:
-                    self.d.text(self._p(x, y), b, font=f, fill=CERNEALA)
+                    self.d.text(self._p(x, y), b, font=f, fill=CERNEALA if (not cutie or i % 2 == 1) else ALB)
                 x += lw
             y += px * 1.22
         return y

@@ -210,8 +210,9 @@ def construieste(sc, idx, produs_cale):
     if sc.get("ecran"):
         rand = sc["ecran"].split("\n")
         px = sc.get("marime_ecran", 92)
-        L["marker"] = strat(lambda p: p.titlu(ytit, rand, px=px, text=False))
-        L["titlu"] = [strat(lambda p, r=r, k=k: p.titlu(ytit + k * px * 1.22, [r], px=px, marker=False))
+        cut = sc.get("_titlu_cutie", False)
+        L["marker"] = strat(lambda p: p.titlu(ytit, rand, px=px, text=False, cutie=cut))
+        L["titlu"] = [strat(lambda p, r=r, k=k: p.titlu(ytit + k * px * 1.22, [r], px=px, marker=False, cutie=cut))
                       for k, r in enumerate(rand)]
 
     pers = sc.get("personaj")
@@ -398,7 +399,7 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
         v, f = voce.genereaza(sc["voce"], brand, cache, ordine_voce); furn.add(f)
         d = len(v) / sr; pauza = sc.get("pauza", 0.35)
         dur = max(d + pauza, sc.get("durata_min", 0))
-        extra = {k: aspect[a] for k, a in (("_cta_y", "cta_y"), ("_pasi_y", "pasi_y")) if a in aspect}
+        extra = {k: aspect[a] for k, a in (("_cta_y", "cta_y"), ("_pasi_y", "pasi_y"), ("_titlu_cutie", "titlu_cutie")) if a in aspect}
         if aspect.get("fundal_ai"):
             extra.update(_ai_cfg=aspect["fundal_ai"], _ai_cache=str(cache), _ai_pers=spec.get("personaj_ai", ""), _ai_ref=ref_personaj)
         scene.append(dict(sc, **extra, start=t, end=t + dur, v_end=t + d))
