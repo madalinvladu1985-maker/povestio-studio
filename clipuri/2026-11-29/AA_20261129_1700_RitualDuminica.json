@@ -54,7 +54,7 @@
      1.0
     ]
    },
-   "voce": "Trei reguli pentru ritualul de duminică seara, ca săptămâna să înceapă liniștit.",
+   "voce": "Trei reguli simple pentru ritualul de seară, ca săptămâna să înceapă liniștit.",
    "pauza": 0.35,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/78e9318f-0315-4e02-b325-c3b4ee1eb487.jpg",
    "ilustratie_personaj": false,
@@ -98,7 +98,7 @@
      "accent": true
     }
    ],
-   "voce": "Regula unu: pornești mereu de la pielea curată. Spălată, ștearsă ușor, fără machiaj rămas.",
+   "voce": "Regula unu: pornești mereu de la pielea curată. Spălată, uscată cu prosopul, fără machiaj rămas.",
    "pauza": 0.3,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/ec8af215-7efe-4d99-a3a0-dea7ed3f67de.jpg",
    "ilustratie_personaj": false,
@@ -164,7 +164,7 @@
      "accent": true
     }
    ],
-   "voce": "Regula trei: la final, cureți ce ai folosit și îl lași să se usuce, ca să fie gata duminica viitoare.",
+   "voce": "Regula trei: la final, cureți ce ai folosit și îl lași să se usuce, ca să fie gata data viitoare.",
    "pauza": 0.3,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/ec8af215-7efe-4d99-a3a0-dea7ed3f67de.jpg",
    "ilustratie_personaj": false,
