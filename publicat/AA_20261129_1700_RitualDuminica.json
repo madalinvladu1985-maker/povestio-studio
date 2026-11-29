@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261129_1700_RitualDuminica",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-29/AA_20261129_1700_RitualDuminica.json",
+  "programare": {
+    "data": "2026-11-29",
+    "ora": "17:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#duminicaseara #ritualdeseara #ingrijireatenului #timppentrutine #atentales"
+    },
+    "instagram": {
+      "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#duminicaseara #ritualdeseara #ingrijireatenului #timppentrutine #atentales"
+    },
+    "facebook": {
+      "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro. https://atentales.ro/collections/beauty-ingrijire-ten?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1700_RitualDuminica\nConținut realizat cu ajutorul AI.\n#duminicaseara #ritualdeseara #ingrijireatenului #timppentrutine #atentales"
+    },
+    "threads": {
+      "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ritualul de duminică seara: 3 reguli simple pentru ten",
+      "descriere": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro. https://atentales.ro/collections/beauty-ingrijire-ten?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1700_RitualDuminica\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Ritualul de duminică seara 🕯️ Trei reguli simple ca săptămâna să înceapă liniștit. Găsește aparate faciale cu role pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/beauty-ingrijire-ten?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1700_RitualDuminica"
+    },
+    "first_comment": "Tu ce faci duminică seara doar pentru tine?"
+  },
+  "produs": {
+    "handle": "aparat-de-masaj-facial-cu-role-360-si-microcurent",
+    "url": "https://atentales.ro/products/aparat-de-masaj-facial-cu-role-360-si-microcurent",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e8ff478c4da6f5b435343aeec2f17974.jpg?v=1795561391",
+    "fapte_din_fisa": [
+      "role 360°",
+      "5 moduri cu microcurent și vibrații",
+      "pe față, gât și decolteu, pe piele curată",
+      "se poate folosi împreună cu serul sau crema obișnuită",
+      "baza separată ajută la scurgerea apei după curățare",
+      "încărcare prin USB"
+    ]
+  },
+  "actualizat": "2026-11-29T00:22:21+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 32.8,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261129_1700_RitualDuminica.mp4",
+    "jpg": "AA_20261129_1700_RitualDuminica.jpg",
+    "srt": "AA_20261129_1700_RitualDuminica.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_20261129_1700_RitualDuminica.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_20261129_1700_RitualDuminica.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_20261129_1700_RitualDuminica.srt"
+}
