@@ -60,9 +60,9 @@ def hook_animat(cfg, cache_dir, jurnal=None):
         img_url = im.json()["images"][0]["url"]
         rez = _coada(cfg.get("model", MODEL_VIDEO), {
             "prompt": cfg.get("miscare", "gentle natural movement, slow camera push-in"),
-            "image_url": img_url, "start_image_url": img_url,
+            "start_image_url": img_url,
             "duration": str(cfg.get("durata", "5")), "generate_audio": False,
-            "negative_prompt": "text, letters, logo, watermark, distorted hands, deformed face"})
+            "negative_prompt": "text, letters, logo, watermark, distorted hands, deformed face"}, key)
         vurl = (rez.get("video") or {}).get("url")
         if not vurl:
             raise RuntimeError(f"fără video în răspuns: {json.dumps(rez)[:300]}")
