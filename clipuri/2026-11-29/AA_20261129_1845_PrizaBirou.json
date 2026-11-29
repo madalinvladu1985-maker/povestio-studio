@@ -151,7 +151,7 @@
     "sus": "Caută o priză cu USB-C",
     "domeniu": "AtentAles.ro"
    },
-   "voce": "Alege prize încorporabile pe AtentAles.ro.",
+   "voce": "Alege o priză încorporabilă pe AtentAles.ro.",
    "durata_min": 4.2,
    "studio": {
     "eticheta": "Produsul din clip",
@@ -199,5 +199,5 @@
   "first_comment": "Câte prelungitoare ai tu sub birou? 😅"
  },
  "titlu_scurt": "Câte prelungitoare ai sub birou?",
- "revizie": "voce-3"
+ "revizie": "voce-4"
 }
