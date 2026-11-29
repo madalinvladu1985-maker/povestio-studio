@@ -1,30 +1,30 @@
 [ 0.00- 4.12] Cadoul tău de Crăciun, pentru ea, poate ajunge în sertar din prima săptămână.
-    Cadoul(0.00,p=0.72) tău(0.72,p=0.98) de(0.88,p=0.98) Crăciun,(1.04,p=0.95) pentru(1.48,p=1.00) ea,(1.68,p=1.00) poate(2.00,p=0.99) ajunge(2.16,p=1.00) în(2.48,p=0.97) sertar(2.64,p=0.74) din(2.98,p=0.95) prima(3.18,p=1.00) săptămână.(3.40,p=0.98)
-[ 4.46- 5.96] Și nu-ți va spune niciodată.
-    Și(4.46,p=0.95) nu(4.56,p=0.99) -ți(4.70,p=0.80) va(4.74,p=0.89) spune(4.88,p=0.95) niciodată.(5.12,p=1.00)
-[ 6.38- 8.24] Mătivul e de multe ori același.
-    Mătivul(6.38,p=0.86) e(6.78,p=0.89) de(6.86,p=0.88) multe(7.06,p=1.00) ori(7.28,p=0.89) același.(7.44,p=0.99)
-[ 8.46- 9.50] Face un singur lucru.
-    Face(8.46,p=0.50) un(8.48,p=0.99) singur(8.68,p=0.99) lucru.(8.92,p=1.00)
-[ 9.70-10.96] Uscătorul doar usucă.
-    Uscătorul(9.70,p=0.94) doar(10.18,p=0.98) usucă.(10.40,p=0.98)
-[11.14-12.14] Placa doar în dreaptă.
-    Placa(11.14,p=0.93) doar(11.36,p=0.99) în(11.58,p=0.55) dreaptă.(11.74,p=0.97)
-[12.64-15.46] Un styler cu șapte accesorii le face pe toate.
-    Un(12.64,p=1.00) styler(12.90,p=0.85) cu(13.24,p=0.98) șapte(13.42,p=0.87) accesorii(13.68,p=0.94) le(14.26,p=0.97) face(14.44,p=0.99) pe(14.60,p=0.99) toate.(14.80,p=1.00)
-[15.96-18.00] Usucă face bucle în dreaptă și dă volum.
-    Usucă(15.96,p=0.98) face(16.44,p=0.89) bucle(16.76,p=0.97) în(17.12,p=0.97) dreaptă(17.34,p=0.99) și(17.70,p=0.98) dă(17.82,p=0.97) volum.(17.96,p=0.92)
-[18.90-21.34] Dar detaliul care face diferența e altul.
-    Dar(18.90,p=0.98) detaliul(19.12,p=0.94) care(19.70,p=0.92) face(19.88,p=0.97) diferența(20.12,p=0.98) e(20.70,p=0.85) altul.(20.84,p=1.00)
-[21.90-23.02] Două capete de bucle.
-    Două(21.90,p=0.91) capete(22.16,p=0.99) de(22.46,p=0.99) bucle.(22.64,p=0.98)
-[23.40-25.22] Unul spre stânga, unul spre dreapta.
-    Unul(23.40,p=1.00) spre(23.68,p=0.99) stânga,(23.88,p=0.99) unul(24.30,p=1.00) spre(24.50,p=1.00) dreapta.(24.72,p=0.99)
-[25.86-28.28] Buclele ies la fel pe ambele părți.
-    Buclele(25.86,p=0.86) ies(26.28,p=0.96) la(26.46,p=0.97) fel(26.66,p=1.00) pe(26.82,p=0.99) ambele(27.06,p=0.99) părți.(27.36,p=0.99)
-[28.28-31.24] Iar în cutie vin și două seruri cu biotină.
-    Iar(28.28,p=0.69) în(28.64,p=0.41) cutie(28.80,p=0.97) vin(29.22,p=0.86) și(29.38,p=0.96) două(29.64,p=0.86) seruri(29.98,p=0.97) cu(30.26,p=0.99) biotină.(30.44,p=0.99)
-[31.58-34.66] Cadarul tău să nu ajunge în sertar din prima săptămână.
-    Cadarul(31.58,p=0.68) tău(32.10,p=0.99) să(32.32,p=0.99) nu(32.44,p=0.99) ajunge(32.58,p=0.65) în(32.88,p=0.96) sertar(33.02,p=0.72) din(33.34,p=0.97) prima(33.56,p=1.00) săptămână.(33.76,p=0.98)
-[34.98-38.08] Găsește Styler e 7 în 1 pe attentales.ro
-    Găsește(34.98,p=0.98) Styler(35.48,p=0.57) e(35.84,p=0.34) 7(35.98,p=0.24) în(36.28,p=0.44) 1(36.42,p=0.99) pe(36.54,p=0.96) attentales(36.74,p=0.60) .ro(37.30,p=0.99)
+    Cadoul(0.00,p=0.77) tău(0.72,p=0.98) de(0.88,p=0.98) Crăciun,(1.04,p=0.94) pentru(1.56,p=1.00) ea,(1.68,p=1.00) poate(2.00,p=0.98) ajunge(2.16,p=1.00) în(2.48,p=0.96) sertar(2.64,p=0.74) din(2.96,p=0.95) prima(3.18,p=1.00) săptămână.(3.40,p=0.98)
+[ 4.46- 5.84] Și nu-ți va spune niciodată.
+    Și(4.46,p=0.95) nu(4.56,p=0.99) -ți(4.70,p=0.79) va(4.74,p=0.87) spune(4.88,p=0.95) niciodată.(5.12,p=0.99)
+[ 6.34- 8.46] De multe ori problema e aceeași.
+    De(6.34,p=0.98) multe(6.56,p=0.98) ori(6.78,p=1.00) problema(6.84,p=0.74) e(7.20,p=0.87) aceeași.(7.46,p=0.85)
+[ 8.62- 9.82] Face un singur lucru.
+    Face(8.62,p=0.32) un(8.72,p=0.99) singur(8.92,p=0.99) lucru.(9.18,p=1.00)
+[10.00-11.44] Uscătorul doar usucă.
+    Uscătorul(10.00,p=0.95) doar(10.52,p=0.98) usucă.(10.68,p=0.97)
+[11.76-12.78] Placa doar în dreaptă.
+    Placa(11.76,p=0.95) doar(11.98,p=0.99) în(12.18,p=0.75) dreaptă.(12.34,p=0.96)
+[13.26-15.76] Un styler cu șapte accesorii le face pe toate.
+    Un(13.26,p=1.00) styler(13.52,p=0.85) cu(13.84,p=0.98) șapte(14.02,p=0.87) accesorii(14.28,p=0.98) le(14.88,p=0.98) face(15.06,p=0.99) pe(15.20,p=0.99) toate.(15.40,p=1.00)
+[16.54-18.96] Usucă face bucle în dreaptă și dă volum.
+    Usucă(16.54,p=0.99) face(17.06,p=0.84) bucle(17.36,p=0.97) în(17.72,p=0.97) dreaptă(17.96,p=0.99) și(18.30,p=0.98) dă(18.42,p=0.96) volum.(18.60,p=0.90)
+[19.50-21.94] Dar detaliul care face diferența e altul.
+    Dar(19.50,p=0.98) detaliul(19.72,p=0.94) care(20.30,p=0.93) face(20.48,p=0.96) diferența(20.74,p=0.97) e(21.32,p=0.85) altul.(21.42,p=1.00)
+[22.50-23.62] Două capete de bucle.
+    Două(22.50,p=0.91) capete(22.76,p=0.99) de(23.06,p=0.99) bucle.(23.28,p=0.98)
+[24.02-25.90] Unul spre stânga, unul spre dreapta.
+    Unul(24.02,p=1.00) spre(24.28,p=0.98) stânga,(24.48,p=0.99) unul(24.90,p=1.00) spre(25.10,p=1.00) dreapta.(25.30,p=0.99)
+[26.48-28.00] Buclele ies la fel pe ambele părți.
+    Buclele(26.48,p=0.84) ies(26.88,p=0.96) la(27.06,p=0.97) fel(27.26,p=1.00) pe(27.44,p=0.98) ambele(27.64,p=0.99) părți.(27.96,p=0.99)
+[28.22-31.22] Iar în cutie vin și două seruri cu biotină.
+    Iar(28.22,p=0.70) în(29.24,p=0.60) cutie(29.38,p=0.98) vin(29.82,p=0.91) și(29.98,p=0.96) două(30.26,p=0.87) seruri(30.58,p=0.97) cu(30.86,p=0.99) biotină.(31.06,p=0.99)
+[32.18-35.30] Cadarul tău să nu ajunge în sertar din prima săptămână.
+    Cadarul(32.18,p=0.66) tău(32.72,p=0.99) să(32.92,p=0.99) nu(33.04,p=1.00) ajunge(33.20,p=0.62) în(33.48,p=0.97) sertar(33.64,p=0.69) din(33.94,p=0.98) prima(34.16,p=1.00) săptămână.(34.36,p=0.98)
+[35.58-38.72] Găsește Styler eșapte în unul pe www.attentales.ro
+    Găsește(35.58,p=0.98) Styler(36.08,p=0.62) eșapte(36.44,p=0.49) în(36.92,p=0.51) unul(37.04,p=0.69) pe(37.22,p=0.98) www(37.36,p=0.23) .attentales(37.36,p=0.84) .ro(37.92,p=1.00)
