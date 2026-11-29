@@ -1,0 +1,26 @@
+[ 0.00- 2.94] Ea are grijă de toată lumea de Crăciun.
+    Ea(0.00,p=0.47) are(0.60,p=0.97) grijă(0.94,p=0.79) de(1.28,p=1.00) toată(1.52,p=1.00) lumea(1.78,p=1.00) de(2.08,p=0.99) Crăciun.(2.22,p=0.97)
+[ 3.16- 6.66] Anul ăsta, cadoul tău, poate avea grijă de ea.
+    Anul(3.16,p=0.99) ăsta,(3.46,p=0.97) cadoul(3.92,p=0.78) tău,(4.24,p=0.99) poate(5.02,p=0.98) avea(5.32,p=1.00) grijă(5.60,p=1.00) de(5.90,p=1.00) ea.(6.08,p=1.00)
+[ 6.82- 9.56] Pentru că rare ori își cumpără singură așa ceva.
+    Pentru(6.82,p=0.99) că(7.06,p=0.98) rare(7.24,p=0.89) ori(7.56,p=0.80) își(7.90,p=0.97) cumpără(8.28,p=0.99) singură(8.56,p=0.99) așa(9.00,p=0.98) ceva.(9.24,p=1.00)
+[10.06-14.40] Un cadou bun nu stă în dulap. Îl folosește în fiecare dimineață.
+    Un(10.06,p=0.99) cadou(10.20,p=0.98) bun(10.54,p=1.00) nu(10.84,p=0.92) stă(11.38,p=0.99) în(11.52,p=0.55) dulap.(11.66,p=0.72) Îl(12.28,p=0.98) folosește(12.44,p=0.99) în(12.92,p=0.99) fiecare(13.12,p=1.00) dimineață.(13.48,p=0.99)
+[14.62-17.48] Perie, uscător și ondulator, într-un singur aparat.
+    Perie,(14.62,p=0.95) uscător(15.16,p=0.99) și(15.64,p=0.99) ondulator,(15.76,p=0.92) într(16.40,p=0.95) -un(16.56,p=0.99) singur(16.70,p=1.00) aparat.(17.10,p=0.99)
+[18.12-19.84] Și partea care o va surprinde?
+    Și(18.12,p=0.96) partea(18.30,p=0.97) care(18.70,p=0.98) o(18.86,p=1.00) va(18.98,p=0.90) surprinde?(19.14,p=0.84)
+[20.46-23.26] Peria se rotește singură, în ambele direcții.
+    Peria(20.46,p=0.99) se(20.74,p=0.97) rotește(20.94,p=0.92) singură,(21.42,p=0.99) în(22.04,p=1.00) ambele(22.38,p=0.99) direcții.(22.80,p=1.00)
+[23.90-27.10] Ea doar ține aparatul. Peria rotundă face bucla.
+    Ea(23.90,p=0.99) doar(24.12,p=1.00) ține(24.38,p=0.94) aparatul.(24.58,p=1.00) Peria(25.56,p=0.99) rotundă(25.86,p=0.99) face(26.42,p=0.88) bucla.(26.68,p=0.87)
+[27.10-30.44] Iar la final, aerul rece fixează coafura.
+    Iar(27.10,p=0.58) la(27.70,p=0.94) final,(27.90,p=1.00) aerul(28.44,p=0.98) rece(28.80,p=0.98) fixează(29.06,p=0.87) coafura.(29.86,p=0.85)
+[31.18-33.82] Vine în cutie de prezentare, gata de pus sub brad.
+    Vine(31.18,p=0.83) în(31.34,p=0.86) cutie(31.48,p=0.97) de(31.82,p=1.00) prezentare,(32.04,p=1.00) gata(32.76,p=0.98) de(32.88,p=1.00) pus(33.08,p=1.00) sub(33.24,p=0.97) brad.(33.54,p=0.94)
+[34.62-36.50] Pentru că ea are grijă de toată lumea.
+    Pentru(34.62,p=0.99) că(34.80,p=0.98) ea(34.94,p=0.96) are(35.30,p=0.99) grijă(35.50,p=0.84) de(35.80,p=1.00) toată(36.02,p=1.00) lumea.(36.26,p=1.00)
+[37.50-40.02] Anul ăsta e rândul tău să ai grijă de ea.
+    Anul(37.50,p=1.00) ăsta(37.82,p=0.99) e(38.12,p=0.81) rândul(38.34,p=1.00) tău(38.86,p=1.00) să(39.12,p=0.99) ai(39.26,p=0.98) grijă(39.42,p=1.00) de(39.70,p=1.00) ea.(39.86,p=1.00)
+[40.78-43.56] Căsește perii rotative pe atentales.ro.
+    Căsește(40.78,p=0.98) perii(41.20,p=0.90) rotative(41.48,p=0.97) pe(42.00,p=0.99) atentales(42.28,p=0.73) .ro.(42.86,p=0.99)
