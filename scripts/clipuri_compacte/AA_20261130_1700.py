@@ -16,7 +16,7 @@ CLIP = dict(
        voce="Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea.", pauza=0.3),
   dict(tip="explica", il="IL2", eticheta="DE CE EA", culoare_eticheta="albastru", ecran="Rareori își ia\n*ceva doar pentru ea*", marime_ecran=86,
        camera={"de": [0.45, 0.6, 1.0], "la": [0.55, 0.62, 1.22]},
-       voce="Pentru că ea rareori își cumpără singură așa ceva.", pauza=0.25),
+       voce="Pentru că rareori își cumpără singură așa ceva.", pauza=0.25),
   dict(tip="explica", il="IL3", eticheta="CADOUL BUN", culoare_eticheta="teal", ecran="Nu stă în dulap.\n*Se folosește zilnic.*", marime_ecran=86,
        camera={"de": [0.5, 0.62, 1.25], "la": [0.45, 0.6, 1.02]},
        voce="Un cadou bun nu stă în dulap. Îl folosește în fiecare dimineață.", pauza=0.25),
