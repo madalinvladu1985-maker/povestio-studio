@@ -188,7 +188,17 @@ def construieste(sc, idx, produs_cale):
     elif decor == "terasa":
         pb.terasa(BLAT_Y)
     L["fundal"] = pb.finalizeaza()
-    if sc.get("_ai_cfg"):
+    if sc.get("video") or sc.get("imagine"):
+        from povestio import broll
+        cache = Path(sc.get("_ai_cache") or sc.get("_cache") or "cache")
+        if sc.get("video"):
+            durata = sc["end"] - sc["start"] + TRANZ + 0.3
+            L["video_cadre"] = [str(c) for c in broll.cadre_video(sc["video"], cache, durata, FPS, ffmpeg_exe())]
+            L["fundal"] = Image.open(L["video_cadre"][0]).convert("RGBA")
+        else:
+            L["fundal"] = Image.open(broll.imagine_produs(sc["imagine"], cache)).convert("RGBA")
+            L["fundal_ai"] = True
+    elif sc.get("_ai_cfg"):
         # „fara_personaj”: scenă fără protagonistă (ex. doar un decor) -> nu folosește și nu devine referință
         ref = sc["_ai_ref"][0] if sc.get("_ai_ref") and not sc.get("fara_personaj") else None
         cale_ai = ai_imagini.genereaza(sc, sc["_ai_cfg"], sc["_ai_cache"], sc.get("_ai_pers", ""), ref)
@@ -313,7 +323,10 @@ def deseneaza(L, sc, lt, D, t):
     if L.get("studio"):
         from povestio import cta_studio
         return cta_studio.deseneaza(L["studio"], lt, D)
-    if L.get("fundal_ai"):
+    if L.get("video_cadre"):
+        vc = L["video_cadre"]
+        fr = Image.open(vc[min(int(lt * FPS), len(vc) - 1)]).convert("RGBA")
+    elif L.get("fundal_ai"):
         # mișcare de cameră peste ilustrație: camera = {"de":[cx,cy,zoom], "la":[cx,cy,zoom]} (centre ca fracții)
         cam = sc.get("camera") or {"de": [0.5, 0.5, 1.0], "la": [0.5, 0.45, 1.07]}
         k = ease(min(max(lt / max(D, 0.1), 0), 1))
@@ -410,6 +423,7 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
         extra = {k: aspect[a] for k, a in (("_cta_y", "cta_y"), ("_pasi_y", "pasi_y"), ("_titlu_cutie", "titlu_cutie"), ("_cta_stil", "cta_stil")) if a in aspect}
         if aspect.get("fundal_ai"):
             extra.update(_ai_cfg=aspect["fundal_ai"], _ai_cache=str(cache), _ai_pers=spec.get("personaj_ai", ""), _ai_ref=ref_personaj)
+        extra.setdefault("_cache", str(cache))
         scene.append(dict(sc, **extra, start=t, end=t + dur, v_end=t + d))
         audio += [v, np.zeros(int(sr * (dur - d)), np.int16)]
         t += dur
