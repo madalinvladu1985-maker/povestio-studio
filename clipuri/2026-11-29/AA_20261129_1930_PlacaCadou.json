@@ -1,0 +1,189 @@
+{
+ "id": "AA_20261129_1930_PlacaCadou",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "cadou de Crăciun pentru soră: își îndreaptă părul pe fugă în fiecare dimineață; placa cu plăci late",
+ "stare_emotionala": "grija pentru soră",
+ "produs": {
+  "handle": "placa-de-indreptat-parul-placi-late-2-seruri",
+  "url": "https://atentales.ro/products/placa-de-indreptat-parul-placi-late-2-seruri",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_64adf24353e580c01a34a358c152775a.jpg?v=1795585409",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_64adf24353e580c01a34a358c152775a.jpg?v=1795585409",
+  "fapte_din_fisa": [
+   "plăci late 100 × 45 mm, prind șuvițe mai mari dintr-o singură trecere",
+   "încălzire în aproximativ 30 de secunde",
+   "7 trepte de temperatură, până la 220 °C",
+   "afișaj LCD",
+   "cutie cadou, kit de accesorii, 2 seruri cu biotină"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o placă cu plăci late",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-11-29",
+  "ora": "19:30"
+ },
+ "tinta_caractere_voce": 600,
+ "voce_id": "cgSgspJ2msm6clMCkdW9",
+ "aspect": {
+  "titlu_cutie": true,
+  "pasi_y": 1120,
+  "pauza_max": 0.2
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 8447485,
+    "x": 0.6
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Cadoul pentru\n*sora ta*",
+   "marime_ecran": 96,
+   "voce": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? Anul ăsta, cadoul tău îi poate ușura diminețile.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 7311779,
+    "x": 0.6,
+    "start": 2
+   },
+   "eticheta": "DE CE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Aceeași șuviță,\n*de trei ori*",
+   "marime_ecran": 88,
+   "voce": "Pentru că dimineața, fiecare șuviță trecută de trei ori înseamnă timp pierdut.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cb21611f7ac253394abab20d39ebf6c1.jpg?v=1795585409",
+    "intreaga": true
+   },
+   "eticheta": "PLĂCI LATE",
+   "culoare_eticheta": "teal",
+   "ecran": "O singură\n*trecere*",
+   "marime_ecran": 100,
+   "voce": "Placa asta are plăci late. Prinde o șuviță mai mare dintr-o singură trecere, așa că termină mai repede.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 8447485,
+    "x": 0.6,
+    "start": 9
+   },
+   "eticheta": "SURPRIZA",
+   "culoare_eticheta": "coral",
+   "ecran": "Gata în\n*30 de secunde*",
+   "marime_ecran": 96,
+   "voce": "Și partea care o va surprinde? Se încălzește în aproximativ treizeci de secunde și are șapte trepte de temperatură.",
+   "subtitlu": "Se încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_64adf24353e580c01a34a358c152775a.jpg?v=1795585409",
+    "intreaga": true
+   },
+   "eticheta": "ÎN CUTIE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Gata\n*de dăruit*",
+   "marime_ecran": 100,
+   "voce": "Vine în cutie cadou, cu două seruri cu biotină.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6898056,
+    "x": 0.5
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cuiva cu o soră*",
+   "marime_ecran": 84,
+   "voce": "Ca să-și facă părul ușor în fiecare dimineață, nu doar de sărbători. La Atent Ales alegem cadouri care chiar se folosesc.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Un cadou\n*pentru fiecare dimineață.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o placă cu plăci late",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește plăci de păr pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "plăci late",
+     "7 trepte",
+     "cutie cadou"
+    ],
+    "buton": "Găsește-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "cadre video Pexels + pozele produsului de pe site, întregi (stil mixt)",
+ "personaj_descriere": "cadre reale Pexels",
+ "varianta": {
+  "hook_tip": "cadou_motiv",
+  "text": "v4",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "grija_sora"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #parfrumos #coafuraacasa #atentales"
+  },
+  "instagram": {
+   "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #parfrumos #coafuraacasa #atentales"
+  },
+  "facebook": {
+   "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro. https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1930_PlacaCadou\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #parfrumos #coafuraacasa #atentales"
+  },
+  "threads": {
+   "text": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru sora ta: placa care îi ușurează diminețile",
+   "descriere": "Sora ta își îndreaptă părul în fiecare dimineață, pe fugă? 🎁\nO placă cu plăci late prinde o șuviță mai mare dintr-o singură trecere.\nSe încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.\nVine în cutie cadou, cu două seruri cu biotină.\nGăsește plăci de păr pe AtentAles.ro. https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1930_PlacaCadou\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadoul de Crăciun pentru sora care își îndreaptă părul în fiecare dimineață 🎁 Placă cu plăci late, în cutie cadou. Găsește plăci de păr pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1930_PlacaCadou"
+  },
+  "first_comment": "Ce cadou îi faci surorii tale anul ăsta? 🎁"
+ },
+ "titlu_scurt": "Cadoul pentru sora ta"
+}
