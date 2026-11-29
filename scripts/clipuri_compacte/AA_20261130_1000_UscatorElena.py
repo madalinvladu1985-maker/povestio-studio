@@ -22,7 +22,7 @@ CLIP = {'id': 'AA_20261130_1000_UscatorElena', 'data': '2026-11-30', 'ora': '10:
   {'tip': 'explica', 'video': {'pexels': 6139586, 'x': 0.5, 'start': 2},
    'eticheta': '1', 'culoare_eticheta': 'albastru', 'ecran': 'A ales\n*pentru casă*', 'marime_ecran': 100,
    'voce': 'Primul. A ales ceva pentru casă. Util, dar nu pentru ea.', 'pauza': 0.15},
-  {'tip': 'explica', 'video': {'pexels': 6830910, 'x': 0.45},
+  {'tip': 'explica', 'video': {'pexels': 7505758, 'x': 0.5},
    'eticheta': '2', 'culoare_eticheta': 'teal', 'ecran': 'Diminețile\n*ei grăbite*', 'marime_ecran': 100,
    'voce': 'Și al doilea? Diminețile ei. Părul lung, uscat în grabă.', 'pauza': 0.15},
   {'tip': 'explica', 'imagine': {'url': 'https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-uscator-de-par-profesional-2200-w-motor-ac-roz-5.webp?v=1794146045', 'intreaga': True},
