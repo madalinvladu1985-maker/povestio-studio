@@ -128,9 +128,52 @@ def verifica_v3(spec, brand):
     return erori, avert
 
 
+def _fraze_voce(text):
+    import re as _re
+    return [f.strip() for f in _re.split(r"(?<=[.!?…])\s+", text) if f.strip()]
+
+
+def _cuvinte(text):
+    import re as _re
+    return _re.findall(r"[\wăâîșțĂÂÎȘȚ-]+", text.lower())
+
+
+def verifica_text_voce(spec):
+    """Forma textului vorbit (aprobată de Mădălin pe 29.11, după clipul @masina.explicata).
+    Se aplică clipurilor v4 programate din 30.11 încolo."""
+    erori, avert = [], []
+    sc = spec.get("scene", [])
+    data = (spec.get("programare") or {}).get("data", "")
+    if spec.get("versiune_motor") != 4 or not data or data < "2026-11-30" or len(sc) < 3:
+        return erori, avert
+    hook = sc[0].get("voce", "")
+    fr = _fraze_voce(hook)
+    if fr and len(fr[0].split()) > 12:
+        erori.append(f"Hook-ul are {len(fr[0].split())} cuvinte în prima propoziție (maximum 12).")
+    import re as _re
+    for i, s in enumerate(sc):
+        v = s.get("voce", "")
+        if _re.search(r"\b(pasul|sfatul|regula|greșeala|mitul|secretul|detaliul) (unu|doi|trei|1|2|3)\b", v, _re.I):
+            erori.append(f"Scena {i + 1}: vocea numără („Pasul unu”…). Numerotarea rămâne doar pe ecran; vocea spune „Primul.”, „Al doilea.”.")
+        for f in _fraze_voce(v):
+            if len(f.split()) > 18:
+                avert.append(f"Scena {i + 1}: propoziție de {len(f.split())} cuvinte; împarte-o (ideal 4–10).")
+    mijloc = sc[1:-2] if sc[-1].get("tip") == "cta" else sc[1:-1]
+    if not any("?" in s.get("voce", "") for s in mijloc):
+        avert.append("Nu există al doilea hook la mijloc (o întrebare scurtă care redeschide curiozitatea).")
+    final = sc[-2].get("voce", "") if sc[-1].get("tip") == "cta" and len(sc) >= 2 else ""
+    ch, cf = _cuvinte(hook), _cuvinte(final)
+    tri_h = {tuple(ch[i:i + 3]) for i in range(len(ch) - 2)}
+    if final and not any(tuple(cf[i:i + 3]) in tri_h for i in range(len(cf) - 2)):
+        avert.append("Ultima scenă dinaintea CTA-ului nu revine la hook (reia cel puțin 3 cuvinte din hook).")
+    return erori, avert
+
+
 def verifica(spec, brand):
     if spec.get("versiune_motor") in (3, 4):
-        return verifica_v3(spec, brand)
+        e, a = verifica_v3(spec, brand)
+        e2, a2 = verifica_text_voce(spec)
+        return e + e2, a + a2
     erori, avert = [], []
     replici = spec.get("replici", [])
     if not replici:

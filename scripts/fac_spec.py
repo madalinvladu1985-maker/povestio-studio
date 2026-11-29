@@ -42,7 +42,7 @@ spec = {
  "scene": scene,
  "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
  "personaj_descriere": C["personaj"],
- "varianta": {"hook_tip": C["hook_tip"], "deschidere": "personaj_situatie", "mix_scene": "ilustratii_miscatoare",
+ "varianta": {"hook_tip": C["hook_tip"], "text": C.get("stil_text", "v5_bucla" if C["data"] >= "2026-11-30" else "v4"), "deschidere": "personaj_situatie", "mix_scene": "ilustratii_miscatoare",
               "categorie": C["categorie"], "stil": "poveste_ilustrata", "stare": C["stare"]},
  "platforme": {
   "tiktok": {"text": f"{corp}\n{AI}\n{tags}"},
