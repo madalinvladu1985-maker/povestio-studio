@@ -195,6 +195,9 @@ def construieste(sc, idx, produs_cale):
             durata = sc["end"] - sc["start"] + TRANZ + 0.3
             L["video_cadre"] = [str(c) for c in broll.cadre_video(sc["video"], cache, durata, FPS, ffmpeg_exe())]
             L["fundal"] = Image.open(L["video_cadre"][0]).convert("RGBA")
+        elif sc["imagine"].get("intreaga"):
+            # poza de pe site exact cum e: fără mișcare de cameră (ar decupa-o)
+            L["fundal"] = Image.open(broll.imagine_intreaga(sc["imagine"], cache)).convert("RGBA")
         else:
             L["fundal"] = Image.open(broll.imagine_produs(sc["imagine"], cache)).convert("RGBA")
             L["fundal_ai"] = True
