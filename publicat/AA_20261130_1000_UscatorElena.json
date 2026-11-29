@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261130_1000_UscatorElena",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-30/AA_20261130_1000_UscatorElena.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "10:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "24 decembrie, 21:40. Elena desface cadoul de la Andrei și zâmbește doar politicos. 🎁\nAndrei a ales pentru casă, nu pentru ea.\nȘi n-a văzut diminețile ei grăbite, cu părul lung de uscat.\nTu ce ai fi făcut?\nGăsește uscătoare de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusotie #parfrumos #coafuraacasa #atentales"
+    },
+    "instagram": {
+      "text": "24 decembrie, 21:40. Elena desface cadoul de la Andrei și zâmbește doar politicos. 🎁\nAndrei a ales pentru casă, nu pentru ea.\nȘi n-a văzut diminețile ei grăbite, cu părul lung de uscat.\nTu ce ai fi făcut?\nGăsește uscătoare de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusotie #parfrumos #coafuraacasa #atentales"
+    },
+    "facebook": {
+      "text": "24 decembrie, 21:40. Elena desface cadoul de la Andrei și zâmbește doar politicos. 🎁\nAndrei a ales pentru casă, nu pentru ea.\nȘi n-a văzut diminețile ei grăbite, cu părul lung de uscat.\nTu ce ai fi făcut?\nGăsește uscătoare de păr pe AtentAles.ro. https://atentales.ro/collections/par-uscatoare?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1000_UscatorElena\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusotie #parfrumos #coafuraacasa #atentales"
+    },
+    "threads": {
+      "text": "24 decembrie, 21:40. Elena desface cadoul de la Andrei și zâmbește doar politicos. 🎁\nAndrei a ales pentru casă, nu pentru ea.\nȘi n-a văzut diminețile ei grăbite, cu părul lung de uscat.\nTu ce ai fi făcut?\nGăsește uscătoare de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ajunul Crăciunului: cadoul primit cu un zâmbet doar politicos",
+      "descriere": "24 decembrie, 21:40. Elena desface cadoul de la Andrei și zâmbește doar politicos. 🎁\nAndrei a ales pentru casă, nu pentru ea.\nȘi n-a văzut diminețile ei grăbite, cu părul lung de uscat.\nTu ce ai fi făcut?\nGăsește uscătoare de păr pe AtentAles.ro. https://atentales.ro/collections/par-uscatoare?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1000_UscatorElena\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadou de Crăciun pentru ea: uscător de păr roz, cu aer rece și trei trepte de căldură 🎁 Găsește uscătoare de păr pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-uscatoare?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1000_UscatorElena"
+    },
+    "first_comment": "Cum se termină povestea la tine? 🎄"
+  },
+  "produs": {
+    "handle": "uscator-de-par-profesional-2200-w-motor-ac-roz",
+    "url": "https://atentales.ro/products/uscator-de-par-profesional-2200-w-motor-ac-roz",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-uscator-de-par-profesional-2200-w-motor-ac-roz-5.webp?v=1794146045",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-uscator-de-par-profesional-2200-w-motor-ac-roz-1.webp?v=1794146045",
+    "fapte_din_fisa": [
+      "3 trepte de temperatură și 2 trepte de viteză",
+      "aer rece pentru fixarea coafurii",
+      "putere de 1800–2200 W",
+      "culoare roz",
+      "în pachet: duză concentratoare, pieptene pentru coafat, săculeț textil de depozitare"
+    ]
+  },
+  "actualizat": "2026-11-29T22:18:50+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 39.6,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261130_1000_UscatorElena.mp4",
+    "jpg": "AA_20261130_1000_UscatorElena.jpg",
+    "srt": "AA_20261130_1000_UscatorElena.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1000_UscatorElena.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1000_UscatorElena.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1000_UscatorElena.srt"
+}
