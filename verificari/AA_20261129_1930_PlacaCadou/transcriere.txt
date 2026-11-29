@@ -1,0 +1,22 @@
+[ 0.00- 3.20] Sora ta își îndreaptă părul în fiecare dimineață, pe fuga?
+    Sora(0.00,p=0.60) ta(0.62,p=0.91) își(0.78,p=0.87) îndreaptă(0.94,p=0.97) părul(1.28,p=0.99) în(1.60,p=0.99) fiecare(1.80,p=1.00) dimineață,(2.14,p=0.98) pe(2.84,p=0.96) fuga?(2.98,p=0.87)
+[ 3.92- 6.42] Anul ăsta, cadoul tău îi poate ușura diminețile.
+    Anul(3.92,p=1.00) ăsta,(4.20,p=0.99) cadoul(4.66,p=0.73) tău(4.90,p=0.99) îi(5.14,p=0.88) poate(5.22,p=0.98) ușura(5.44,p=0.91) diminețile.(5.74,p=0.94)
+[ 6.82-10.74] Pentru că dimineața, fiecare șuviță trecută de 3 ori înseamnă timp pierdut.
+    Pentru(6.82,p=1.00) că(7.04,p=1.00) dimineața,(7.14,p=0.97) fiecare(8.02,p=1.00) șuviță(8.28,p=0.94) trecută(8.64,p=1.00) de(9.00,p=1.00) 3(9.14,p=0.65) ori(9.36,p=0.99) înseamnă(9.52,p=0.98) timp(9.84,p=1.00) pierdut.(10.06,p=0.98)
+[11.00-12.18] Placa asta are pleci late.
+    Placa(11.00,p=0.95) asta(11.18,p=0.95) are(11.42,p=0.98) pleci(11.60,p=0.91) late.(11.86,p=0.24)
+[13.00-16.66] Prinde o șuviță mai mare dintr-o singură trecere, așa că termină mai repede.
+    Prinde(13.00,p=0.92) o(13.20,p=0.96) șuviță(13.34,p=1.00) mai(13.68,p=1.00) mare(13.88,p=1.00) dintr(14.02,p=0.96) -o(14.24,p=1.00) singură(14.32,p=0.99) trecere,(14.76,p=1.00) așa(15.42,p=0.99) că(15.62,p=1.00) termină(15.72,p=0.99) mai(16.04,p=1.00) repede.(16.20,p=1.00)
+[17.04-18.58] Și partea care o va surprinde
+    Și(17.04,p=0.98) partea(17.16,p=0.99) care(17.48,p=0.99) o(17.58,p=1.00) va(17.68,p=0.98) surprinde(17.80,p=0.87)
+[18.58-23.20] se încălzește în aproximativ 30 de secunde și are 7 trepte de temperatură.
+    se(18.58,p=0.51) încălzește(18.90,p=0.99) în(19.38,p=0.99) aproximativ(19.54,p=0.99) 30(20.14,p=0.97) de(20.52,p=0.95) secunde(20.82,p=0.98) și(21.18,p=0.95) are(21.38,p=0.99) 7(21.54,p=0.75) trepte(21.90,p=0.99) de(22.18,p=1.00) temperatură.(22.40,p=0.93)
+[23.42-25.90] Vine în cutie cadou cu două seruri cu biotină.
+    Vine(23.42,p=0.74) în(23.54,p=0.97) cutie(23.68,p=0.95) cadou(23.94,p=0.95) cu(24.36,p=0.73) două(24.54,p=0.75) seruri(24.76,p=0.99) cu(25.12,p=0.99) biotină.(25.30,p=0.99)
+[26.22-29.50] Ca să-și facă părul ușor în fiecare dimineață, nu doar de sărbători.
+    Ca(26.22,p=0.98) să(26.34,p=1.00) -și(26.44,p=0.89) facă(26.56,p=0.99) părul(26.72,p=0.99) ușor(27.00,p=0.99) în(27.30,p=0.99) fiecare(27.46,p=1.00) dimineață,(27.78,p=1.00) nu(28.58,p=0.99) doar(28.72,p=1.00) de(28.84,p=0.99) sărbători.(28.98,p=0.97)
+[30.00-32.84] A ATENTALES alegem cadouri care chiar se folosesc.
+    A(30.00,p=0.10) ATENTALES(30.14,p=0.78) alegem(30.54,p=0.85) cadouri(30.92,p=0.74) care(31.34,p=0.99) chiar(31.56,p=1.00) se(31.74,p=1.00) folosesc.(31.96,p=0.99)
+[33.02-35.66] Găsește plăci de pări pe www.atentales.ro
+    Găsește(33.02,p=0.76) plăci(33.40,p=0.95) de(33.62,p=1.00) pări(33.82,p=0.89) pe(33.96,p=1.00) www(34.12,p=0.73) .atentales(34.12,p=0.87) .ro(34.72,p=0.99)
