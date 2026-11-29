@@ -214,14 +214,15 @@ def verifica_cadre_noi(spec):
     - același cadru de două ori în același clip = eroare;
     - un cadru deja folosit în alt clip (alt slot) = eroare, în afară de cazul în care spec-ul are
       `cadre_refolosite_motiv` (ce ai căutat și de ce n-ai găsit altceva) — atunci doar avertisment.
-    Se aplică clipurilor programate din 01.12 încolo."""
+    Se aplică oricărui clip nou (încă nerandat) din 30.11 încolo."""
     import json as _json
     from pathlib import Path as _P
     erori, avert = [], []
     prog = spec.get("programare") or {}
     data = prog.get("data", "")
-    if not data or data < "2026-12-01":
-        return erori, avert
+    rad_repo = _P(__file__).resolve().parent.parent
+    if not data or data < "2026-11-30" or (rad_repo / "publicat" / f"{spec.get('id')}.json").exists():
+        return erori, avert  # clipurile deja randate înainte de regulă nu se reverifică
     ale_mele = []
     for s in spec.get("scene", []):
         v = s.get("video")
