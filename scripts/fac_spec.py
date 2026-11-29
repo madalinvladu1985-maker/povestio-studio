@@ -1,12 +1,16 @@
 """Construiește un spec v4 dintr-un dict compact. Uz: python fac_spec.py clip.py"""
 import json, sys, runpy, os
-REPO = "/home/claude/povestio-studio"
-cat = json.load(open(f"{REPO}/catalog/atentales.json"))
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 C = runpy.run_path(sys.argv[1])["CLIP"]
+BRAND = C.get("brand", "atentales")
+B = json.load(open(f"{REPO}/brands/{BRAND}/brand.json"))
+DOM = B.get("domeniu", "AtentAles.ro")          # cum apare pe ecran
+SITE = B.get("site", "https://atentales.ro")      # pentru linkuri
+cat = json.load(open(f"{REPO}/catalog/{BRAND}.json"))
 p = [x for x in cat["produse"] if x["handle"] == C["handle"]][0]
 F = "https://www.figma.com/api/mcp/asset/{}.jpg"
 cid = C["id"]; data = C["data"]; ora = C["ora"]
-url_cat = f"https://atentales.ro/collections/{C['categorie']}"
+url_cat = f"{SITE}/collections/{C['categorie']}"
 def utm(r): return f"{url_cat}?utm_source={r}&utm_medium=short&utm_campaign=povestio&utm_content={cid}"
 scene = []
 for s in C["scene"]:
@@ -17,11 +21,11 @@ for s in C["scene"]:
     scene.append(s)
 cta_s = {"tip": "cta", "decor": "hartie", "ecran": C["cta_ecran"], "marime_ecran": 80,
          "produs": {"x": 540, "baza": 1170, "latime": 420, "inaltime_max": 640, "start": 0.2},
-         "cta": {"sus": C["cta_sus"], "domeniu": "AtentAles.ro"}, "voce": C["cta_voce"], "durata_min": 4.2,
+         "cta": {"sus": C["cta_sus"], "domeniu": DOM}, "voce": C["cta_voce"], "durata_min": 4.2,
          # finalul „studio” (aprobat 29.11): eticheta mică, cele 3 fapte scurte din fișă, butonul acordat cu produsul
          "studio": {"eticheta": C.get("cta_eticheta", "Produsul din clip"),
                     "fapte": C.get("fapte_scurte", []),
-                    "buton": C.get("cta_buton", "Găsește-l pe AtentAles.ro")}}
+                    "buton": C.get("cta_buton", f"Găsește-l pe {DOM}")}}
 if C.get("subtitlu_cta"): cta_s["subtitlu"] = C["subtitlu_cta"]
 scene.append(cta_s)
 AI = "Conținut realizat cu ajutorul AI."
@@ -32,18 +36,19 @@ prod = {"handle": p["handle"], "url": p["url"], "imagine_url": p["imagini"][C.ge
 for k in ("imagine_zona", "imagine_punct"):
     if k in C: prod[k] = C[k]
 spec = {
- "id": cid, "brand": "atentales", "versiune_motor": 4,
+ "id": cid, "brand": BRAND, "versiune_motor": 4,
  "unghi_marketing": C["unghi"], "stare_emotionala": C["stare_txt"],
  "produs": prod,
- "cta": {"sus": C["cta_sus"], "categorie": C["categorie_titlu"], "domeniu": "AtentAles.ro", "url_categorie": url_cat},
+ "cta": {"sus": C["cta_sus"], "categorie": C["categorie_titlu"], "domeniu": DOM, "url_categorie": url_cat},
  "programare": {"data": data, "ora": ora},
  "tinta_caractere_voce": C["tinta"], "voce_id": C["voce_id"],
- "aspect": {"fundal_ai": {"model": "figma"}, "pasi_y": 1120},
+ "aspect": {**{"fundal_ai": {"model": "figma"}, "pasi_y": 1120}, **C.get("aspect", {})},
  "scene": scene,
  "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
  "personaj_descriere": C["personaj"],
  "varianta": {"hook_tip": C["hook_tip"], "text": C.get("stil_text", "v5_bucla" if C["data"] >= "2026-11-30" else "v4"), "deschidere": "personaj_situatie", "mix_scene": "ilustratii_miscatoare",
-              "categorie": C["categorie"], "stil": "poveste_ilustrata", "stare": C["stare"]},
+              "categorie": C["categorie"], "stil": "poveste_ilustrata", "stare": C["stare"],
+              "avatar": C.get("avatar", ""), "unghi": C.get("unghi", "")},
  "platforme": {
   "tiktok": {"text": f"{corp}\n{AI}\n{tags}"},
   "instagram": {"text": f"{corp}\n{AI}\n{tags}"},

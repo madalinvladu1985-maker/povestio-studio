@@ -169,11 +169,52 @@ def verifica_text_voce(spec):
     return erori, avert
 
 
+def verifica_unicitate(spec, prag=0.55):
+    """Discursul nu are voie să semene cu alt clip deja scris (din orice brand din repo):
+    - hook-ul (prima propoziție) identic cu al altui clip = eroare;
+    - textul vorbit întreg asemănător peste `prag` (secvențe de cuvinte) = eroare;
+    - 5 cuvinte la rând identice cu alt clip = avertisment (în afară de CTA și propoziția de brand)."""
+    import difflib, json as _json
+    from pathlib import Path as _P
+    erori, avert = [], []
+    data = (spec.get("programare") or {}).get("data", "")
+    if spec.get("versiune_motor") != 4 or not data or data < "2026-11-30":
+        return erori, avert
+    sc = [s for s in spec.get("scene", []) if s.get("tip") != "cta"]
+    eu = _cuvinte(" ".join(s.get("voce", "") for s in sc))
+    if not eu:
+        return erori, avert
+    hook = _cuvinte((_fraze_voce(sc[0].get("voce", "")) or [""])[0])
+    g5 = {tuple(eu[i:i + 5]) for i in range(len(eu) - 4)}
+    rad = _P(__file__).resolve().parent.parent / "clipuri"
+    for f in rad.glob("20*/*.json"):
+        try:
+            alt = _json.loads(f.read_text())
+        except Exception:
+            continue
+        if alt.get("id") == spec.get("id") or alt.get("versiune_motor") != 4:
+            continue
+        asc = [s for s in alt.get("scene", []) if s.get("tip") != "cta"]
+        el = _cuvinte(" ".join(s.get("voce", "") for s in asc))
+        if not el:
+            continue
+        if hook and hook == _cuvinte((_fraze_voce(asc[0].get("voce", "")) or [""])[0]):
+            erori.append(f"Hook-ul e identic cu cel din {alt.get('id')}. Scrie alt hook.")
+        r = difflib.SequenceMatcher(a=eu, b=el, autojunk=False).ratio()
+        if r > prag:
+            erori.append(f"Textul vorbit seamănă {r:.0%} cu {alt.get('id')}. Rescrie-l (alt unghi, alte exemple).")
+        comune = g5 & {tuple(el[i:i + 5]) for i in range(len(el) - 4)}
+        if len(comune) >= 3:
+            avert.append(f"{len(comune)} secvențe de 5 cuvinte identice cu {alt.get('id')}.")
+    return erori, avert
+
+
 def verifica(spec, brand):
     if spec.get("versiune_motor") in (3, 4):
         e, a = verifica_v3(spec, brand)
         e2, a2 = verifica_text_voce(spec)
-        return e + e2, a + a2
+        e3, a3 = verifica_unicitate(spec)
+        return e + e2 + e3, a + a2 + a3
     erori, avert = [], []
     replici = spec.get("replici", [])
     if not replici:

@@ -67,8 +67,12 @@ def compara(id_: str):
     tr_cale = RAD / "verificari" / id_ / "transcriere.txt"
     if not sp or not tr_cale.exists():
         return None
-    br = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
+    br = json.loads((RAD / "brands" / sp.get("brand", "atentales") / "brand.json").read_text())
     masculine = {v["id"] for v in br["voce"]["voci_masculine"]}
+    # numele brandului și rostirile lui (ex. „Cla step punct ro”) nu sunt greșeli de pronunție
+    for t in [br.get("nume", ""), br.get("domeniu", ""), br.get("domeniu_public", "")] + list(br.get("pronuntii", {}).values()):
+        IGNORA.update(_cuvinte(t))
+    IGNORA.update(_cuvinte(re.sub(r"[.\s]+", "", br.get("domeniu", ""))))
     masc = sp.get("voce_id") in masculine
     asteptat = _cuvinte(" ".join(sc.get("voce", "") for sc in sp.get("scene", [])))
     auzit = _transcriere(tr_cale)

@@ -1,0 +1,115 @@
+{
+ "nume": "KLASTEP",
+ "magazin_shopify": "",
+ "domeniu_public": "KLASTEP.ro",
+ "slogan": "Vezi ce e sub apă. Știi ce se mișcă pe teren.",
+ "culoare_accent": [
+  255,
+  200,
+  140
+ ],
+ "tema_implicita": "iarna_seara",
+ "volum_muzica": 0.22,
+ "fara_afirmatii_medicale": true,
+ "cuvinte_interzise": [],
+ "pronuntii": {
+  "KLASTEP.ro": "Cla step punct ro",
+  "KLASTEP": "Cla step",
+  "4G": "patru ghe",
+  "PIR": "pe i re",
+  "TFT": "te fe te",
+  "XF-08": "ix ef zero opt",
+  "IP66": "i pe șaizeci și șase",
+  "IP68": "i pe șaizeci și opt",
+  "USB-C": "u-se-be ce"
+ },
+ "voce": {
+  "ordine": [
+   "elevenlabs",
+   "azure"
+  ],
+  "elevenlabs_model": "eleven_flash_v2_5",
+  "elevenlabs_voice_id": "nPczCjzI2devNBz1zQrb",
+  "stabilitate": 0.5,
+  "similaritate": 0.8,
+  "stil": 0.25,
+  "viteza": 1.0,
+  "azure_voce": "ro-RO-AlinaNeural",
+  "azure_regiune": "northeurope",
+  "azure_viteza": "-6%",
+  "voci_feminine": [],
+  "voci_masculine": [
+   {
+    "nume": "Brian",
+    "id": "nPczCjzI2devNBz1zQrb"
+   },
+   {
+    "nume": "Chris",
+    "id": "iP95p4xoKVk53GoZ742B"
+   },
+   {
+    "nume": "Bill",
+    "id": "pqHfZKP75CvOlQylNhV4"
+   },
+   {
+    "nume": "Eric",
+    "id": "cjVigY5qzO86Huf0OWal"
+   }
+  ],
+  "sold_manual": null,
+  "nota_voci": "Voci ElevenLabs standard, diferite de toate vocile Atent Ales. Se retestează pe contul KLASTEP (workflow voci.yml) înainte de primul clip.",
+  "buget_credite_luna": 30000
+ },
+ "publicare": {
+  "metricool_blog_id": "",
+  "ore": [
+   "07:30",
+   "18:30"
+  ],
+  "retele": [
+   "tiktok",
+   "instagram",
+   "facebook",
+   "youtube"
+  ],
+  "eticheta_ai": true,
+  "tiktok_continut_comercial_brand_propriu": true,
+  "pinterest_board_id": "",
+  "conturi": {
+   "tiktok": "@klastep",
+   "instagram": "klastep.ro",
+   "youtube": "@KLASTEP",
+   "facebook": "profile.php?id=61596746091994"
+  }
+ },
+ "aspect": {
+  "subtitlu_y": 1345,
+  "cta_y": 1250,
+  "subtitlu_accent_hook": true,
+  "voce_impact": true,
+  "sunet_hook": true,
+  "outro_logo": {
+   "durata": 2.2,
+   "slogan": "Vezi ce e sub apă. Știi ce se mișcă pe teren."
+  },
+  "cta_stil": "studio"
+ },
+ "prefix_id": "KL",
+ "domeniu": "KLASTEP.ro",
+ "site": "https://klastep.ro",
+ "program": {
+  "sloturi": [
+   "07:30",
+   "18:30"
+  ],
+  "minim": 1,
+  "renunta_in_ordine": [
+   "07:30"
+  ],
+  "tipuri": {
+   "07:30": "rotatie",
+   "18:30": "rotatie"
+  },
+  "nota": "Început: 2 clipuri/zi (doar 4 produse disponibile). Se mărește după primele 2 săptămâni de rezultate."
+ }
+}

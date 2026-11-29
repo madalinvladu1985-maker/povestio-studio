@@ -12,7 +12,9 @@ import random
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+BRAND = __import__("os").environ.get("POVESTIO_BRAND", "atentales")
 RAD = Path(__file__).resolve().parent.parent
+PREFIX = json.loads((RAD / "brands" / BRAND / "brand.json").read_text()).get("prefix_id", "AA")
 # Programul aprobat de Madalin pe 29.11: 10 clipuri/zi intre 07:00 si 20:30 (prizele la 08:30, 13:00, 18:30)
 SLOTURI = ["07:00", "08:30", "10:00", "11:30", "13:00", "14:00", "15:30", "17:00", "18:30", "20:30"]
 _RENUNTA_IN_ORDINE = ["14:00", "11:30", "15:30", "08:30", "10:00", "13:00", "18:30"]   # cand trebuie mai putine clipuri
@@ -20,6 +22,17 @@ SLOTURI_PE_NUMAR = {n: [s for s in SLOTURI if s not in _RENUNTA_IN_ORDINE[:len(S
 SLOTURI_PRIZE = ["08:30", "13:00", "18:30"]
 MAX_CLIPURI = len(SLOTURI)
 MIN_CLIPURI = 3                 # acordul lui Madalin (28.11): se poate cobori pana la 3 clipuri/zi ca sa ajunga creditele
+# alt brand (ex. KLASTEP) isi poate defini propriul program in brand.json -> "program"
+_PROG = json.loads((RAD / "brands" / BRAND / "brand.json").read_text()).get("program")
+TIPURI_SLOT = {}
+if _PROG:
+    SLOTURI = list(_PROG["sloturi"])
+    MAX_CLIPURI = len(SLOTURI)
+    MIN_CLIPURI = int(_PROG.get("minim", 1))
+    _ordine = list(_PROG.get("renunta_in_ordine", SLOTURI[::-1]))
+    SLOTURI_PE_NUMAR = {n: [x for x in SLOTURI if x not in _ordine[:len(SLOTURI) - n]] for n in range(MIN_CLIPURI, len(SLOTURI) + 1)}
+    SLOTURI_PRIZE = []
+    TIPURI_SLOT = dict(_PROG.get("tipuri", {}))
 CAR_CONFORT = 420               # sub media asta pe clip, mai bine mai putine clipuri (minimum 3) decat sa depasim bugetul
 
 
@@ -30,7 +43,9 @@ def _zi_incompleta(zi: date) -> bool:
         return False
     plan = d / "numar_clipuri.txt"
     n_plan = int(plan.read_text().strip()) if plan.exists() else len(SLOTURI)
-    gata = sum(1 for f in d.glob("AA_*.json") if (RAD / "publicat" / f.name).exists())
+    if not any(d.glob(f"{PREFIX}_*.json")):
+        return False          # brandul n-a avut clipuri în ziua aceea (ex. prima zi a unui brand nou)
+    gata = sum(1 for f in d.glob(f"{PREFIX}_*.json") if (RAD / "publicat" / f.name).exists())
     return gata < n_plan
 CREDIT_PE_CARACTER = 0.5        # eleven_flash_v2_5 prin API
 CARACTERE_PE_SECUNDA = 16       # masurat pe vocea Corina (355 caractere ~ 22 s voce)
@@ -42,10 +57,10 @@ REZERVA = 0.10
 def _consum_luna(zi: date):
     """Credite consumate in luna calendaristica a zilei, din clipurile randate (spec + manifest)."""
     from povestio.voce import pentru_voce
-    brand = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
+    brand = json.loads((RAD / "brands" / BRAND / "brand.json").read_text())
     tot = 0
     for d in (RAD / "clipuri").glob(f"{zi.year:04d}-{zi.month:02d}-*"):
-        for f in d.glob("AA_*.json"):
+        for f in d.glob(f"{PREFIX}_*.json"):
             if not (RAD / "publicat" / f.name).exists():
                 continue
             try:
@@ -65,7 +80,7 @@ def _sold():
         ramase = d["character_limit"] - d["character_count"]
         reset = datetime.fromtimestamp(d["next_character_count_reset_unix"], timezone.utc).date()
         return ramase, reset, "elevenlabs"
-    b = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
+    b = json.loads((RAD / "brands" / BRAND / "brand.json").read_text())
     azi = date.today()
     sm = b["voce"].get("sold_manual")
     if sm:  # soldul spus de Madalin (ex. 29.11: 77.000 de credite) minus ce s-a randat de atunci
@@ -78,10 +93,10 @@ def _sold():
 def _consum_de_la(d0: date):
     """Credite consumate de la data d0 (inclusiv), din clipurile randate dupa acea data."""
     from povestio.voce import pentru_voce
-    brand = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
+    brand = json.loads((RAD / "brands" / BRAND / "brand.json").read_text())
     tot = 0
     for d in (RAD / "clipuri").glob("20*-*-*"):
-        for f in d.glob("AA_*.json"):
+        for f in d.glob(f"{PREFIX}_*.json"):
             m = RAD / "publicat" / f.name
             if not m.exists():
                 continue
@@ -125,7 +140,7 @@ def tinte_zi(zi: date | str):
         f = r.uniform(0.90, 1.10)
         baza = min(medie / CREDIT_PE_CARACTER, MEDIE_OPTIMA_CAR)
         car = int(max(MIN_CAR, min(MAX_CAR, baza * f_zi * f)))
-        out.append({"ora": s, "tip": "prize" if s in SLOTURI_PRIZE else "cadou", "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
+        out.append({"ora": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
                     "secunde_voce_aprox": round(car / CARACTERE_PE_SECUNDA)})
     return {"zi": zi.isoformat(), "numar_clipuri": n, "motiv_numar": motiv, "sursa_sold": sursa, "credite_ramase": ramase, "resetare": reset.isoformat(),
             "clipuri_ramase": clipuri_ramase, "medie_credite_pe_clip": round(medie), "sloturi": out,

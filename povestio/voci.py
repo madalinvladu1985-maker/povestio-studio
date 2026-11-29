@@ -27,6 +27,12 @@ def gen_categorie(cat: str) -> str | None:
     return None
 
 
+def brand_prefix():
+    import os
+    b = os.environ.get("POVESTIO_BRAND", "atentales")
+    return json.loads((RAD / "brands" / b / "brand.json").read_text()).get("prefix_id", "AA")
+
+
 def _voci(brand):
     v = brand["voce"]
     return {"f": v["voci_feminine"], "m": v["voci_masculine"]}
@@ -35,7 +41,7 @@ def _voci(brand):
 def _folosite(zi: date):
     """vocile folosite in ziua data (din spec-urile existente)"""
     out = []
-    for f in sorted((RAD / "clipuri" / zi.isoformat()).glob("AA_*.json")):
+    for f in sorted((RAD / "clipuri" / zi.isoformat()).glob(f"{brand_prefix()}_*.json")):
         try:
             out.append(json.loads(f.read_text()).get("voce_id"))
         except Exception:
@@ -59,6 +65,10 @@ def alege(zi: str | date, categorii: list[str], brand: dict):
     for i, x in enumerate(genuri):
         if x is None:
             genuri[i] = r.choice("fm")
+    # branduri cu voci de un singur gen (ex. KLASTEP: doar masculine)
+    for g, alt in (("f", "m"), ("m", "f")):
+        if not voci[g]:
+            genuri = [alt] * len(genuri)
     ieri = _folosite(zi - timedelta(days=1))
     deja = set(_folosite(zi))
     pool = {g: [v for v in voci[g]] for g in "fm"}

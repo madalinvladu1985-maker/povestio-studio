@@ -140,7 +140,7 @@ if __name__ == "__main__":
     elif a[0] == "voci":
         # python studio.py voci <data> <categorie1> <categorie2> ...
         from povestio.voci import alege
-        br = json.loads((Path(__file__).parent / "brands" / "atentales" / "brand.json").read_text())
+        br = json.loads((Path(__file__).parent / "brands" / os.environ.get("POVESTIO_BRAND", "atentales") / "brand.json").read_text())
         print(json.dumps(alege(a[1], a[2:], br), ensure_ascii=False, indent=1))
     elif a[0] == "analiza":
         from povestio import analiza

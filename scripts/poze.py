@@ -2,7 +2,8 @@
 import json, sys, urllib.request, io
 from pathlib import Path
 from PIL import Image, ImageDraw
-cat = json.load(open("catalog/atentales.json"))
+import os
+cat = json.load(open(f"catalog/{os.environ.get('POVESTIO_BRAND', 'atentales')}.json"))
 for h in Path("catalog/poze_cerere.txt").read_text().split():
     p = next(x for x in cat["produse"] if x["handle"] == h)
     ims = []
