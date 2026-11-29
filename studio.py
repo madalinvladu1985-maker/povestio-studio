@@ -142,6 +142,13 @@ if __name__ == "__main__":
         from povestio.voci import alege
         br = json.loads((Path(__file__).parent / "brands" / os.environ.get("POVESTIO_BRAND", "atentales") / "brand.json").read_text())
         print(json.dumps(alege(a[1], a[2:], br), ensure_ascii=False, indent=1))
+    elif a[0] == "registre":
+        # python studio.py registre <data> <tip_slot1> <tip_slot2> ...  (tipurile din `studio.py buget`, în ordinea orelor)
+        from povestio.registre import propune
+        from povestio.buget import tinte_zi
+        ore = [x["ora"] for x in tinte_zi(a[1])["sloturi"]]
+        tipuri = a[2:] or [x["tip"] for x in tinte_zi(a[1])["sloturi"]]
+        print(json.dumps(propune(a[1], tipuri, ore[:len(tipuri)], os.environ.get("POVESTIO_BRAND", "atentales")), ensure_ascii=False, indent=1))
     elif a[0] == "analiza":
         from povestio import analiza
         sub = a[1] if len(a) > 1 else "raport"

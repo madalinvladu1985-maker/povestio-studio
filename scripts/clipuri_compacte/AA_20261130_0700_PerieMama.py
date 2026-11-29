@@ -5,7 +5,7 @@ CLIP = {'id': 'AA_20261130_0700_PerieMama', 'data': '2026-11-30', 'ora': '07:00'
  'unghi': 'toată lumea face invers: mamei îi luăm ceva pentru casă, ea vrea ceva doar pentru ea',
  'avatar': 'fiica sau fiul care caută cadou de Crăciun pentru mama',
  'stare_txt': 'grija pentru mama, apoi bucuria cadoului ales pentru ea', 'stare': 'grija_mama',
- 'hook_tip': 'invers', 'tinta': 491, 'voce_id': 'Xb7hH8MSUJpSbSDYk0k2', 'personaj': 'cadre reale Pexels + hook animat fal.ai',
+ 'registru': 'specialist', 'hook_tip': 'invers', 'tinta': 491, 'voce_id': 'Xb7hH8MSUJpSbSDYk0k2', 'personaj': 'cadre reale Pexels + hook animat fal.ai',
  'aspect': {'titlu_cutie': True, 'pasi_y': 1120, 'pauza_max': 0.2},
  'fapte': ['usucă și coafează părul în același timp', 'formă ovală de 75 mm, ajunge aproape de rădăcină',
            '3 setări: rece, cald, fierbinte', 'culoare roz pudră',

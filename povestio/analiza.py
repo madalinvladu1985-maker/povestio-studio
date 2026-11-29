@@ -25,7 +25,7 @@ F_STRATEGIE = DIR_PERF / "strategie.json"
 TREPTE = [5000, 10000, 20000, 50000, 100000]
 
 # Dimensiunile pe care agentul le testeaza (trebuie sa existe in spec la "varianta")
-DIMENSIUNI = ["hook_tip", "deschidere", "mix_scene", "durata", "ora", "categorie", "retea"]
+DIMENSIUNI = ["hook_tip", "registru", "deschidere", "mix_scene", "durata", "ora", "categorie", "retea"]
 
 # Reguli statistice minime (sa nu decidem pe 1-2 clipuri)
 MIN_CLIPURI_PE_VALOARE = 3

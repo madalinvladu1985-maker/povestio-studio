@@ -5,7 +5,7 @@ CLIP = {'id': 'AA_20261130_0830_PrizaSedinta', 'data': '2026-11-30', 'ora': '08:
  'unghi': 'greșeala din sala de ședințe: prelungitorul pe masă și cablurile pe trei drumuri; priza care iese din blat',
  'avatar': 'cel care amenajează sala de ședințe',
  'stare_txt': 'jenă în fața clientului, apoi ordine și calm', 'stare': 'jena_sedinta',
- 'hook_tip': 'actiune', 'tinta': 537, 'voce_id': 'IKne3meq5aSn9XLyUdCD', 'personaj': 'cadre reale Pexels + hook animat fal.ai',
+ 'registru': 'sef_practic', 'hook_tip': 'actiune', 'tinta': 537, 'voce_id': 'IKne3meq5aSn9XLyUdCD', 'personaj': 'cadre reale Pexels + hook animat fal.ai',
  'aspect': {'titlu_cutie': True, 'pasi_y': 1120, 'pauza_max': 0.2},
  'fapte': ['2 prize Schuko 16 A, USB-A și USB-C', 'port de rețea LAN și port HDMI', 'apare când ai nevoie de ea și dispare în blat',
            'deschidere lină la 45 de grade', 'șablon de decupare inclus', 'pentru conectarea la rețea se recomandă un electrician autorizat'],

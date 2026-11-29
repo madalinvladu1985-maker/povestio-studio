@@ -48,7 +48,7 @@ spec = {
  "personaj_descriere": C["personaj"],
  "varianta": {"hook_tip": C["hook_tip"], "text": C.get("stil_text", "v5_bucla" if C["data"] >= "2026-11-30" else "v4"), "deschidere": "personaj_situatie", "mix_scene": "ilustratii_miscatoare",
               "categorie": C["categorie"], "stil": "poveste_ilustrata", "stare": C["stare"],
-              "avatar": C.get("avatar", ""), "unghi": C.get("unghi", "")},
+              "avatar": C.get("avatar", ""), "unghi": C.get("unghi", ""), "registru": C.get("registru", "")},
  "platforme": {
   "tiktok": {"text": f"{corp}\n{AI}\n{tags}"},
   "instagram": {"text": f"{corp}\n{AI}\n{tags}"},

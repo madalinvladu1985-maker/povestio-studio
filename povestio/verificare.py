@@ -214,7 +214,9 @@ def verifica(spec, brand):
         e, a = verifica_v3(spec, brand)
         e2, a2 = verifica_text_voce(spec)
         e3, a3 = verifica_unicitate(spec)
-        return e + e2 + e3, a + a2 + a3
+        from povestio.registre import verifica_registru
+        e4, a4 = verifica_registru(spec)
+        return e + e2 + e3 + e4, a + a2 + a3 + a4
     erori, avert = [], []
     replici = spec.get("replici", [])
     if not replici:
