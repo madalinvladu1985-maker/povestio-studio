@@ -1,0 +1,262 @@
+{
+ "id": "AA_20261129_2030_StylerOPana",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mini-poveste: o oră până la petrecere și părul încă ud, 3 pași de coafat; stylerul doar la final",
+ "stare_emotionala": "grabă înainte de petrecere, apoi încredere",
+ "produs": {
+  "handle": "styler-de-par-7-in-1-110-000-rpm-2-seruri",
+  "url": "https://atentales.ro/products/styler-de-par-7-in-1-110-000-rpm-2-seruri",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+  "fapte_din_fisa": [
+   "7 accesorii: bucle, păr drept sau volum",
+   "3 trepte de temperatură și 3 de viteză",
+   "2 capete de ondulare automată, stânga și dreapta",
+   "perie 2 în 1 pentru uscare și îndreptare",
+   "2 seruri cu biotină incluse"
+  ],
+  "imagine_zona": [
+   0,
+   0.45,
+   0.95,
+   1
+  ]
+ },
+ "cta": {
+  "sus": "Caută un styler cu 7 accesorii",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-11-29",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 499,
+ "voce_id": "XB0fDUnXU5powFXDhCwa",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "O ORĂ PÂNĂ LA PETRECERE",
+   "culoare_eticheta": "coral",
+   "ecran": "O oră până la petrecere.\n*Părul, încă ud.*",
+   "marime_ecran": 82,
+   "camera": {
+    "de": [
+     0.45,
+     0.7,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.0
+    ]
+   },
+   "voce": "Ioana are o oră până la petrecere, iar părul ei e încă ud. Uite ce face, pas cu pas.",
+   "pauza": 0.35,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/363a1df0-9dd2-4796-b05f-045e3b20a765.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "PASUL 1",
+   "culoare_eticheta": "teal",
+   "ecran": "Începe\n*cu treapta mică*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.4,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.35,
+     0.6,
+     1.22
+    ]
+   },
+   "etichete": [
+    {
+     "text": "NU: direct la maximum",
+     "x": 540,
+     "y": 500,
+     "latime": 620
+    },
+    {
+     "text": "DA: crești doar la nevoie",
+     "x": 540,
+     "y": 620,
+     "latime": 680,
+     "accent": true
+    }
+   ],
+   "voce": "Pasul unu: începe cu treapta mică de temperatură și crește doar dacă e nevoie.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/16b3f9af-8675-4153-8261-349cb9c7bc1c.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "PASUL 2",
+   "culoare_eticheta": "albastru",
+   "ecran": "Șuvițe\n*subțiri*",
+   "marime_ecran": 96,
+   "camera": {
+    "de": [
+     0.55,
+     0.6,
+     1.25
+    ],
+    "la": [
+     0.6,
+     0.64,
+     1.05
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Prinse cu clame, pe rând",
+     "x": 540,
+     "y": 500,
+     "latime": 660,
+     "accent": true
+    }
+   ],
+   "voce": "Pasul doi: împarte părul în șuvițe subțiri, prinse cu clame, și lucrează pe rând.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/62c0b28b-cbf7-4fdb-90ab-52149e41d579.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "PASUL 3",
+   "culoare_eticheta": "teal",
+   "ecran": "Capul potrivit\n*pentru ce vrei*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.62,
+     0.58,
+     1.2
+    ],
+    "la": [
+     0.55,
+     0.62,
+     1.0
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Bucle, drept sau volum",
+     "x": 540,
+     "y": 500,
+     "latime": 620,
+     "accent": true
+    }
+   ],
+   "voce": "Pasul trei: alege capul potrivit pentru ce vrei în seara asta: bucle, păr drept sau volum.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/16b3f9af-8675-4153-8261-349cb9c7bc1c.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "REȚINE",
+   "culoare_eticheta": "coral",
+   "ecran": "Salvează clipul\n*pentru următoarea ieșire*",
+   "marime_ecran": 76,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.68,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    500,
+    860
+   ],
+   "pasi": [
+    "Treapta mică",
+    "Șuvițe",
+    "Capul potrivit"
+   ],
+   "voce": "Treapta mică, șuvițe subțiri, capul potrivit. Salvează clipul pentru următoarea ieșire.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/c24f099e-ce26-4adb-aa2b-267e1ca01cea.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Bucle, drept sau volum,\n*cu același aparat*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un styler cu 7 accesorii",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește stylere șapte în unu pe AtentAles.ro.",
+   "durata_min": 3.0,
+   "subtitlu": "Găsește stylere 7 în 1 pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~31 de ani, păr blond-miere drept până la umeri, bluză albastru-cobalt din satin, pantaloni negri",
+ "varianta": {
+  "hook_tip": "mini_poveste",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "graba_petrecere"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\nPasul 1: începe cu treapta mică de temperatură.\nPasul 2: șuvițe subțiri, prinse cu clame, pe rând.\nPasul 3: capul potrivit pentru bucle, păr drept sau volum.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #parfrumos #petrecere #pregatiri #atentales"
+  },
+  "instagram": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\nPasul 1: începe cu treapta mică de temperatură.\nPasul 2: șuvițe subțiri, prinse cu clame, pe rând.\nPasul 3: capul potrivit pentru bucle, păr drept sau volum.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #parfrumos #petrecere #pregatiri #atentales"
+  },
+  "facebook": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\nPasul 1: începe cu treapta mică de temperatură.\nPasul 2: șuvițe subțiri, prinse cu clame, pe rând.\nPasul 3: capul potrivit pentru bucle, păr drept sau volum.\nGăsește stylere 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_2030_StylerOPana\nConținut realizat cu ajutorul AI.\n#coafuraacasa #parfrumos #petrecere #pregatiri #atentales"
+  },
+  "threads": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\nPasul 1: începe cu treapta mică de temperatură.\nPasul 2: șuvițe subțiri, prinse cu clame, pe rând.\nPasul 3: capul potrivit pentru bucle, păr drept sau volum.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O oră până la petrecere și părul ud: 3 pași de coafat acasă",
+   "descriere": "O oră până la petrecere și părul încă ud? 💇‍♀️\nPasul 1: începe cu treapta mică de temperatură.\nPasul 2: șuvițe subțiri, prinse cu clame, pe rând.\nPasul 3: capul potrivit pentru bucle, păr drept sau volum.\nGăsește stylere 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_2030_StylerOPana\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O oră până la petrecere și părul încă ud? Trei pași simpli de coafat acasă. Găsește stylere 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_2030_StylerOPana"
+  },
+  "first_comment": "Tu ce alegi pentru o petrecere: bucle sau păr drept?"
+ },
+ "titlu_scurt": "O oră până la petrecere: 3 pași"
+}

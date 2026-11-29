@@ -1,0 +1,261 @@
+{
+ "id": "AA_20261129_1700_RitualDuminica",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "listă: 3 reguli pentru ritualul de duminică seara; aparatul facial doar la final",
+ "stare_emotionala": "oboseală de duminică seara, apoi liniște",
+ "produs": {
+  "handle": "aparat-de-masaj-facial-cu-role-360-si-microcurent",
+  "url": "https://atentales.ro/products/aparat-de-masaj-facial-cu-role-360-si-microcurent",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e8ff478c4da6f5b435343aeec2f17974.jpg?v=1795561391",
+  "fapte_din_fisa": [
+   "role 360°",
+   "5 moduri cu microcurent și vibrații",
+   "pe față, gât și decolteu, pe piele curată",
+   "se poate folosi împreună cu serul sau crema obișnuită",
+   "baza separată ajută la scurgerea apei după curățare",
+   "încărcare prin USB"
+  ]
+ },
+ "cta": {
+  "sus": "Caută un aparat cu 5 moduri",
+  "categorie": "Îngrijirea tenului",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/beauty-ingrijire-ten"
+ },
+ "programare": {
+  "data": "2026-11-29",
+  "ora": "17:00"
+ },
+ "tinta_caractere_voce": 504,
+ "voce_id": "9BWtsMINqrJLrRacOk9x",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "DUMINICĂ SEARA",
+   "culoare_eticheta": "teal",
+   "ecran": "3 reguli\n*pentru duminică seara*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.5,
+     0.7,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.0
+    ]
+   },
+   "voce": "Trei reguli pentru ritualul de duminică seara, ca săptămâna să înceapă liniștit.",
+   "pauza": 0.35,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/78e9318f-0315-4e02-b325-c3b4ee1eb487.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "REGULA 1",
+   "culoare_eticheta": "coral",
+   "ecran": "Începi\n*cu pielea curată*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.55,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.6,
+     0.58,
+     1.22
+    ]
+   },
+   "efect": "picaturi",
+   "efect_poz": [
+    600,
+    1000
+   ],
+   "etichete": [
+    {
+     "text": "NU: peste machiajul rămas",
+     "x": 540,
+     "y": 500,
+     "latime": 700
+    },
+    {
+     "text": "DA: spălat și șters ușor",
+     "x": 540,
+     "y": 620,
+     "latime": 660,
+     "accent": true
+    }
+   ],
+   "voce": "Regula unu: pornești mereu de la pielea curată. Spălată, ștearsă ușor, fără machiaj rămas.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/ec8af215-7efe-4d99-a3a0-dea7ed3f67de.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "REGULA 2",
+   "culoare_eticheta": "albastru",
+   "ecran": "Fără produse\n*noi*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.35,
+     0.62,
+     1.28
+    ],
+    "la": [
+     0.42,
+     0.64,
+     1.05
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Serul sau crema pe care le ai",
+     "x": 540,
+     "y": 500,
+     "latime": 800,
+     "accent": true
+    }
+   ],
+   "voce": "Regula doi: nu ai nevoie de produse noi. Folosești serul sau crema pe care le ai deja.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/60af47ce-599f-4b33-98c2-7a037ba5b728.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "REGULA 3",
+   "culoare_eticheta": "teal",
+   "ecran": "La final,\n*totul la uscat*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.3,
+     0.72,
+     1.25
+    ],
+    "la": [
+     0.4,
+     0.7,
+     1.05
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Curățat și pus la uscat",
+     "x": 540,
+     "y": 500,
+     "latime": 640,
+     "accent": true
+    }
+   ],
+   "voce": "Regula trei: la final, cureți ce ai folosit și îl lași să se usuce, ca să fie gata duminica viitoare.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/ec8af215-7efe-4d99-a3a0-dea7ed3f67de.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "REȚINE",
+   "culoare_eticheta": "coral",
+   "ecran": "Trimite clipul\n*prietenei tale*",
+   "marime_ecran": 80,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.68,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    880
+   ],
+   "pasi": [
+    "Curat",
+    "Simplu",
+    "La uscat"
+   ],
+   "voce": "Curat, simplu, pus la uscat. Trimite clipul prietenei care uită de ea.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/22da7f3a-3598-4394-bd78-8ee7271cff36.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Cu serul\n*pe care îl ai deja*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un aparat cu 5 moduri",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește aparate faciale cu role pe AtentAles.ro.",
+   "durata_min": 3.0
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~38 de ani, păr roșcat creț prins în coc lejer, pijama verde-mentă",
+ "varianta": {
+  "hook_tip": "lista",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "beauty-ingrijire-ten",
+  "stil": "poveste_ilustrata",
+  "stare": "oboseala_duminica"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#duminicaseara #ritualdeseara #ingrijireatenului #timppentrutine #atentales"
+  },
+  "instagram": {
+   "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#duminicaseara #ritualdeseara #ingrijireatenului #timppentrutine #atentales"
+  },
+  "facebook": {
+   "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro. https://atentales.ro/collections/beauty-ingrijire-ten?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1700_RitualDuminica\nConținut realizat cu ajutorul AI.\n#duminicaseara #ritualdeseara #ingrijireatenului #timppentrutine #atentales"
+  },
+  "threads": {
+   "text": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ritualul de duminică seara: 3 reguli simple pentru ten",
+   "descriere": "3 reguli pentru ritualul de duminică seara 🕯️\nRegula 1: începi cu pielea curată.\nRegula 2: fără produse noi, folosești serul sau crema pe care le ai.\nRegula 3: la final, cureți tot și pui la uscat.\nGăsește aparate faciale cu role pe AtentAles.ro. https://atentales.ro/collections/beauty-ingrijire-ten?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1700_RitualDuminica\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ritualul de duminică seara 🕯️ Trei reguli simple ca săptămâna să înceapă liniștit. Găsește aparate faciale cu role pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/beauty-ingrijire-ten?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_1700_RitualDuminica"
+  },
+  "first_comment": "Tu ce faci duminică seara doar pentru tine?"
+ },
+ "titlu_scurt": "3 reguli pentru duminică seara"
+}
