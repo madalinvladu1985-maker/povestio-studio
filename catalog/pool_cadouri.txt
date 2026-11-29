@@ -1,0 +1,19 @@
+# Pool-ul „Cadouri de Crăciun” (16 produse) — rezervă până când Mădălin trimite linkul colecției.
+# Când colecția devine publică, înlocuiește lista cu primele 16 produse din ea.
+# Regula lui Mădălin: doar produsele de culoare roz (verifică pe catalog/poze/<handle>.jpg; dacă nu e roz, sari peste); fără trimmer.
+uscator-de-par-2200-w-aer-rece-2-seruri
+uscator-de-par-1800-w-motor-ac-2-seruri
+uscator-de-par-profesional-2200-w-motor-ac-roz
+styler-de-par-7-in-1-110-000-rpm-2-seruri
+styler-5-in-1-1400-w-efect-coanda-2-seruri
+styler-6-in-1-cu-efect-coanda-2-seruri
+styler-de-par-5-in-1-1000-w-2-seruri-cu-biotina
+placa-de-indreptat-parul-placi-late-2-seruri
+placa-de-par-4-in-1-indreptat-ondulat-crimp
+placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou
+perie-de-indreptat-parul-lcd-14-trepte-2-seruri
+perie-cu-aer-cald-4-in-1-1200-w-2-seruri
+perie-rotativa-4-in-1-cu-aer-cald-1200-w
+perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa
+set-profesional-de-coafat-3-in-1-trusa-cadou
+ondulator-automat-de-par-rotire-in-ambele-sensuri

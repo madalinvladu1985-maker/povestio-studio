@@ -1,23 +1,44 @@
-# Agentul zilnic Povestio — Atent Ales (5 clipuri/zi, publicare automată)
+# Agentul zilnic Povestio — Atent Ales (10 clipuri/zi din 30.11, publicare automată)
 
-Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **publică fără aprobarea lui** 5 clipuri pe zi pe conturile Atent Ales din Metricool, până când el spune „stop” sau trimite o modificare.
+Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **publică fără aprobarea lui** clipurile pe conturile Atent Ales din Metricool, până când el spune „stop” sau trimite o modificare. Pe 29.11 a aprobat trecerea la **10 clipuri pe zi, 35–45 s, stilul mixt**, cu producția făcută **cu o zi înainte**.
 
-## Orele de publicare (Europe/Bucharest)
-07:30 · 11:00 · 14:30 · 17:00 · 20:30 — câte un clip, fiecare din altă categorie.
+## Orele de publicare (Europe/Bucharest), din 30.11
+07:00 · 08:30 · 10:00 · 11:30 · 13:00 · 14:00 · 15:30 · 17:00 · 18:30 · 20:30 (ultimul rămâne 20:30, cererea lui Mădălin).
+- **Prize încorporabile (voce masculină): 08:30, 13:00, 18:30.** Restul de 7 sloturi: **cadouri de Crăciun (voce feminină)**. Lista exactă și tipul fiecărui slot: `python studio.py buget <data>` (câmpul `tip`: `prize` / `cadou`).
+- Pe 29.11 au fost 7 clipuri (07:30, 11:00, 14:30, 17:00, 18:45, 19:30, 20:30).
+
+## Mixul zilnic: cadouri de Crăciun + prize (cerut de Mădălin pe 29.11)
+- **Cadouri (7/zi)**: produsele din `catalog/pool_cadouri.txt` (primele 16 din colecția „Cadouri de Crăciun”; până primești linkul colecției, lista de rezervă din fișier). Doar produse roz (verifici pe planșa de poze), fără trimmer. Nu repeta un produs mai devreme de 2 zile; în aceeași zi, 7 produse diferite.
+  - Hook-uri despre **cadoul pentru cei dragi**: de ce ar bucura-o, ce îi ușurează dimineața, cadoul care nu ajunge în sertar, cum alegi pentru mama / sora / soția / prietena / colega.
+- **Prize (3/zi)**: colecția `casa-bucatarie-prize` (15 produse ATOMKIT). Hook-uri despre **dezordinea de cabluri din birouri, săli de ședință și laboratoare de informatică**: prelungitoarele de sub masă, laptopul descărcat în ședință, cablurile pe jos în sala de calculatoare, biroul care arată neprofesionist în fața clientului. Pot apărea și bucătăria sau acasă, dar cel puțin 2 din 3 pe zi sunt pe birou / ședință / laborator.
+- **Avatarul clientului** (scrie-l în `varianta.avatar`), rotit:
+  - cadouri: fiul / fiica care caută cadou pentru mama; soțul care nu știe ce să-i ia soției; sora sau prietena; colega de birou (Secret Santa); femeia care își face un cadou ei;
+  - prize: administratorul de birou; patronul de firmă mică; profesorul sau administratorul laboratorului de informatică; cel care amenajează sala de ședințe; omul care lucrează de acasă.
+- **Unghiul de marketing** (scrie-l în `varianta.unghi`), altul la fiecare clip din zi: educativ („cum alegi”), mit vs adevăr, greșeala, înainte / după, emoția momentului (deschiderea cadoului), problemă–soluție, cifra concretă din fișă, comparația din viața de zi cu zi, întrebarea pentru comentarii, lista „3 lucruri”.
+- **Branding în fiecare clip**: o propoziție scurtă, spusă natural înainte de CTA, despre ce face Atent Ales: „La Atent Ales alegem produsele cu grijă, ca tu să nu pierzi timp căutând.”, „Atent Ales adună lucruri practice pentru casă și birou.”, „Le-am ales atent, ca să fie ușor de dăruit.” Variază formularea; fără superlative și fără promisiuni.
+- **Educație + brand**: clipul învață ceva util (cum alegi, cum folosești, ce să verifici), apoi produsul apare ca exemplu, nu ca reclamă.
+- **Cuvinte simple**, pentru oricine: fără termeni tehnici neexplicați („USB-C” e în regulă, dar spune la ce folosește), fără englezisme, propoziții scurte. Dacă un copil de 12 ani n-ar înțelege, reformulează.
+- **Clipuri de referință din nișă**: la prima rulare a fiecărei săptămâni (luni), caută 2–3 clipuri recente care merg bine pe nișa „cadouri de Crăciun pentru ea” și pe nișa „organizare birou / cable management” (WebSearch pe TikTok / YouTube Shorts), notează în `verificari/referinte_<data>.md` hook-ul, ritmul și ce se poate prelua (fără să copiezi texte, imagini sau muzică).
+- **Elemente de impact**: tăieturi la 2–4 s, etichete care apar odată cu cuvântul spus, `efect` la hook și la revenirea la hook; sunetul de hook rămâne activ din `brand.json`.
+
+## Producția cu o zi înainte (din 29.11)
+- Agentul rulează de **5 ori pe zi** (00:13, 05:13, 10:13, 15:13, 20:13). Fiecare rulare face **cel mult 2 clipuri pentru ziua următoare** (randare + verificare + programare în Metricool la ora slotului). Astfel cele 10 clipuri de mâine sunt gata și programate până seara, iar ziua de azi nu depinde de limita Claude.
+- Dacă ziua de azi are sloturi încă neprogramate (o zi anterioară n-a fost terminată), rulările le completează întâi pe acelea, cât ora slotului e încă în viitor.
+- Analiza performanței (`studio.py analiza` + metrici Metricool) se face doar la rularea de 10:13.
 
 ## Limite de lucru (abonamentul Claude al lui Mădălin: fereastră de 5 ore + limită săptămânală)
-- Agentul rulează de **3 ori pe zi** (02:13, 08:13, 13:13), la peste 5 ore distanță, ca fiecare rulare să prindă o fereastră nouă.
+- Rulările sunt la 5 ore distanță, ca fiecare să prindă o fereastră nouă.
 - Fiecare rulare e **reluabilă**: face doar ce lipsește. Ordinea de verificare:
   1. ce sloturi ale zilei sunt deja programate în Metricool (`getScheduledPosts`, blogId 8391098) → nu le atinge;
   2. ce spec-uri există deja în `clipuri/<data>/` și au manifest `gata_de_programat` în `publicat/` → doar programează-le;
   3. ce spec-uri există fără manifest → așteaptă randarea, apoi programează;
   4. abia apoi scrie spec-uri noi pentru sloturile rămase.
 - Lucrează pe rând, slot cu slot: scrie spec → push → următorul. Așa, dacă limita se termină la jumătate, ce s-a făcut nu se pierde și rularea următoare continuă de acolo.
-- Un slot a cărui oră a trecut nu se mai programează; clipul lui se mută la următorul slot liber al zilei (sau la 07:30 a doua zi).
+- Un slot a cărui oră a trecut nu se mai programează; clipul lui se mută la următorul slot liber (sau la 07:00 a doua zi).
 - Economisește: nu reciti fișiere mari (catalogul se filtrează cu `python -c`), verifică vizual doar 3 cadre pe clip, nu rerandă decât dacă e o eroare reală, analiza se face doar în prima rulare a zilei.
 
 ## Bugetul de credite de voce (toată luna)
-- **Numărul de clipuri pe zi e variabil: 5, 4 sau minimum 3** (acordul lui Mădălin, 28.11). `python studio.py buget <data>` întoarce `numar_clipuri` și lista `sloturi` (5: 07:30, 11:00, 14:30, 17:00, 20:30; 4: 07:30, 11:00, 17:00, 20:30; 3: 07:30, 14:30, 20:30). Fă exact atâtea clipuri, la orele acelea, și scrie numărul în `clipuri/<data>/numar_clipuri.txt`.
+- **Numărul de clipuri pe zi: 10, coboară automat (minimum 3) doar dacă nu ajung creditele.** Soldul pornește de la cele 77 000 de credite spuse de Mădălin pe 29.11 (`brand.json` → `voce.sold_manual`), minus consumul de atunci. Mădălin trece pe ElevenLabs Creator când se apropie finalul creditelor; atunci actualizează `sold_manual`. `python studio.py buget <data>` întoarce `numar_clipuri` și `sloturi` (ora, `tip`, `caractere_voce`). Fă exact atâtea clipuri, la orele acelea, și scrie numărul în `clipuri/<data>/numar_clipuri.txt`.
 - Numărul scade automat când creditele rămase nu ajung pentru clipuri de lungimea stilului aprobat, sau când ziua precedentă n-a fost terminată (semn că s-a atins limita Claude). Nu scădea sub 3 și nu scurta clipurile sub ținta primită.
 - Regula de mix al vocilor se aplică pe numărul real de clipuri (`python studio.py voci <data> <categoriile zilei>`): la 3 clipuri, minimum câte o voce de fiecare gen.
 - Rulează `python studio.py buget <data>`: dă pentru fiecare slot `caractere_voce` (țintă aleatorie, calculată din soldul real ElevenLabs până la resetare, cu 10% rezervă).
@@ -30,10 +51,10 @@ Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **pu
 1. `git pull` în repo `madalinvladu1985-maker/povestio-studio`.
 2. Catalog: `catalog/atentales.json` (actualizat zilnic de workflow-ul „Povestio catalog”; pentru reîmprospătare, scrie data în `catalog/cerere.txt` și fă push).
 3. Analiză: rulează `python studio.py analiza` și citește `performanta/strategie.json` (vezi `docs/AGENT_ANALIZA.md`). Dacă există metrici noi în Metricool pentru clipurile publicate acum 24 h / 72 h, înregistrează-le întâi.
-4. Alege 5 categorii diferite, aleatoriu, din lista de rotație de mai jos, evitând categoriile folosite în ultimele 2 zile (vezi `clipuri/`). În fiecare categorie alege aleatoriu un produs `disponibil` cu imagini.
+4. Pentru fiecare slot liber al zilei următoare: dacă `tip` = `prize`, alege un produs `disponibil` din `casa-bucatarie-prize`; dacă `tip` = `cadou`, din `catalog/pool_cadouri.txt` (vezi „Mixul zilnic”). Nu repeta produsul folosit în ultimele 2 zile (vezi `clipuri/`). Rezervările din `clipuri/<data>/plan_rulare.md` se respectă (de ex. 30.11 17:00 = peria rotativă, voce Lily).
 5. Pentru fiecare clip scrie un spec v4 (`versiune_motor: 4`) în `clipuri/<data>/AA_<data>_<HHMM>_<Nume>.json`.
    **STILUL STANDARD (aprobat de Mădălin pe 27.11): „poveste ilustrată în mișcare” + discursul educativ.** Model obligatoriu: `clipuri/demo/AA_DEMO_20261127_PerieIndreptat.json`. Vizual ca în clipul de referință @klastep (analizat în `verificari/ref_7711755734429469974/`): un singur personaj într-o singură poveste, ilustrații 2D care se mișcă (cameră + mici animații), etichete-card, pași numerotați, final cu brandul. Discursul rămâne al nostru: hook pe frică, greșeli/sfaturi, produsul doar la final, CTA legat de sfat, logo.
-   - **Durată 35–40 s**: 6 scene + încheierea cu logo (automată). Vocea ~440–540 de caractere (respectă `tinta_caractere_voce` din `studio.py buget`).
+   - **Durată 35–45 s**: 6 scene + încheierea cu logo (automată). Vocea ~470–620 de caractere (respectă `tinta_caractere_voce` din `studio.py buget`).
    - **Forma textului vorbit (aprobată de Mădălin pe 29.11, după clipul @masina.explicata; analiza în `verificari/ref_7710226138517212448/`).** Formatul vizual (scene, ilustrații, etichete, final „studio”) rămâne cel de mai jos; se schimbă doar ce spune vocea:
      - Vorbești direct cu privitorul („tu”), ca un specialist calm, nu ca o reclamă. Propoziții de 4–10 cuvinte; o idee pe propoziție; punct în loc de virgulă unde vrei pauză. Cuvântul-cheie stă singur: „Cu aer.”, „Aer rece.”, „Niciodată.”.
      - **Hook (scena 1, prima propoziție ≤ 12 cuvinte)**: un obiect sau un moment concret + miza (ce pierde, ce greșește sau ce nu știe): „Fantele astea de pe styler nu sunt de decor.”, „Cadoul tău pentru ea poate ajunge în sertar din prima săptămână.” Imediat după, **bucla deschisă**: „Fac două lucruri. Iar pe al doilea aproape nimeni nu-l știe.” Tipul de hook se rotește din biblioteca din documentul „Ghidul vocii și hook-urilor” (nu e de decor · toată lumea face invers · în mijlocul acțiunii · recunoaștere · butonul uitat · mit vs adevăr · cifra concretă · greșeala); fiecare clip din zi are alt tip; „greșeala”/frica explicită cel mult o dată pe zi; „Atenție” niciodată la două clipuri la rând.
@@ -57,8 +78,8 @@ Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **pu
      2–4. **Corpul**: o scenă pentru fiecare idee (primul lucru, de ce / miza, al doilea hook + plata buclei). Eticheta pe ecran variază („1”, „2”, „PASUL 1”, „MIT” / „ADEVĂR”, „CAPCANA”, „DETALIUL”) în culori diferite (coral / albastru / teal). Titlu scurt cu marcaj galben + 1–2 etichete sus, la y≈500 și y≈620. Ilustrația arată exact ce spune vocea în acea scenă. Produsul ca nume/poză NU apare.
      5. **Revenirea la hook** (eticheta „REȚINE”, „TRIMITE” sau „E RÂNDUL TĂU”): ecran „Salvează clipul *pentru …*” sau „Trimite clipul *…*”, ilustrație cu finalul fericit, `efect: "sclipiri"`.
      6. **CTA — finalul „studio”** (aprobat de Mădălin pe 29.11, activ din `brand.json` → `aspect.cta_stil = "studio"`): poza principală de pe site (`imagini[0]`, întreagă, fără decupaj) pe fond crem luminos, fără card; intră din neclar, o dungă de lumină trece peste ea, apropiere lentă. Sus: eticheta mică (`cta_eticheta`, ex. „Setul din clip”, „Produsul din clip”), apoi `cta_ecran` pe 2 rânduri (rândul 1 serif închis, rândul 2 italic teal). Sub poză: `fapte_scurte` = 3 fapte din fișă de max. ~3 cuvinte („7 accesorii”, „2 capete Coandă”, „3 trepte”). Butonul închis: `cta_buton`, acordat cu produsul („Găsește-l / -o / -i / -le pe AtentAles.ro”). Se leagă lin de încheierea cu logo. Vechea casetă CTA pe hârtie nu se mai folosește. CTA vocal ≤ 8 cuvinte, legat de sfat și de un fapt din fișă: „Găsește perii cu 14 trepte pe AtentAles.ro.” Numerele din CTA se scriu în litere în `voce` și în cifre în `subtitlu`. Dacă poza principală are text sau alte obiecte, o folosești totuși (cerința lui Mădălin: poza de pe site, ca privitorul s-o recunoască pe pagină).
-   - **Publicul țintă: femei 25–45 de ani.** Gândește ca o creatoare care vorbește cu prietena ei: cald, direct („tu”), practic, fără ton de reclamă. Teme care prind: timp pentru tine, casă frumoasă și organizată, păr și îngrijire, gazdă relaxată, cadouri, ritualuri de dimineață și de seară, sezon (1 Decembrie, Crăciun, iarnă). Personajul principal e de obicei o femeie (vârste, coafuri, stiluri diferite de la clip la clip). Pe ecran și în descrieri: emoji cu măsură (1–2), întrebări care cer comentarii, îndemn la salvare sau trimitere.
-   - **Vocea (regula lui Mădălin din 28.11):** după ce alegi cele 5 categorii ale zilei, rulează `python studio.py voci <data> <cat_07:30> <cat_11:00> <cat_14:30> <cat_17:00> <cat_20:30>` și pune în fiecare spec `voce_id` primit. Regula: beauty, păr și produsele dedicate femeilor → voce feminină (Corina, Jessica, Charlotte, Lily, Aria, Sarah); prizele încorporabile → voce masculină (Will, Adam, George, Charlie, Daniel, Callum); celelalte categorii completează ziua ca să fie mixtă (minimum 2 feminine și 2 masculine); nicio voce nu se repetă în aceeași zi. `verifica` respinge clipul dacă vocea nu respectă regula. Testele vocilor: `verificari/mostre_voci*/rezultate.json`.
+   - **Publicul țintă la cadouri: cei care cumpără cadou pentru o femeie 25–55 de ani (și femeile care își fac singure un cadou). La prize: oameni care amenajează birouri, săli de ședință, laboratoare și case.** La cadouri: Gândește ca o creatoare care vorbește cu prietena ei: cald, direct („tu”), practic, fără ton de reclamă. Teme care prind: timp pentru tine, casă frumoasă și organizată, păr și îngrijire, gazdă relaxată, cadouri, ritualuri de dimineață și de seară, sezon (1 Decembrie, Crăciun, iarnă). Personajul principal e de obicei o femeie (vârste, coafuri, stiluri diferite de la clip la clip). Pe ecran și în descrieri: emoji cu măsură (1–2), întrebări care cer comentarii, îndemn la salvare sau trimitere.
+   - **Vocea (regula lui Mădălin din 28.11 și 29.11):** după ce știi categoriile celor 10 sloturi, rulează `python studio.py voci <data> <cat_07:00> <cat_08:30> … <cat_20:30>` (în ordinea orelor) și pune în fiecare spec `voce_id` primit. Prizele primesc mereu voce masculină, cadourile voce feminină (9 voci feminine, 6 masculine, nicio repetare în aceeași zi). Regula: beauty, păr și produsele dedicate femeilor → voce feminină (Corina, Jessica, Charlotte, Lily, Aria, Sarah); prizele încorporabile → voce masculină (Will, Adam, George, Charlie, Daniel, Callum); celelalte categorii completează ziua ca să fie mixtă (minimum 2 feminine și 2 masculine); nicio voce nu se repetă în aceeași zi. `verifica` respinge clipul dacă vocea nu respectă regula. Testele vocilor: `verificari/mostre_voci*/rezultate.json`.
    - **Mișcare**: fiecare scenă are `camera` cu `de`/`la` = [centru_x, centru_y, zoom], fracții din cadru, zoom între 1.0 și 1.3. Alternează apropierea cu depărtarea și ușoare deplasări laterale, ca la un desen animat filmat. `efect` (cel mult unul pe scenă): `intrebari` (hook), `picaturi` (apă/umezeală/ploaie), `sclipiri` (rezultat bun). `efect_poz` = [x, y] în pixeli pe cadrul de 1080×1920.
    - **Ilustrații AI** (aceeași persoană în tot clipul, alt personaj la fiecare clip, potrivit categoriei):
      - Stil fix în prompt: „A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink… [personajul descris identic în toate scenele, cu aceleași haine]… She/He is in the lower half of the frame; the top third is a calm plain cream wall/sky with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.” Fără produse de brand în ilustrații: obiectele sunt generice („a plain unbranded …”).
@@ -86,7 +107,7 @@ Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **pu
    - `varianta`: hook_tip, deschidere, mix_scene, categorie, stil, stare.
    - Rulează `python studio.py verifica <spec>`; corectează până trece.
 6. Commit + push. Workflow-ul „Povestio - randare clipuri” randează cu vocea ElevenLabs și scrie `publicat/<id>.json` cu `video_url`, `coperta_url`.
-7. Verifică fiecare clip: descarcă MP4 din release, extrage 4 cadre, verifică textul, poza produsului (fără text, fără alte obiecte), ilustrațiile și durata (35–40 s); verifică vocea prin transcriere (pasul 5). Dacă ceva e greșit, corectează spec-ul, șterge `publicat/<id>.json` și fă push ca să se rerandeze.
+7. Verifică fiecare clip: descarcă MP4 din release, extrage 4 cadre, verifică textul, poza produsului (fără text, fără alte obiecte), ilustrațiile și durata (35–45 s); verifică vocea prin transcriere (pasul 5). Dacă ceva e greșit, corectează spec-ul, șterge `publicat/<id>.json` și fă push ca să se rerandeze.
 8. Publicare în Metricool, brandul **Atent Ales, blogId 8391098** (NU Vlateo 6257903): `createScheduledPost` la ora slotului, o singură postare pentru toate rețelele, cu:
    - `text` = textul pentru Instagram (≤ 500 caractere, ca să treacă și pe Threads);
    - `tiktokData.title` este obligatoriu (titlu scurt, ≤ 90 caractere);
@@ -97,7 +118,7 @@ Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **pu
    - eticheta AI: `tiktokData.isAigc`, `instagramData.isAiGenerated`, `youtubeData.isAiGeneratedContent` = true; `tiktokData.commercialContentOwnBrand` = true.
    - `videoThumbnailUrl` = `coperta_url` doar acolo unde e acceptat.
    - Un slot deja trecut nu se programează în trecut: mută clipul la următorul slot liber al zilei.
-9. Raport scurt către Mădălin (notificare): ce clipuri, ce categorii, ce ore, ce a reieșit din analiză.
+9. Raport scurt către Mădălin (notificare) doar la rularea de 20:13 (ce s-a programat pentru mâine, câte sloturi, soldul ElevenLabs și fal.ai) sau când ceva e blocat.
 
 ## Dacă ceva nu merge
 - Brandul Atent Ales nu există în Metricool: randează clipurile, nu publica pe alte branduri, anunță-l.
@@ -113,7 +134,7 @@ Gândește ca un creator de short-form care trăiește din vizualizări, nu ca u
 **Primele 2 secunde decid totul**
 - Prima replică și primul text de pe ecran trebuie să creeze curiozitate sau recunoaștere imediată („Știai că…?”, „Greșeala pe care o faci în fiecare dimineață…”, „3 lucruri pe care nu ți le spune nimeni despre…”). Fără introduceri, fără nume de brand la început.
 - Personajul apare din primul cadru, într-o situație pe care privitorul o recunoaște.
-- Durata țintă 35–40 s (aprobat de Mădălin pe 27.11), cu o informație nouă la fiecare 5–6 s, ca retenția să nu scadă.
+- Durata țintă 35–45 s (aprobat de Mădălin pe 29.11), cu o informație nouă la fiecare 5–6 s, ca retenția să nu scadă.
 
 **Retenție**
 - Fiecare scenă aduce o informație nouă; nicio frază de umplutură.
