@@ -2,20 +2,13 @@
  "id": "AA_20261129_1845_PrizaBirou",
  "voce_id": "JBFqnCBsd6RMkjVDRZzb",
  "voce_masculina": true,
- "potrivire": 0.965,
+ "potrivire": 0.987,
  "probleme": [
   {
-   "scris": "cea",
-   "auzit": "ce",
-   "secunda": 17.62,
-   "p_min": 0.97,
-   "blocheaza": true
-  },
-  {
-   "scris": "gaseste",
-   "auzit": "Găsite",
-   "secunda": 39.78,
-   "p_min": 0.83,
+   "scris": "atentales",
+   "auzit": "atentaleses",
+   "secunda": 41.46,
+   "p_min": 0.68,
    "blocheaza": true
   }
  ],
@@ -23,7 +16,12 @@
   {
    "cuvant": "n",
    "secunda": 5.14,
-   "p": 0.24
+   "p": 0.23
+  },
+  {
+   "cuvant": "că",
+   "secunda": 32.88,
+   "p": 0.17
   }
  ],
  "verdict": "respins"
