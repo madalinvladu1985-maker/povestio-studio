@@ -20,3 +20,17 @@
 ## Actualizare 29.11, 15:10 (cererea lui Mădălin)
 - De la clipul de 17:00 din 29.11, toate clipurile sunt în **stilul vizual mixt** (vezi `docs/AGENT_ZILNIC.md` → „STILUL VIZUAL MIXT”): hook animat fal.ai cât există credit, cadre Pexels pentru emoție, pozele de pe site întregi pentru produs.
 - Clipul de 17:00 din 30.11 (peria rotativă) se face tot în stil mixt (nu cu ilustrații Figma); rularea de 02:13 face celelalte 4 tot în stil mixt.
+
+## Plan 10 clipuri 30.11 (rularea de 20:13 din 29.11) — vocile fixate o dată, ca să nu se schimbe între rulări
+`studio.py voci 2026-11-30 par-seturi casa-bucatarie-prize par-uscatoare par-placi casa-bucatarie-prize par-ondulatoare par-uscatoare par-perii-stylere casa-bucatarie-prize par-perii-stylere`:
+- 07:00 cadou · par-seturi · Alice `Xb7hH8MSUJpSbSDYk0k2` — perie cu aer cald 4 în 1 roz pudră (cadou pentru mama)
+- 08:30 prize · Charlie `IKne3meq5aSn9XLyUdCD` — priză pop-up cu HDMI și rețea (sala de ședințe)
+- 10:00 cadou · par-uscatoare · Corina `gbLy9ep70G3JW53cTzFC`
+- 11:30 cadou · par-placi · Sarah `EXAVITQu4vr4xnSDxMaL`
+- 13:00 prize · Daniel `onwK4e9ZLuTAKqWW03F9`
+- 14:00 cadou · par-ondulatoare · Aria `9BWtsMINqrJLrRacOk9x`
+- 15:30 cadou · par-uscatoare · Matilda `XrExE9yKIg1WjnnlVkGX`
+- 17:00 cadou · REZERVAT perie rotativă, Lily
+- 18:30 prize · Callum `N2lVS1w4EtoT3dr4eOWO`
+- 20:30 cadou · par-perii-stylere · Jessica `cgSgspJ2msm6clMCkdW9`
+Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa 4 în 1, styler 7 în 1, priza în blat 3 prize. Peria rotativă = 17:00.
