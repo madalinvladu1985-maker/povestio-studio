@@ -9,12 +9,16 @@ from __future__ import annotations
 
 import json
 import random
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 RAD = Path(__file__).resolve().parent.parent
-SLOTURI = ["07:30", "11:00", "14:30", "17:00", "20:30"]
-SLOTURI_PE_NUMAR = {5: SLOTURI, 4: ["07:30", "11:00", "17:00", "20:30"], 3: ["07:30", "14:30", "20:30"]}
+# Programul aprobat de Madalin pe 29.11: 10 clipuri/zi intre 07:00 si 20:30 (prizele la 08:30, 13:00, 18:30)
+SLOTURI = ["07:00", "08:30", "10:00", "11:30", "13:00", "14:00", "15:30", "17:00", "18:30", "20:30"]
+_RENUNTA_IN_ORDINE = ["14:00", "11:30", "15:30", "08:30", "10:00", "13:00", "18:30"]   # cand trebuie mai putine clipuri
+SLOTURI_PE_NUMAR = {n: [s for s in SLOTURI if s not in _RENUNTA_IN_ORDINE[:len(SLOTURI) - n]] for n in range(3, len(SLOTURI) + 1)}
+SLOTURI_PRIZE = ["08:30", "13:00", "18:30"]
+MAX_CLIPURI = len(SLOTURI)
 MIN_CLIPURI = 3                 # acordul lui Madalin (28.11): se poate cobori pana la 3 clipuri/zi ca sa ajunga creditele
 CAR_CONFORT = 420               # sub media asta pe clip, mai bine mai putine clipuri (minimum 3) decat sa depasim bugetul
 
@@ -30,8 +34,8 @@ def _zi_incompleta(zi: date) -> bool:
     return gata < n_plan
 CREDIT_PE_CARACTER = 0.5        # eleven_flash_v2_5 prin API
 CARACTERE_PE_SECUNDA = 16       # masurat pe vocea Corina (355 caractere ~ 22 s voce)
-MIN_CAR, MAX_CAR = 400, 540     # stilul aprobat 27.11: clipuri de 35-40 s (~26-34 s de voce + logo)
-MEDIE_OPTIMA_CAR = 470          # ~30 s de voce -> clip de ~37 s cu pauzele si logoul
+MIN_CAR, MAX_CAR = 470, 620     # aprobat 29.11: clipuri de 35-45 s (~29-38 s de voce + finalul de studio + logo)
+MEDIE_OPTIMA_CAR = 560          # ~35 s de voce -> clip de ~40 s
 REZERVA = 0.10
 
 
@@ -63,7 +67,35 @@ def _sold():
         return ramase, reset, "elevenlabs"
     b = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
     azi = date.today()
+    sm = b["voce"].get("sold_manual")
+    if sm:  # soldul spus de Madalin (ex. 29.11: 77.000 de credite) minus ce s-a randat de atunci
+        d0 = date.fromisoformat(sm["data"])
+        orizont = d0 + timedelta(days=int(sm.get("orizont_zile", 30)))
+        return int(sm["credite"]) - _consum_de_la(d0), orizont, f"sold spus de Mădălin pe {sm['data']}, minus consumul de atunci"
     return b["voce"].get("buget_credite_luna", 30000) - _consum_luna(azi), None, "estimare din clipurile randate"
+
+
+def _consum_de_la(d0: date):
+    """Credite consumate de la data d0 (inclusiv), din clipurile randate dupa acea data."""
+    from povestio.voce import pentru_voce
+    brand = json.loads((RAD / "brands" / "atentales" / "brand.json").read_text())
+    tot = 0
+    for d in (RAD / "clipuri").glob("20*-*-*"):
+        for f in d.glob("AA_*.json"):
+            m = RAD / "publicat" / f.name
+            if not m.exists():
+                continue
+            try:
+                act = json.loads(m.read_text()).get("actualizat", "")[:10]
+                if act and date.fromisoformat(act) < d0:
+                    continue
+                spec = json.loads(f.read_text())
+                sc = spec.get("scene", [])
+                k = 1.0 if "multilingual" in json.dumps(spec.get("voce_setari", {})) else CREDIT_PE_CARACTER
+            except Exception:
+                continue
+            tot += sum(len(pentru_voce(x.get("voce", ""), brand)) for x in sc) * k
+    return int(tot * 1.15)
 
 
 def tinte_zi(zi: date | str):
@@ -75,10 +107,10 @@ def tinte_zi(zi: date | str):
         reset = urm
     zile = max(1, (reset - zi).days)
     # cate clipuri pe zi: 5, apoi 4, apoi minimum 3, ca fiecare clip sa aiba o lungime confortabila
-    n = 5
+    n = MAX_CLIPURI
     while n > MIN_CLIPURI and ramase * (1 - REZERVA) / (zile * n) / CREDIT_PE_CARACTER < CAR_CONFORT:
         n -= 1
-    motiv = "credite suficiente" if n == 5 else "economie de credite ElevenLabs"
+    motiv = "credite suficiente" if n == MAX_CLIPURI else "economie de credite ElevenLabs"
     from datetime import timedelta
     if n > MIN_CLIPURI and _zi_incompleta(zi - timedelta(days=1)):
         n -= 1; motiv = "ieri n-au ieșit toate clipurile (limita Claude) - o zi mai ușoară"
@@ -93,7 +125,7 @@ def tinte_zi(zi: date | str):
         f = r.uniform(0.90, 1.10)
         baza = min(medie / CREDIT_PE_CARACTER, MEDIE_OPTIMA_CAR)
         car = int(max(MIN_CAR, min(MAX_CAR, baza * f_zi * f)))
-        out.append({"ora": s, "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
+        out.append({"ora": s, "tip": "prize" if s in SLOTURI_PRIZE else "cadou", "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
                     "secunde_voce_aprox": round(car / CARACTERE_PE_SECUNDA)})
     return {"zi": zi.isoformat(), "numar_clipuri": n, "motiv_numar": motiv, "sursa_sold": sursa, "credite_ramase": ramase, "resetare": reset.isoformat(),
             "clipuri_ramase": clipuri_ramase, "medie_credite_pe_clip": round(medie), "sloturi": out,

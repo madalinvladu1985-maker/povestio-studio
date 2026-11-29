@@ -59,6 +59,18 @@
       {
         "nume": "Sarah",
         "id": "EXAVITQu4vr4xnSDxMaL"
+      },
+      {
+        "nume": "Matilda",
+        "id": "XrExE9yKIg1WjnnlVkGX"
+      },
+      {
+        "nume": "Alice",
+        "id": "Xb7hH8MSUJpSbSDYk0k2"
+      },
+      {
+        "nume": "Laura",
+        "id": "FGY2WhTYpPnrIDTdsKH5"
       }
     ],
     "voci_masculine": [
@@ -86,7 +98,13 @@
         "nume": "Callum",
         "id": "N2lVS1w4EtoT3dr4eOWO"
       }
-    ]
+    ],
+    "sold_manual": {
+      "credite": 77000,
+      "data": "2026-11-29",
+      "orizont_zile": 30,
+      "nota": "spus de Mădălin pe 29.11; mărește la Creator când se apropie de final"
+    }
   },
   "publicare": {
     "metricool_blog_id": "",
