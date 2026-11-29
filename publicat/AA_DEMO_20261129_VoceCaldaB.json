@@ -1,0 +1,62 @@
+{
+  "id": "AA_DEMO_20261129_VoceCaldaB",
+  "brand": "atentales",
+  "spec": "clipuri/demo/AA_DEMO_20261129_VoceCaldaB.json",
+  "programare": {
+    "data": "2026-11-29",
+    "ora": "17:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+    },
+    "instagram": {
+      "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+    },
+    "facebook": {
+      "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_PexelsCadouPerie2\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+    },
+    "threads": {
+      "text": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru mama: cel care are grijă de ea în fiecare dimineață",
+      "descriere": "Ea are grijă de toată lumea de Crăciun. Anul ăsta, cadoul tău poate avea grijă de ea. 🎁\nO perie rotativă 4 în 1: uscat, drept, volum și bucle, cu un singur aparat.\nSe rotește singură, în ambele direcții, iar aerul rece fixează coafura.\nVine în cutie de prezentare, gata de pus sub brad.\nGăsește perii rotative pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_PexelsCadouPerie2\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadoul de Crăciun care are grijă de ea 🎁 O perie rotativă 4 în 1, roz-auriu, în cutie de prezentare. Găsește perii rotative pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_PexelsCadouPerie2"
+    },
+    "first_comment": "Cui îi faci anul ăsta cadoul care are grijă de ea? ❤️"
+  },
+  "produs": {
+    "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "fapte_din_fisa": [
+      "4 accesorii: duză concentratoare, perie pentru îndreptare, perie pentru volum, perie rotundă pentru bucle",
+      "rotație automată, în ambele direcții",
+      "2 trepte de aer cald și aer rece",
+      "design roz-auriu, cutie de prezentare"
+    ]
+  },
+  "actualizat": "2026-11-29T12:09:16+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 105 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 44.0,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_DEMO_20261129_VoceCaldaB.mp4",
+    "jpg": "AA_DEMO_20261129_VoceCaldaB.jpg",
+    "srt": "AA_DEMO_20261129_VoceCaldaB.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_DEMO_20261129_VoceCaldaB.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_DEMO_20261129_VoceCaldaB.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_DEMO_20261129_VoceCaldaB.srt"
+}
