@@ -2,30 +2,23 @@
  "id": "AA_20261130_1130_PlacaMit",
  "voce_id": "EXAVITQu4vr4xnSDxMaL",
  "voce_masculina": false,
- "potrivire": 0.947,
+ "potrivire": 0.957,
  "probleme": [
   {
    "scris": "par",
    "auzit": "pări",
-   "secunda": 1.52,
-   "p_min": 0.83,
+   "secunda": 1.5,
+   "p_min": 0.81,
    "blocheaza": false
-  },
-  {
-   "scris": "prind",
-   "auzit": "prin",
-   "secunda": 13.14,
-   "p_min": 0.24,
-   "blocheaza": true
   },
   {
    "scris": "par",
    "auzit": "pări",
-   "secunda": 30.34,
-   "p_min": 0.94,
+   "secunda": 30.4,
+   "p_min": 0.9,
    "blocheaza": false
   }
  ],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }
