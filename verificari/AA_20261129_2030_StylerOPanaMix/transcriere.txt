@@ -1,0 +1,28 @@
+[ 0.00- 3.04] Ai o oră până la petrecere și părul e încă ud?
+    Ai(0.00,p=0.47) o(0.56,p=0.97) oră(0.86,p=0.86) până(1.06,p=0.99) la(1.24,p=1.00) petrecere(1.44,p=0.85) și(1.96,p=0.95) părul(2.08,p=0.99) e(2.38,p=0.95) încă(2.56,p=0.99) ud?(2.78,p=0.97)
+[ 3.64- 5.06] Trei mișcări rezolvă.
+    Trei(3.64,p=0.81) mișcări(3.90,p=0.99) rezolvă.(4.28,p=0.96)
+[ 5.24- 7.38] Iar a treia o uită aproape toată lumea.
+    Iar(5.24,p=0.99) a(5.48,p=0.99) treia(5.64,p=0.99) o(5.82,p=0.93) uită(6.02,p=0.94) aproape(6.30,p=0.99) toată(6.58,p=1.00) lumea.(6.84,p=1.00)
+[ 7.60- 9.20] Primul, alegi capul potrivit.
+    Primul,(7.60,p=0.93) alegi(8.10,p=0.89) capul(8.40,p=0.98) potrivit.(8.68,p=0.99)
+[ 9.50-11.94] Îl schimbi în câteva secunde cu un singur buton.
+    Îl(9.50,p=0.98) schimbi(9.68,p=0.84) în(9.94,p=0.99) câteva(10.06,p=0.99) secunde(10.42,p=0.98) cu(10.76,p=0.60) un(10.92,p=1.00) singur(11.08,p=0.99) buton.(11.34,p=0.94)
+[12.22-13.48] Al doilea.
+    Al(12.22,p=0.69) doilea.(12.38,p=0.98)
+[13.74-15.02] Usuci întâi.
+    Usuci(13.74,p=0.67) întâi.(14.08,p=0.85)
+[15.34-19.04] Motorul are 110.000 de rotații pe minut și 1400 de watt.
+    Motorul(15.34,p=0.99) are(15.74,p=0.99) 110(15.84,p=0.96) .000(16.38,p=0.78) de(16.68,p=0.96) rotații(16.82,p=0.89) pe(17.14,p=0.80) minut(17.36,p=0.97) și(17.56,p=0.98) 1400(17.76,p=0.48) de(18.40,p=0.99) watt.(18.82,p=0.21)
+[19.50-21.12] Și a treia, ce-a uitată?
+    Și(19.50,p=0.98) a(19.76,p=0.99) treia,(19.92,p=1.00) ce(20.40,p=0.95) -a(20.50,p=0.71) uitată?(20.58,p=0.98)
+[21.70-22.88] Două capete de bucle.
+    Două(21.70,p=0.93) capete(22.08,p=0.98) de(22.40,p=0.99) bucle.(22.58,p=0.98)
+[23.30-25.36] Unul spre stânga, unul spre dreapta.
+    Unul(23.30,p=1.00) spre(23.60,p=0.98) stânga,(23.76,p=0.99) unul(24.38,p=1.00) spre(24.60,p=1.00) dreapta.(24.82,p=0.99)
+[25.84-27.08] Buclele ies în oglindă.
+    Buclele(25.84,p=0.88) ies(26.24,p=0.98) în(26.42,p=0.98) oglindă.(26.54,p=0.88)
+[27.08-30.72] Pentru că o oră până la petrecere e destul când știi ordinea.
+    Pentru(27.08,p=0.88) că(27.84,p=0.75) o(27.96,p=0.96) oră(28.16,p=0.97) până(28.32,p=0.99) la(28.52,p=1.00) petrecere(28.72,p=0.88) e(29.16,p=0.93) destul(29.26,p=1.00) când(29.66,p=0.91) știi(29.90,p=0.97) ordinea.(30.12,p=0.97)
+[30.98-33.74] Găsește Styler 7 în unupeatentales.ro
+    Găsește(30.98,p=0.97) Styler(31.42,p=0.55) 7(31.76,p=0.33) în(32.12,p=0.74) unupeatentales(32.32,p=0.63) .ro(33.10,p=0.99)
