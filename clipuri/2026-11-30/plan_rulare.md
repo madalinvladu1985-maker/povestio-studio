@@ -6,3 +6,13 @@
 - Agentul zilnic face celelalte 4 sloturi (07:30, 11:00, 14:30, 20:30), câte 4 ilustrații pe clip (creditele Figma sunt împărțite cu clipul de 17:00).
 - Vocea Lily e ocupată pe 30.11; rulează `python studio.py voci` pentru celelalte 4 categorii și evită Lily.
 - Categoria `par-perii-stylere` e ocupată pe 30.11.
+
+## Stare la 29.11 13:30 (rularea de 13:13)
+- Figma: „Insufficient Figma AI credits” până la 2026-11-30T00:00Z; fal.ai neaprobat (`verificari/test_fal/rezultat.json` → `aprobat: false`); fără GEMINI_API_KEY.
+- `studio.py buget 2026-11-30`: 5 clipuri. Textele celor 4 sloturi sunt scrise și trec `verifica` (cu ilustrații-substitut):
+  `scripts/clipuri_compacte/AA_20261130_0730.py` (PompaBidon, casa-bucatarie-bucatarie, Charlie, recunoastere),
+  `..._1100.py` (UscatorButon, par-uscatoare, Jessica, buton_uitat),
+  `..._1430.py` (PrizaRetractabila, casa-bucatarie-prize, Daniel, invers),
+  `..._2030.py` (PicioareIarna, confort-masaj, Callum, cifra). 17:00 = clipul de Crăciun (Lily).
+- **Rularea de 02:13**: pentru fiecare fișier, generează cu Figma IL1–IL5 din dicționarul `PROMPTURI` (aceeași ordine), înlocuiește "IL1"… cu ID-urile din `image.url`, rulează `python scripts/fac_spec.py …`, `studio.py verifica`, push → randare → verificare cadre + voce → Metricool. JSON-urile NU au fost puse în `clipuri/` (ar fi pornit randarea fără ilustrații).
+- Credite Figma pe 30.11: ~7 pentru clipul de 17:00 + 20 pentru cele 4 (câte 5). Dacă nu ajung, IL5 se poate înlocui cu IL1/IL2 cu altă `camera`.
