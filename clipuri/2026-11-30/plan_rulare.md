@@ -41,3 +41,8 @@ Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa
 - fal.ai: 403 pe kling-video/v2.6/pro (modelul nepermis pe cheie) → hook-urile au căzut pe Pexels. `video_ai` rămâne în spec (nu consumă credit dacă e refuzat).
 - Sold ElevenLabs: `scripts/sold_elevenlabs.py` primește 401 (cheia nu are permisiunea de citire a abonamentului); bugetul merge pe soldul manual (74 820 înainte de aceste 2 clipuri).
 - Rămân pentru rulările de 00:13, 05:13, 10:13, 15:13: 10:00, 11:30, 13:00, 14:00, 15:30, 18:30, 20:30 (17:00 = peria rotativă, rezervat).
+
+## Stare după rularea de 00:13 (30.11)
+- Programate în plus (Atent Ales 8391098, 5 rețele + Pinterest): 10:00 UscatorElena (uscător roz 2200 W, Corina, registru `poveste`, voce ok din prima), 11:30 PlacaMit (placă LCD cu set cadou, Sarah, registru `mit`, refăcut 1× pentru voce: „prind șuvițe” → „iau șuvițe”).
+- Total 30.11: 4/10 programate (07:00, 08:30, 10:00, 11:30). Rămân: 13:00 (prize, Daniel), 14:00 (Aria), 15:30 (Matilda), 17:00 (rezervat peria rotativă, Lily; spec-ul încă lipsește din `clipuri/`), 18:30 (prize, Callum), 20:30 (Jessica).
+- fal.ai: tot pe rezerva Pexels la hook. Notă: două push-uri cu spec-uri la 30 s distanță au dat conflict la salvarea manifestului (run 55); rezolvat cu `workflow_dispatch`. Push-urile de spec-uri: unul câte unul, după ce randarea precedentă s-a terminat.
