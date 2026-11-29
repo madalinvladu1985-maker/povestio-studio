@@ -5,7 +5,7 @@ CLIP = dict(
  unghi="mit vs adevăr: retușuri rapide înainte de petrecerea de Sfântul Andrei; trimmerul doar la final",
  stare_txt="emoția unei ieșiri în seara asta", stare="emotie_iesire",
  hook_tip="mit_adevar", tinta=494, voce_id="EXAVITQu4vr4xnSDxMaL",
- poza=0, imagine_zona=[0, 0.05, 0.5, 1],
+ poza=0, imagine_zona=[0.41, 0.09, 0.625, 0.97],
  personaj="femeie de ~28 de ani, păr negru lung și drept, halat lavandă; la final rochie verde-smarald",
  fapte=["2 capete interschimbabile: corp și cap rotativ facial", "folosire fără apăsare puternică, pe piele curată", "rezistent la apă IPX7, capul se clătește sub jet de apă", "după utilizare: clătești capul și îl lași să se usuce complet", "încărcare USB Type-C"],
  scene=[
