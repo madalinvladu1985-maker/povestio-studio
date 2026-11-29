@@ -1,0 +1,174 @@
+{
+ "id": "AA_20261129_2030_StylerOPanaMix",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "o oră până la petrecere și părul ud: 3 mișcări, a treia e cea uitată (cadre reale + pozele de pe site)",
+ "stare_emotionala": "grabă înainte de petrecere, apoi încredere",
+ "produs": {
+  "handle": "styler-de-par-7-in-1-110-000-rpm-2-seruri",
+  "url": "https://atentales.ro/products/styler-de-par-7-in-1-110-000-rpm-2-seruri",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+  "fapte_din_fisa": [
+   "7 accesorii: bucle, păr drept sau volum",
+   "motor de 110.000 rpm, 1400 W",
+   "2 capete de ondulare automată, stânga și dreapta, cu efect Coandă",
+   "3 trepte de temperatură și 3 de viteză"
+  ]
+ },
+ "cta": {
+  "sus": "Caută un styler cu 7 accesorii",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-11-29",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 499,
+ "voce_id": "XB0fDUnXU5powFXDhCwa",
+ "aspect": {
+  "titlu_cutie": true,
+  "pasi_y": 1120,
+  "pauza_max": 0.2
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 7271835,
+    "x": 0.45
+   },
+   "eticheta": "O ORĂ PÂNĂ LA PETRECERE",
+   "culoare_eticheta": "coral",
+   "ecran": "Părul\n*încă ud?*",
+   "marime_ecran": 100,
+   "voce": "Ai o oră până la petrecere și părul e încă ud? Trei mișcări rezolvă. Iar a treia o uită aproape toată lumea.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_787a17bddf7fc24f399a8782e398d555.jpg?v=1795585667",
+    "intreaga": true
+   },
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Capul\n*potrivit*",
+   "marime_ecran": 100,
+   "voce": "Primul. Alegi capul potrivit. Îl schimbi în câteva secunde, cu un singur buton.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_26c97fc48555b4328585d91173d3a308.jpg?v=1795585667",
+    "intreaga": true
+   },
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Puterea\n*de la început*",
+   "marime_ecran": 96,
+   "voce": "Al doilea. Usuci întâi. Motorul are o sută zece mii de rotații pe minut și o mie patru sute de wați.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+    "intreaga": true
+   },
+   "eticheta": "3",
+   "culoare_eticheta": "coral",
+   "ecran": "Bucle\n*în oglindă*",
+   "marime_ecran": 100,
+   "voce": "Și a treia, cea uitată? Două capete de bucle. Unul spre stânga, unul spre dreapta. Buclele ies în oglindă.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6396177,
+    "x": 0.5,
+    "start": 5
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*prietenei grăbite*",
+   "marime_ecran": 84,
+   "voce": "Pentru că o oră până la petrecere e destul, când știi ordinea.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Bucle, drept sau volum,\n*cu un singur aparat.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un styler cu 7 accesorii",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește stylere șapte în unu pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "7 accesorii",
+     "2 capete de bucle",
+     "1400 W"
+    ],
+    "buton": "Găsește-l pe AtentAles.ro"
+   },
+   "subtitlu": "Găsește stylere 7 în 1 pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "cadre video Pexels + pozele produsului de pe site, întregi (stil mixt aprobat 29.11)",
+ "personaj_descriere": "cadre reale Pexels",
+ "varianta": {
+  "hook_tip": "actiune",
+  "text": "v4",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "graba_petrecere"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\n1. Capul potrivit, schimbat cu un singur buton.\n2. Usuci întâi: motor de 110.000 rpm și 1400 W.\n3. Cea uitată: două capete de bucle, stânga și dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #parfrumos #petrecere #pregatiri #atentales"
+  },
+  "instagram": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\n1. Capul potrivit, schimbat cu un singur buton.\n2. Usuci întâi: motor de 110.000 rpm și 1400 W.\n3. Cea uitată: două capete de bucle, stânga și dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #parfrumos #petrecere #pregatiri #atentales"
+  },
+  "facebook": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\n1. Capul potrivit, schimbat cu un singur buton.\n2. Usuci întâi: motor de 110.000 rpm și 1400 W.\n3. Cea uitată: două capete de bucle, stânga și dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_2030_StylerOPanaMix\nConținut realizat cu ajutorul AI.\n#coafuraacasa #parfrumos #petrecere #pregatiri #atentales"
+  },
+  "threads": {
+   "text": "O oră până la petrecere și părul încă ud? 💇‍♀️\n1. Capul potrivit, schimbat cu un singur buton.\n2. Usuci întâi: motor de 110.000 rpm și 1400 W.\n3. Cea uitată: două capete de bucle, stânga și dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O oră până la petrecere și părul ud: 3 mișcări, a treia e cea uitată",
+   "descriere": "O oră până la petrecere și părul încă ud? 💇‍♀️\n1. Capul potrivit, schimbat cu un singur buton.\n2. Usuci întâi: motor de 110.000 rpm și 1400 W.\n3. Cea uitată: două capete de bucle, stânga și dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_2030_StylerOPanaMix\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O oră până la petrecere și părul încă ud? Trei mișcări, iar a treia e cea uitată. Găsește stylere 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261129_2030_StylerOPanaMix"
+  },
+  "first_comment": "Tu ce alegi pentru o petrecere: bucle sau păr drept?"
+ },
+ "titlu_scurt": "O oră până la petrecere: 3 mișcări",
+ "inlocuieste": "AA_20261129_2030_StylerOPana"
+}
