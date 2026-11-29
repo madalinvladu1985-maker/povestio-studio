@@ -16,3 +16,7 @@
   `..._2030.py` (PicioareIarna, confort-masaj, Callum, cifra). 17:00 = clipul de Crăciun (Lily).
 - **Rularea de 02:13**: pentru fiecare fișier, generează cu Figma IL1–IL5 din dicționarul `PROMPTURI` (aceeași ordine), înlocuiește "IL1"… cu ID-urile din `image.url`, rulează `python scripts/fac_spec.py …`, `studio.py verifica`, push → randare → verificare cadre + voce → Metricool. JSON-urile NU au fost puse în `clipuri/` (ar fi pornit randarea fără ilustrații).
 - Credite Figma pe 30.11: ~7 pentru clipul de 17:00 + 20 pentru cele 4 (câte 5). Dacă nu ajung, IL5 se poate înlocui cu IL1/IL2 cu altă `camera`.
+
+## Actualizare 29.11, 15:10 (cererea lui Mădălin)
+- De la clipul de 17:00 din 29.11, toate clipurile sunt în **stilul vizual mixt** (vezi `docs/AGENT_ZILNIC.md` → „STILUL VIZUAL MIXT”): hook animat fal.ai cât există credit, cadre Pexels pentru emoție, pozele de pe site întregi pentru produs.
+- Clipul de 17:00 din 30.11 (peria rotativă) se face tot în stil mixt (nu cu ilustrații Figma); rularea de 02:13 face celelalte 4 tot în stil mixt.

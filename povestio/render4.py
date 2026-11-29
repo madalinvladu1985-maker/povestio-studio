@@ -188,6 +188,16 @@ def construieste(sc, idx, produs_cale):
     elif decor == "terasa":
         pb.terasa(BLAT_Y)
     L["fundal"] = pb.finalizeaza()
+    if sc.get("video_ai"):
+        # hook animat fal.ai (cât are credit și cât e permis modelul); altfel rămâne rezerva din „video”/„imagine”
+        from povestio import fal_video
+        cache0 = Path(sc.get("_ai_cache") or sc.get("_cache") or "cache")
+        mp4 = fal_video.hook_animat(sc["video_ai"], cache0, cache0 / "fal_video_jurnal.jsonl")
+        if mp4:
+            sc = dict(sc); sc["video"] = {"fisier": str(mp4), "x": 0.5, "start": 0}
+            print(f"[render4] scena {idx + 1}: hook animat fal.ai")
+        else:
+            print(f"[render4] scena {idx + 1}: fal.ai indisponibil, folosesc rezerva")
     if sc.get("video") or sc.get("imagine"):
         from povestio import broll
         cache = Path(sc.get("_ai_cache") or sc.get("_cache") or "cache")

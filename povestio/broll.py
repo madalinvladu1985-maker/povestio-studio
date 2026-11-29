@@ -23,10 +23,14 @@ def _descarca(url, dest):
 
 
 def cadre_video(v, cache, durata, fps=30, ffmpeg="ffmpeg"):
-    """v = {"pexels": id, "x": 0.5, "y": 0.5, "start": 0}. Întoarce lista de cadre JPG 1080x1920."""
+    """v = {"pexels": id, "x": 0.5, "y": 0.5, "start": 0} sau {"fisier": cale_mp4, ...}.
+    Întoarce lista de cadre JPG 1080x1920."""
     cache = Path(cache); cache.mkdir(parents=True, exist_ok=True)
-    pid = int(v["pexels"])
-    src = _descarca(f"https://www.pexels.com/download/video/{pid}/", cache / f"pexels_{pid}.mp4")
+    if v.get("fisier"):
+        src = Path(v["fisier"]); pid = hashlib.sha1(str(src).encode()).hexdigest()[:10]
+    else:
+        pid = int(v["pexels"])
+        src = _descarca(f"https://www.pexels.com/download/video/{pid}/", cache / f"pexels_{pid}.mp4")
     x, y, st = float(v.get("x", 0.5)), float(v.get("y", 0.5)), float(v.get("start", 0))
     cheie = hashlib.sha1(f"{pid}|{x}|{y}|{st}|{durata:.2f}|{fps}".encode()).hexdigest()[:12]
     d = cache / f"pexels_{pid}_{cheie}"
