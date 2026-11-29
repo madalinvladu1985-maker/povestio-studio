@@ -1,0 +1,62 @@
+{
+  "id": "AA_DEMO_20261129_CadouStyler",
+  "brand": "atentales",
+  "spec": "clipuri/demo/AA_DEMO_20261129_CadouStyler.json",
+  "programare": {
+    "data": "2026-11-29",
+    "ora": "21:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Cadoul tău de Crăciun pentru ea ajunge în sertar? 🎁\nDe multe ori, pentru că face un singur lucru.\nUn styler cu 7 accesorii usucă, face bucle, îndreaptă și dă volum.\nDetaliul: două capete de bucle, unul spre stânga, unul spre dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #coafuraacasa #bucle #atentales"
+    },
+    "instagram": {
+      "text": "Cadoul tău de Crăciun pentru ea ajunge în sertar? 🎁\nDe multe ori, pentru că face un singur lucru.\nUn styler cu 7 accesorii usucă, face bucle, îndreaptă și dă volum.\nDetaliul: două capete de bucle, unul spre stânga, unul spre dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #coafuraacasa #bucle #atentales"
+    },
+    "facebook": {
+      "text": "Cadoul tău de Crăciun pentru ea ajunge în sertar? 🎁\nDe multe ori, pentru că face un singur lucru.\nUn styler cu 7 accesorii usucă, face bucle, îndreaptă și dă volum.\nDetaliul: două capete de bucle, unul spre stânga, unul spre dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_CadouStyler\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #coafuraacasa #bucle #atentales"
+    },
+    "threads": {
+      "text": "Cadoul tău de Crăciun pentru ea ajunge în sertar? 🎁\nDe multe ori, pentru că face un singur lucru.\nUn styler cu 7 accesorii usucă, face bucle, îndreaptă și dă volum.\nDetaliul: două capete de bucle, unul spre stânga, unul spre dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru ea: cum alegi unul care nu ajunge în sertar",
+      "descriere": "Cadoul tău de Crăciun pentru ea ajunge în sertar? 🎁\nDe multe ori, pentru că face un singur lucru.\nUn styler cu 7 accesorii usucă, face bucle, îndreaptă și dă volum.\nDetaliul: două capete de bucle, unul spre stânga, unul spre dreapta, ca buclele să iasă în oglindă.\nGăsește stylere 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_CadouStyler\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadoul de Crăciun pentru ea care nu ajunge în sertar 🎁 Un styler cu 7 accesorii: uscat, bucle, drept și volum. Găsește stylere 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261129_CadouStyler"
+    },
+    "first_comment": "Tu ce cadou ai primit și n-ai folosit niciodată? 😅"
+  },
+  "produs": {
+    "handle": "styler-de-par-7-in-1-110-000-rpm-2-seruri",
+    "url": "https://atentales.ro/products/styler-de-par-7-in-1-110-000-rpm-2-seruri",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f536d7d7f77fc505d56390fc6fe57624.jpg?v=1795585667",
+    "fapte_din_fisa": [
+      "7 accesorii: bucle, păr drept sau volum",
+      "2 capete de ondulare automată, stânga și dreapta",
+      "perie 2 în 1 pentru uscare și îndreptare",
+      "2 seruri cu biotină incluse"
+    ]
+  },
+  "actualizat": "2026-11-29T09:23:23+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 101 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 42.5,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_DEMO_20261129_CadouStyler.mp4",
+    "jpg": "AA_DEMO_20261129_CadouStyler.jpg",
+    "srt": "AA_DEMO_20261129_CadouStyler.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_DEMO_20261129_CadouStyler.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_DEMO_20261129_CadouStyler.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-29/AA_DEMO_20261129_CadouStyler.srt"
+}
