@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261130_0700_PerieMama",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-30/AA_20261130_0700_PerieMama.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "07:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Ea își dorește altceva. 🎁\n1. Timp doar pentru ea, dimineața, fără grabă.\n2. Să simtă că ai ales pentru ea, nu pentru casă.\nDe exemplu, o perie cu aer cald roz pudră: usucă și coafează în același timp, are 3 setări și vine în cutie cadou, cu 2 seruri cu biotină.\nGăsește perii cu aer cald pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #parfrumos #coafuraacasa #atentales"
+    },
+    "instagram": {
+      "text": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Ea își dorește altceva. 🎁\n1. Timp doar pentru ea, dimineața, fără grabă.\n2. Să simtă că ai ales pentru ea, nu pentru casă.\nDe exemplu, o perie cu aer cald roz pudră: usucă și coafează în același timp, are 3 setări și vine în cutie cadou, cu 2 seruri cu biotină.\nGăsește perii cu aer cald pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #parfrumos #coafuraacasa #atentales"
+    },
+    "facebook": {
+      "text": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Ea își dorește altceva. 🎁\n1. Timp doar pentru ea, dimineața, fără grabă.\n2. Să simtă că ai ales pentru ea, nu pentru casă.\nDe exemplu, o perie cu aer cald roz pudră: usucă și coafează în același timp, are 3 setări și vine în cutie cadou, cu 2 seruri cu biotină.\nGăsește perii cu aer cald pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_0700_PerieMama\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #parfrumos #coafuraacasa #atentales"
+    },
+    "threads": {
+      "text": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Ea își dorește altceva. 🎁\n1. Timp doar pentru ea, dimineața, fără grabă.\n2. Să simtă că ai ales pentru ea, nu pentru casă.\nDe exemplu, o perie cu aer cald roz pudră: usucă și coafează în același timp, are 3 setări și vine în cutie cadou, cu 2 seruri cu biotină.\nGăsește perii cu aer cald pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru mama: ce își dorește de fapt",
+      "descriere": "De Crăciun, mamei îi luăm iar ceva pentru bucătărie. Ea își dorește altceva. 🎁\n1. Timp doar pentru ea, dimineața, fără grabă.\n2. Să simtă că ai ales pentru ea, nu pentru casă.\nDe exemplu, o perie cu aer cald roz pudră: usucă și coafează în același timp, are 3 setări și vine în cutie cadou, cu 2 seruri cu biotină.\nGăsește perii cu aer cald pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_0700_PerieMama\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadoul de Crăciun pentru mama: ceva doar pentru ea, nu pentru bucătărie 🎁 Perie cu aer cald roz pudră, în cutie cadou. Găsește perii cu aer cald pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_0700_PerieMama"
+    },
+    "first_comment": "Ce i-ai luat mamei anul trecut? 🎁"
+  },
+  "produs": {
+    "handle": "perie-cu-aer-cald-4-in-1-1200-w-2-seruri",
+    "url": "https://atentales.ro/products/perie-cu-aer-cald-4-in-1-1200-w-2-seruri",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9d55b2c7dab29b9e4f3856681a9b27e6.jpg?v=1795561527",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9d55b2c7dab29b9e4f3856681a9b27e6.jpg?v=1795561527",
+    "fapte_din_fisa": [
+      "usucă și coafează părul în același timp",
+      "formă ovală de 75 mm, ajunge aproape de rădăcină",
+      "3 setări: rece, cald, fierbinte",
+      "culoare roz pudră",
+      "cutie cadou, săculeț din catifea, 2 seruri cu biotină"
+    ]
+  },
+  "actualizat": "2026-11-29T18:22:31+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 42.2,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261130_0700_PerieMama.mp4",
+    "jpg": "AA_20261130_0700_PerieMama.jpg",
+    "srt": "AA_20261130_0700_PerieMama.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_0700_PerieMama.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_0700_PerieMama.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_0700_PerieMama.srt"
+}
