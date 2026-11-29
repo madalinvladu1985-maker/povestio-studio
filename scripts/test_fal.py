@@ -16,6 +16,7 @@ scene = {
 }
 if os.environ.get("FAL_KEY"):
     cfg = {"model": "fal-ai/flux/schnell", "seed": 11}
+    (out / "_cache").mkdir(exist_ok=True)
     for nume, sc in scene.items():
         t = time.time()
         p = ai_imagini.genereaza(sc, cfg, out / "_cache", pers)
