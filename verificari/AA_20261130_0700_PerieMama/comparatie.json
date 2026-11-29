@@ -2,43 +2,22 @@
  "id": "AA_20261130_0700_PerieMama",
  "voce_id": "Xb7hH8MSUJpSbSDYk0k2",
  "voce_masculina": false,
- "potrivire": 0.949,
+ "potrivire": 0.985,
  "probleme": [
-  {
-   "scris": "ea",
-   "auzit": "Ia",
-   "secunda": 3.5,
-   "p_min": 0.66,
-   "blocheaza": false
-  },
   {
    "scris": "l",
    "auzit": "îl",
-   "secunda": 5.6,
+   "secunda": 6.38,
    "p_min": 0.91,
    "blocheaza": false
-  },
-  {
-   "scris": "cadou",
-   "auzit": "ca două,",
-   "secunda": 22.86,
-   "p_min": 0.66,
-   "blocheaza": false
-  },
-  {
-   "scris": "perii",
-   "auzit": "peri",
-   "secunda": 35.8,
-   "p_min": 0.57,
-   "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "De",
    "secunda": 0.0,
-   "p": 0.42
+   "p": 0.49
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }

@@ -5,10 +5,10 @@
  "potrivire": 0.985,
  "probleme": [
   {
-   "scris": "cablu",
-   "auzit": "cablul",
-   "secunda": 12.58,
-   "p_min": 0.85,
+   "scris": "retea",
+   "auzit": "retia",
+   "secunda": 20.1,
+   "p_min": 0.65,
    "blocheaza": true
   }
  ],
