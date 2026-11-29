@@ -2,16 +2,8 @@
  "id": "AA_20261130_0830_PrizaSedinta",
  "voce_id": "IKne3meq5aSn9XLyUdCD",
  "voce_masculina": true,
- "potrivire": 0.985,
- "probleme": [
-  {
-   "scris": "retea",
-   "auzit": "retia",
-   "secunda": 20.1,
-   "p_min": 0.65,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 0.995,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }

@@ -1,18 +1,18 @@
 [ 0.00- 4.64] Clientul a intrat, iar cablul de la ecran trece peste masa, doua greseli.
-    Clientul(0.00,p=0.95) a(0.78,p=0.99) intrat,(0.92,p=0.99) iar(1.64,p=0.98) cablul(1.86,p=0.95) de(2.22,p=1.00) la(2.36,p=1.00) ecran(2.52,p=0.92) trece(2.80,p=1.00) peste(3.14,p=1.00) masa,(3.38,p=0.74) doua(3.88,p=0.93) greseli.(4.06,p=0.72)
-[ 4.86- 6.60] A doua o fac multe sali.
-    A(4.86,p=0.96) doua(4.96,p=0.93) o(5.24,p=0.53) fac(5.42,p=0.99) multe(5.64,p=0.98) sali.(6.02,p=0.83)
+    Clientul(0.00,p=0.94) a(0.78,p=0.99) intrat,(0.92,p=0.99) iar(1.64,p=0.98) cablul(1.86,p=0.96) de(2.24,p=1.00) la(2.36,p=1.00) ecran(2.52,p=0.93) trece(2.80,p=1.00) peste(3.14,p=1.00) masa,(3.38,p=0.77) doua(3.86,p=0.94) greseli.(4.06,p=0.69)
+[ 4.84- 6.60] A doua, o fac multe sali.
+    A(4.84,p=0.96) doua,(4.96,p=0.94) o(5.34,p=0.99) fac(5.44,p=0.99) multe(5.64,p=0.98) sali.(6.02,p=0.81)
 [ 6.76-11.06] Prima, prelungitorul sta pe masa, intre cafele, arata ca un santier.
-    Prima,(6.76,p=0.97) prelungitorul(7.54,p=0.94) sta(8.28,p=0.90) pe(8.38,p=1.00) masa,(8.60,p=1.00) intre(9.10,p=0.97) cafele,(9.30,p=0.89) arata(10.00,p=0.96) ca(10.16,p=1.00) un(10.32,p=0.98) santier.(10.48,p=0.83)
-[11.38-15.52] Si a doua, cablurile merg pe trei drumuri, curent, internet, ecran.
-    Si(11.38,p=0.95) a(11.56,p=0.97) doua,(11.66,p=0.97) cablurile(12.38,p=0.99) merg(12.72,p=0.97) pe(12.96,p=0.99) trei(13.12,p=0.75) drumuri,(13.36,p=0.99) curent,(13.78,p=0.91) internet,(14.44,p=0.95) ecran.(15.18,p=0.97)
-[15.98-21.90] Priza asta aduna totul, doua prize, USB-A si USB-C, plus retia si mufa pentru ecran.
-    Priza(15.98,p=0.82) asta(16.24,p=0.99) aduna(16.44,p=0.98) totul,(16.70,p=1.00) doua(17.38,p=0.99) prize,(17.62,p=0.92) USB(18.22,p=0.90) -A(18.44,p=0.88) si(18.82,p=0.99) USB(18.92,p=1.00) -C,(19.34,p=1.00) plus(19.96,p=0.97) retia(20.10,p=0.65) si(20.54,p=0.98) mufa(20.80,p=0.84) pentru(21.10,p=1.00) ecran.(21.32,p=0.97)
-[22.24-25.22] Iese din blat doar cand ai nevoie, apoi intra la loc.
-    Iese(22.24,p=0.93) din(22.36,p=1.00) blat(22.58,p=0.95) doar(22.82,p=0.99) cand(23.10,p=0.99) ai(23.28,p=0.99) nevoie,(23.44,p=1.00) apoi(24.06,p=0.99) intra(24.46,p=0.60) la(24.76,p=1.00) loc.(24.96,p=1.00)
-[25.22-27.70] Trimite clipul celui care pregateste sala.
-    Trimite(25.22,p=0.88) clipul(25.98,p=0.98) celui(26.36,p=0.90) care(26.64,p=1.00) pregateste(26.88,p=0.75) sala.(27.40,p=0.99)
-[28.08-33.84] Ca sa nu mai treaca cablul de la ecran peste masa, la ATENTALES, cautam lucruri pentru o masa curata.
-    Ca(28.08,p=0.99) sa(28.20,p=0.81) nu(28.32,p=0.98) mai(28.44,p=1.00) treaca(28.58,p=0.99) cablul(28.84,p=0.96) de(29.28,p=0.99) la(29.34,p=1.00) ecran(29.50,p=0.92) peste(29.74,p=1.00) masa,(30.00,p=0.96) la(30.82,p=0.96) ATENTALES,(31.02,p=0.67) cautam(32.10,p=0.97) lucruri(32.42,p=0.99) pentru(32.76,p=1.00) o(32.98,p=0.97) masa(33.12,p=1.00) curata.(33.28,p=0.99)
-[34.34-37.10] Alege o priza incorporabila pe www.atentales.ro.
-    Alege(34.34,p=0.66) o(34.56,p=0.99) priza(34.72,p=0.99) incorporabila(34.98,p=0.95) pe(35.78,p=0.99) www(35.96,p=0.57) .atentales(35.96,p=0.85) .ro.(36.44,p=0.99)
+    Prima,(6.76,p=0.96) prelungitorul(7.52,p=0.93) sta(8.28,p=0.90) pe(8.38,p=1.00) masa,(8.60,p=1.00) intre(9.10,p=0.97) cafele,(9.30,p=0.88) arata(10.00,p=0.96) ca(10.16,p=1.00) un(10.32,p=0.98) santier.(10.48,p=0.80)
+[11.38-15.52] Si a doua, cablurile merg pe 3 drumuri, curent, internet, ecran.
+    Si(11.38,p=0.94) a(11.56,p=0.96) doua,(11.66,p=0.98) cablurile(12.36,p=0.99) merg(12.72,p=0.97) pe(12.96,p=0.99) 3(13.12,p=0.51) drumuri,(13.28,p=0.99) curent,(13.78,p=0.89) internet,(14.42,p=0.95) ecran.(15.18,p=0.97)
+[15.98-22.52] Priza asta aduna totul, doua prize, USB-A si USB-C, plus mufa de internet si una pentru ecran.
+    Priza(15.98,p=0.83) asta(16.30,p=0.99) aduna(16.64,p=0.98) totul,(16.96,p=1.00) doua(17.74,p=0.94) prize,(17.98,p=0.94) USB(18.60,p=0.78) -A(18.88,p=0.93) si(19.14,p=0.99) USB(19.28,p=1.00) -C,(19.62,p=1.00) plus(20.22,p=0.98) mufa(20.60,p=0.67) de(20.94,p=1.00) internet(21.16,p=0.98) si(21.42,p=0.99) una(21.64,p=0.99) pentru(21.80,p=1.00) ecran.(22.10,p=0.96)
+[22.92-25.90] Iese din blat doar cand ai nevoie, apoi intra la loc.
+    Iese(22.92,p=0.94) din(23.06,p=1.00) blat(23.26,p=0.95) doar(23.52,p=0.99) cand(23.82,p=0.99) ai(23.98,p=0.99) nevoie,(24.12,p=1.00) apoi(24.74,p=0.99) intra(25.16,p=0.56) la(25.46,p=1.00) loc.(25.66,p=1.00)
+[25.90-28.40] Trimite clipul celui care pregateste sala.
+    Trimite(25.90,p=0.86) clipul(26.68,p=0.97) celui(27.04,p=0.90) care(27.34,p=0.99) pregateste(27.56,p=0.75) sala.(28.10,p=1.00)
+[28.76-34.56] Ca sa nu mai treaca cablul de la ecran peste masa, la ATENTALES, cautam lucruri pentru o masa curata.
+    Ca(28.76,p=0.99) sa(28.90,p=0.83) nu(29.02,p=0.96) mai(29.14,p=1.00) treaca(29.28,p=0.99) cablul(29.54,p=0.96) de(29.98,p=0.99) la(30.04,p=1.00) ecran(30.22,p=0.91) peste(30.44,p=1.00) masa,(30.70,p=0.96) la(31.52,p=0.96) ATENTALES,(31.70,p=0.69) cautam(32.80,p=0.97) lucruri(33.12,p=0.99) pentru(33.44,p=1.00) o(33.68,p=0.96) masa(33.82,p=1.00) curata.(33.98,p=0.99)
+[35.04-37.86] Alege o priza incorporabila pe www.atentales.ro
+    Alege(35.04,p=0.66) o(35.26,p=0.99) priza(35.42,p=0.99) incorporabila(35.70,p=0.95) pe(36.48,p=0.99) www(36.66,p=0.58) .atentales(36.66,p=0.86) .ro(37.14,p=0.99)
