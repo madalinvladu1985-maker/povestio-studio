@@ -100,8 +100,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Plăci late\n*și ecran*",
    "marime_ecran": 100,
-   "voce": "Plăcile late prind șuvițe mai mari. Ecranul arată temperatura. Șapte trepte.",
-   "subtitlu": "Plăcile late prind șuvițe mai mari. Ecranul arată temperatura. 7 trepte.",
+   "voce": "Plăcile late iau șuvițe mai mari. Ecranul arată temperatura. Șapte trepte.",
+   "subtitlu": "Plăcile late iau șuvițe mai mari. Ecranul arată temperatura. 7 trepte.",
    "pauza": 0.15,
    "decor": "hartie"
   },
