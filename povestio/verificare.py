@@ -209,6 +209,51 @@ def verifica_unicitate(spec, prag=0.55):
     return erori, avert
 
 
+def verifica_cadre_noi(spec):
+    """Cererea lui Mădălin (30.11): cadre Pexels noi la fiecare clip.
+    - același cadru de două ori în același clip = eroare;
+    - un cadru deja folosit în alt clip (alt slot) = eroare, în afară de cazul în care spec-ul are
+      `cadre_refolosite_motiv` (ce ai căutat și de ce n-ai găsit altceva) — atunci doar avertisment.
+    Se aplică clipurilor programate din 01.12 încolo."""
+    import json as _json
+    from pathlib import Path as _P
+    erori, avert = [], []
+    prog = spec.get("programare") or {}
+    data = prog.get("data", "")
+    if not data or data < "2026-12-01":
+        return erori, avert
+    ale_mele = []
+    for s in spec.get("scene", []):
+        v = s.get("video")
+        if isinstance(v, dict) and v.get("pexels"):
+            ale_mele.append(int(v["pexels"]))
+    for pid in sorted({p for p in ale_mele if ale_mele.count(p) > 1}):
+        erori.append(f"Cadrul Pexels {pid} apare de mai multe ori în clip. Caută alt cadru.")
+    folosite = {}
+    rad = _P(__file__).resolve().parent.parent / "clipuri"
+    for f in rad.glob("20*/*.json"):
+        try:
+            alt = _json.loads(f.read_text())
+        except Exception:
+            continue
+        ap = alt.get("programare") or {}
+        if alt.get("id") == spec.get("id") or (ap.get("data"), ap.get("ora")) == (data, prog.get("ora")):
+            continue  # același clip sau altă versiune a aceluiași slot
+        for s in alt.get("scene", []):
+            v = s.get("video")
+            if isinstance(v, dict) and v.get("pexels"):
+                folosite.setdefault(int(v["pexels"]), alt.get("id"))
+    motiv = (spec.get("cadre_refolosite_motiv") or "").strip()
+    for pid in sorted(set(ale_mele)):
+        if pid in folosite:
+            msg = f"Cadrul Pexels {pid} a mai fost folosit în {folosite[pid]}."
+            if motiv:
+                avert.append(msg + f" Refolosit: {motiv}")
+            else:
+                erori.append(msg + " Caută un cadru nou (sau scrie `cadre_refolosite_motiv` dacă n-ai găsit nimic potrivit).")
+    return erori, avert
+
+
 def verifica(spec, brand):
     if spec.get("versiune_motor") in (3, 4):
         e, a = verifica_v3(spec, brand)
@@ -216,7 +261,8 @@ def verifica(spec, brand):
         e3, a3 = verifica_unicitate(spec)
         from povestio.registre import verifica_registru
         e4, a4 = verifica_registru(spec)
-        return e + e2 + e3 + e4, a + a2 + a3 + a4
+        e5, a5 = verifica_cadre_noi(spec)
+        return e + e2 + e3 + e4 + e5, a + a2 + a3 + a4 + a5
     erori, avert = [], []
     replici = spec.get("replici", [])
     if not replici:

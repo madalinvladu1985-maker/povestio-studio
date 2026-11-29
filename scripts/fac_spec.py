@@ -59,6 +59,7 @@ spec = {
   "first_comment": C["comentariu"]},
  "titlu_scurt": C["titlu"],
 }
+if C.get("cadre_refolosite_motiv"): spec["cadre_refolosite_motiv"] = C["cadre_refolosite_motiv"]
 out = f"{REPO}/clipuri/{data}/{cid}.json"
 os.makedirs(os.path.dirname(out), exist_ok=True)
 json.dump(spec, open(out, "w"), ensure_ascii=False, indent=1)
