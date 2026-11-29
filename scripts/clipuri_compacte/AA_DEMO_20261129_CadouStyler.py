@@ -18,7 +18,7 @@ CLIP = dict(
        camera={"de": [0.5, 0.6, 1.0], "la": [0.45, 0.66, 1.25]},
        etichete=[{"text": "Uscătorul: doar usucă", "x": 540, "y": 500, "latime": 600},
                  {"text": "Placa: doar îndreaptă", "x": 540, "y": 620, "latime": 600}],
-       voce="Motivul e de multe ori același. Face un singur lucru. Uscătorul doar usucă. Placa doar îndreaptă.", pauza=0.3),
+       voce="De multe ori, problema e aceeași. Face un singur lucru. Uscătorul doar usucă. Placa doar îndreaptă.", pauza=0.3),
   dict(tip="explica", il="16b3f9af-8675-4153-8261-349cb9c7bc1c", eticheta="SOLUȚIA", culoare_eticheta="teal",
        ecran="Un aparat,\n*șapte accesorii*", marime_ecran=92,
        camera={"de": [0.4, 0.62, 1.22], "la": [0.45, 0.6, 1.0]},
