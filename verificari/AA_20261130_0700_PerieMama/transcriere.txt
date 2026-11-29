@@ -1,0 +1,24 @@
+[ 0.00- 3.28] De Crăciun, mamei îi luăm iar ceva pentru bucătărie.
+    De(0.00,p=0.42) Crăciun,(0.56,p=0.93) mamei(1.16,p=0.97) îi(1.48,p=0.97) luăm(1.60,p=0.92) iar(1.78,p=0.91) ceva(2.02,p=1.00) pentru(2.30,p=1.00) bucătărie.(2.58,p=1.00)
+[ 3.50- 6.48] Ia vrea două lucruri. Pe al doilea nu îl spune.
+    Ia(3.50,p=0.66) vrea(3.66,p=1.00) două(3.84,p=0.95) lucruri.(4.16,p=1.00) Pe(4.88,p=0.98) al(5.06,p=0.78) doilea(5.18,p=0.98) nu(5.48,p=0.84) îl(5.60,p=0.91) spune.(5.90,p=1.00)
+[ 6.78- 9.84] Primul, un sfert de oră dimineața doar pentru ea.
+    Primul,(6.78,p=0.83) un(7.38,p=0.92) sfert(7.62,p=0.94) de(7.86,p=1.00) oră(8.04,p=0.97) dimineața(8.22,p=0.97) doar(8.78,p=0.97) pentru(9.04,p=1.00) ea.(9.32,p=0.98)
+[10.02-14.06] Și al doilea, să simtă că ai ales pentru ea, nu pentru casă.
+    Și(10.02,p=0.97) al(10.16,p=0.98) doilea,(10.36,p=0.99) să(10.96,p=0.99) simtă(11.18,p=0.99) că(11.52,p=0.98) ai(11.64,p=0.75) ales(11.74,p=1.00) pentru(12.02,p=1.00) ea,(12.42,p=1.00) nu(12.98,p=0.98) pentru(13.16,p=1.00) casă.(13.56,p=0.98)
+[14.40-17.90] De exemplu, o perie cu aer cald, roz pudră,
+    De(14.40,p=0.98) exemplu,(14.64,p=1.00) o(15.24,p=0.99) perie(15.38,p=0.99) cu(15.66,p=1.00) aer(15.88,p=0.99) cald,(16.10,p=0.99) roz(16.82,p=0.74) pudră,(17.12,p=0.94)
+[18.06-20.30] usucă și coafează în același timp.
+    usucă(18.06,p=0.98) și(18.48,p=0.99) coafează(18.64,p=0.97) în(19.22,p=0.97) același(19.38,p=0.99) timp.(19.80,p=1.00)
+[20.56-21.86] Are trei setări.
+    Are(20.56,p=0.97) trei(20.74,p=0.84) setări.(21.22,p=1.00)
+[22.18-25.22] Vine în cutie ca două, cu săculeț din catifea
+    Vine(22.18,p=0.71) în(22.34,p=0.98) cutie(22.54,p=0.97) ca(22.86,p=0.66) două,(23.06,p=0.86) cu(23.50,p=1.00) săculeț(23.66,p=0.77) din(24.14,p=0.99) catifea(24.38,p=0.92)
+[25.22-27.44] și două seruri cu biotină.
+    și(25.22,p=0.87) două(25.54,p=0.99) seruri(25.90,p=0.99) cu(26.28,p=1.00) biotină.(26.46,p=0.99)
+[27.44-31.80] Trimite clipul cuiva care îi ia iar mamei ceva pentru bucătărie.
+    Trimite(27.44,p=0.87) clipul(27.98,p=0.98) cuiva(28.40,p=0.93) care(28.80,p=0.95) îi(29.10,p=0.56) ia(29.40,p=0.99) iar(29.52,p=0.95) mamei(29.98,p=0.95) ceva(30.42,p=1.00) pentru(30.78,p=1.00) bucătărie.(31.08,p=0.99)
+[32.16-34.96] ATENTALES alege cadouri ușor de dăruit.
+    ATENTALES(32.16,p=0.79) alege(32.68,p=0.88) cadouri(33.16,p=0.84) ușor(33.64,p=0.95) de(34.18,p=0.99) dăruit.(34.40,p=0.87)
+[35.34-38.34] Găsește peri cu aer cald pe www.atentales.ro.
+    Găsește(35.34,p=0.99) peri(35.80,p=0.57) cu(36.18,p=0.99) aer(36.24,p=0.98) cald(36.48,p=0.99) pe(36.80,p=1.00) www(36.98,p=0.71) .atentales(36.98,p=0.92) .ro.(37.62,p=1.00)

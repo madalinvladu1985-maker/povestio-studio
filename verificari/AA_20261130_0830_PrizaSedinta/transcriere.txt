@@ -1,0 +1,14 @@
+[ 0.00- 6.62] Clientul a intrat, iar cablul de la ecran trece peste masa, doua greseli, a doua o fac multe sali.
+    Clientul(0.00,p=0.94) a(0.78,p=0.99) intrat,(0.90,p=0.99) iar(1.64,p=0.98) cablul(1.86,p=0.95) de(2.24,p=1.00) la(2.36,p=1.00) ecran(2.52,p=0.93) trece(2.80,p=1.00) peste(3.14,p=1.00) masa,(3.38,p=0.80) doua(3.86,p=0.94) greseli,(4.06,p=0.70) a(4.90,p=0.96) doua(4.96,p=0.97) o(5.26,p=0.90) fac(5.44,p=0.99) multe(5.64,p=0.98) sali.(6.02,p=0.82)
+[ 6.80-15.88] Prima, prelungitorul sta pe masa, intre cafele, arata ca un santier, si a doua, fiecare cablul are alt drum, curent, internet, ecran.
+    Prima,(6.80,p=0.97) prelungitorul(7.54,p=0.93) sta(8.28,p=0.92) pe(8.38,p=1.00) masa,(8.60,p=1.00) intre(9.10,p=0.98) cafele,(9.30,p=0.88) arata(10.00,p=0.96) ca(10.16,p=1.00) un(10.32,p=0.98) santier,(10.48,p=0.86) si(11.44,p=0.96) a(11.58,p=0.98) doua,(11.72,p=0.98) fiecare(12.32,p=0.99) cablul(12.58,p=0.85) are(12.88,p=0.99) alt(13.00,p=1.00) drum,(13.26,p=0.99) curent,(13.88,p=0.92) internet,(14.50,p=0.91) ecran.(15.28,p=0.97)
+[16.08-21.90] Priza asta aduna totul, doua prize, USB-A si USB-C, plus retea si mufa pentru ecran.
+    Priza(16.08,p=0.87) asta(16.32,p=0.99) aduna(16.54,p=0.97) totul,(16.80,p=1.00) doua(17.48,p=0.98) prize,(17.70,p=0.93) USB(18.32,p=0.88) -A(18.54,p=0.88) si(18.92,p=0.99) USB(19.00,p=1.00) -C,(19.44,p=1.00) plus(20.06,p=0.94) retea(20.20,p=0.81) si(20.70,p=0.98) mufa(20.88,p=0.83) pentru(21.18,p=1.00) ecran.(21.40,p=0.97)
+[22.30-25.34] Iese din blat doar cand ai nevoie, apoi intra la loc.
+    Iese(22.30,p=0.94) din(22.44,p=1.00) blat(22.66,p=0.95) doar(22.92,p=0.99) cand(23.20,p=0.99) ai(23.38,p=0.99) nevoie,(23.52,p=1.00) apoi(24.14,p=0.99) intra(24.56,p=0.67) la(24.86,p=1.00) loc.(25.06,p=1.00)
+[25.34-27.80] Trimite clipul celui care pregateste sala.
+    Trimite(25.34,p=0.84) clipul(26.06,p=0.98) celui(26.46,p=0.93) care(26.74,p=0.99) pregateste(26.96,p=0.75) sala.(27.48,p=0.99)
+[28.18-33.92] Ca sa nu mai treaca cablul de la ecran peste masa, la ATENTALES cautam lucruri pentru o masa curata.
+    Ca(28.18,p=0.99) sa(28.28,p=0.86) nu(28.42,p=0.99) mai(28.54,p=1.00) treaca(28.68,p=1.00) cablul(28.94,p=0.92) de(29.38,p=0.99) la(29.42,p=1.00) ecran(29.62,p=0.92) peste(29.84,p=1.00) masa,(30.10,p=0.96) la(30.90,p=0.95) ATENTALES(31.10,p=0.68) cautam(31.84,p=0.75) lucruri(32.52,p=0.99) pentru(32.84,p=1.00) o(33.08,p=0.96) masa(33.22,p=1.00) curata.(33.38,p=0.98)
+[34.42-37.18] Alege o priza incorporabila pe www.atentales.ro.
+    Alege(34.42,p=0.64) o(34.66,p=0.99) priza(34.82,p=0.99) incorporabila(35.08,p=0.96) pe(35.88,p=0.99) www(36.04,p=0.56) .atentales(36.04,p=0.84) .ro.(36.54,p=0.99)

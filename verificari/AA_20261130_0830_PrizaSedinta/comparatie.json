@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261130_0830_PrizaSedinta",
+ "voce_id": "IKne3meq5aSn9XLyUdCD",
+ "voce_masculina": true,
+ "potrivire": 0.985,
+ "probleme": [
+  {
+   "scris": "cablu",
+   "auzit": "cablul",
+   "secunda": 12.58,
+   "p_min": 0.85,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
