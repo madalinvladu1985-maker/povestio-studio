@@ -1,0 +1,50 @@
+[ 0.00- 3.90] Linile astea subțiri de peluneta din spate nu sunt de decor.
+    Linile(0.00,p=0.64) astea(0.58,p=0.97) subțiri(1.02,p=0.67) de(1.48,p=0.96) peluneta(1.62,p=0.96) din(2.10,p=0.97) spate(2.42,p=0.99) nu(2.84,p=0.97) sunt(3.16,p=0.97) de(3.34,p=1.00) decor.(3.58,p=0.99)
+[ 4.18- 5.28] Fac două lucruri.
+    Fac(4.18,p=0.98) două(4.26,p=0.51) lucruri.(4.72,p=1.00)
+[ 5.42- 8.10] Iar pe al doilea, aproape nimeni nu-l știe.
+    Iar(5.42,p=0.96) pe(5.58,p=0.99) al(5.68,p=0.79) doilea,(5.84,p=0.96) aproape(6.58,p=0.99) nimeni(6.98,p=0.97) nu(7.44,p=1.00) -l(7.56,p=0.85) știe.(7.76,p=0.97)
+[ 8.24- 9.34] Primul îl știi.
+    Primul(8.24,p=0.96) îl(8.74,p=0.86) știi.(9.06,p=0.89)
+[ 9.78-10.38] Desghețează.
+    Desghețează.(9.78,p=0.89)
+[10.50-11.22] Dar știi cu ce?
+    Dar(10.50,p=0.97) știi(10.68,p=0.99) cu(10.88,p=0.99) ce?(11.04,p=1.00)
+[11.36-13.56] Cu argint, metal adevărat.
+    Cu(11.36,p=0.95) argint,(11.58,p=0.97) metal(12.38,p=0.97) adevărat.(12.82,p=0.99)
+[13.68-18.52] Pulbere de argint, imprimată pe sticlă și coaptă la peste 600 de grade.
+    Pulbere(13.68,p=0.95) de(14.10,p=1.00) argint,(14.30,p=1.00) imprimată(15.00,p=0.98) pe(15.48,p=1.00) sticlă(15.66,p=0.99) și(16.08,p=0.96) coaptă(16.34,p=0.99) la(16.70,p=1.00) peste(16.98,p=1.00) 600(17.42,p=0.99) de(17.90,p=0.82) grade.(18.26,p=0.97)
+[18.80-24.58] Apeși butonul ăsta, curentul trece și fiecare linie se încălzește ca un prăjitor de pâine.
+    Apeși(18.80,p=0.91) butonul(19.04,p=0.98) ăsta,(19.54,p=0.97) curentul(20.04,p=0.96) trece(20.52,p=1.00) și(20.96,p=0.89) fiecare(21.32,p=1.00) linie(21.90,p=0.91) se(22.26,p=1.00) încălzește(22.46,p=0.99) ca(23.14,p=0.98) un(23.38,p=0.99) prăjitor(23.58,p=0.97) de(24.04,p=1.00) pâine.(24.26,p=0.99)
+[24.80-26.14] Gheața se topește.
+    Gheața(24.80,p=0.95) se(25.32,p=1.00) topește.(25.54,p=0.89)
+[26.14-29.36] Problema sunt doar puse pe sticlă, pe interior.
+    Problema(26.14,p=0.73) sunt(26.94,p=0.84) doar(27.22,p=0.99) puse(27.54,p=0.99) pe(27.80,p=1.00) sticlă,(28.12,p=0.74) pe(28.66,p=0.99) interior.(28.88,p=0.99)
+[29.60-36.40] O racletă, un cart bancar, un burete care zgârie, o singură zgârietură și toată linia se stinge.
+    O(29.60,p=0.90) racletă,(29.74,p=0.94) un(30.52,p=0.98) cart(30.74,p=0.95) bancar,(30.96,p=0.83) un(31.70,p=0.98) burete(31.92,p=0.89) care(32.32,p=0.99) zgârie,(32.56,p=0.73) o(33.36,p=0.97) singură(33.52,p=0.99) zgârietură(33.94,p=0.88) și(34.66,p=0.89) toată(34.96,p=0.98) linia(35.44,p=0.75) se(35.72,p=1.00) stinge.(36.00,p=0.74)
+[36.62-38.92] Rămâi cu o bandă de gheață toată iarna.
+    Rămâi(36.62,p=0.98) cu(36.84,p=0.99) o(37.02,p=0.99) bandă(37.22,p=0.97) de(37.48,p=1.00) gheață(37.70,p=0.94) toată(38.16,p=1.00) iarna.(38.54,p=0.99)
+[39.18-41.96] Deci, în interior, nu răzui niciodată.
+    Deci,(39.18,p=0.99) în(39.60,p=0.99) interior,(39.84,p=1.00) nu(40.56,p=0.97) răzui(40.66,p=0.98) niciodată.(41.16,p=0.99)
+[42.12-43.82] O lavetă moale și atât.
+    O(42.12,p=0.98) lavetă(42.28,p=0.92) moale(42.68,p=0.99) și(43.20,p=0.95) atât.(43.46,p=0.98)
+[43.98-47.46] Și o zgârietură te poate face să pierzi al doilea lucru.
+    Și(43.98,p=0.96) o(44.06,p=0.99) zgârietură(44.20,p=0.98) te(44.98,p=0.98) poate(45.16,p=0.99) face(45.44,p=0.99) să(45.66,p=1.00) pierzi(45.98,p=0.99) al(46.36,p=0.96) doilea(46.70,p=0.98) lucru.(47.06,p=1.00)
+[47.66-48.74] Uită-te pe acoperiș.
+    Uită(47.66,p=0.88) -te(47.84,p=0.99) pe(47.96,p=1.00) acoperiș.(48.10,p=0.99)
+[48.86-49.64] Nici o antenă?
+    Nici(48.86,p=0.66) o(49.10,p=0.99) antenă?(49.28,p=0.99)
+[49.78-50.22] Normal.
+    Normal.(49.78,p=0.94)
+[50.38-53.22] La multe mașini e aici, în linile astea.
+    La(50.38,p=1.00) multe(50.60,p=0.99) mașini(50.94,p=1.00) e(51.36,p=0.52) aici,(51.64,p=0.83) în(52.20,p=1.00) linile(52.38,p=0.87) astea.(52.78,p=1.00)
+[53.34-54.54] Ele prind radioul.
+    Ele(53.34,p=0.75) prind(53.62,p=0.96) radioul.(53.96,p=0.76)
+[54.54-57.54] Radioul pârâie când pornești încălzirea lunetei.
+    Radioul(54.54,p=0.64) pârâie(55.24,p=0.74) când(55.70,p=0.91) pornești(55.94,p=0.98) încălzirea(56.36,p=0.98) lunetei.(56.90,p=0.99)
+[57.58-60.34] Poate veni de aici, o linie deteriorată.
+    Poate(57.58,p=0.99) veni(57.84,p=0.96) de(58.16,p=0.99) aici,(58.32,p=0.85) o(58.92,p=0.99) linie(59.06,p=0.86) deteriorată.(59.42,p=0.97)
+[60.48-62.90] Trimite asta cuiva care crede că e de decor.
+    Trimite(60.48,p=0.89) asta(60.80,p=0.98) cuiva(61.10,p=0.94) care(61.48,p=0.99) crede(61.78,p=0.99) că(62.20,p=0.98) e(62.28,p=0.90) de(62.36,p=1.00) decor.(62.60,p=0.99)
+[63.18-66.50] Și urmărește-ne ca să descoperi ce-ți mai ascunde mașina.
+    Și(63.18,p=0.92) urmărește(63.34,p=0.97) -ne(63.88,p=1.00) ca(64.10,p=0.72) să(64.30,p=0.98) descoperi(64.48,p=0.96) ce(65.12,p=0.99) -ți(65.28,p=0.78) mai(65.40,p=0.99) ascunde(65.58,p=0.81) mașina.(65.98,p=0.94)
