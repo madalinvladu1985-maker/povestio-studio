@@ -16,7 +16,7 @@ CLIP = dict(
  categorie="confort-masaj", categorie_titlu="Masaj și relaxare",
  unghi="primele zece minute acasă într-o seară de iarnă: 2 obiceiuri simple + al treilea, amânat mereu: picioarele (aparatul doar la final)",
  stare_txt="frig și oboseală la intrarea în casă, apoi căldură și liniște", stare="frig_seara",
- hook_tip="cifra", tinta=524, voce_id="N2lVS1w4EtoT3dr4eOWO",
+ hook_tip="cifra", tinta=524, voce_id="EXAVITQu4vr4xnSDxMaL",
  personaj="femeie de ~45 de ani, păr lung închis la culoare cu fire argintii, împletit lejer într-o parte, cardigan bleumarin, pantaloni de casă în carouri",
  fapte=["vibrații și încălzire blândă", "3 tipuri de masaj, 3 moduri de vibrație", "3 trepte de încălzire, cu temperatură constantă", "fără fir, baterie reîncărcabilă 2500 mAh, până la 20 de utilizări după o încărcare", "exterior din ABS și material textil, gri"],
  aspect={"fundal_ai": {"model": "fal-ai/flux/schnell", "seed": 2030}, "titlu_cutie": True},
