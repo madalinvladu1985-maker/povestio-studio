@@ -1,20 +1,20 @@
 [ 0.00- 3.84] Trei semne că laboratorul tău de informatică are o problemă.
-    Trei(0.00,p=0.64) semne(0.72,p=0.98) că(1.08,p=0.96) laboratorul(1.28,p=1.00) tău(2.00,p=0.95) de(2.10,p=0.99) informatică(2.30,p=0.99) are(2.96,p=0.98) o(3.10,p=0.99) problemă.(3.46,p=0.99)
-[ 4.04- 8.32] Ultimul pare normal. Primul, prelungitoare pe jos, printre scaune.
-    Ultimul(4.04,p=0.97) pare(4.40,p=0.97) normal.(4.62,p=0.99) Primul,(5.58,p=0.93) prelungitoare(6.16,p=0.93) pe(6.80,p=1.00) jos,(6.98,p=0.99) printre(7.50,p=0.93) scaune.(7.70,p=0.95)
-[ 8.54-12.78] Al doilea, telefonul se încarcă pe un fir lung, peste masă.
-    Al(8.54,p=0.84) doilea,(8.74,p=0.98) telefonul(9.90,p=0.97) se(10.26,p=1.00) încarcă(10.46,p=0.99) pe(10.80,p=1.00) un(10.96,p=0.99) fir(11.18,p=0.79) lung,(11.30,p=0.99) peste(12.02,p=1.00) masă.(12.26,p=1.00)
+    Trei(0.00,p=0.64) semne(0.72,p=0.98) că(1.08,p=0.98) laboratorul(1.28,p=1.00) tău(2.00,p=0.94) de(2.10,p=0.98) informatică(2.30,p=0.99) are(2.96,p=0.98) o(3.10,p=0.99) problemă.(3.46,p=0.99)
+[ 4.00- 8.32] Ultimul pare normal. Primul, prelungitoare pe jos, printre scaune.
+    Ultimul(4.00,p=0.97) pare(4.40,p=0.97) normal.(4.62,p=0.99) Primul,(5.58,p=0.94) prelungitoare(6.16,p=0.94) pe(6.80,p=1.00) jos,(6.98,p=0.99) printre(7.48,p=0.95) scaune.(7.70,p=0.94)
+[ 8.56-12.78] Al doilea, telefonul se încarcă pe un fir lung, peste masă.
+    Al(8.56,p=0.82) doilea,(8.74,p=0.98) telefonul(9.90,p=0.98) se(10.26,p=0.99) încarcă(10.46,p=0.99) pe(10.80,p=1.00) un(10.96,p=0.99) fir(11.18,p=0.79) lung,(11.30,p=0.99) peste(12.00,p=1.00) masă.(12.26,p=1.00)
 [13.08-17.56] Și al treilea, cablurile de pe masă, nici nu le mai vezi.
-    Și(13.08,p=0.96) al(13.26,p=0.96) treilea,(13.44,p=0.99) cablurile(14.80,p=0.94) de(15.48,p=0.98) pe(15.64,p=1.00) masă,(15.84,p=1.00) nici(16.40,p=0.99) nu(16.60,p=1.00) le(16.72,p=0.99) mai(16.76,p=1.00) vezi.(16.94,p=1.00)
-[17.74-23.44] O priză pop-up sta ascunsă în blat, are trei prize, USB-A și USB-C.
-    O(17.74,p=0.99) priză(17.92,p=0.97) pop(18.20,p=0.86) -up(18.42,p=0.89) sta(18.62,p=0.83) ascunsă(18.78,p=0.74) în(19.28,p=0.97) blat,(19.46,p=0.95) are(20.16,p=0.95) trei(20.32,p=0.86) prize,(20.64,p=0.99) USB(21.44,p=0.88) -A(21.70,p=0.91) și(22.20,p=0.95) USB(22.50,p=1.00) -C.(22.98,p=1.00)
-[23.76-26.86] Telefoanele compatibile se încarcă fără fir, pe capac.
-    Telefoanele(23.76,p=0.96) compatibile(24.26,p=0.97) se(24.86,p=0.93) încarcă(25.28,p=0.99) fără(25.64,p=1.00) fir,(25.90,p=0.90) pe(26.28,p=1.00) capac.(26.50,p=0.96)
-[26.86-30.48] Trei semne că laboratorul tău are o problemă.
-    Trei(26.86,p=0.58) semne(27.64,p=0.98) că(28.18,p=0.96) laboratorul(28.42,p=1.00) tău(29.14,p=0.99) are(29.48,p=0.98) o(29.66,p=1.00) problemă.(30.00,p=0.99)
-[30.68-33.04] Trimite clipul profesorului de informatică.
-    Trimite(30.68,p=0.90) clipul(30.98,p=0.97) profesorului(31.38,p=0.99) de(31.98,p=1.00) informatică.(32.16,p=0.95)
-[33.34-35.16] ATENTALES scaută lucruri practice.
-    ATENTALES(33.34,p=0.76) scaută(33.72,p=0.64) lucruri(34.30,p=0.87) practice.(34.62,p=0.39)
-[35.78-38.60] Alege o priză pop-up pe www.atentales.ro
-    Alege(35.78,p=0.74) o(36.02,p=0.98) priză(36.18,p=0.97) pop(36.40,p=0.81) -up(36.62,p=0.96) pe(36.74,p=0.99) www(37.04,p=0.55) .atentales(37.04,p=0.87) .ro(37.76,p=1.00)
+    Și(13.08,p=0.96) al(13.26,p=0.96) treilea,(13.44,p=0.99) cablurile(14.80,p=0.94) de(15.48,p=0.97) pe(15.64,p=1.00) masă,(15.84,p=1.00) nici(16.40,p=0.99) nu(16.60,p=1.00) le(16.72,p=0.99) mai(16.76,p=1.00) vezi.(16.94,p=1.00)
+[17.76-23.44] O priză pop-up sta ascunsă în blat. Are trei prize, USB-A și USB-C.
+    O(17.76,p=0.99) priză(17.92,p=0.97) pop(18.20,p=0.84) -up(18.42,p=0.90) sta(18.62,p=0.84) ascunsă(18.78,p=0.72) în(19.28,p=0.97) blat.(19.46,p=0.95) Are(20.16,p=0.98) trei(20.30,p=0.87) prize,(20.64,p=0.99) USB(21.44,p=0.87) -A(21.70,p=0.91) și(22.20,p=0.96) USB(22.50,p=1.00) -C.(22.98,p=1.00)
+[23.80-26.86] Telefoanele compatibile se încarcă fără fir, pe capac.
+    Telefoanele(23.80,p=0.96) compatibile(24.26,p=0.97) se(24.86,p=0.95) încarcă(25.26,p=0.99) fără(25.64,p=1.00) fir,(25.88,p=0.89) pe(26.26,p=1.00) capac.(26.50,p=0.96)
+[26.86-30.46] Trei semne că laboratorul tău are o problemă.
+    Trei(26.86,p=0.57) semne(27.60,p=0.98) că(28.12,p=0.98) laboratorul(28.36,p=1.00) tău(29.08,p=0.96) are(29.42,p=0.98) o(29.60,p=0.99) problemă.(29.94,p=0.99)
+[30.64-32.96] Trimite clipul profesorului de informatică.
+    Trimite(30.64,p=0.86) clipul(30.92,p=0.98) profesorului(31.32,p=1.00) de(31.94,p=1.00) informatică.(32.14,p=0.96)
+[33.42-36.14] La ATENTALES alegem lucruri utile.
+    La(33.42,p=0.99) ATENTALES(33.62,p=0.61) alegem(34.42,p=0.81) lucruri(35.00,p=0.99) utile.(35.50,p=0.98)
+[36.48-39.32] Alege o priză pop-up pe www.attentales.ro
+    Alege(36.48,p=0.78) o(36.72,p=0.99) priză(36.88,p=0.98) pop(37.10,p=0.79) -up(37.32,p=0.95) pe(37.42,p=0.99) www(37.70,p=0.41) .attentales(37.70,p=0.78) .ro(38.44,p=1.00)
