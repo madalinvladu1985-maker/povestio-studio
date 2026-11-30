@@ -2,16 +2,8 @@
  "id": "AA_20261202_1230_PlacaMamaSeara",
  "voce_id": "gbLy9ep70G3JW53cTzFC",
  "voce_masculina": false,
- "potrivire": 0.971,
- "probleme": [
-  {
-   "scris": "douasprezece",
-   "auzit": "12",
-   "secunda": 24.12,
-   "p_min": 0.97,
-   "blocheaza": false
-  }
- ],
+ "potrivire": 0.98,
+ "probleme": [],
  "de_ascultat": [],
  "verdict": "ok"
 }
