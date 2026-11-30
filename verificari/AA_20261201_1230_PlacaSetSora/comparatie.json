@@ -1,0 +1,30 @@
+{
+ "id": "AA_20261201_1230_PlacaSetSora",
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "voce_masculina": false,
+ "potrivire": 0.971,
+ "probleme": [
+  {
+   "scris": "in graba",
+   "auzit": "îngrabă",
+   "secunda": 12.32,
+   "p_min": 0.97,
+   "blocheaza": false
+  },
+  {
+   "scris": "cadouri",
+   "auzit": "cadour",
+   "secunda": 35.72,
+   "p_min": 0.75,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "pentru",
+   "secunda": 36.08,
+   "p": 0.48
+  }
+ ],
+ "verdict": "de_ascultat"
+}

@@ -1,0 +1,16 @@
+[ 0.00- 5.16] Ajunul Crăciunului. Ana desface cutia de la sora ei. Și tace, iată de ce.
+    Ajunul(0.00,p=0.72) Crăciunului.(0.80,p=0.94) Ana(1.80,p=0.90) desface(1.92,p=0.87) cutia(2.38,p=0.97) de(2.72,p=0.99) la(2.86,p=0.99) sora(3.04,p=0.85) ei.(3.24,p=0.98) Și(3.60,p=0.74) tace,(3.86,p=0.90) iată(4.46,p=0.96) de(4.72,p=0.77) ce.(4.94,p=0.99)
+[ 5.58-13.28] Cu 3 săptămâni înainte, Ioana nu știa ce să-i ia. Știa doar atât. Ana își îndreaptă părul zilnic, îngrabă.
+    Cu(5.58,p=0.93) 3(5.80,p=0.66) săptămâni(6.04,p=0.96) înainte,(6.56,p=0.99) Ioana(7.62,p=0.95) nu(7.84,p=1.00) știa(8.06,p=0.99) ce(8.28,p=1.00) să(8.46,p=0.99) -i(8.64,p=0.88) ia.(8.76,p=0.99) Știa(9.18,p=0.99) doar(9.42,p=1.00) atât.(9.76,p=0.99) Ana(10.46,p=0.99) își(10.64,p=0.98) îndreaptă(10.94,p=0.97) părul(11.30,p=0.99) zilnic,(11.66,p=0.99) îngrabă.(12.32,p=0.97)
+[13.50-18.36] Întâi plăcile, late, din aluminiu. Iau o șuviță mai mare la fiecare trecere.
+    Întâi(13.50,p=0.92) plăcile,(13.78,p=0.95) late,(14.72,p=0.92) din(15.12,p=1.00) aluminiu.(15.26,p=0.92) Iau(16.24,p=0.65) o(16.38,p=0.99) șuviță(16.56,p=0.94) mai(16.92,p=0.99) mare(17.16,p=1.00) la(17.28,p=0.99) fiecare(17.52,p=0.99) trecere.(17.92,p=1.00)
+[19.00-24.46] Și ce a hotărât-o? Ecranul. 7 trepte de temperatură, iar după o oră se oprește singură.
+    Și(19.00,p=0.98) ce(19.14,p=0.85) a(19.32,p=0.67) hotărât(19.40,p=0.91) -o?(19.84,p=0.99) Ecranul.(20.18,p=0.83) 7(20.96,p=0.77) trepte(21.28,p=0.97) de(21.58,p=1.00) temperatură,(21.82,p=0.93) iar(22.46,p=0.98) după(22.70,p=0.97) o(22.88,p=0.91) oră(23.06,p=0.96) se(23.20,p=0.95) oprește(23.34,p=0.99) singură.(23.74,p=0.99)
+[24.74-28.78] În cutie, setul. Husă roz din catifea, 2 clame și un elastic.
+    În(24.74,p=1.00) cutie,(24.98,p=1.00) setul.(25.44,p=0.97) Husă(26.10,p=0.86) roz(26.48,p=0.57) din(26.60,p=0.99) catifea,(26.82,p=0.92) 2(27.40,p=0.72) clame(27.60,p=0.88) și(27.94,p=0.98) un(28.08,p=0.98) elastic.(28.28,p=0.94)
+[28.78-34.00] Ana desface cutia și tace, apoi râde. Trimite clipul surorii tale.
+    Ana(28.78,p=0.75) desface(29.56,p=0.81) cutia(30.12,p=0.94) și(30.60,p=0.63) tace,(30.88,p=0.94) apoi(31.54,p=0.99) râde.(31.80,p=0.97) Trimite(32.46,p=0.83) clipul(32.80,p=0.97) surorii(33.22,p=0.88) tale.(33.76,p=0.89)
+[34.42-37.50] ATENTALES strânge cadour pentru diminețile ei.
+    ATENTALES(34.42,p=0.67) strânge(35.22,p=0.97) cadour(35.72,p=0.75) pentru(36.08,p=0.48) diminețile(36.48,p=0.95) ei.(37.14,p=0.99)
+[38.14-41.02] Alege placa cu set cadou pe www.atentales.ro
+    Alege(38.14,p=0.82) placa(38.46,p=0.92) cu(38.70,p=0.97) set(38.92,p=0.97) cadou(39.06,p=0.74) pe(39.36,p=0.97) www(39.52,p=0.42) .atentales(39.52,p=0.93) .ro(40.14,p=1.00)
