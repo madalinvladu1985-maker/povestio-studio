@@ -61,10 +61,6 @@
         "id": "EXAVITQu4vr4xnSDxMaL"
       },
       {
-        "nume": "Matilda",
-        "id": "XrExE9yKIg1WjnnlVkGX"
-      },
-      {
         "nume": "Alice",
         "id": "Xb7hH8MSUJpSbSDYk0k2"
       },
@@ -83,10 +79,6 @@
         "id": "pNInz6obpgDQGcFmaJgB"
       },
       {
-        "nume": "George",
-        "id": "JBFqnCBsd6RMkjVDRZzb"
-      },
-      {
         "nume": "Charlie",
         "id": "IKne3meq5aSn9XLyUdCD"
       },
@@ -95,8 +87,8 @@
         "id": "onwK4e9ZLuTAKqWW03F9"
       },
       {
-        "nume": "Callum",
-        "id": "N2lVS1w4EtoT3dr4eOWO"
+        "nume": "George",
+        "id": "JBFqnCBsd6RMkjVDRZzb"
       }
     ],
     "sold_manual": {
@@ -104,6 +96,10 @@
       "data": "2026-11-29",
       "orizont_zile": 30,
       "nota": "spus de Mădălin pe 29.11; mărește la Creator când se apropie de final"
+    },
+    "voci_excluse": {
+      "Matilda": "30.11: „perie”→„pere”, „Atent Ales”→„Attent Atlas”",
+      "Callum": "30.11: „AtentAles” citit greșit de 4 ori"
     }
   },
   "publicare": {
@@ -133,5 +129,30 @@
       "slogan": "Produse atent alese pentru casa ta."
     },
     "cta_stil": "studio"
+  },
+  "program": {
+    "sloturi": [
+      "08:00",
+      "10:30",
+      "13:00",
+      "15:30",
+      "18:00",
+      "20:30"
+    ],
+    "tipuri": {
+      "08:00": "prize",
+      "10:30": "cadou",
+      "13:00": "prize",
+      "15:30": "cadou",
+      "18:00": "prize",
+      "20:30": "cadou"
+    },
+    "minim": 3,
+    "renunta_in_ordine": [
+      "15:30",
+      "13:00",
+      "10:30"
+    ],
+    "nota": "Aprobat de Mădălin pe 30.11: 6 clipuri/zi, 3 cadouri de Crăciun + 3 prize încorporabile, alternate, la ~2,5 h distanță; ultimul la 20:30."
   }
 }
