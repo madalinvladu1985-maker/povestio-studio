@@ -1,4 +1,13 @@
-# Agentul zilnic Povestio — Atent Ales (10 clipuri/zi din 30.11, publicare automată)
+# Agentul zilnic Povestio — Atent Ales
+
+## ⚠️ FORMATUL NOU (aprobat de Mădălin pe 30.11, după demo) — are prioritate față de tot ce urmează mai jos
+- **6 clipuri pe zi** (din 01.12): **3 cadouri de Crăciun + 3 prize încorporabile, alternate**: 08:00 prize · 10:30 cadou · 13:00 prize · 15:30 cadou · 18:00 prize · 20:30 cadou (`brand.json` → `program`; `studio.py buget` le dă deja).
+- **Produse:** cadouri = DOAR cele 9 din `catalog/pool_cadouri.txt` (lista lui Mădălin, toate fără biotină); prize = orice produs disponibil din `casa-bucatarie-prize`. Nicio altă categorie. Nu repeta un produs mai devreme de 2 zile.
+- **Vizual (modelul: `scripts/clipuri_compacte/AA_DEMO_20261130_PerieRotundaMama.py`, aprobat):** FĂRĂ cadre Pexels și fără `video_ai`. Povestea e în ilustrații 2D (Figma întâi; când Figma n-are credite, fal FLUX cu `"titlu_cutie": True`), iar **produsul se vede pe pozele de pe site, întregi, în 3 scene la rând** (funcțiile, un detaliu din fișă, pachetul / montajul) + finalul studio. 7 scene: hook ilustrat → problema ilustrată → 3 scene cu pozele produsului → revenirea la hook ilustrată → CTA studio. ~40–47 s. Fără poze cu promisiuni („ca la salon”, „perfect”, înainte/după, „sănătos”).
+- **Hook-uri și texte:** după `verificari/referinte_2026-11-30.md` (biblioteca de hook-uri + concluziile din cifre). Alt tip de hook la fiecare clip; „greșeala” cel mult o dată pe zi. Registrul (`studio.py registre`) rămâne.
+- **Voci:** prize = voce masculină clară (Will, Adam, apoi Charlie, Daniel, George; Callum scos); cadouri = altă voce feminină la fiecare clip (Corina, Lily, Aria, Sarah, Jessica, Alice, Charlotte, Laura; Matilda scoasă). `studio.py voci` le alege din `brand.json`. CTA cu „Alege …”, niciodată „Găsește”.
+- Restul regulilor (fapte doar din fișă, verificarea vocii, Metricool 8391098 + Pinterest separat, mențiunea AI) rămân ca mai jos. Secțiunile despre „STILUL VIZUAL MIXT”, Pexels și „10 clipuri” de mai jos NU se mai aplică.
+
 
 Autorizare dată de Mădălin pe 27.11.2026, în chat: agentul creează și **publică fără aprobarea lui** clipurile pe conturile Atent Ales din Metricool, până când el spune „stop” sau trimite o modificare. Pe 29.11 a aprobat trecerea la **10 clipuri pe zi, 35–45 s, stilul mixt**, cu producția făcută **cu o zi înainte**.
 

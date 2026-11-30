@@ -1,0 +1,51 @@
+# Referința de hook-uri și texte — 30.11.2026 (formatul nou, aprobat de Mădălin)
+
+## Ce spun datele noastre (Metricool, 27–29.11)
+| Clip | Hook | TikTok | Instagram |
+|---|---|---|---|
+| 27.11 Grătar 1 Dec | „Vine 1 Decembrie și grătarul e la tine?” (moment + întrebare) | 571 | — |
+| 28.11 Priză blat | „Credeai că un blat ordonat înseamnă doar curățenie? Nu chiar.” (mit) | 568 | 108 |
+| 28.11 Placă 7 trepte | „Secretul unui păr drept care arată bine și seara?” (secret) | 525 | 13 |
+| 28.11 Blender | „Zece minute până la sală…” (cronometru) | 525 | 85 |
+| 28.11 Lampă UV | „Manichiură ca de la salon, făcută acasă?” | 492 | 118 |
+| 28.11 Placă 4 în 1 | „Nu mai face asta cu buclele…” (greșeala) | 157 | **152** |
+| 29.11 stil mixt Pexels | diverse | **5** | **0–16** |
+
+Concluzii:
+1. Formatul ilustrat a adus constant 150–570 de vizualizări pe TikTok; cadrele stoc au dus la 5 vizualizări → **nu mai folosim Pexels**.
+2. Cel mai bine au mers hook-urile cu **un moment concret + o întrebare** și **mitul răsturnat** („Nu chiar.”).
+3. Pe Instagram, „greșeala” a mers cel mai bine (152) → o greșeală pe zi, nu mai mult.
+4. Prima secundă: personajul ilustrat + titlul scurt (max. 6 cuvinte pe 2 rânduri). Fără logo, fără produs în primele 3 s.
+
+## Biblioteca de hook-uri (un tip diferit la fiecare clip; același tip nu revine 3 zile la rând în aceeași nișă)
+Formula: **≤ 12 cuvinte, un lucru concret + miza**, apoi bucla deschisă într-o propoziție scurtă.
+
+| Tip | Cadouri de Crăciun | Prize încorporabile |
+|---|---|---|
+| `nu_cere` — ce nu ți se cere | „Mama nu-ți cere niciodată asta de Crăciun.” | „Nimeni nu cere o priză de Crăciun. Toți o folosesc.” |
+| `cronometru` — timpul | „Ea are 15 minute până pleacă. Și părul ud.” | „Ședința începe în 2 minute. Laptopul are 3%.” |
+| `mit` — mit răsturnat | „Un aparat de păr e un cadou impersonal? Nu chiar.” | „Prelungitorul e soluția? Nu chiar.” |
+| `greseala` — greșeala (max. 1/zi) | „Greșeala pe care o faci când alegi cadoul pentru ea.” | „Greșeala din orice birou nou: prizele puse la final.” |
+| `numar` — cifra din fișă | „36 de milimetri. Atât contează pentru bucle mari.” | „Un singur gol în blat. Patru lucruri încărcate.” |
+| `test` — A sau B | „Cadou pentru soră: A sau B? Răspunde în gând.” | „Sala de ședințe: A sau B? Doar una arată profesionist.” |
+| `scena` — în mijlocul acțiunii | „Ajunul Crăciunului. Ea desface cutia. Și tace.” | „Clientul intră. Primul lucru pe care-l vede: cablurile.” |
+| `intreb_comentariu` — întrebarea pentru comentarii | „Ce i-ai luat anul trecut? Și unde e acum?” | „Câte prelungitoare ai sub birou? Spune sincer.” |
+| `contrast` — înainte / după | „Înainte: uscătorul într-o mână, peria în cealaltă. După: un singur aparat.” | „Înainte: cabluri peste masă. După: o masă goală.” |
+| `secret` — ce nu știe lumea | „Ce nu-ți spune nimeni despre ondulatoarele triple.” | „De ce birourile noi nu mai au prize pe perete.” |
+| `lista` — 3 semne | „3 semne că i-ai luat cadoul potrivit.” | „3 semne că sala de calculatoare are nevoie de altceva.” |
+| `scrisoare` — adresare directă | „Dragă Moș Crăciun, mama nu mai vrea încă un set de prosoape.” | — |
+
+## Textul care ține privitorul (aplicat în fiecare clip)
+- **Bucla deschisă** imediat după hook: „Trei motive. Al treilea e în cutie.” / „Iar a doua greșeală o face aproape oricine.”
+- **O idee nouă la 4–6 s**; propoziții de 4–10 cuvinte; cuvintele-cheie singure („Fără fir.”, „Ascunsă.”).
+- **Al doilea hook la mijloc**, ca întrebare: „Și al treilea motiv?”, „Dar știi ce lipsește?”
+- **Produsul se vede pe pozele de pe site în 3 scene** (funcții, detaliu din fișă, pachetul / montajul) + finalul studio.
+- **Revenirea la hook** înainte de CTA + cererea de distribuire: „Trimite clipul cuiva care încă îi caută cadoul.”
+- **Brand** într-o propoziție, de fiecare dată altfel: „La Atent Ales alegem cadouri care se folosesc.”
+- **CTA** ≤ 8 cuvinte, cu verbul „Alege” (vocile citesc greșit „Găsește” → „Căsește”).
+- Descrieri: prima linie = hook-ul; 3 rânduri scurte; CTA; „Conținut realizat cu ajutorul AI.”; 3–5 hashtaguri fără diacritice.
+
+## Vocea
+- **Prize:** voce masculină, ordine: Will (claritate 0,952 la test), Adam (0,949), Charlie, Daniel, George. Callum scos (citea greșit „AtentAles”).
+- **Cadouri:** altă voce feminină la fiecare clip: Corina, Lily, Aria, Sarah, Jessica, Alice, Charlotte, Laura. Matilda scoasă (30.11: „pere”, „Attent Atlas”).
+- Orice cuvânt greșit la o voce masculină = clipul nu se publică până nu trece.
