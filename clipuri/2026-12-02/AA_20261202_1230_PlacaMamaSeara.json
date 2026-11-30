@@ -28,7 +28,7 @@
   "ora": "12:30"
  },
  "tinta_caractere_voce": 605,
- "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
@@ -60,7 +60,7 @@
    "marime_ecran": 88,
    "voce": "Mama nu cere nimic de Crăciun. Nici măcar zece minute pentru ea. Dar decembrie are o seară. Doar a ei.",
    "subtitlu": "Mama nu cere nimic de Crăciun. Nici măcar 10 minute pentru ea. Dar decembrie are o seară. Doar a ei.",
-   "pauza": 0.2,
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -81,10 +81,10 @@
    },
    "eticheta": "DIMINEAȚA",
    "culoare_eticheta": "albastru",
-   "ecran": "Clamă. Fular.\n*Și pleacă.*",
+   "ecran": "O clamă.\n*Și pleacă.*",
    "marime_ecran": 92,
-   "voce": "Dimineața, părul ei stă prins în grabă. O clamă. Un fular. Și pleacă. De ani de zile, la fel.",
-   "pauza": 0.2,
+   "voce": "Dimineața, părul ei stă prins în grabă. O clamă. Și pleacă.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -97,8 +97,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Un aparat.\n*Patru coafuri.*",
    "marime_ecran": 96,
-   "voce": "Seara aceea. Deschide cutia. Un singur aparat. Drept. Bucle. Creponat. Valuri retro.",
-   "pauza": 0.2,
+   "voce": "Seara aceea, deschide cutia. Un aparat. Drept, bucle, creponat, valuri retro.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -111,9 +111,9 @@
    "culoare_eticheta": "coral",
    "ecran": "Valuri moi,\n*ca altădată*",
    "marime_ecran": 96,
-   "voce": "Valurile retro. Ca în pozele ei vechi. Tubul are treizeci și șase de milimetri.",
-   "subtitlu": "Valurile retro. Ca în pozele ei vechi. Tubul are 36 de milimetri.",
-   "pauza": 0.2,
+   "voce": "Valurile retro, ca în pozele ei vechi. Tubul are treizeci și șase de milimetri.",
+   "subtitlu": "Valurile retro, ca în pozele ei vechi. Tubul are 36 de milimetri.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -126,9 +126,9 @@
    "culoare_eticheta": "albastru",
    "ecran": "Douăsprezece trepte,\n*pe ecran*",
    "marime_ecran": 84,
-   "voce": "Și ce o liniștește? Ecranul. Vede temperatura. Douăsprezece trepte. Iar după o oră, aparatul se oprește singur.",
-   "subtitlu": "Și ce o liniștește? Ecranul. Vede temperatura. 12 trepte. Iar după o oră, aparatul se oprește singur.",
-   "pauza": 0.2,
+   "voce": "Și ce o liniștește? Ecranul. Douăsprezece trepte. După o oră, se oprește singur.",
+   "subtitlu": "Și ce o liniștește? Ecranul. 12 trepte. După o oră, se oprește singur.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -157,7 +157,7 @@
     900
    ],
    "voce": "Mama nu cere nimic de Crăciun. Tocmai de aceea. Trimite clipul cuiva care îi caută darul. La Atent Ales am ales cadouri care se folosesc.",
-   "pauza": 0.25,
+   "pauza": 0.2,
    "decor": "hartie"
   },
   {
