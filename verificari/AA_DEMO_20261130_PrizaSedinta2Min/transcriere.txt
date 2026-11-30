@@ -1,20 +1,16 @@
-[ 0.00- 7.42] Shedința începe în două minute. Laptopul are 3%, iar singura priză e după dulap și începe căutarea.
-    Shedința(0.00,p=0.78) începe(0.90,p=0.97) în(1.20,p=0.99) două(1.36,p=0.72) minute.(1.64,p=0.98) Laptopul(2.34,p=0.97) are(2.80,p=0.99) 3%,(3.00,p=0.66) iar(3.88,p=0.99) singura(4.24,p=0.99) priză(4.62,p=0.98) e(4.94,p=0.92) după(5.16,p=0.98) dulap(5.44,p=0.76) și(5.82,p=0.27) începe(6.36,p=0.99) căutarea.(6.74,p=0.99)
-[ 7.88-11.74] Prelungitorul e sub masă. Cablurile trec printre scaune.
-    Prelungitorul(7.88,p=0.95) e(8.52,p=0.91) sub(8.62,p=0.97) masă.(8.92,p=0.99) Cablurile(9.88,p=0.94) trec(10.44,p=0.99) printre(10.72,p=0.99) scaune.(11.04,p=0.95)
-[11.94-15.56] Soluția stă chiar în masă. O priză încastrată în blat.
-    Soluția(11.94,p=0.96) stă(12.44,p=0.98) chiar(12.66,p=1.00) în(12.90,p=1.00) masă.(13.18,p=1.00) O(14.10,p=0.99) priză(14.32,p=1.00) încastrată(14.58,p=0.93) în(15.20,p=0.99) blat.(15.30,p=0.93)
-[16.26-22.86] Două prize și trei porturi USB. Și praful? Un capac glisant le acoperă când nu sunt folosite.
-    Două(16.26,p=0.97) prize(16.50,p=0.99) și(16.86,p=0.99) trei(17.02,p=0.92) porturi(17.30,p=1.00) USB.(17.64,p=0.99) Și(18.68,p=0.95) praful?(18.82,p=0.98) Un(20.06,p=0.77) capac(20.24,p=0.93) glisant(20.52,p=0.88) le(21.02,p=0.99) acoperă(21.22,p=0.99) când(21.58,p=0.98) nu(21.74,p=1.00) sunt(21.92,p=0.99) folosite.(22.08,p=1.00)
-[23.16-27.14] Telefoanele compatibile se încarcă fără fir, direct pe ea.
-    Telefoanele(23.16,p=0.98) compatibile(23.72,p=0.97) se(24.32,p=1.00) încarcă(24.56,p=0.98) fără(24.98,p=1.00) fir,(25.40,p=0.72) direct(25.92,p=0.99) pe(26.20,p=0.99) ea.(26.40,p=1.00)
-[27.14-30.06] Montajul îl face un electrician autorizat.
-    Montajul(27.14,p=0.98) îl(27.94,p=0.96) face(28.14,p=0.99) un(28.34,p=0.99) electrician(28.58,p=0.95) autorizat.(29.12,p=0.99)
-[30.32-34.46] Shedința începe în două minute. Laptopul nu mai e o problemă.
-    Shedința(30.32,p=0.78) începe(30.68,p=0.98) în(31.00,p=0.99) două(31.22,p=0.89) minute.(31.52,p=0.98) Laptopul(32.64,p=0.97) nu(33.08,p=0.99) mai(33.20,p=1.00) e(33.32,p=0.92) o(33.48,p=0.99) problemă.(33.80,p=0.99)
-[34.80-36.88] Trimite clipul celui care pregătește sala.
-    Trimite(34.80,p=0.92) clipul(35.08,p=0.98) celui(35.52,p=0.87) care(35.78,p=0.99) pregătește(36.02,p=1.00) sala.(36.60,p=1.00)
-[37.62-41.22] La Attent ALS alegem soluții simple pentru săl de ședință.
-    La(37.62,p=0.99) Attent(37.76,p=0.62) ALS(38.18,p=0.57) alegem(38.60,p=0.83) soluții(38.96,p=0.99) simple(39.40,p=0.98) pentru(39.74,p=0.99) săl(40.10,p=0.91) de(40.32,p=0.99) ședință.(40.44,p=0.94)
-[41.52-44.62] Alege o priză pentru blat pe attentales.ro
-    Alege(41.52,p=0.74) o(41.68,p=0.99) priză(41.84,p=0.98) pentru(42.06,p=1.00) blat(42.36,p=0.84) pe(42.72,p=0.71) attentales(43.12,p=0.62) .ro(43.70,p=0.99)
+[ 0.00- 8.44] Sădința începe în 2 minute, laptopul are 3%, iar singura priză e după dulap și începe căutarea.
+    Sădința(0.00,p=0.61) începe(0.86,p=0.95) în(1.18,p=0.99) 2(1.30,p=0.56) minute,(1.50,p=0.97) laptopul(2.66,p=0.81) are(3.20,p=0.98) 3%,(3.38,p=0.66) iar(4.46,p=0.97) singura(4.90,p=0.99) priză(5.32,p=0.99) e(5.92,p=0.78) după(6.14,p=0.99) dulap(6.36,p=0.76) și(7.06,p=0.48) începe(7.42,p=0.99) căutarea.(7.74,p=0.99)
+[ 8.74-16.38] Prelungitorul e sub masă, cablurile trec printre scaune, soluția stă chiar în masă, o priză încastrată în blat,
+    Prelungitorul(8.74,p=0.96) e(9.36,p=0.86) sub(9.46,p=0.98) masă,(9.70,p=0.99) cablurile(10.98,p=0.96) trec(11.50,p=0.99) printre(11.78,p=0.99) scaune,(12.08,p=0.97) soluția(13.18,p=0.99) stă(13.54,p=0.92) chiar(13.66,p=1.00) în(13.88,p=0.99) masă,(14.10,p=1.00) o(15.00,p=0.98) priză(15.20,p=1.00) încastrată(15.40,p=0.88) în(16.00,p=0.99) blat,(16.12,p=0.94)
+[17.04-23.76] două prize și trei porturi USB și praful? Un capac glisant le acoperă când nu sunt folosite.
+    două(17.04,p=0.82) prize(17.26,p=0.99) și(17.60,p=0.98) trei(17.78,p=0.75) porturi(18.06,p=0.99) USB(18.38,p=0.98) și(18.90,p=0.51) praful?(19.56,p=0.97) Un(20.84,p=0.93) capac(21.04,p=0.96) glisant(21.32,p=0.89) le(21.86,p=0.99) acoperă(22.02,p=0.99) când(22.36,p=0.96) nu(22.50,p=1.00) sunt(22.68,p=0.99) folosite.(22.84,p=1.00)
+[23.76-30.76] Telefoanele compatibile se încarcă fără fir, direct pe ea. Montajul îl face un electrician autorizat.
+    Telefoanele(23.76,p=0.96) compatibile(24.56,p=0.98) se(25.04,p=1.00) încarcă(25.22,p=0.88) fără(25.62,p=1.00) fir,(25.96,p=0.65) direct(26.44,p=0.98) pe(26.72,p=1.00) ea.(26.96,p=0.99) Montajul(28.00,p=1.00) îl(28.58,p=0.98) face(28.78,p=0.99) un(28.96,p=0.82) electrician(29.14,p=0.94) autorizat.(29.74,p=0.99)
+[31.04-34.68] Sădința începe în 2 minute, laptopul nu mai e o problemă.
+    Sădința(31.04,p=0.53) începe(31.36,p=0.95) în(31.64,p=0.98) 2(31.80,p=0.47) minute,(31.94,p=0.97) laptopul(33.04,p=0.89) nu(33.48,p=0.98) mai(33.58,p=0.98) e(33.66,p=0.62) o(33.74,p=0.98) problemă.(33.98,p=0.99)
+[35.06-37.02] Trimite clipul celui care pregătește sala.
+    Trimite(35.06,p=0.90) clipul(35.36,p=0.97) celui(35.78,p=0.90) care(36.02,p=0.99) pregătește(36.22,p=1.00) sala.(36.74,p=1.00)
+[37.98-41.58] La ATENTALES alegem soluții simple pentru săli de sădință.
+    La(37.98,p=0.99) ATENTALES(38.14,p=0.56) alegem(38.84,p=0.79) soluții(39.24,p=0.99) simple(39.70,p=0.98) pentru(40.08,p=0.99) săli(40.42,p=0.77) de(40.62,p=0.99) sădință.(40.76,p=0.72)
+[41.98-44.72] Alege o priză pentru blat pe www.atentales.ro
+    Alege(41.98,p=0.76) o(42.14,p=0.99) priză(42.30,p=0.97) pentru(42.48,p=0.99) blat(42.76,p=0.82) pe(43.06,p=0.55) www(43.22,p=0.50) .atentales(43.22,p=0.84) .ro(43.76,p=1.00)
