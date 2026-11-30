@@ -2,36 +2,16 @@
  "id": "AA_20261130_2030_PicioareIarna",
  "voce_id": "N2lVS1w4EtoT3dr4eOWO",
  "voce_masculina": true,
- "potrivire": 0.947,
+ "potrivire": 0.99,
  "probleme": [
   {
-   "scris": "cel amanat",
-   "auzit": "l mânat?",
-   "secunda": 25.12,
-   "p_min": 0.62,
-   "blocheaza": true
-  },
-  {
-   "scris": "gaseste",
-   "auzit": "Căsește",
-   "secunda": 43.44,
-   "p_min": 0.91,
-   "blocheaza": true
-  },
-  {
    "scris": "atentales",
-   "auzit": "etentales",
-   "secunda": 45.5,
-   "p_min": 0.48,
+   "auzit": "atentale",
+   "secunda": 43.72,
+   "p_min": 0.6,
    "blocheaza": true
   }
  ],
- "de_ascultat": [
-  {
-   "cuvant": "Un",
-   "secunda": 28.0,
-   "p": 0.21
-  }
- ],
+ "de_ascultat": [],
  "verdict": "respins"
 }

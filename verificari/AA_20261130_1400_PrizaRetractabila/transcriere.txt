@@ -1,16 +1,14 @@
-[ 0.00- 8.18] Toată lumea pune prelungitorul pe blat, ar trebui invers, priza în blat, dar întâi două lucruri simple.
-    Toată(0.00,p=0.90) lumea(0.68,p=1.00) pune(1.00,p=0.99) prelungitorul(1.18,p=0.76) pe(1.88,p=0.99) blat,(2.06,p=0.97) ar(2.72,p=0.99) trebui(2.86,p=0.99) invers,(3.30,p=0.97) priza(4.36,p=0.97) în(4.88,p=0.79) blat,(5.42,p=0.99) dar(6.10,p=0.98) întâi(6.38,p=0.96) două(7.04,p=0.88) lucruri(7.34,p=1.00) simple.(7.72,p=0.98)
-[ 8.86-15.28] Primul, pe blat rămân doar lucrurile de zi cu zi. Restul, intră în dulap, ca pe un birou bun.
-    Primul,(8.86,p=0.93) pe(9.74,p=0.99) blat(9.94,p=0.99) rămân(10.26,p=0.95) doar(10.64,p=0.99) lucrurile(10.88,p=1.00) de(11.36,p=0.99) zi(11.50,p=0.99) cu(11.64,p=1.00) zi.(11.80,p=1.00) Restul,(12.54,p=1.00) intră(13.16,p=0.82) în(13.48,p=0.94) dulap,(13.60,p=0.88) ca(14.22,p=1.00) pe(14.34,p=1.00) un(14.46,p=0.98) birou(14.60,p=0.88) bun.(14.86,p=1.00)
-[15.74-22.30] Al doilea, încărcătoarele stau într-un singur loc, nu între-i prize prin toată bucătăria.
-    Al(15.74,p=0.85) doilea,(15.94,p=0.94) încărcătoarele(17.42,p=0.99) stau(18.50,p=0.99) într(18.70,p=0.95) -un(18.96,p=1.00) singur(19.04,p=0.99) loc,(19.42,p=1.00) nu(20.28,p=0.99) între(20.44,p=0.64) -i(20.68,p=0.78) prize(20.88,p=0.96) prin(21.14,p=0.98) toată(21.36,p=1.00) bucătăria.(21.62,p=0.98)
-[22.80-29.40] Și partea inversă, o priză retractabilă iese din blat când ai nevoie, apoi se retrage complet.
-    Și(22.80,p=0.96) partea(23.04,p=0.98) inversă,(23.46,p=0.99) o(24.54,p=1.00) priză(24.76,p=0.96) retractabilă(25.02,p=0.97) iese(25.86,p=0.98) din(26.10,p=1.00) blat(26.38,p=0.99) când(26.68,p=0.85) ai(27.06,p=1.00) nevoie,(27.30,p=1.00) apoi(28.12,p=1.00) se(28.32,p=0.99) retrage(28.50,p=0.82) complet.(28.84,p=1.00)
-[29.40-34.10] Are trei prize, două porturi USB și încărcare wireless.
-    Are(29.40,p=0.77) trei(30.10,p=0.73) prize,(30.44,p=0.97) două(31.32,p=0.82) porturi(31.50,p=0.99) USB(31.96,p=0.99) și(32.52,p=0.92) încărcare(33.06,p=0.99) wireless.(33.50,p=0.92)
-[34.70-37.16] Telefonul stă pur și simplu deasupra.
-    Telefonul(34.70,p=0.99) stă(35.20,p=0.99) pur(35.44,p=0.97) și(35.66,p=0.98) simplu(35.78,p=1.00) deasupra.(36.24,p=0.98)
-[37.38-40.36] Trimite asta cuiva care încă ține prelungitorul pe blat.
-    Trimite(37.38,p=0.91) asta(37.68,p=0.99) cuiva(37.92,p=0.95) care(38.42,p=0.78) încă(38.74,p=0.98) ține(38.96,p=0.96) prelungitorul(39.18,p=0.93) pe(39.88,p=0.99) blat.(40.08,p=0.92)
-[40.98-43.82] Găsește prize retractabile pe atenteales.ro
-    Găsește(40.98,p=0.99) prize(41.42,p=1.00) retractabile(41.70,p=0.96) pe(42.30,p=1.00) atenteales(42.54,p=0.63) .ro(43.10,p=0.99)
+[ 0.00- 8.18] Toată lumea pune pelungitorul pe blat, ar trebui invers, priza în blat, dar întâi două lucruri simple.
+    Toată(0.00,p=0.94) lumea(0.68,p=1.00) pune(1.00,p=0.99) pelungitorul(1.18,p=0.79) pe(1.88,p=0.99) blat,(2.06,p=0.97) ar(2.72,p=0.99) trebui(2.86,p=0.99) invers,(3.30,p=0.97) priza(4.36,p=0.98) în(4.88,p=0.82) blat,(5.42,p=0.99) dar(6.12,p=0.98) întâi(6.38,p=0.96) două(7.04,p=0.88) lucruri(7.34,p=1.00) simple.(7.72,p=0.98)
+[ 8.90-15.28] Primul, pe blat rămân doar lucrurile de zi cu zi. Restul, intră în dulap, ca pe un birou bun.
+    Primul,(8.90,p=0.92) pe(9.74,p=0.99) blat(9.94,p=1.00) rămân(10.26,p=0.94) doar(10.64,p=0.99) lucrurile(10.88,p=1.00) de(11.36,p=1.00) zi(11.48,p=0.99) cu(11.64,p=1.00) zi.(11.80,p=1.00) Restul,(12.54,p=1.00) intră(13.16,p=0.83) în(13.48,p=0.95) dulap,(13.60,p=0.87) ca(14.22,p=1.00) pe(14.34,p=1.00) un(14.46,p=0.98) birou(14.60,p=0.88) bun.(14.86,p=1.00)
+[15.74-21.52] Al doilea, încărcătoarele stau într-un singur loc, nu în prize diferite, prin toată bucătăria.
+    Al(15.74,p=0.90) doilea,(15.94,p=0.95) încărcătoarele(16.76,p=0.99) stau(17.48,p=0.99) într(17.62,p=0.94) -un(17.86,p=1.00) singur(17.94,p=0.99) loc,(18.32,p=1.00) nu(19.16,p=0.99) în(19.28,p=0.94) prize(19.46,p=0.98) diferite,(19.68,p=0.99) prin(20.52,p=0.99) toată(20.66,p=1.00) bucătăria.(20.88,p=0.98)
+[22.00-28.48] Și partea inversă, o priză retractabilă iese din blat când ai nevoie, apoi se retrage complet.
+    Și(22.00,p=0.97) partea(22.16,p=0.99) inversă,(22.58,p=0.99) o(23.64,p=0.99) priză(23.84,p=0.96) retractabilă(24.14,p=0.98) iese(24.96,p=0.98) din(25.22,p=1.00) blat(25.48,p=0.99) când(25.82,p=0.87) ai(26.18,p=0.99) nevoie,(26.40,p=1.00) apoi(27.26,p=1.00) se(27.46,p=0.99) retrage(27.62,p=0.83) complet.(27.96,p=1.00)
+[28.48-36.28] Are 3 prize, 2 porturi USB și încărcare wireless. Telefonul stă pur și simplu deasupra.
+    Are(28.48,p=0.66) 3(29.22,p=0.45) prize,(29.50,p=0.96) 2(30.44,p=0.90) porturi(30.58,p=0.99) USB(31.08,p=0.98) și(31.64,p=0.56) încărcare(32.18,p=0.99) wireless.(32.62,p=0.90) Telefonul(33.80,p=0.99) stă(34.32,p=0.99) pur(34.56,p=0.97) și(34.78,p=0.99) simplu(34.92,p=1.00) deasupra.(35.36,p=0.98)
+[36.50-39.48] Trimite asta cuiva care încă ține prelungitorul pe blat.
+    Trimite(36.50,p=0.91) asta(36.78,p=0.99) cuiva(37.04,p=0.95) care(37.56,p=0.80) încă(37.86,p=0.99) ține(38.10,p=0.97) prelungitorul(38.30,p=0.92) pe(39.00,p=1.00) blat.(39.20,p=0.92)
+[40.20-43.16] Alege o priză retractabilă pe atentales.ro
+    Alege(40.20,p=0.73) o(40.44,p=0.99) priză(40.66,p=0.98) retractabilă(40.92,p=0.97) pe(41.68,p=0.99) atentales(41.88,p=0.70) .ro(42.50,p=0.99)
