@@ -19,7 +19,7 @@ CLIP = dict(
  hook_tip="cifra", tinta=524, voce_id="N2lVS1w4EtoT3dr4eOWO",
  personaj="femeie de ~45 de ani, păr lung închis la culoare cu fire argintii, împletit lejer într-o parte, cardigan bleumarin, pantaloni de casă în carouri",
  fapte=["vibrații și încălzire blândă", "3 tipuri de masaj, 3 moduri de vibrație", "3 trepte de încălzire, cu temperatură constantă", "fără fir, baterie reîncărcabilă 2500 mAh, până la 20 de utilizări după o încărcare", "exterior din ABS și material textil, gri"],
- aspect={"fundal_ai": {"model": "fal-ai/flux/schnell", "seed": 2030}},
+ aspect={"fundal_ai": {"model": "fal-ai/flux/schnell", "seed": 2030}, "titlu_cutie": True},
  scene=[
   dict(tip="hook", ilustratie=PROMPTURI["IL1"], ilustratie_personaj=False, eticheta="SEARA DE IARNĂ", culoare_eticheta="albastru",
        ecran="Primele 10 minute\n*decid toată seara*", marime_ecran=88,

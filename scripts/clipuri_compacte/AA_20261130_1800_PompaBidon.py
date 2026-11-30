@@ -19,7 +19,7 @@ CLIP = dict(
  hook_tip="recunoastere", tinta=539, voce_id="JBFqnCBsd6RMkjVDRZzb",
  personaj="femeie de ~40 de ani, bob scurt blond-platinat, ochelari rotunzi, cardigan lila tricotat peste tricou alb, pantaloni gri",
  fapte=["se montează direct pe bidon, umpli paharul sau ibricul fără să ridici bidonul", "acumulator, încărcare USB, fără priză", "buton tactil, 2 moduri, afișaj LED", "furtun din silicon", "bidoane de 5, 10, 15 și 20 l"],
- aspect={"fundal_ai": {"model": "fal-ai/flux/schnell", "seed": 1800}},
+ aspect={"fundal_ai": {"model": "fal-ai/flux/schnell", "seed": 1800}, "titlu_cutie": True},
  scene=[
   dict(tip="hook", ilustratie=PROMPTURI["IL1"], ilustratie_personaj=False, eticheta="ÎN FIECARE DIMINEAȚĂ", culoare_eticheta="coral",
        ecran="Bidonul de 20 l\n*nu e de ridicat zilnic*", marime_ecran=86,

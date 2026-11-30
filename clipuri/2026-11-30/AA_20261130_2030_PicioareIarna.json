@@ -34,7 +34,8 @@
    "model": "fal-ai/flux/schnell",
    "seed": 2030
   },
-  "pasi_y": 1120
+  "pasi_y": 1120,
+  "titlu_cutie": true
  },
  "scene": [
   {

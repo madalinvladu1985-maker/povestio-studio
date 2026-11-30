@@ -7,7 +7,7 @@ CLIP = {'id': 'AA_20261130_1600_TrusaColega', 'data': '2026-11-30', 'ora': '16:0
  'stare_txt': 'ezitarea la alegerea cadoului pentru o colegă, apoi bucuria de la petrecerea de la birou', 'stare': 'ezitare_cadou_colega',
  'registru': 'intrebari', 'hook_tip': 'greseala', 'tinta': 517, 'voce_id': '9BWtsMINqrJLrRacOk9x',
  'personaj': 'femeie de ~32 de ani, coadă joasă castanie cu breton, pulover muștar, pantaloni verde închis',
- 'aspect': {'fundal_ai': {'model': 'fal-ai/flux/schnell', 'seed': 1600}},
+ 'aspect': {'fundal_ai': {'model': 'fal-ai/flux/schnell', 'seed': 1600}, 'titlu_cutie': True},
  'fapte': ['trusă cu 3 aparate: perie cu aer cald, ondulator cu cilindru de 25 mm, placă de păr',
            'finisaj roz mat Peach Pearl',
            'în pachet: pieptene roz pentru descâlcire și 2 clame profesionale',
