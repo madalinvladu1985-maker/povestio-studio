@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261130_1200_UscatorButon",
+ "voce_id": "cgSgspJ2msm6clMCkdW9",
+ "voce_masculina": false,
+ "potrivire": 0.966,
+ "probleme": [
+  {
+   "scris": "l",
+   "auzit": "îl",
+   "secunda": 2.86,
+   "p_min": 0.8,
+   "blocheaza": false
+  },
+  {
+   "scris": "l",
+   "auzit": "îl",
+   "secunda": 31.3,
+   "p_min": 0.54,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

@@ -1,0 +1,24 @@
+[ 0.00- 3.78] Uscătorul tău are un buton pe care aproape nimeni nu îl apasă.
+    Uscătorul(0.00,p=0.85) tău(0.94,p=0.98) are(1.02,p=0.98) un(1.20,p=0.99) buton(1.42,p=0.92) pe(1.74,p=0.94) care(1.92,p=1.00) aproape(2.04,p=0.98) nimeni(2.42,p=0.99) nu(2.76,p=1.00) îl(2.86,p=0.80) apasă.(3.00,p=0.99)
+[ 3.96- 6.48] Și o piesă pe care n-ai curățat-o niciodată.
+    Și(3.96,p=0.91) o(4.06,p=0.87) piesă(4.22,p=0.94) pe(4.44,p=1.00) care(4.60,p=1.00) n(4.72,p=0.92) -ai(4.82,p=0.99) curățat(4.90,p=0.98) -o(5.30,p=1.00) niciodată.(5.42,p=0.99)
+[ 6.72- 8.94] Primul. Înainte de uscător, prosopul.
+    Primul.(6.72,p=0.91) Înainte(7.24,p=0.99) de(7.56,p=1.00) uscător,(7.68,p=0.92) prosopul.(8.34,p=0.93)
+[ 9.16-11.94] Apeși ușor, nu freci. Ca pe un pulover de lână.
+    Apeși(9.16,p=0.93) ușor,(9.48,p=0.99) nu(9.82,p=0.98) freci.(9.94,p=0.97) Ca(10.48,p=0.77) pe(10.62,p=0.99) un(10.74,p=0.96) pulover(10.86,p=0.67) de(11.14,p=0.99) lână.(11.34,p=0.94)
+[12.14-13.34] Apoi duza îngustă.
+    Apoi(12.14,p=1.00) duza(12.44,p=0.90) îngustă.(12.72,p=0.92)
+[13.98-16.74] Direcționează aerul. O ții spre rădăcină pentru volum.
+    Direcționează(13.98,p=0.99) aerul.(14.46,p=0.96) O(15.14,p=0.95) ții(15.32,p=0.97) spre(15.42,p=1.00) rădăcină(15.62,p=0.98) pentru(16.12,p=0.94) volum.(16.36,p=0.97)
+[17.26-19.26] Dar știi care e butonul? Aerul rece.
+    Dar(17.26,p=0.98) știi(17.46,p=0.98) care(17.62,p=0.99) e(17.76,p=0.95) butonul?(17.84,p=0.97) Aerul(18.58,p=0.81) rece.(19.00,p=0.96)
+[19.74-22.44] La final, câteva secunde de aer rece fixează coafura.
+    La(19.74,p=1.00) final,(19.90,p=1.00) câteva(20.30,p=1.00) secunde(20.56,p=0.98) de(20.86,p=1.00) aer(21.02,p=0.98) rece(21.20,p=0.97) fixează(21.48,p=0.96) coafura.(21.98,p=0.98)
+[22.94-25.12] Iar piesa uitată e filtrul din spate.
+    Iar(22.94,p=0.99) piesa(23.20,p=0.89) uitată(23.48,p=0.95) e(23.90,p=0.96) filtrul(24.02,p=0.83) din(24.44,p=1.00) spate.(24.66,p=0.99)
+[25.64-28.68] La uscătorul ăsta se detașează și se curăță ușor.
+    La(25.64,p=1.00) uscătorul(25.76,p=0.97) ăsta(26.32,p=0.99) se(26.54,p=0.85) detașează(26.70,p=0.94) și(27.32,p=0.99) se(27.44,p=1.00) curăță(27.66,p=0.99) ușor.(27.94,p=1.00)
+[28.68-32.10] Trimite asta cuiva care are pe uscător un buton pe care nu îl apasă.
+    Trimite(28.68,p=0.84) asta(29.16,p=0.98) cuiva(29.38,p=0.87) care(29.68,p=0.95) are(29.86,p=0.99) pe(30.00,p=1.00) uscător(30.16,p=0.75) un(30.50,p=0.99) buton(30.66,p=0.90) pe(30.90,p=0.99) care(31.04,p=1.00) nu(31.18,p=1.00) îl(31.30,p=0.54) apasă.(31.44,p=0.98)
+[32.40-35.34] Găsește uscătoare cu aer rece pe www.attentales.ro
+    Găsește(32.40,p=0.98) uscătoare(32.78,p=0.99) cu(33.32,p=1.00) aer(33.48,p=0.98) rece(33.70,p=0.98) pe(34.00,p=0.98) www(34.16,p=0.31) .attentales(34.16,p=0.74) .ro(34.70,p=0.98)
