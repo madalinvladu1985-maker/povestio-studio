@@ -1,0 +1,60 @@
+{
+  "id": "AA_20261130_1700_CadouPerieRotativa",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-30/AA_20261130_1700_CadouPerieRotativa.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "17:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Ascultă-mă înainte să cumperi iar prosoape pentru soacra ta. 🎁\nEa are grijă de toată lumea de sărbători, așa că ia-i ceva ce folosește în fiecare dimineață: o perie rotativă 4 în 1, care se rotește singură și vine în cutie de prezentare.\nAlege perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusoacra #coafuraacasa #craciun #atentales"
+    },
+    "instagram": {
+      "text": "Ascultă-mă înainte să cumperi iar prosoape pentru soacra ta. 🎁\nEa are grijă de toată lumea de sărbători, așa că ia-i ceva ce folosește în fiecare dimineață: o perie rotativă 4 în 1, care se rotește singură și vine în cutie de prezentare.\nAlege perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusoacra #coafuraacasa #craciun #atentales"
+    },
+    "facebook": {
+      "text": "Ascultă-mă înainte să cumperi iar prosoape pentru soacra ta. 🎁\nEa are grijă de toată lumea de sărbători, așa că ia-i ceva ce folosește în fiecare dimineață: o perie rotativă 4 în 1, care se rotește singură și vine în cutie de prezentare.\nAlege perii rotative pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1700_CadouPerieRotativa\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusoacra #coafuraacasa #craciun #atentales"
+    },
+    "threads": {
+      "text": "Ascultă-mă înainte să cumperi iar prosoape pentru soacra ta. 🎁\nEa are grijă de toată lumea de sărbători, așa că ia-i ceva ce folosește în fiecare dimineață: o perie rotativă 4 în 1, care se rotește singură și vine în cutie de prezentare.\nAlege perii rotative pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru soacră: ceva ce folosește în fiecare dimineață",
+      "descriere": "Ascultă-mă înainte să cumperi iar prosoape pentru soacra ta. 🎁\nEa are grijă de toată lumea de sărbători, așa că ia-i ceva ce folosește în fiecare dimineață: o perie rotativă 4 în 1, care se rotește singură și vine în cutie de prezentare.\nAlege perii rotative pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1700_CadouPerieRotativa\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadoul de Crăciun pentru soacra care are grijă de toată lumea 🎁 Perie rotativă 4 în 1, în cutie de prezentare. Alege perii rotative pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1700_CadouPerieRotativa"
+    },
+    "first_comment": "Etichetează prietena care are nevoie de pontul ăsta. 👀"
+  },
+  "produs": {
+    "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "fapte_din_fisa": [
+      "4 accesorii: duză concentratoare, perie pentru îndreptare, perie pentru volum, perie rotundă pentru bucle",
+      "rotație automată, în ambele direcții",
+      "2 trepte de aer cald și aer rece",
+      "design roz-auriu, cutie de prezentare"
+    ]
+  },
+  "actualizat": "2026-11-30T00:23:49+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 44.1,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261130_1700_CadouPerieRotativa.mp4",
+    "jpg": "AA_20261130_1700_CadouPerieRotativa.jpg",
+    "srt": "AA_20261130_1700_CadouPerieRotativa.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1700_CadouPerieRotativa.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1700_CadouPerieRotativa.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1700_CadouPerieRotativa.srt"
+}
