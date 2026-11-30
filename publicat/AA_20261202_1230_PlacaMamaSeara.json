@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261202_1230_PlacaMamaSeara",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-02/AA_20261202_1230_PlacaMamaSeara.json",
+  "programare": {
+    "data": "2026-12-02",
+    "ora": "12:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Mama nu cere nimic de Crăciun. Tocmai de aceea. 🎄 Alege placa cu patru coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #placadepar #coafuraacasa #atentales"
+    },
+    "instagram": {
+      "text": "Salvează pentru când îi cauți cadoul mamei. 🎄\nUn singur aparat pentru drept, bucle, creponat și valuri retro.\nPe ecran vede temperatura: 12 trepte, iar după o oră se oprește singur.\nAlege placa cu patru coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #placadepar #coafuraacasa #atentales"
+    },
+    "facebook": {
+      "text": "Înainte: părul prins în grabă cu o clamă, în fiecare dimineață, de ani de zile.\nAcum: o seară doar a ei, cu un aparat care face drept, bucle, creponat și valuri retro, pe un tub de 36 mm.\nAlege placa cu patru coafuri pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_1230_PlacaMamaSeara\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #placadepar #coafuraacasa #atentales"
+    },
+    "threads": {
+      "text": "Mamele sunt cele mai grele de surprins de Crăciun. Spun mereu „nu-mi trebuie nimic”. 🙂 La voi cum e?\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru mama: placă și ondulator 4 în 1",
+      "descriere": "4 coafuri dintr-un singur aparat. Cadou de Crăciun pentru mama: placă și ondulator de păr 4 în 1, tub de 36 mm, ecran LED cu 12 trepte de temperatură, oprire automată după 60 de minute. Alege placa cu patru coafuri pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_1230_PlacaMamaSeara\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadou de Crăciun pentru mama 🎄 Placă și ondulator 4 în 1: drept, bucle, creponat și valuri retro, tub de 36 mm, ecran cu 12 trepte. Alege placa cu patru coafuri pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_1230_PlacaMamaSeara"
+    },
+    "first_comment": "Care e momentul tău de liniște din zi? 🎄"
+  },
+  "produs": {
+    "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "fapte_din_fisa": [
+      "aparat 4 în 1: îndreptare, ondulare, creponare, valuri retro",
+      "tub de 36 mm cu glazură ceramică",
+      "12 trepte de temperatură, 120–230 °C, afișaj LED",
+      "oprire automată după 60 de minute",
+      "cablu rotativ 360°, blocarea plăcilor pentru depozitare"
+    ]
+  },
+  "actualizat": "2026-11-30T22:29:58+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 101 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 43.3,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261202_1230_PlacaMamaSeara.mp4",
+    "jpg": "AA_20261202_1230_PlacaMamaSeara.jpg",
+    "srt": "AA_20261202_1230_PlacaMamaSeara.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_1230_PlacaMamaSeara.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_1230_PlacaMamaSeara.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_1230_PlacaMamaSeara.srt"
+}
