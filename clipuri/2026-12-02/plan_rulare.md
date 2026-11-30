@@ -9,3 +9,10 @@ Registre (`studio.py registre`): 08:00 `umor` · 12:30 `soapta` · 17:00 `mit` �
   - Cristina Amza vorbește foarte rar: clipul a ieșit 71 s → text scurtat și voce schimbată pe **Corina Ioana** (43 s). Cristina Amza: doar texte scurte (~400 caractere) sau deloc.
 - Workflow-ul de randare: `scripts/sold_elevenlabs.py` primește 401 de la ElevenLabs (cheia nu are dreptul `user_read`?) → soldul nu se mai actualizează automat; două rulări paralele dau conflict la commit-ul manifestelor (se rezolvă la push-ul următor).
 - Rămân: 17:00 cadou (TikTok, registru `mit`, Andreea) și 20:30 prize (registru `poveste`, Bogdan Gamaleț). Cadouri încă bune: perie rotativă 4 în 1 (folosită ultima dată pe 30.11), perie rotundă cu husă (30.11). Ondulatorul afro: aproape toate pozele au promisiuni („perfecte”, „înainte/după”) → evită.
+
+## Stare după rularea de 00:13 (01.12) — 02.12: 2/4 programate
+- 08:00 PrizaPrelungitoareSala (v3, 41 s): IG/FB/YT/Threads 448568850 + TikTok separat 448568871 + Pinterest 448568896. Voce ok (potrivire 1.0).
+- 12:30 PlacaMamaSeara (v2, 43 s, Corina Ioana): IG/FB/YT/Threads 448569111 + Pinterest 448569129. Fără TikTok. Voce ok.
+- Zona sigură verificată pe câte 6 cadre la ambele.
+- Stiluri de descriere folosite: 08:00 TikTok `fraza_unica`, IG `lista_emoji`, FB `mini_poveste`, Threads `intrebare_deschisa`, YT `cautare`; 12:30 IG `salveaza`, FB `contrast`, Threads `conversatie`, YT `numar`. La 17:00 alege altele pe fiecare rețea.
+- Vocea pentru 17:00: Andreea (nu Corina Ioana, folosită la 12:30).
