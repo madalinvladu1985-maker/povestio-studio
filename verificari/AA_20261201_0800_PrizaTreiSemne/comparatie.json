@@ -1,0 +1,15 @@
+{
+ "id": "AA_20261201_0800_PrizaTreiSemne",
+ "voce_id": "JBFqnCBsd6RMkjVDRZzb",
+ "voce_masculina": true,
+ "potrivire": 0.995,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "3",
+   "secunda": 0.0,
+   "p": 0.45
+  }
+ ],
+ "verdict": "de_ascultat"
+}
