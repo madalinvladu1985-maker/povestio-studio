@@ -1,0 +1,235 @@
+{
+ "id": "AA_20261130_1800_PrizaMitBirou",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mit: priza din blat nu e doar pentru bucătărie; biroul de acasă, cu pozele produsului în 3 scene",
+ "stare_emotionala": "dezordinea de pe biroul de acasă, apoi ordinea",
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
+  "fapte_din_fisa": [
+   "1 priză Schuko, port USB-A și port USB-C PD 20 W",
+   "încărcare wireless 15 W pentru telefoanele compatibile",
+   "mecanism cu revenire lentă: se ridică și se retrage controlat, se ascunde complet în blat",
+   "panou din aliaj de aluminiu, argintiu",
+   "montaj încastrat în mobilier; legarea la rețea o face un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o priză retractabilă",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "18:00"
+ },
+ "tinta_caractere_voce": 540,
+ "voce_id": "pNInz6obpgDQGcFmaJgB",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 3018
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 35 with short wavy brown hair and light stubble, wearing a mustard-yellow hoodie and dark jeans, sits at a wooden home-office desk in a small living room in winter, looking skeptically at a modern kitchen counter visible in the background, a laptop and a plain coffee mug on his desk. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Priza din blat,\n*doar la bucătărie?*",
+   "marime_ecran": 90,
+   "efect": "intrebari",
+   "efect_poz": [
+    780,
+    760
+   ],
+   "voce": "Priza din blat e doar pentru bucătărie? Nu chiar. Are un loc mai bun.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 35 with short wavy brown hair and light stubble, wearing a mustard-yellow hoodie and dark jeans, looks annoyed at his cluttered home-office desk: a plain white extension cord lying next to the laptop, a phone charging on a long cable that hangs over the edge, tangled black wires. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.66,
+     1.2
+    ]
+   },
+   "eticheta": "ACUM",
+   "culoare_eticheta": "albastru",
+   "ecran": "Prelungitorul\n*lângă laptop*",
+   "marime_ecran": 96,
+   "voce": "Acasă, prelungitorul stă lângă laptop. Telefonul atârnă pe un cablu lung.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_617655eea0fef85446cf9a658393f1a1.jpg?v=1795130130",
+    "intreaga": true
+   },
+   "eticheta": "ADEVĂR",
+   "culoare_eticheta": "teal",
+   "ecran": "Priza intră\n*în biroul tău*",
+   "marime_ecran": 96,
+   "voce": "Adevărul. Priza poate intra chiar în blatul biroului. O priză, un port USB-C și unul USB-A.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0019ab5ef06def432701a52777b85f9c.jpg?v=1795130131",
+    "intreaga": true
+   },
+   "eticheta": "REVENIRE LENTĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Se ridică\n*și se ascunde*",
+   "marime_ecran": 96,
+   "voce": "Și cum dispare? Se ridică și coboară lent, controlat. Apoi stă complet în blat.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a5e07d38f6d9a74be66b0722b7a65d43.jpg?v=1795130130",
+    "intreaga": true
+   },
+   "eticheta": "FĂRĂ FIR",
+   "culoare_eticheta": "albastru",
+   "ecran": "Telefonul,\n*încărcat fără fir*",
+   "marime_ecran": 92,
+   "voce": "Telefoanele compatibile se încarcă fără fir, pe panou. Montajul îl face un electrician autorizat.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 35 with short wavy brown hair and light stubble, wearing a mustard-yellow hoodie and dark jeans, smiles relaxed at a clean, tidy wooden home-office desk, his phone lying on a small silver panel set flush into the desktop, the laptop plugged in neatly, no cables in sight, warm evening lamp light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui lucrează de acasă*",
+   "marime_ecran": 80,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Deci priza din blat nu e doar pentru bucătărie. Trimite clipul cuiva care lucrează de acasă. La Atent Ales alegem soluții simple pentru casă.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Biroul curat,\n*seara și dimineața.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o priză retractabilă",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege o priză retractabilă pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "USB-C și USB-A",
+     "wireless 15 W",
+     "revenire lentă"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "bărbat ~35 de ani, păr castaniu ondulat scurt, hanorac muștar",
+ "varianta": {
+  "hook_tip": "mit",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "ordine_birou_acasa",
+  "avatar": "omul care lucrează de acasă",
+  "unghi": "mit: priza din blat nu e doar pentru bucătărie; biroul de acasă, cu pozele produsului în 3 scene",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Mit: priza din blat e doar pentru bucătărie. 🔌\nAdevăr: o priză retractabilă intră și în biroul de acasă.\nSe ridică și coboară lent, apoi se ascunde complet în blat.\nAre priză, USB-C, USB-A și încărcare wireless de 15 W pentru telefoanele compatibile.\nAlege o priză retractabilă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#birouacasa #organizarebirou #cabluri #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "Mit: priza din blat e doar pentru bucătărie. 🔌\nAdevăr: o priză retractabilă intră și în biroul de acasă.\nSe ridică și coboară lent, apoi se ascunde complet în blat.\nAre priză, USB-C, USB-A și încărcare wireless de 15 W pentru telefoanele compatibile.\nAlege o priză retractabilă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#birouacasa #organizarebirou #cabluri #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "Mit: priza din blat e doar pentru bucătărie. 🔌\nAdevăr: o priză retractabilă intră și în biroul de acasă.\nSe ridică și coboară lent, apoi se ascunde complet în blat.\nAre priză, USB-C, USB-A și încărcare wireless de 15 W pentru telefoanele compatibile.\nAlege o priză retractabilă pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1800_PrizaMitBirou\nConținut realizat cu ajutorul AI.\n#birouacasa #organizarebirou #cabluri #amenajare #atentales"
+  },
+  "threads": {
+   "text": "Mit: priza din blat e doar pentru bucătărie. 🔌\nAdevăr: o priză retractabilă intră și în biroul de acasă.\nSe ridică și coboară lent, apoi se ascunde complet în blat.\nAre priză, USB-C, USB-A și încărcare wireless de 15 W pentru telefoanele compatibile.\nAlege o priză retractabilă pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Mit: priza din blat e doar pentru bucătărie. Biroul de acasă fără cabluri",
+   "descriere": "Mit: priza din blat e doar pentru bucătărie. 🔌\nAdevăr: o priză retractabilă intră și în biroul de acasă.\nSe ridică și coboară lent, apoi se ascunde complet în blat.\nAre priză, USB-C, USB-A și încărcare wireless de 15 W pentru telefoanele compatibile.\nAlege o priză retractabilă pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1800_PrizaMitBirou\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza din blat nu e doar pentru bucătărie 🔌 Priză retractabilă pentru birou, cu USB-C, USB-A și încărcare wireless de 15 W. Alege o priză retractabilă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1800_PrizaMitBirou"
+  },
+  "first_comment": "Unde ai pune tu o priză ascunsă în blat? 🤔"
+ },
+ "titlu_scurt": "Priza din blat, doar la bucătărie?",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
