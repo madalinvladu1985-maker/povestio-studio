@@ -1,0 +1,64 @@
+{
+  "id": "AA_DEMO_20261130_PerieRotundaMama",
+  "brand": "atentales",
+  "spec": "clipuri/demo/AA_DEMO_20261130_PerieRotundaMama.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "19:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+    },
+    "instagram": {
+      "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+    },
+    "facebook": {
+      "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PerieRotundaMama\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+    },
+    "threads": {
+      "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru mama: ce nu-ți cere niciodată",
+      "descriere": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PerieRotundaMama\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadoul de Crăciun pe care mama nu-l cere niciodată 🎁 Perie rotundă cu aer cald, 3 setări, în cutie de prezentare cu săculeț. Alege peria rotundă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PerieRotundaMama"
+    },
+    "first_comment": "Ce i-ai lua tu mamei anul ăsta? 🎄"
+  },
+  "produs": {
+    "handle": "perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa",
+    "url": "https://atentales.ro/products/perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-1.webp?v=1794145960",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-1.webp?v=1794145960",
+    "fapte_din_fisa": [
+      "perie cu aer cald 1200 W, cap oval de 75 mm",
+      "funcții: uscare, netezire, volum, finisare",
+      "3 setări din selectorul de pe mâner: aer rece, cald la viteză mică, cald la viteză mare",
+      "în pachet: săculeț de depozitare și cutie de prezentare",
+      "culoare roz pudrat cu accente champagne"
+    ]
+  },
+  "actualizat": "2026-11-30T09:35:05+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 106 cuvinte (ținta v3: 55–90).",
+    "7 secvențe de 5 cuvinte identice cu AA_20261127_1430_PerieAerCald."
+  ],
+  "durata_s": 45.2,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_DEMO_20261130_PerieRotundaMama.mp4",
+    "jpg": "AA_DEMO_20261130_PerieRotundaMama.jpg",
+    "srt": "AA_DEMO_20261130_PerieRotundaMama.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_DEMO_20261130_PerieRotundaMama.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_DEMO_20261130_PerieRotundaMama.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_DEMO_20261130_PerieRotundaMama.srt"
+}
