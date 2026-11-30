@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261130_2030_StylerScrisoare",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-30/AA_20261130_2030_StylerScrisoare.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "20:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Dragă Moș Crăciun, anul ăsta nu-mi mai aduce prosoape. 🎄\nPrimul rând: dimineți fără trei aparate pe chiuvetă.\nAl doilea: un singur aparat cu 7 accesorii, care usucă, netezește, dă volum și face bucle.\nAl treilea: 3 trepte de căldură, 3 de viteză și un ambalaj de cadou.\nAlege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #scrisoarecatremos #cadoupentruea #coafuraacasa #atentales"
+    },
+    "instagram": {
+      "text": "Dragă Moș Crăciun, anul ăsta nu-mi mai aduce prosoape. 🎄\nPrimul rând: dimineți fără trei aparate pe chiuvetă.\nAl doilea: un singur aparat cu 7 accesorii, care usucă, netezește, dă volum și face bucle.\nAl treilea: 3 trepte de căldură, 3 de viteză și un ambalaj de cadou.\nAlege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #scrisoarecatremos #cadoupentruea #coafuraacasa #atentales"
+    },
+    "facebook": {
+      "text": "Dragă Moș Crăciun, anul ăsta nu-mi mai aduce prosoape. 🎄\nPrimul rând: dimineți fără trei aparate pe chiuvetă.\nAl doilea: un singur aparat cu 7 accesorii, care usucă, netezește, dă volum și face bucle.\nAl treilea: 3 trepte de căldură, 3 de viteză și un ambalaj de cadou.\nAlege stylerul 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_StylerScrisoare\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #scrisoarecatremos #cadoupentruea #coafuraacasa #atentales"
+    },
+    "threads": {
+      "text": "Dragă Moș Crăciun, anul ăsta nu-mi mai aduce prosoape. 🎄\nPrimul rând: dimineți fără trei aparate pe chiuvetă.\nAl doilea: un singur aparat cu 7 accesorii, care usucă, netezește, dă volum și face bucle.\nAl treilea: 3 trepte de căldură, 3 de viteză și un ambalaj de cadou.\nAlege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Scrisoarea către Moș Crăciun: cadoul pentru ea, în trei rânduri",
+      "descriere": "Dragă Moș Crăciun, anul ăsta nu-mi mai aduce prosoape. 🎄\nPrimul rând: dimineți fără trei aparate pe chiuvetă.\nAl doilea: un singur aparat cu 7 accesorii, care usucă, netezește, dă volum și face bucle.\nAl treilea: 3 trepte de căldură, 3 de viteză și un ambalaj de cadou.\nAlege stylerul 7 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_StylerScrisoare\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Scrisoarea către Moș Crăciun: fără prosoape anul ăsta 🎄 Styler și uscător 7 în 1, cu bucle spre stânga și spre dreapta. Alege stylerul 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_StylerScrisoare"
+    },
+    "first_comment": "Ce ai scrie tu pe primul rând din scrisoare? 🎁"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "fapte_din_fisa": [
+      "styler și uscător 7 în 1, motor 1400 W",
+      "2 capete de ondulare automată, stânga și dreapta, cu efect Coandă",
+      "funcții: uscare, netezire, îndreptare, volum, ondulare",
+      "3 trepte de temperatură și 3 trepte de viteză",
+      "vine într-un ambalaj potrivit pentru cadou"
+    ]
+  },
+  "actualizat": "2026-11-30T10:35:44+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 104 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 45.7,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261130_2030_StylerScrisoare.mp4",
+    "jpg": "AA_20261130_2030_StylerScrisoare.jpg",
+    "srt": "AA_20261130_2030_StylerScrisoare.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_2030_StylerScrisoare.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_2030_StylerScrisoare.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_2030_StylerScrisoare.srt"
+}
