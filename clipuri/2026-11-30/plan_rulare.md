@@ -61,3 +61,16 @@ Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa
 - Total 30.11: 7/10. Rămân 15:30 (Matilda, `soapta`), 18:30 (prize, Callum, `umor`), 20:30 (Jessica, `contrast`) — pentru rularea de 10:13, înainte de ziua de 01.12.
 - fal.ai: tot 403 → hook-uri pe rezerva Pexels (31667566, 6245894).
 - Cadru refolosit cu motiv: 5745613 (fusese doar în demo-ul nepublicat CadouUscator).
+
+## Schimbare cerută de Mădălin, 30.11 ~09:40 (sesiunea de chat)
+- Motiv: vizualizări foarte mici de la trecerea la stilul mixt (TikTok 5 vizualizări la 19:30 și 20:30 pe 29.11; Instagram 0–16, renunțare în primele 3 s 67–100%).
+- Postările în stil mixt programate pentru azi (10:00, 11:30, 13:00, 14:00, 17:00) au fost trecute în CIORNĂ în Metricool (nu se publică; Mădălin le poate șterge). Spec-urile lor sunt mutate în `anulate/2026-11-30/`, manifestele au `status: anulat`.
+- `STOP.txt` pus în rădăcină: rulările automate nu creează și nu publică nimic până se șterge.
+- Programate în loc (Atent Ales 8391098, 5 rețele + Pinterest):
+  - 10:40 TEST stil mixt cu post-procesare (contrast +14%, luminozitate +3,5%, saturație +18%, decupare 2%, vignetă): peria rotativă, fișier `test_postprocesare/AA_20261130_1040_PerieRotativaTest.mp4`. Metricool 447320989 / Pinterest 447321015.
+  - 12:00 UscatorButon (ilustrații Figma, Jessica) 447310591 / 447310604
+  - 14:00 PrizaRetractabila (Figma, Daniel; voce refăcută 2×) 447339242 / 447339270
+  - 16:00 TrusaColega (ilustrații fal FLUX, Aria) 447326818 / 447326839
+  - 18:00 PompaBidon (FLUX, George; refăcut 2×) 447339299 / 447339326
+  - 20:30 PicioareIarna (FLUX; Callum a citit greșit „AtentAles” de 4 ori → voce Sarah) 447350113 / 447350139
+- Figma: creditele s-au terminat după 9 ilustrații (resetare 01.12 00:00 UTC). FLUX (fal-ai/flux/schnell) a mers; peste ilustrațiile FLUX se pune `titlu_cutie` (capul personajului ajunge sub titlu).
