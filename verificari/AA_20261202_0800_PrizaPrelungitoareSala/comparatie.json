@@ -1,0 +1,20 @@
+{
+ "id": "AA_20261202_0800_PrizaPrelungitoareSala",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "voce_masculina": true,
+ "potrivire": 1.0,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "și",
+   "secunda": 5.4,
+   "p": 0.08
+  },
+  {
+   "cuvant": "0",
+   "secunda": 28.58,
+   "p": 0.27
+  }
+ ],
+ "verdict": "de_ascultat"
+}

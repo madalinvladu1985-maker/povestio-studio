@@ -1,0 +1,22 @@
+[ 0.00- 6.56] Mama nu cere nimic de Crăciun, nici măcar 10 minute pentru ea, dar Decembrie are o seară, doar a ei.
+    Mama(0.00,p=0.66) nu(0.64,p=0.99) cere(0.82,p=0.89) nimic(1.06,p=0.99) de(1.42,p=1.00) Crăciun,(1.62,p=0.76) nici(2.24,p=1.00) măcar(2.38,p=0.99) 10(2.76,p=0.87) minute(3.04,p=0.94) pentru(3.42,p=0.99) ea,(3.78,p=0.99) dar(4.12,p=0.99) Decembrie(4.30,p=0.87) are(4.88,p=0.96) o(5.12,p=0.99) seară,(5.36,p=0.95) doar(5.82,p=0.91) a(6.02,p=0.97) ei.(6.20,p=0.95)
+[ 6.90-10.70] Dimineața, părul ei stă prins în grabă, o clamă, și pleacă.
+    Dimineața,(6.90,p=0.91) părul(7.56,p=0.97) ei(7.76,p=0.98) stă(7.94,p=0.97) prins(8.14,p=0.95) în(8.46,p=0.96) grabă,(8.70,p=0.95) o(9.14,p=0.98) clamă,(9.40,p=0.97) și(9.84,p=0.97) pleacă.(10.02,p=0.99)
+[10.94-12.66] Seara aceea, deschide cutia.
+    Seara(10.94,p=0.91) aceea,(11.18,p=0.98) deschide(11.84,p=0.98) cutia.(12.22,p=0.95)
+[12.88-16.36] Un aparat, drept, bucle, creponat, valuri retro.
+    Un(12.88,p=0.96) aparat,(13.00,p=0.97) drept,(13.84,p=0.98) bucle,(14.30,p=0.96) creponat,(14.70,p=0.96) valuri(15.46,p=0.81) retro.(15.86,p=0.98)
+[16.92-21.72] Valurile retro, ca în pozele ei vechi, tubul are 30 și 6 de milimetri.
+    Valurile(16.92,p=0.99) retro,(17.40,p=0.99) ca(18.00,p=1.00) în(18.10,p=0.98) pozele(18.22,p=0.97) ei(18.66,p=0.99) vechi,(18.82,p=0.98) tubul(19.28,p=0.99) are(19.60,p=0.99) 30(19.78,p=0.53) și(20.30,p=0.78) 6(20.46,p=0.96) de(20.88,p=0.80) milimetri.(21.10,p=0.91)
+[22.00-23.18] Și ce o liniștește?
+    Și(22.00,p=0.96) ce(22.22,p=0.93) o(22.34,p=0.85) liniștește?(22.46,p=0.99)
+[23.54-27.58] Ecranul, 12 trepte, după o oră se oprește singur.
+    Ecranul,(23.54,p=0.89) 12(24.12,p=0.97) trepte,(24.60,p=0.98) după(25.54,p=0.99) o(25.72,p=0.95) oră(25.96,p=0.98) se(26.14,p=0.85) oprește(26.30,p=0.99) singur.(26.74,p=0.99)
+[27.58-29.34] Mama nu cere nimic de Crăciun.
+    Mama(27.58,p=0.84) nu(27.94,p=1.00) cere(28.16,p=0.92) nimic(28.38,p=0.99) de(28.72,p=1.00) Crăciun.(28.92,p=0.74)
+[29.54-32.90] Tocmai de aceea, trimite clipul cuiva care îi caută darul.
+    Tocmai(29.54,p=0.90) de(29.88,p=0.99) aceea,(30.12,p=0.99) trimite(30.58,p=0.98) clipul(30.88,p=0.96) cuiva(31.34,p=0.92) care(31.68,p=0.98) îi(31.90,p=0.86) caută(32.10,p=0.90) darul.(32.50,p=0.95)
+[33.20-36.18] La Atent Ales am ales cadouri care se folosesc.
+    La(33.20,p=0.99) Atent(33.42,p=0.41) Ales(33.80,p=0.71) am(34.00,p=0.90) ales(34.20,p=1.00) cadouri(34.48,p=0.84) care(34.92,p=0.99) se(35.18,p=0.99) folosesc.(35.42,p=0.99)
+[36.44-39.50] Alege placa cu patru coafuri pe www.atentales.ro
+    Alege(36.44,p=0.73) placa(36.74,p=0.94) cu(37.06,p=1.00) patru(37.30,p=0.85) coafuri(37.66,p=0.96) pe(38.06,p=0.99) www(38.22,p=0.47) .atentales(38.22,p=0.89) .ro(38.80,p=0.96)
