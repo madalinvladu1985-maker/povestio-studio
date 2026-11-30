@@ -1,1 +1,137 @@
-[]
+[
+ {
+  "f0_hz": 123.1,
+  "nume": "M_Daniel_Mihai",
+  "id": "0okaJWIq26j9LWMEOE8N",
+  "fisier": "m_daniel_mihai.mp3",
+  "claritate": 0.92,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe attentales .ro",
+  "durata_s": 11.1
+ },
+ {
+  "f0_hz": 181.8,
+  "nume": "M_ZaTurk",
+  "id": "mKd8xk6RaHtL3G1oKomo",
+  "fisier": "m_zaturk.mp3",
+  "claritate": 0.91,
+  "transcriere": "Clientul intră în 2 minute. Laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blatpeatentales .ro",
+  "durata_s": 8.9
+ },
+ {
+  "f0_hz": 222.2,
+  "nume": "F_Andreea",
+  "id": "QtObtrglHRaER8xlDZsr",
+  "fisier": "f_andreea.mp3",
+  "claritate": 0.91,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentaless .ro.",
+  "durata_s": 10.1
+ },
+ {
+  "f0_hz": 183.9,
+  "nume": "F_Gabriela",
+  "id": "kZXTQfulCLOSFsxuZQHx",
+  "fisier": "f_gabriela.mp3",
+  "claritate": 0.907,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%, mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro",
+  "durata_s": 9.5
+ },
+ {
+  "f0_hz": 195.1,
+  "nume": "F_Cristina_Amza",
+  "id": "uRxQlQMA1BPSSdj5gXIK",
+  "fisier": "f_cristina_amza.mp3",
+  "claritate": 0.905,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alegi o priză pentru blat pe atentales .ro.",
+  "durata_s": 11.6
+ },
+ {
+  "f0_hz": 83.3,
+  "nume": "M_Bogdan_Gamalet",
+  "id": "NKQBjfoAhInP7Bjx6P7l",
+  "fisier": "m_bogdan_gamalet.mp3",
+  "claritate": 0.902,
+  "transcriere": "Clientul intră în două minute, laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro.",
+  "durata_s": 9.3
+ },
+ {
+  "f0_hz": 163.3,
+  "nume": "M_Liviu_Mihai",
+  "id": "Q1khAM9K4Mi6p5TK0ueC",
+  "fisier": "m_liviu_mihai.mp3",
+  "claritate": 0.901,
+  "transcriere": "Clientul intră în 2 minute, laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro",
+  "durata_s": 9.2
+ },
+ {
+  "f0_hz": 228.6,
+  "nume": "F_Corina_Ioana",
+  "id": "gbLy9ep70G3JW53cTzFC",
+  "fisier": "f_corina_ioana.mp3",
+  "claritate": 0.901,
+  "transcriere": "Clientul intră în 2 minute, laptopul are 3%, mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro",
+  "durata_s": 9.0
+ },
+ {
+  "f0_hz": 216.2,
+  "nume": "F_Corina_Capuccina",
+  "id": "RjgBjNgGkuZd49zyCxIq",
+  "fisier": "f_corina_capuccina.mp3",
+  "claritate": 0.898,
+  "transcriere": "Clientul intră în două minute, laptopul are 3%, mama nu îți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro.",
+  "durata_s": 9.5
+ },
+ {
+  "f0_hz": 186.0,
+  "nume": "F_Stela",
+  "id": "Qweusd8gxjdsP8dWKMSG",
+  "fisier": "f_stela.mp3",
+  "claritate": 0.896,
+  "transcriere": "Clientul intră în două minute, laptopul are 3%. Mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe www .attentales .ro",
+  "durata_s": 8.9
+ },
+ {
+  "f0_hz": 122.1,
+  "nume": "M_Claudiu",
+  "id": "HPdbgrGubKiBta6Pq21b",
+  "fisier": "m_claudiu.mp3",
+  "claritate": 0.885,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%. Mama nu își cere niciodată asta de Crăciun. Alege o priză pentru blat pe AtentAles .ro.",
+  "durata_s": 9.0
+ },
+ {
+  "f0_hz": 115.9,
+  "nume": "M_Serban_Popescu",
+  "id": "8nBBDfYxYXmDNaqTCxPH",
+  "fisier": "m_serban_popescu.mp3",
+  "claritate": 0.882,
+  "transcriere": "Clientul intră în două minute, laptopul are 3%, mama nu -ţi cere niciodată asta de Crăciun. Alege o priză pentru blat pe www .atentales .ro",
+  "durata_s": 10.4
+ },
+ {
+  "f0_hz": 225.4,
+  "nume": "F_Antonia",
+  "id": "3z9q8Y7plHbvhDZehEII",
+  "fisier": "f_antonia.mp3",
+  "claritate": 0.881,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%, mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro",
+  "durata_s": 10.3
+ },
+ {
+  "f0_hz": 132.2,
+  "nume": "M_Cristi_Romana",
+  "id": "sGcPNcpR5PikknzyXcy7",
+  "fisier": "m_cristi_romana.mp3",
+  "claritate": 0.87,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3%, mama nu -ți cere niciodată asta de Crăciun. Alege o priză pentru blat pe atentales .ro.",
+  "durata_s": 8.3
+ },
+ {
+  "f0_hz": 207.8,
+  "nume": "F_Ana_Maria",
+  "id": "urzoE6aZYmSRdFQ6215h",
+  "fisier": "f_ana_maria.mp3",
+  "claritate": 0.83,
+  "transcriere": "Clientul intră în două minute. Laptopul are 3 la sută. Mama nu își cere niciodată asta de Crăciun. Alege o priză pentru blap pe atent ales .ro",
+  "durata_s": 9.0
+ }
+]
