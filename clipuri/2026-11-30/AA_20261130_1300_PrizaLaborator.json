@@ -1,0 +1,219 @@
+{
+ "id": "AA_20261130_1300_PrizaLaborator",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "lista „3 semne”: laboratorul de informatică cu prelungitoare pe jos; al treilea semn e cel cu care te-ai obișnuit",
+ "stare_emotionala": "agitația din laborator, apoi ordinea pe care o observi abia după",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize standard",
+   "1 port USB-A și 1 port USB-C",
+   "încărcare wireless de 15 W pentru dispozitivele compatibile",
+   "sistem pop-up: rămâne ascunsă în blat când nu e folosită",
+   "montaj în orificiu de 120 mm; legarea la rețea o face un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o priză care se ascunde",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "13:00"
+ },
+ "tinta_caractere_voce": 509,
+ "voce_id": "onwK4e9ZLuTAKqWW03F9",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true,
+  "pauza_max": 0.2
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video_ai": {
+    "imagine": "a school computer lab with rows of desktop computers, several cheap white power strips lying on the grey floor between chair legs, tangled black cables, afternoon light through windows, photorealistic, vertical, no people, no text, no logos",
+    "miscare": "slow low dolly forward along the floor between the desks toward the power strips",
+    "seed": 1300
+   },
+   "video": {
+    "pexels": 31667566,
+    "x": 0.45
+   },
+   "eticheta": "3 SEMNE",
+   "culoare_eticheta": "coral",
+   "ecran": "3 semne\n*în laboratorul tău*",
+   "marime_ecran": 92,
+   "voce": "Trei semne că laboratorul tău de informatică are o problemă. Ultimul pare normal.",
+   "subtitlu": "3 semne că laboratorul tău de informatică are o problemă. Ultimul pare normal.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 9198246,
+    "x": 0.62,
+    "start": 3
+   },
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Prelungitoare\n*pe jos*",
+   "marime_ecran": 100,
+   "voce": "Primul. Prelungitoare pe jos, printre scaune.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 36398129,
+    "x": 0.4
+   },
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Telefonul\n*pe un fir lung*",
+   "marime_ecran": 96,
+   "voce": "Al doilea. Telefonul se încarcă pe un fir lung, peste masă.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6774384,
+    "x": 0.5
+   },
+   "eticheta": "3",
+   "culoare_eticheta": "coral",
+   "ecran": "Cablurile\n*pe care nu le mai vezi*",
+   "marime_ecran": 84,
+   "voce": "Și al treilea? Cablurile de pe masă. Nici nu le mai vezi.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cc06305181dfbc2a522981215e2d1d89.jpg?v=1795130130",
+    "intreaga": true
+   },
+   "eticheta": "ÎN BLAT",
+   "culoare_eticheta": "albastru",
+   "ecran": "Ascunsă\n*în blat*",
+   "marime_ecran": 96,
+   "voce": "O priză pop-up stă ascunsă în blat. Are trei prize, USB-A și USB-C.",
+   "subtitlu": "O priză pop-up stă ascunsă în blat. Are 3 prize, USB-A și USB-C.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129",
+    "intreaga": true
+   },
+   "eticheta": "FĂRĂ FIR",
+   "culoare_eticheta": "teal",
+   "ecran": "Telefonul\n*se încarcă deasupra*",
+   "marime_ecran": 90,
+   "voce": "Telefoanele compatibile se încarcă fără fir, pe capac.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 7648337,
+    "x": 0.5
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "coral",
+   "ecran": "Trimite clipul\n*profesorului de informatică*",
+   "marime_ecran": 80,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    700
+   ],
+   "voce": "Trei semne că laboratorul tău are o problemă. Trimite clipul profesorului de informatică. Atent Ales caută lucruri practice.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Masa liberă,\n*la fiecare oră.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o priză care se ascunde",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege o priză pop-up pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 prize",
+     "USB-A și USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "cadre reale Pexels (laborator, săli) + hook animat fal.ai",
+ "varianta": {
+  "hook_tip": "cifra",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "nevoie_de_ordine",
+  "avatar": "profesorul sau administratorul laboratorului de informatică",
+  "unghi": "lista „3 semne”: laboratorul de informatică cu prelungitoare pe jos; al treilea semn e cel cu care te-ai obișnuit",
+  "registru": "lista_rapida"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "3 semne că laboratorul tău de informatică are o problemă 🔌\n1️⃣ Prelungitoare pe jos, printre scaune.\n2️⃣ Telefonul la încărcat pe un fir lung, peste masă.\n3️⃣ Cablurile de pe masă, cu care te-ai obișnuit.\nO priză pop-up stă ascunsă în blat și iese doar când ai nevoie: 3 prize, USB-A, USB-C și încărcare wireless de 15 W.\nAlege o priză pop-up pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#laboratorinformatica #organizarebirou #cabluri #scoala #atentales"
+  },
+  "instagram": {
+   "text": "3 semne că laboratorul tău de informatică are o problemă 🔌\n1️⃣ Prelungitoare pe jos, printre scaune.\n2️⃣ Telefonul la încărcat pe un fir lung, peste masă.\n3️⃣ Cablurile de pe masă, cu care te-ai obișnuit.\nO priză pop-up stă ascunsă în blat și iese doar când ai nevoie: 3 prize, USB-A, USB-C și încărcare wireless de 15 W.\nAlege o priză pop-up pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#laboratorinformatica #organizarebirou #cabluri #scoala #atentales"
+  },
+  "facebook": {
+   "text": "3 semne că laboratorul tău de informatică are o problemă 🔌\n1️⃣ Prelungitoare pe jos, printre scaune.\n2️⃣ Telefonul la încărcat pe un fir lung, peste masă.\n3️⃣ Cablurile de pe masă, cu care te-ai obișnuit.\nO priză pop-up stă ascunsă în blat și iese doar când ai nevoie: 3 prize, USB-A, USB-C și încărcare wireless de 15 W.\nAlege o priză pop-up pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1300_PrizaLaborator\nConținut realizat cu ajutorul AI.\n#laboratorinformatica #organizarebirou #cabluri #scoala #atentales"
+  },
+  "threads": {
+   "text": "3 semne că laboratorul tău de informatică are o problemă 🔌\n1️⃣ Prelungitoare pe jos, printre scaune.\n2️⃣ Telefonul la încărcat pe un fir lung, peste masă.\n3️⃣ Cablurile de pe masă, cu care te-ai obișnuit.\nO priză pop-up stă ascunsă în blat și iese doar când ai nevoie: 3 prize, USB-A, USB-C și încărcare wireless de 15 W.\nAlege o priză pop-up pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "3 semne că laboratorul de informatică are o problemă cu cablurile",
+   "descriere": "3 semne că laboratorul tău de informatică are o problemă 🔌\n1️⃣ Prelungitoare pe jos, printre scaune.\n2️⃣ Telefonul la încărcat pe un fir lung, peste masă.\n3️⃣ Cablurile de pe masă, cu care te-ai obișnuit.\nO priză pop-up stă ascunsă în blat și iese doar când ai nevoie: 3 prize, USB-A, USB-C și încărcare wireless de 15 W.\nAlege o priză pop-up pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1300_PrizaLaborator\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "3 semne că laboratorul de informatică are nevoie de ordine 🔌 Priza pop-up stă ascunsă în blat: 3 prize, USB-A, USB-C și încărcare wireless de 15 W. Alege o priză pop-up pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1300_PrizaLaborator"
+  },
+  "first_comment": "Câte din cele 3 semne bifezi? 😅"
+ },
+ "titlu_scurt": "3 semne în laboratorul de informatică"
+}
