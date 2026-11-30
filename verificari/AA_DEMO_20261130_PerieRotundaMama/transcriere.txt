@@ -1,0 +1,28 @@
+[ 0.00- 4.06] Mama nu-ți cere niciodată asta de Crăciun, așa că ți-o spun eu.
+    Mama(0.00,p=0.76) nu(0.66,p=1.00) -ți(0.86,p=0.77) cere(1.02,p=0.82) niciodată(1.18,p=0.99) asta(1.68,p=0.97) de(1.90,p=0.99) Crăciun,(2.08,p=0.96) așa(3.18,p=0.97) că(3.38,p=0.99) ți(3.42,p=0.87) -o(3.52,p=0.97) spun(3.62,p=0.98) eu.(3.76,p=0.98)
+[ 4.66- 5.24] Trei motive.
+    Trei(4.66,p=0.58) motive.(4.90,p=0.97)
+[ 5.54- 7.30] Al treilea e în cutie.
+    Al(5.54,p=0.80) treilea(5.82,p=0.98) e(6.38,p=0.73) în(6.52,p=0.98) cutie.(6.64,p=0.93)
+[ 8.24-13.04] Primul, dimineața ține uscătorul într-o mână și peria în cealaltă și se grăbește.
+    Primul,(8.24,p=0.92) dimineața(8.70,p=0.99) ține(9.16,p=0.94) uscătorul(9.42,p=1.00) într(10.02,p=1.00) -o(10.22,p=1.00) mână(10.26,p=0.98) și(10.56,p=0.96) peria(10.80,p=0.98) în(11.12,p=0.96) cealaltă(11.26,p=0.98) și(11.90,p=0.53) se(12.12,p=1.00) grăbește.(12.32,p=0.99)
+[13.26-16.56] Al doilea, o pere cu aer cald le face pe amândouă.
+    Al(13.26,p=0.96) doilea,(13.46,p=0.99) o(14.26,p=0.91) pere(14.34,p=0.81) cu(14.48,p=1.00) aer(14.66,p=0.99) cald(14.80,p=1.00) le(15.18,p=0.99) face(15.36,p=0.99) pe(15.56,p=1.00) amândouă.(15.74,p=0.83)
+[16.92-18.74] Usucă, netezește și dă volum.
+    Usucă,(16.92,p=0.94) netezește(17.46,p=0.89) și(18.02,p=0.99) dă(18.16,p=1.00) volum.(18.30,p=0.96)
+[19.06-20.98] Are trei setări, alese din mâner.
+    Are(19.06,p=0.98) trei(19.24,p=0.91) setări,(19.52,p=0.99) alese(20.28,p=0.93) din(20.48,p=0.99) mâner.(20.66,p=0.82)
+[21.74-25.24] Aer rece, cald la viteză mică și cald la viteză mare.
+    Aer(21.74,p=0.61) rece,(22.02,p=0.98) cald(22.76,p=0.99) la(23.10,p=0.97) viteză(23.24,p=0.99) mică(23.56,p=1.00) și(23.98,p=0.96) cald(24.18,p=0.99) la(24.48,p=1.00) viteză(24.62,p=1.00) mare.(24.98,p=1.00)
+[25.82-29.14] Și al treilea motiv, vine în cutie de prezentare, cu săculeți.
+    Și(25.82,p=0.97) al(25.96,p=0.98) treilea(26.10,p=1.00) motiv,(26.40,p=0.99) vine(27.18,p=0.96) în(27.32,p=0.99) cutie(27.44,p=0.99) de(27.74,p=1.00) prezentare,(27.92,p=1.00) cu(28.50,p=0.99) săculeți.(28.62,p=0.83)
+[29.14-30.46] Nu mai cauți ambalaj.
+    Nu(29.14,p=0.94) mai(29.38,p=1.00) cauți(29.54,p=0.73) ambalaj.(29.78,p=0.85)
+[30.72-32.38] Mama nu-ți cere niciodată asta.
+    Mama(30.72,p=0.94) nu(30.90,p=1.00) -ți(31.12,p=0.83) cere(31.26,p=0.91) niciodată(31.42,p=0.99) asta.(32.02,p=0.98)
+[33.16-35.48] Trimite clipul cuiva care încă îi caută cadoul.
+    Trimite(33.16,p=0.90) clipul(33.48,p=0.96) cuiva(33.86,p=0.93) care(34.20,p=0.91) încă(34.40,p=0.95) îi(34.62,p=0.94) caută(34.84,p=0.83) cadoul.(35.14,p=0.85)
+[36.26-39.54] La Attent Atlas alegem cadouri care se folosesc.
+    La(36.26,p=1.00) Attent(36.54,p=0.72) Atlas(36.88,p=0.08) alegem(37.14,p=0.94) cadouri(37.60,p=0.95) care(38.16,p=0.95) se(38.46,p=0.99) folosesc.(38.66,p=0.99)
+[39.80-41.92] Alege pe iar o tundă pe attentales.ro.
+    Alege(39.80,p=0.81) pe(40.06,p=0.83) iar(40.20,p=0.82) o(40.34,p=0.34) tundă(40.48,p=0.96) pe(40.70,p=0.96) attentales(40.86,p=0.45) .ro.(41.34,p=0.99)

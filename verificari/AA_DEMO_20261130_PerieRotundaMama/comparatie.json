@@ -1,0 +1,45 @@
+{
+ "id": "AA_DEMO_20261130_PerieRotundaMama",
+ "voce_id": "XrExE9yKIg1WjnnlVkGX",
+ "voce_masculina": false,
+ "potrivire": 0.933,
+ "probleme": [
+  {
+   "scris": "perie",
+   "auzit": "pere",
+   "secunda": 14.34,
+   "p_min": 0.81,
+   "blocheaza": false
+  },
+  {
+   "scris": "saculet",
+   "auzit": "săculeți",
+   "secunda": 28.62,
+   "p_min": 0.83,
+   "blocheaza": false
+  },
+  {
+   "scris": "atentales",
+   "auzit": "Attent Atlas",
+   "secunda": 36.54,
+   "p_min": 0.08,
+   "blocheaza": true
+  },
+  {
+   "scris": "peria rotunda",
+   "auzit": "",
+   "secunda": 39.8,
+   "p_min": 0.0,
+   "blocheaza": true
+  },
+  {
+   "scris": "atentales",
+   "auzit": "iar o tundă pe",
+   "secunda": 40.2,
+   "p_min": 0.34,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
