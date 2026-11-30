@@ -2,7 +2,7 @@
  "id": "AA_20261201_1030_StylerMitRomantic",
  "voce_id": "XB0fDUnXU5powFXDhCwa",
  "voce_masculina": false,
- "potrivire": 0.951,
+ "potrivire": 0.957,
  "probleme": [
   {
    "scris": "cer cleste",
@@ -15,28 +15,28 @@
    "scris": "incepi",
    "auzit": "Incep",
    "secunda": 28.1,
-   "p_min": 0.85,
+   "p_min": 0.84,
    "blocheaza": false
   },
   {
-   "scris": "in unu",
-   "auzit": "si 9",
-   "secunda": 38.48,
-   "p_min": 0.14,
-   "blocheaza": true
+   "scris": "stylerul",
+   "auzit": "Styler ul",
+   "secunda": 37.64,
+   "p_min": 0.81,
+   "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "in",
    "secunda": 10.5,
-   "p": 0.43
+   "p": 0.4
   },
   {
    "cuvant": "Al",
    "secunda": 11.52,
-   "p": 0.17
+   "p": 0.12
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
