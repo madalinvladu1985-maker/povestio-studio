@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261130_2030_PicioareIarna",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-30/AA_20261130_2030_PicioareIarna.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "20:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nAlege un aparat pentru picioare pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales"
+    },
+    "instagram": {
+      "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nAlege un aparat pentru picioare pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales"
+    },
+    "facebook": {
+      "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nAlege un aparat pentru picioare pe AtentAles.ro. https://atentales.ro/collections/confort-masaj?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_PicioareIarna\nConținut realizat cu ajutorul AI.\n#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales"
+    },
+    "threads": {
+      "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nAlege un aparat pentru picioare pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Primele 10 minute acasă într-o seară de iarnă: 3 obiceiuri simple",
+      "descriere": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nAlege un aparat pentru picioare pe AtentAles.ro. https://atentales.ro/collections/confort-masaj?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_PicioareIarna\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Primele 10 minute acasă, iarna, decid toată seara ❄️ Trei obiceiuri simple, iar al treilea e pentru picioarele tale. Alege un aparat pentru picioare pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/confort-masaj?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_PicioareIarna"
+    },
+    "first_comment": "Tu ce faci primul lucru când ajungi acasă iarna? ☕"
+  },
+  "produs": {
+    "handle": "aparat-de-masaj-pentru-picioare-cu-incalzire-reincarcabil",
+    "url": "https://atentales.ro/products/aparat-de-masaj-pentru-picioare-cu-incalzire-reincarcabil",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2eb778b716ffe994472df79ca4feb09d.jpg?v=1795561352",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2eb778b716ffe994472df79ca4feb09d.jpg?v=1795561352",
+    "fapte_din_fisa": [
+      "vibrații și încălzire blândă",
+      "3 tipuri de masaj, 3 moduri de vibrație",
+      "3 trepte de încălzire, cu temperatură constantă",
+      "fără fir, baterie reîncărcabilă 2500 mAh, până la 20 de utilizări după o încărcare",
+      "exterior din ABS și material textil, gri"
+    ]
+  },
+  "actualizat": "2026-11-30T08:30:17+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Lipsește `registru` (felul în care vorbește clipul). Vezi `python studio.py registre <data> …`."
+  ],
+  "durata_s": 49.3,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261130_2030_PicioareIarna.mp4",
+    "jpg": "AA_20261130_2030_PicioareIarna.jpg",
+    "srt": "AA_20261130_2030_PicioareIarna.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_2030_PicioareIarna.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_2030_PicioareIarna.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_2030_PicioareIarna.srt"
+}
