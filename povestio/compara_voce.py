@@ -33,13 +33,17 @@ NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "
           "48": "patruzecisiopt", "100": "suta"}
 
 
+# forme scrise diferit pentru același număr (Whisper scrie „2” pentru „două”)
+ECHIV = {"doua": "doi", "una": "unu", "o": "o"}
+
+
 def _cuvinte(text: str):
     text = re.sub(r"(?i)atent\s+ales", "atentales", text)
     out = []
     for w in re.split(r"[\s\-.]+", text):
         n = _norm(w)
         if n:
-            out.append(NUMERE.get(n, n))
+            out.append(ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n)))
     return out
 
 
@@ -52,7 +56,10 @@ def _transcriere(cale: Path):
             for bucata in re.split(r"[\-.]+", m.group(1)):
                 n = _norm(bucata)
                 if n:
-                    out.append((NUMERE.get(n, n), float(m.group(2)), float(m.group(3)), bucata))
+                    cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))
+                    out.append((cuv, float(m.group(2)), float(m.group(3)), bucata))
+                    if "%" in bucata:   # Whisper scrie „3%” pentru „trei la sută” — nu e greșeală de pronunție
+                        out.extend([("la", float(m.group(2)), float(m.group(3)), "%"), ("suta", float(m.group(2)), float(m.group(3)), "%")])
     return out
 
 
