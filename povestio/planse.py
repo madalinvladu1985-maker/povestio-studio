@@ -101,8 +101,10 @@ class Plansa:
         for rand in randuri:
             bucati = rand.split("*")
             p2 = px; f = font(FONT_TITLU, p2, 900)
-            # zona sigură (30.11): titlul nu iese din x 120–960 → cel mult ~820 px lățime
-            while p2 > 50 and sum(f.getlength(b) for b in bucati) / S > min(latime, 820):
+            # zona sigură (30.11): titlul nu iese din x 120–960. Caseta (cutie) adaugă 30 px pe fiecare parte,
+            # marcajul galben ~18 px → textul are cel mult 780 px cu casetă, 800 px fără (01.12: titlurile lungi ieșeau cu ~13 px)
+            lim = 780 if cutie else 800
+            while p2 > 50 and sum(f.getlength(b) for b in bucati) / S > min(latime, lim):
                 p2 -= 2; f = font(FONT_TITLU, p2, 900)
             total = sum(f.getlength(b) for b in bucati) / S
             x = (W - total) / 2
