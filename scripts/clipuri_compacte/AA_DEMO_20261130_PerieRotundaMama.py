@@ -8,7 +8,7 @@ CLIP = {'id': 'AA_DEMO_20261130_PerieRotundaMama', 'data': '2026-11-30', 'ora': 
  'unghi': '3 motive pentru cadoul pe care mama nu-l cere niciodată; produsul arătat cu pozele de pe site în 3 scene',
  'avatar': 'fiica sau fiul care caută cadou de Crăciun pentru mama',
  'stare_txt': 'grija pentru mama, apoi bucuria dimineții de Crăciun', 'stare': 'grija_pentru_mama',
- 'registru': 'prietena', 'hook_tip': 'cadou_motiv', 'tinta': 560, 'voce_id': 'XrExE9yKIg1WjnnlVkGX',
+ 'registru': 'prietena', 'hook_tip': 'cadou_motiv', 'tinta': 560, 'voce_id': 'gbLy9ep70G3JW53cTzFC',
  'personaj': 'mama, ~58 de ani, bob scurt argintiu, cardigan roz prăfuit peste bluză crem',
  'aspect': {'fundal_ai': {'model': 'fal-ai/flux/schnell', 'seed': 3011}, 'titlu_cutie': True, 'pasi_y': 1120},
  'fapte': ['perie cu aer cald 1200 W, cap oval de 75 mm',
