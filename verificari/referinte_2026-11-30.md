@@ -49,3 +49,18 @@ Formula: **≤ 12 cuvinte, un lucru concret + miza**, apoi bucla deschisă într
 - **Prize:** voce masculină, ordine: Will (claritate 0,952 la test), Adam (0,949), Charlie, Daniel, George. Callum scos (citea greșit „AtentAles”).
 - **Cadouri:** altă voce feminină la fiecare clip: Corina, Lily, Aria, Sarah, Jessica, Alice, Charlotte, Laura. Matilda scoasă (30.11: „pere”, „Attent Atlas”).
 - Orice cuvânt greșit la o voce masculină = clipul nu se publică până nu trece.
+
+## Stilurile de descriere (textul postării) — alt stil la fiecare postare, adaptat pe rețea
+| Cod | Cum arată | Unde prinde cel mai bine |
+|---|---|---|
+| `fraza_unica` | O singură frază puternică (hook-ul reformulat) + CTA. Max. 150 de caractere. | TikTok |
+| `intrebare_deschisa` | Începe cu o întrebare pentru comentarii, răspunsul „e în clip”. | TikTok, Threads |
+| `lista_emoji` | Hook + 3 rânduri cu emoji (✅ / 🔌 / 🎁) + CTA. | Instagram |
+| `mini_poveste` | 2–3 propoziții la persoana a III-a (fără mărturie de client) + CTA. | Facebook |
+| `salveaza` | „Salvează pentru când…” pe primul rând, apoi 2 sfaturi. | Instagram, Pinterest |
+| `contrast` | „Înainte: … / Acum: …” pe două rânduri. | Instagram, Facebook |
+| `conversatie` | Ton de prieten, o părere + întrebare („Voi cum faceți?”). Fără hashtaguri în corp. | Threads |
+| `cautare` | Fraze pe care le caută oamenii („cadou de Crăciun pentru mama”, „priză încastrată în birou”). | YouTube, Pinterest |
+| `numar` | Primul rând = o cifră din fișă („7 accesorii.”, „15 W fără fir.”). | TikTok, Instagram |
+
+Reguli: prima linie se vede fără „mai mult” → acolo stă cârligul. TikTok scurt (≤ 150 caractere până la CTA). Facebook mai conversațional, cu linkul UTM. Threads fără ton de reclamă. YouTube: titlu cu cuvintele căutate. Fiecare text se termină cu „Conținut realizat cu ajutorul AI.”.

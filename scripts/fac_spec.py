@@ -35,6 +35,7 @@ prod = {"handle": p["handle"], "url": p["url"], "imagine_url": p["imagini"][C.ge
         "imagine_principala_url": p["imagini"][0], "fapte_din_fisa": C["fapte"]}
 for k in ("imagine_zona", "imagine_punct"):
     if k in C: prod[k] = C[k]
+def T(retea): return C.get("texte", {}).get(retea, corp)
 spec = {
  "id": cid, "brand": BRAND, "versiune_motor": 4,
  "unghi_marketing": C["unghi"], "stare_emotionala": C["stare_txt"],
@@ -50,11 +51,12 @@ spec = {
               "categorie": C["categorie"], "stil": "poveste_ilustrata", "stare": C["stare"],
               "avatar": C.get("avatar", ""), "unghi": C.get("unghi", ""), "registru": C.get("registru", "")},
  "platforme": {
-  "tiktok": {"text": f"{corp}\n{AI}\n{tags}"},
-  "instagram": {"text": f"{corp}\n{AI}\n{tags}"},
-  "facebook": {"text": f"{corp} {utm('facebook')}\n{AI}\n{tags}"},
-  "threads": {"text": f"{corp}\n{AI}"},
-  "youtube": {"titlu": C["titlu_yt"], "descriere": f"{corp} {utm('youtube')}\n{AI}"},
+  # 30.11 (Mădălin): text diferit pe fiecare rețea, în stilul care prinde acolo (C["texte"][retea]); altfel textul comun
+  "tiktok": {"text": f"{T('tiktok')}\n{AI}\n{tags}"},
+  "instagram": {"text": f"{T('instagram')}\n{AI}\n{tags}"},
+  "facebook": {"text": f"{T('facebook')} {utm('facebook')}\n{AI}\n{tags}"},
+  "threads": {"text": f"{T('threads')}\n{AI}"},
+  "youtube": {"titlu": C["titlu_yt"], "descriere": f"{T('youtube')} {utm('youtube')}\n{AI}"},
   "pinterest": {"text": f"{C['text_pin']} {AI}", "link": utm("pinterest")},
   "first_comment": C["comentariu"]},
  "titlu_scurt": C["titlu"],

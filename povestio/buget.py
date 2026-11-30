@@ -140,7 +140,7 @@ def tinte_zi(zi: date | str):
         f = r.uniform(0.90, 1.10)
         baza = min(medie / CREDIT_PE_CARACTER, MEDIE_OPTIMA_CAR)
         car = int(max(MIN_CAR, min(MAX_CAR, baza * f_zi * f)))
-        out.append({"ora": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "caractere_voce": car, "credite": round(car * (1.0 if TIPURI_SLOT.get(s) == "prize" else CREDIT_PE_CARACTER)),
+        out.append({"ora": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "tiktok": s in (_PROG or {}).get("tiktok", SLOTURI), "caractere_voce": car, "credite": round(car * (1.0 if TIPURI_SLOT.get(s) == "prize" else CREDIT_PE_CARACTER)),
                     "secunde_voce_aprox": round(car / CARACTERE_PE_SECUNDA)})
     return {"zi": zi.isoformat(), "numar_clipuri": n, "motiv_numar": motiv, "sursa_sold": sursa, "credite_ramase": ramase, "resetare": reset.isoformat(),
             "clipuri_ramase": clipuri_ramase, "medie_credite_pe_clip": round(medie), "sloturi": out,

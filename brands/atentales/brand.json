@@ -146,26 +146,25 @@
   "program": {
     "sloturi": [
       "08:00",
-      "10:30",
-      "13:00",
-      "15:30",
-      "18:00",
+      "12:30",
+      "17:00",
       "20:30"
     ],
     "tipuri": {
       "08:00": "prize",
-      "10:30": "cadou",
-      "13:00": "prize",
-      "15:30": "cadou",
-      "18:00": "prize",
-      "20:30": "cadou"
+      "12:30": "cadou",
+      "17:00": "cadou",
+      "20:30": "prize"
     },
-    "minim": 3,
-    "renunta_in_ordine": [
-      "15:30",
-      "13:00",
-      "10:30"
+    "tiktok": [
+      "08:00",
+      "17:00"
     ],
-    "nota": "Aprobat de Mădălin pe 30.11: 6 clipuri/zi, 3 cadouri de Crăciun + 3 prize încorporabile, alternate, la ~2,5 h distanță; ultimul la 20:30."
+    "minim": 2,
+    "renunta_in_ordine": [
+      "20:30",
+      "12:30"
+    ],
+    "nota": "Mădălin 30.11 (seara): 4 clipuri/zi (2 prize + 2 cadouri) pe Instagram, Facebook, YouTube, Threads, Pinterest; pe TikTok doar 2: 08:00 (priză) și 17:00 (cadou)."
   }
 }
