@@ -2,13 +2,13 @@
  "id": "AA_20261130_2030_PicioareIarna",
  "voce_id": "N2lVS1w4EtoT3dr4eOWO",
  "voce_masculina": true,
- "potrivire": 0.99,
+ "potrivire": 0.985,
  "probleme": [
   {
    "scris": "atentales",
-   "auzit": "etentales",
-   "secunda": 44.04,
-   "p_min": 0.54,
+   "auzit": "ataretales",
+   "secunda": 44.14,
+   "p_min": 0.71,
    "blocheaza": true
   }
  ],

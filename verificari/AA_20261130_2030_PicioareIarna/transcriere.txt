@@ -22,11 +22,11 @@
     Zece(21.08,p=0.80) minute(21.42,p=0.99) doar(21.68,p=0.99) pentru(22.00,p=1.00) tine.(22.32,p=1.00)
 [23.24-26.56] Și al treilea, pe care îl tot amâni, picioarele tale.
     Și(23.24,p=0.97) al(23.38,p=0.99) treilea,(23.64,p=1.00) pe(24.32,p=1.00) care(24.42,p=1.00) îl(24.62,p=0.99) tot(24.78,p=0.92) amâni,(25.00,p=0.94) picioarele(25.66,p=0.99) tale.(26.32,p=0.92)
-[26.56-30.56] Un aparat pentru picioare cu vibrații și încălzire blândă.
-    Un(26.56,p=0.60) aparat(27.16,p=0.97) pentru(27.58,p=1.00) picioare(27.94,p=0.97) cu(28.60,p=0.94) vibrații(28.82,p=0.88) și(29.42,p=0.99) încălzire(29.60,p=0.99) blândă.(30.20,p=0.94)
-[31.30-35.56] Are trei trepte de încălzire și merge fără fir, pe baterie reîncărcabilă.
-    Are(31.30,p=0.97) trei(31.44,p=0.80) trepte(31.80,p=0.99) de(32.12,p=1.00) încălzire(32.28,p=1.00) și(32.88,p=0.99) merge(33.12,p=0.97) fără(33.46,p=1.00) fir,(33.90,p=0.63) pe(34.36,p=0.99) baterie(34.44,p=1.00) reîncărcabilă.(35.06,p=0.99)
+[26.56-31.04] Un aparat pentru picioare, cu vibrații și încălzire blândă.
+    Un(26.56,p=0.63) aparat(27.16,p=0.97) pentru(27.58,p=1.00) picioare,(27.94,p=0.97) cu(28.74,p=1.00) vibrații(28.86,p=0.85) și(29.42,p=0.98) încălzire(29.60,p=0.99) blândă.(30.20,p=0.95)
+[31.28-35.56] Are trei trepte de încălzire și merge fără fir, pe baterie reîncărcabilă.
+    Are(31.28,p=0.97) trei(31.44,p=0.76) trepte(31.82,p=0.99) de(32.12,p=1.00) încălzire(32.28,p=1.00) și(32.88,p=0.98) merge(33.12,p=0.97) fără(33.46,p=1.00) fir,(33.90,p=0.66) pe(34.36,p=0.99) baterie(34.44,p=1.00) reîncărcabilă.(35.06,p=0.99)
 [36.60-41.34] Salvează clipul pentru primele 10 minute acasă, chiar din seara asta.
-    Salvează(36.60,p=0.99) clipul(37.08,p=0.96) pentru(37.58,p=0.95) primele(38.02,p=1.00) 10(38.50,p=0.85) minute(38.78,p=0.97) acasă,(39.14,p=0.99) chiar(40.06,p=1.00) din(40.22,p=1.00) seara(40.46,p=0.97) asta.(40.80,p=0.99)
-[42.00-46.14] Alege un aparat pentru picioare pe etentales.ro
-    Alege(42.00,p=0.84) un(42.24,p=0.99) aparat(42.42,p=1.00) pentru(42.78,p=1.00) picioare(43.10,p=0.99) pe(43.70,p=0.85) etentales(44.04,p=0.54) .ro(45.14,p=0.99)
+    Salvează(36.60,p=0.99) clipul(37.08,p=0.96) pentru(37.58,p=0.88) primele(38.02,p=1.00) 10(38.52,p=0.86) minute(38.78,p=0.96) acasă,(39.14,p=0.99) chiar(40.22,p=1.00) din(40.22,p=1.00) seara(40.44,p=0.95) asta.(40.80,p=0.99)
+[42.00-46.34] Alege un aparat pentru picioare, pe www.ataretales.ro
+    Alege(42.00,p=0.84) un(42.24,p=0.97) aparat(42.42,p=1.00) pentru(42.78,p=1.00) picioare,(43.10,p=0.99) pe(44.02,p=0.98) www(44.14,p=0.65) .ataretales(44.14,p=0.71) .ro(45.10,p=0.99)
