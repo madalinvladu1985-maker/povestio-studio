@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261201_2030_PrizaPatruIncarcatoare",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-01/AA_20261201_2030_PrizaPatruIncarcatoare.json",
+  "programare": {
+    "data": "2026-12-01",
+    "ora": "20:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Câte încărcătoare ai pe birou acum? 😅 Alege priza ascunsă în blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#birouacasa #organizarebirou #cabluri #prizaincorporabila #atentales"
+    },
+    "instagram": {
+      "text": "5 în 1. Și se ascunde în blat. 🔌\nApeși și urcă: 3 prize, un port USB-A și unul USB-C.\nSus încarcă telefonul fără fir, la 15 W.\nCând termini, o apeși înapoi și biroul rămâne liber.\nAlege priza ascunsă în blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#birouacasa #organizarebirou #cabluri #prizaincorporabila #atentales"
+    },
+    "facebook": {
+      "text": "Înainte: patru încărcătoare pe birou și o seară pe săptămână sub masă, cu lanterna, după o priză liberă.\nAcum: o priză care urcă din blat când o apeși, cu 3 prize, USB-A, USB-C și încărcare fără fir de 15 W. Când termini, o apeși înapoi.\nAlege priza ascunsă în blat pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_2030_PrizaPatruIncarcatoare\nConținut realizat cu ajutorul AI.\n#birouacasa #organizarebirou #cabluri #prizaincorporabila #atentales"
+    },
+    "threads": {
+      "text": "Recunosc: am stat mai mult sub birou decât la birou săptămâna asta. 😅 Voi câte prelungitoare aveți sub masă?\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Priză încastrabilă pop-up pentru birou: fără încărcătoare peste tot",
+      "descriere": "Priză pop-up încastrabilă în birou: 3 prize, USB-A, USB-C și încărcare wireless 15 W, ascunsă în blat când nu o folosești. Idee pentru biroul de acasă. Alege priza ascunsă în blat pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_2030_PrizaPatruIncarcatoare\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Biroul de acasă fără încărcătoare peste tot 🔌 Priză pop-up care stă ascunsă în blat, cu 3 prize, USB-A, USB-C și încărcare fără fir de 15 W. Alege priza ascunsă în blat pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_2030_PrizaPatruIncarcatoare"
+    },
+    "first_comment": "Recunoaște: și la tine sunt cel puțin trei încărcătoare pe birou? 😅"
+  },
+  "produs": {
+    "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+    "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+    "fapte_din_fisa": [
+      "priză pop-up încastrabilă 5 în 1: 3 prize, un port USB-A, un port USB-C, încărcare wireless 15 W",
+      "sistem pop-up: rămâne ascunsă în blat când nu e folosită",
+      "prize până la 2500 W; USB-A 2,4 A / 12 W",
+      "montaj în orificiu de 120 mm în blat",
+      "finisaj negru mat"
+    ]
+  },
+  "actualizat": "2026-11-30T18:32:52+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 101 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 44.8,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261201_2030_PrizaPatruIncarcatoare.mp4",
+    "jpg": "AA_20261201_2030_PrizaPatruIncarcatoare.jpg",
+    "srt": "AA_20261201_2030_PrizaPatruIncarcatoare.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-01/AA_20261201_2030_PrizaPatruIncarcatoare.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-01/AA_20261201_2030_PrizaPatruIncarcatoare.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-01/AA_20261201_2030_PrizaPatruIncarcatoare.srt"
+}
