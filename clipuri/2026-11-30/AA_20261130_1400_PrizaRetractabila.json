@@ -1,0 +1,300 @@
+{
+ "id": "AA_20261130_1400_PrizaRetractabila",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "toată lumea pune prelungitorul pe blat, ar trebui invers: priza în blat; 2 sfaturi de ordine + priza retractabilă la final",
+ "stare_emotionala": "nevoia de ordine, apoi mulțumirea unui blat curat",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-alba",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+  "fapte_din_fisa": [
+   "3 prize, 2 porturi USB (18 W), încărcare wireless 15 W",
+   "se retrage complet în blat, pentru o suprafață curată",
+   "montaj într-o gaură de 125 mm, în blaturi de 8–60 mm",
+   "finisaj alb",
+   "montajul conform instrucțiunilor; pentru conectare se recomandă un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o priză retractabilă",
+  "categorie": "Prize pentru bucătărie",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 529,
+ "voce_id": "onwK4e9ZLuTAKqWW03F9",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "TOATĂ LUMEA FACE ASTA",
+   "culoare_eticheta": "coral",
+   "ecran": "Prelungitorul pe blat?\n*Invers.*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.26
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "voce": "Toată lumea pune prelungitorul pe blat. Ar trebui invers. Priza, în blat. Dar întâi, două lucruri simple.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/7ad24969-c5ff-431e-a701-c993c7f93be1.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Pe blat,\n*doar ce folosești zilnic*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.62,
+     1.22
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Restul, în dulap",
+     "x": 540,
+     "y": 520,
+     "latime": 480,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Pe blat rămân doar lucrurile de zi cu zi. Restul intră în dulap. Ca pe un birou bun.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/bf22026a-760f-4440-8078-e899b9f38781.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Încărcătoarele,\n*într-un singur loc*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.46,
+     0.6,
+     1.02
+    ]
+   },
+   "etichete": [
+    {
+     "text": "NU: în trei prize diferite",
+     "x": 540,
+     "y": 500,
+     "latime": 700
+    },
+    {
+     "text": "DA: un singur colț",
+     "x": 540,
+     "y": 620,
+     "latime": 520,
+     "accent": true
+    }
+   ],
+   "voce": "Al doilea. Încărcătoarele stau într-un singur loc. Nu în trei prize prin toată bucătăria.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/eb686350-a8f7-48b8-bfe1-5d7de11000cf.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "INVERS",
+   "culoare_eticheta": "coral",
+   "ecran": "Priza iese\n*doar când o chemi*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.24
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Se retrage complet în blat",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Și partea inversă? O priză retractabilă iese din blat când ai nevoie. Apoi se retrage complet.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/d2ad4c9d-8397-4b9a-b34a-881a5327f442.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "DETALIUL",
+   "culoare_eticheta": "albastru",
+   "ecran": "Telefonul\n*se încarcă deasupra*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.3
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.05
+    ]
+   },
+   "etichete": [
+    {
+     "text": "3 prize · 2 USB · wireless",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Are trei prize, două porturi USB și încărcare wireless. Telefonul stă pur și simplu deasupra.",
+   "subtitlu": "Are 3 prize, 2 porturi USB și încărcare wireless. Telefonul stă pur și simplu deasupra.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/d2ad4c9d-8397-4b9a-b34a-881a5327f442.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui ține prelungitorul pe blat*",
+   "marime_ecran": 76,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Trimite asta cuiva care încă ține prelungitorul pe blat.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/eb686350-a8f7-48b8-bfe1-5d7de11000cf.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Blatul curat,\n*priza ascunsă*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o priză retractabilă",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește prize retractabile pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 prize",
+     "2 USB",
+     "Wireless 15 W"
+    ],
+    "buton": "Găsește-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~35 de ani, piele închisă la culoare, păr afro natural scurt, cercei mici aurii, pulover cărămiziu reiat, blugi închiși",
+ "varianta": {
+  "hook_tip": "invers",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "nevoie_ordine",
+  "avatar": "",
+  "unghi": "toată lumea pune prelungitorul pe blat, ar trebui invers: priza în blat; 2 sfaturi de ordine + priza retractabilă la final",
+  "registru": ""
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Toată lumea pune prelungitorul pe blat. Ar trebui invers. 🏡\n1. Pe blat rămân doar lucrurile de zi cu zi.\n2. Încărcătoarele stau într-un singur loc.\n3. Priza intră în blat: o priză retractabilă iese când ai nevoie și se retrage complet.\nGăsește prize retractabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebucatarie #bucatariemoderna #casaorganizata #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "Toată lumea pune prelungitorul pe blat. Ar trebui invers. 🏡\n1. Pe blat rămân doar lucrurile de zi cu zi.\n2. Încărcătoarele stau într-un singur loc.\n3. Priza intră în blat: o priză retractabilă iese când ai nevoie și se retrage complet.\nGăsește prize retractabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebucatarie #bucatariemoderna #casaorganizata #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "Toată lumea pune prelungitorul pe blat. Ar trebui invers. 🏡\n1. Pe blat rămân doar lucrurile de zi cu zi.\n2. Încărcătoarele stau într-un singur loc.\n3. Priza intră în blat: o priză retractabilă iese când ai nevoie și se retrage complet.\nGăsește prize retractabile pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1400_PrizaRetractabila\nConținut realizat cu ajutorul AI.\n#organizarebucatarie #bucatariemoderna #casaorganizata #amenajare #atentales"
+  },
+  "threads": {
+   "text": "Toată lumea pune prelungitorul pe blat. Ar trebui invers. 🏡\n1. Pe blat rămân doar lucrurile de zi cu zi.\n2. Încărcătoarele stau într-un singur loc.\n3. Priza intră în blat: o priză retractabilă iese când ai nevoie și se retrage complet.\nGăsește prize retractabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Prelungitorul pe blatul din bucătărie? Fă invers: priza în blat",
+   "descriere": "Toată lumea pune prelungitorul pe blat. Ar trebui invers. 🏡\n1. Pe blat rămân doar lucrurile de zi cu zi.\n2. Încărcătoarele stau într-un singur loc.\n3. Priza intră în blat: o priză retractabilă iese când ai nevoie și se retrage complet.\nGăsește prize retractabile pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1400_PrizaRetractabila\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Prelungitorul pe blat? Invers 🏡 Două reguli simple de ordine și o priză care se retrage complet în blat. Găsește prize retractabile pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1400_PrizaRetractabila"
+  },
+  "first_comment": "La tine câte încărcătoare stau acum pe blat? 😅"
+ },
+ "titlu_scurt": "Prelungitorul pe blat? Invers."
+}
