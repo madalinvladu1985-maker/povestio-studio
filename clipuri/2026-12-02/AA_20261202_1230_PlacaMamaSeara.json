@@ -1,0 +1,231 @@
+{
+ "id": "AA_20261202_1230_PlacaMamaSeara",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "ritualul liniștit al mamei care nu cere nimic de Crăciun; placa și ondulatorul 4 în 1 arătat cu pozele de pe site în 3 scene (cele 4 coafuri, valurile retro, ecranul LED)",
+ "stare_emotionala": "oboseala liniștită a mamei care se ocupă de toți, apoi o seară doar a ei",
+ "produs": {
+  "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "fapte_din_fisa": [
+   "aparat 4 în 1: îndreptare, ondulare, creponare, valuri retro",
+   "tub de 36 mm cu glazură ceramică",
+   "12 trepte de temperatură, 120–230 °C, afișaj LED",
+   "oprire automată după 60 de minute",
+   "cablu rotativ 360°, blocarea plăcilor pentru depozitare"
+  ]
+ },
+ "cta": {
+  "sus": "Caută placa cu patru coafuri",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-02",
+  "ora": "12:30"
+ },
+ "tinta_caractere_voce": 605,
+ "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 4472
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 56 with shoulder-length ash-blonde hair, small pearl earrings, wearing a soft lilac knitted cardigan over a cream blouse, sits alone at a tidy kitchen table late in the evening, holding a warm mug of tea with both hands, eyes half closed, a quiet tired smile; the dishes are done, a small decorated Christmas tree with soft fairy lights glows by the window, snow falling outside. She is shown full-body and fairly small, far from the camera, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.15
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "eticheta": "SEARA",
+   "culoare_eticheta": "coral",
+   "ecran": "Mama nu cere\n*nimic de Crăciun*",
+   "marime_ecran": 88,
+   "voce": "Mama nu cere nimic de Crăciun. Nici măcar zece minute pentru ea. Dar decembrie are o seară. Doar a ei.",
+   "subtitlu": "Mama nu cere nimic de Crăciun. Nici măcar 10 minute pentru ea. Dar decembrie are o seară. Doar a ei.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 56 with shoulder-length ash-blonde hair, small pearl earrings, wearing a soft lilac knitted cardigan over a cream blouse, stands in a small hallway on a winter morning, putting on a grey wool coat in a hurry, her hair pulled back quickly with a plain hair clip, a scarf in one hand and keys in the other, a calm but rushed expression, soft blue morning light from a window. She is shown full-body and fairly small, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.66,
+     1.2
+    ]
+   },
+   "eticheta": "DIMINEAȚA",
+   "culoare_eticheta": "albastru",
+   "ecran": "Clamă. Fular.\n*Și pleacă.*",
+   "marime_ecran": 92,
+   "voce": "Dimineața, părul ei stă prins în grabă. O clamă. Un fular. Și pleacă. De ani de zile, la fel.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-2.webp?v=1794145870",
+    "intreaga": true
+   },
+   "eticheta": "UN SINGUR APARAT",
+   "culoare_eticheta": "teal",
+   "ecran": "Un aparat.\n*Patru coafuri.*",
+   "marime_ecran": 96,
+   "voce": "Seara aceea. Deschide cutia. Un singur aparat. Drept. Bucle. Creponat. Valuri retro.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-6.webp?v=1794145870",
+    "intreaga": true
+   },
+   "eticheta": "VALURI RETRO",
+   "culoare_eticheta": "coral",
+   "ecran": "Valuri moi,\n*ca altădată*",
+   "marime_ecran": 96,
+   "voce": "Valurile retro. Ca în pozele ei vechi. Tubul are treizeci și șase de milimetri.",
+   "subtitlu": "Valurile retro. Ca în pozele ei vechi. Tubul are 36 de milimetri.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-8.webp?v=1794145869",
+    "intreaga": true
+   },
+   "eticheta": "ECRANUL",
+   "culoare_eticheta": "albastru",
+   "ecran": "Douăsprezece trepte,\n*pe ecran*",
+   "marime_ecran": 84,
+   "voce": "Și ce o liniștește? Ecranul. Vede temperatura. Douăsprezece trepte. Iar după o oră, aparatul se oprește singur.",
+   "subtitlu": "Și ce o liniștește? Ecranul. Vede temperatura. 12 trepte. Iar după o oră, aparatul se oprește singur.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 56 with shoulder-length ash-blonde hair, small pearl earrings, wearing a soft lilac knitted cardigan over a cream blouse, now with soft retro waves in her ash-blonde hair, sits by a window on a calm winter evening, wrapped in a cream blanket, holding a mug of tea, smiling gently at her reflection in the glass, a decorated Christmas tree with warm lights beside her, snow outside. She is shown full-body and fairly small, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "O seară\n*doar a ei*",
+   "marime_ecran": 92,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Mama nu cere nimic de Crăciun. Tocmai de aceea. Trimite clipul cuiva care îi caută darul. La Atent Ales am ales cadouri care se folosesc.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "O seară liniștită,\n*doar a ei.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută placa cu patru coafuri",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege placa cu patru coafuri pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "4 coafuri",
+     "tub 36 mm",
+     "12 trepte"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   },
+   "subtitlu": "Alege placa cu 4 coafuri pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie ~56 de ani, păr blond-cenușiu până la umeri, cercei mici cu perlă, cardigan lila",
+ "varianta": {
+  "hook_tip": "nu_cere",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "dorinta_de_liniste",
+  "avatar": "fiul / fiica care caută cadou pentru mama",
+  "unghi": "ritualul liniștit al mamei care nu cere nimic de Crăciun; placa și ondulatorul 4 în 1 arătat cu pozele de pe site în 3 scene (cele 4 coafuri, valurile retro, ecranul LED)",
+  "registru": "soapta"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Mama nu cere nimic de Crăciun. Tocmai de aceea. 🎄 Alege placa cu patru coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #placadepar #coafuraacasa #atentales"
+  },
+  "instagram": {
+   "text": "Salvează pentru când îi cauți cadoul mamei. 🎄\nUn singur aparat pentru drept, bucle, creponat și valuri retro.\nPe ecran vede temperatura: 12 trepte, iar după o oră se oprește singur.\nAlege placa cu patru coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #placadepar #coafuraacasa #atentales"
+  },
+  "facebook": {
+   "text": "Înainte: părul prins în grabă cu o clamă, în fiecare dimineață, de ani de zile.\nAcum: o seară doar a ei, cu un aparat care face drept, bucle, creponat și valuri retro, pe un tub de 36 mm.\nAlege placa cu patru coafuri pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_1230_PlacaMamaSeara\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #placadepar #coafuraacasa #atentales"
+  },
+  "threads": {
+   "text": "Mamele sunt cele mai grele de surprins de Crăciun. Spun mereu „nu-mi trebuie nimic”. 🙂 La voi cum e?\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru mama: placă și ondulator 4 în 1",
+   "descriere": "4 coafuri dintr-un singur aparat. Cadou de Crăciun pentru mama: placă și ondulator de păr 4 în 1, tub de 36 mm, ecran LED cu 12 trepte de temperatură, oprire automată după 60 de minute. Alege placa cu patru coafuri pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_1230_PlacaMamaSeara\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru mama 🎄 Placă și ondulator 4 în 1: drept, bucle, creponat și valuri retro, tub de 36 mm, ecran cu 12 trepte. Alege placa cu patru coafuri pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_1230_PlacaMamaSeara"
+  },
+  "first_comment": "Care e momentul tău de liniște din zi? 🎄"
+ },
+ "titlu_scurt": "Mama nu cere nimic de Crăciun"
+}
