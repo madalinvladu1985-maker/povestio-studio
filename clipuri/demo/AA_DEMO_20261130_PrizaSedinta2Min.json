@@ -56,15 +56,15 @@
    },
    "eticheta": "SALA DE ȘEDINȚE",
    "culoare_eticheta": "coral",
-   "ecran": "Ședința începe\n*în 2 minute*",
+   "ecran": "Clientul intră\n*în 2 minute*",
    "marime_ecran": 92,
    "efect": "intrebari",
    "efect_poz": [
     780,
     760
    ],
-   "voce": "Ședința începe în două minute. Laptopul are trei la sută. Iar singura priză e după dulap.",
-   "subtitlu": "Ședința începe în 2 minute. Laptopul are 3%. Iar singura priză e după dulap.",
+   "voce": "Clientul intră în două minute. Laptopul are trei la sută. Iar singura priză e după dulap.",
+   "subtitlu": "Clientul intră în 2 minute. Laptopul are 3%. Iar singura priză e după dulap.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -160,15 +160,15 @@
     560,
     900
    ],
-   "voce": "Ședința începe în două minute? Laptopul nu mai e o problemă. Trimite clipul celui care pregătește sala. La Atent Ales alegem soluții simple pentru săli de ședință.",
-   "subtitlu": "Ședința începe în 2 minute? Laptopul nu mai e o problemă. Trimite clipul celui care pregătește sala. La Atent Ales alegem soluții simple pentru săli de ședință.",
+   "voce": "Clientul intră în două minute? Laptopul nu mai e o problemă. Trimite clipul celui care pregătește sala. La Atent Ales alegem soluții simple pentru birouri.",
+   "subtitlu": "Clientul intră în 2 minute? Laptopul nu mai e o problemă. Trimite clipul celui care pregătește sala. La Atent Ales alegem soluții simple pentru birouri.",
    "pauza": 0.2,
    "decor": "hartie"
   },
   {
    "tip": "cta",
    "decor": "hartie",
-   "ecran": "Masa curată,\n*la orice ședință.*",
+   "ecran": "Masa curată,\n*la orice întâlnire.*",
    "marime_ecran": 80,
    "produs": {
     "x": 540,
@@ -210,20 +210,20 @@
  },
  "platforme": {
   "tiktok": {
-   "text": "Ședința începe în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#saladesedinte #organizarebirou #birou #cabluri #atentales"
+   "text": "Clientul intră în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#saladesedinte #organizarebirou #birou #cabluri #atentales"
   },
   "instagram": {
-   "text": "Ședința începe în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#saladesedinte #organizarebirou #birou #cabluri #atentales"
+   "text": "Clientul intră în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#saladesedinte #organizarebirou #birou #cabluri #atentales"
   },
   "facebook": {
-   "text": "Ședința începe în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PrizaSedinta2Min\nConținut realizat cu ajutorul AI.\n#saladesedinte #organizarebirou #birou #cabluri #atentales"
+   "text": "Clientul intră în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PrizaSedinta2Min\nConținut realizat cu ajutorul AI.\n#saladesedinte #organizarebirou #birou #cabluri #atentales"
   },
   "threads": {
-   "text": "Ședința începe în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+   "text": "Clientul intră în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
   },
   "youtube": {
-   "titlu": "Ședința începe în 2 minute și laptopul e descărcat: soluția din blat",
-   "descriere": "Ședința începe în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PrizaSedinta2Min\nConținut realizat cu ajutorul AI."
+   "titlu": "Clientul intră în 2 minute și laptopul e descărcat: soluția din blat",
+   "descriere": "Clientul intră în 2 minute. Laptopul are 3%. Iar singura priză e după dulap. 🔌\n1. Prelungitorul sub masă, cablurile printre scaune.\n2. Soluția: o priză încastrată în blat, cu 2 prize și 3 porturi USB.\n3. Capac glisant contra prafului și încărcare wireless Qi pentru telefoanele compatibile.\nAlege o priză pentru blat pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PrizaSedinta2Min\nConținut realizat cu ajutorul AI."
   },
   "pinterest": {
    "text": "Sala de ședințe fără cabluri pe jos 🔌 Priză încastrată în blat: 2 prize, 3 porturi USB, încărcare wireless Qi și capac glisant. Alege o priză pentru blat pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
@@ -231,7 +231,7 @@
   },
   "first_comment": "Unde e priza în sala voastră de ședințe? 😅"
  },
- "titlu_scurt": "Ședința începe în 2 minute",
+ "titlu_scurt": "Clientul intră în 2 minute",
  "voce_setari": {
   "elevenlabs_model": "eleven_multilingual_v2"
  }
