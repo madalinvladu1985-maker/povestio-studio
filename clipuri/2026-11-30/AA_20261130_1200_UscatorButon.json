@@ -1,0 +1,297 @@
+{
+ "id": "AA_20261130_1200_UscatorButon",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "butonul uitat de pe uscător (aerul rece) + piesa uitată (filtrul detașabil); uscătorul doar la final",
+ "stare_emotionala": "curiozitate, apoi mândria unei coafuri reușite acasă",
+ "produs": {
+  "handle": "uscator-de-par-profesional-2200-w-motor-ac-roz",
+  "url": "https://atentales.ro/products/uscator-de-par-profesional-2200-w-motor-ac-roz",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-uscator-de-par-profesional-2200-w-motor-ac-roz-1.webp?v=1794146045",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-uscator-de-par-profesional-2200-w-motor-ac-roz-1.webp?v=1794146045",
+  "fapte_din_fisa": [
+   "1800–2200 W, motor 15.500 rpm",
+   "aer cald și rece alternativ; aer rece pentru fixarea coafurii",
+   "2 trepte de viteză, 3 trepte de temperatură",
+   "duză concentratoare pentru flux direcționat și volum la rădăcină",
+   "filtru de aer detașabil, ușor de curățat"
+  ]
+ },
+ "cta": {
+  "sus": "Caută un uscător cu aer rece",
+  "categorie": "Uscătoare de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-uscatoare"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "12:00"
+ },
+ "tinta_caractere_voce": 538,
+ "voce_id": "cgSgspJ2msm6clMCkdW9",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "BUTONUL UITAT",
+   "culoare_eticheta": "coral",
+   "ecran": "Butonul pe care\n*nimeni nu-l apasă*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.55,
+     0.66,
+     1.26
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    820
+   ],
+   "voce": "Uscătorul tău are un buton pe care aproape nimeni nu-l apasă. Și o piesă pe care n-ai curățat-o niciodată.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/aba1cfe1-64cd-4175-a948-d646f964aaec.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Întâi prosopul.\n*Apeși, nu freci.*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.62,
+     1.22
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Ca pe un pulover de lână",
+     "x": 540,
+     "y": 520,
+     "latime": 680,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Înainte de uscător, prosopul. Apeși ușor, nu freci. Ca pe un pulover de lână.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/74e1db0d-1a21-4794-8b2a-1d2bd67248b3.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Duza îngustă,\n*spre rădăcină*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.48,
+     0.62,
+     1.25
+    ],
+    "la": [
+     0.52,
+     0.58,
+     1.02
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Pentru volum",
+     "x": 540,
+     "y": 520,
+     "latime": 420,
+     "accent": true
+    }
+   ],
+   "voce": "Apoi duza îngustă. Direcționează aerul. O ții spre rădăcină, pentru volum.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/78a0c766-9578-4bb0-aaa7-4677cb90566c.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "AER RECE",
+   "culoare_eticheta": "albastru",
+   "ecran": "La final,\n*câteva secunde de rece*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.6,
+     0.62,
+     1.3
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.08
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Fixează coafura",
+     "x": 540,
+     "y": 520,
+     "latime": 480,
+     "accent": true
+    }
+   ],
+   "voce": "Dar știi care e butonul? Aerul rece. La final, câteva secunde de aer rece fixează coafura.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/aba1cfe1-64cd-4175-a948-d646f964aaec.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "fara_personaj": true,
+   "eticheta": "PIESA UITATĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Filtrul din spate\n*se scoate*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.24
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Detașabil, ușor de curățat",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Iar piesa uitată e filtrul din spate. La uscătorul ăsta se detașează și se curăță ușor.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/ed7fe1f3-fc26-4c84-972f-4b431ce4fa92.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui n-a apăsat butonul*",
+   "marime_ecran": 80,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Trimite asta cuiva care are pe uscător un buton pe care nu-l apasă.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/da20ff88-edb5-4d2b-b3e6-325aacff7be3.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Butonul de rece\n*nu mai e uitat*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un uscător cu aer rece",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește uscătoare cu aer rece pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "2200 W",
+     "3 temperaturi",
+     "Filtru detașabil"
+    ],
+    "buton": "Găsește-l pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~30 de ani, păr lung creț castaniu-roșcat, pistrui, hanorac larg verde-salvie, colanți crem",
+ "varianta": {
+  "hook_tip": "buton_uitat",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-uscatoare",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "",
+  "unghi": "butonul uitat de pe uscător (aerul rece) + piesa uitată (filtrul detașabil); uscătorul doar la final",
+  "registru": ""
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uscătorul tău are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Întâi prosopul: apeși ușor, nu freci.\n2. Duza îngustă, spre rădăcină, pentru volum.\n3. La final, câteva secunde de aer rece fixează coafura.\nȘi nu uita filtrul din spate: se scoate și se curăță ușor.\nGăsește uscătoare cu aer rece pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #ingrijireaparului #parcret #uscatordepar #atentales"
+  },
+  "instagram": {
+   "text": "Uscătorul tău are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Întâi prosopul: apeși ușor, nu freci.\n2. Duza îngustă, spre rădăcină, pentru volum.\n3. La final, câteva secunde de aer rece fixează coafura.\nȘi nu uita filtrul din spate: se scoate și se curăță ușor.\nGăsește uscătoare cu aer rece pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #ingrijireaparului #parcret #uscatordepar #atentales"
+  },
+  "facebook": {
+   "text": "Uscătorul tău are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Întâi prosopul: apeși ușor, nu freci.\n2. Duza îngustă, spre rădăcină, pentru volum.\n3. La final, câteva secunde de aer rece fixează coafura.\nȘi nu uita filtrul din spate: se scoate și se curăță ușor.\nGăsește uscătoare cu aer rece pe AtentAles.ro. https://atentales.ro/collections/par-uscatoare?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1200_UscatorButon\nConținut realizat cu ajutorul AI.\n#coafuraacasa #ingrijireaparului #parcret #uscatordepar #atentales"
+  },
+  "threads": {
+   "text": "Uscătorul tău are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Întâi prosopul: apeși ușor, nu freci.\n2. Duza îngustă, spre rădăcină, pentru volum.\n3. La final, câteva secunde de aer rece fixează coafura.\nȘi nu uita filtrul din spate: se scoate și se curăță ușor.\nGăsește uscătoare cu aer rece pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Butonul de pe uscător pe care aproape nimeni nu-l apasă (și piesa uitată)",
+   "descriere": "Uscătorul tău are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Întâi prosopul: apeși ușor, nu freci.\n2. Duza îngustă, spre rădăcină, pentru volum.\n3. La final, câteva secunde de aer rece fixează coafura.\nȘi nu uita filtrul din spate: se scoate și se curăță ușor.\nGăsește uscătoare cu aer rece pe AtentAles.ro. https://atentales.ro/collections/par-uscatoare?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1200_UscatorButon\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Butonul de pe uscător pe care aproape nimeni nu-l apasă 💇‍♀️ Trei pași simpli pentru volum și coafură fixată acasă. Găsește uscătoare cu aer rece pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-uscatoare?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1200_UscatorButon"
+  },
+  "first_comment": "Tu apeși butonul de aer rece sau l-ai descoperit acum? 😄"
+ },
+ "titlu_scurt": "Butonul uitat de pe uscător"
+}
