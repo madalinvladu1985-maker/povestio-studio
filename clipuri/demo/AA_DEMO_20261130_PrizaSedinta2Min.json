@@ -231,5 +231,8 @@
   },
   "first_comment": "Unde e priza în sala voastră de ședințe? 😅"
  },
- "titlu_scurt": "Ședința începe în 2 minute"
+ "titlu_scurt": "Ședința începe în 2 minute",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
 }
