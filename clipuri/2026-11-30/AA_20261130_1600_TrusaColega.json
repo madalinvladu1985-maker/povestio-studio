@@ -1,0 +1,265 @@
+{
+ "id": "AA_20261130_1600_TrusaColega",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "testul A sau B: cana cu mesaj sau ceva ce folosește în fiecare dimineață; capcana: nu știi cum se coafează",
+ "stare_emotionala": "ezitarea la alegerea cadoului pentru o colegă, apoi bucuria de la petrecerea de la birou",
+ "produs": {
+  "handle": "set-profesional-de-coafat-3-in-1-trusa-cadou",
+  "url": "https://atentales.ro/products/set-profesional-de-coafat-3-in-1-trusa-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-set-profesional-de-coafat-3-in-1-vlateo-trusa-cado-1.webp?v=1794145962",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-set-profesional-de-coafat-3-in-1-vlateo-trusa-cado-1.webp?v=1794145962",
+  "fapte_din_fisa": [
+   "trusă cu 3 aparate: perie cu aer cald, ondulator cu cilindru de 25 mm, placă de păr",
+   "finisaj roz mat Peach Pearl",
+   "în pachet: pieptene roz pentru descâlcire și 2 clame profesionale",
+   "ambalată pentru cadou"
+  ]
+ },
+ "cta": {
+  "sus": "Caută un set cu trei aparate",
+  "categorie": "Seturi de coafat",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-seturi"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "16:00"
+ },
+ "tinta_caractere_voce": 517,
+ "voce_id": "9BWtsMINqrJLrRacOk9x",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 1600
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 32 with a dark brown low ponytail and a soft fringe, wearing a mustard yellow knitted sweater and dark green trousers, sits at her desk in a bright office decorated for December, unfolding a small paper note she just drew from a glass bowl, eyebrows raised in surprise, a tiny decorated Christmas tree on the desk. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "A SAU B?",
+   "culoare_eticheta": "coral",
+   "ecran": "Colega de birou.\n*A sau B?*",
+   "marime_ecran": 92,
+   "efect": "intrebari",
+   "efect_poz": [
+    540,
+    640
+   ],
+   "voce": "Ai tras-o la sorți pe colega de birou. Nu alege greșit. A sau B?",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 32 with a dark brown low ponytail and a soft fringe, wearing a mustard yellow knitted sweater and dark green trousers, sits at her office desk, chin on her hand, thinking hard, with two soft thought bubbles above her: one with a plain white mug, the other with a plain pink wrapped gift box. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "A · B",
+   "culoare_eticheta": "albastru",
+   "ecran": "A: încă o cană\n*B: ceva pentru dimineață*",
+   "marime_ecran": 84,
+   "voce": "Varianta A. Încă o cană cu mesaj. Varianta B. Ceva ce folosește în fiecare dimineață.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Close view of an open office kitchen cupboard crowded with many plain colorful mugs with no writing, some dusty, pushed to the back. No people. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "ÎN GÂND",
+   "culoare_eticheta": "teal",
+   "ecran": "Unde e cana\n*de anul trecut?*",
+   "marime_ecran": 96,
+   "voce": "Unde e cana de anul trecut? Probabil într-un dulap.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 32 with a dark brown low ponytail and a soft fringe, wearing a mustard yellow knitted sweater and dark green trousers, looks discreetly across the office at a colleague with long glossy wavy hair who is typing, curious thoughtful face, small Christmas lights on the window. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "CAPCANA",
+   "culoare_eticheta": "coral",
+   "ecran": "Nu știi\n*cum se coafează?*",
+   "marime_ecran": 96,
+   "voce": "Și întrebarea grea? Nu știi cum își face părul.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-set-profesional-de-coafat-3-in-1-vlateo-trusa-cado-6.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "RĂSPUNS: B",
+   "culoare_eticheta": "teal",
+   "ecran": "Trei aparate\n*într-o trusă*",
+   "marime_ecran": 96,
+   "voce": "Atunci îi dai de toate. Un ondulator, o placă și o perie cu aer cald.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-set-profesional-de-coafat-3-in-1-vlateo-trusa-cado-1.webp?v=1794145962",
+    "intreaga": true
+   },
+   "eticheta": "ROZ MAT",
+   "culoare_eticheta": "albastru",
+   "ecran": "Gata\n*de dăruit*",
+   "marime_ecran": 100,
+   "voce": "Toate în roz mat, cu pieptene și două clame. Vine ambalată pentru cadou.",
+   "subtitlu": "Toate în roz mat, cu pieptene și 2 clame. Vine ambalată pentru cadou.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 32 with a dark brown low ponytail and a soft fringe, wearing a mustard yellow knitted sweater and dark green trousers, stands at a small office Christmas party, smiling warmly as her colleague with long wavy hair opens a plain pink wrapped gift box, both happy, paper garlands and a decorated tree behind them. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "coral",
+   "ecran": "Trimite clipul\n*colegei care încă ezită*",
+   "marime_ecran": 82,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    700
+   ],
+   "voce": "Deci, ai tras-o la sorți pe colega de birou? Trimite clipul cuiva care ezită. Atent Ales pune deoparte cadouri ușor de dăruit.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Un cadou\n*pentru orice coafură.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un set cu trei aparate",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege un set de coafat pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "3 aparate",
+     "roz mat",
+     "ambalată cadou"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~32 de ani, coadă joasă castanie cu breton, pulover muștar, pantaloni verde închis",
+ "varianta": {
+  "hook_tip": "greseala",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-seturi",
+  "stil": "poveste_ilustrata",
+  "stare": "ezitare_cadou_colega",
+  "avatar": "colega de birou care a tras-o la sorți pe altă colegă pentru schimbul de cadouri",
+  "unghi": "testul A sau B: cana cu mesaj sau ceva ce folosește în fiecare dimineață; capcana: nu știi cum se coafează",
+  "registru": "intrebari"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ai tras-o la sorți pe colega de birou. A sau B? 🎁\nA: încă o cană cu mesaj.\nB: ceva ce folosește în fiecare dimineață.\nCapcana: nu știi cum își face părul.\nRăspunsul nostru e în clip.\nAlege un set de coafat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrucolega #coafuraacasa #craciun #atentales"
+  },
+  "instagram": {
+   "text": "Ai tras-o la sorți pe colega de birou. A sau B? 🎁\nA: încă o cană cu mesaj.\nB: ceva ce folosește în fiecare dimineață.\nCapcana: nu știi cum își face părul.\nRăspunsul nostru e în clip.\nAlege un set de coafat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrucolega #coafuraacasa #craciun #atentales"
+  },
+  "facebook": {
+   "text": "Ai tras-o la sorți pe colega de birou. A sau B? 🎁\nA: încă o cană cu mesaj.\nB: ceva ce folosește în fiecare dimineață.\nCapcana: nu știi cum își face părul.\nRăspunsul nostru e în clip.\nAlege un set de coafat pe AtentAles.ro. https://atentales.ro/collections/par-seturi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1600_TrusaColega\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrucolega #coafuraacasa #craciun #atentales"
+  },
+  "threads": {
+   "text": "Ai tras-o la sorți pe colega de birou. A sau B? 🎁\nA: încă o cană cu mesaj.\nB: ceva ce folosește în fiecare dimineață.\nCapcana: nu știi cum își face părul.\nRăspunsul nostru e în clip.\nAlege un set de coafat pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru colega de birou: A sau B?",
+   "descriere": "Ai tras-o la sorți pe colega de birou. A sau B? 🎁\nA: încă o cană cu mesaj.\nB: ceva ce folosește în fiecare dimineață.\nCapcana: nu știi cum își face părul.\nRăspunsul nostru e în clip.\nAlege un set de coafat pe AtentAles.ro. https://atentales.ro/collections/par-seturi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1600_TrusaColega\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru colega de birou: A sau B? 🎁 O trusă roz mat cu perie cu aer cald, placă și ondulator, ambalată pentru cadou. Alege un set de coafat pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-seturi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1600_TrusaColega"
+  },
+  "first_comment": "A sau B? Scrie-ne în comentarii. 🎄"
+ },
+ "titlu_scurt": "Colega de birou: A sau B?"
+}
