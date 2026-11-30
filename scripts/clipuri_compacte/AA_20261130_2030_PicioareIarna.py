@@ -55,7 +55,7 @@ CLIP = dict(
        subtitlu="Salvează clipul pentru primele 10 minute acasă, chiar din seara asta.", pauza=0.3),
  ],
  cta_sus="Caută un aparat pentru picioare", cta_ecran="Seara începe\n*de la picioare*",
- cta_voce="Alege un aparat pentru picioare pe AtentAles.ro.",
+ cta_voce="Alege un aparat pentru picioare, pe AtentAles.ro.",
  cta_eticheta="Produsul din clip", fapte_scurte=["3 trepte de căldură", "Fără fir", "3 moduri de vibrație"], cta_buton="Găsește-l pe AtentAles.ro",
  text="Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nAlege un aparat pentru picioare pe AtentAles.ro.",
  hashtaguri="#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales",

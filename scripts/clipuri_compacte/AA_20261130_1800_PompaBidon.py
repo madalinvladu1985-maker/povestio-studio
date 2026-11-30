@@ -53,7 +53,7 @@ CLIP = dict(
        voce="Trimite asta cuiva care încă ridică bidonul în fiecare dimineață.", pauza=0.3),
  ],
  cta_sus="Caută o pompă pentru bidon", cta_ecran="Dimineți fără\n*bidonul în brațe*",
- cta_voce="Alege o pompă pentru bidon pe AtentAles.ro.",
+ cta_voce="Alege o pompă pentru bidon, pe AtentAles.ro.",
  cta_eticheta="Produsul din clip", fapte_scurte=["Fără priză", "2 moduri", "Bidoane 5–20 l"], cta_buton="Găsește-o pe AtentAles.ro",
  text="Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață. 💧\n1. Ține-l la umbră, departe de geam și de calorifer.\n2. Când îl schimbi, șterge-i gâtul cu o lavetă curată.\n3. Pune pe el o pompă: umpli paharul sau ibricul fără să-l mai ridici.\nAlege o pompă pentru bidon pe AtentAles.ro.",
  hashtaguri="#bucatarie #organizarebucatarie #dimineata #sfaturicasa #atentales",

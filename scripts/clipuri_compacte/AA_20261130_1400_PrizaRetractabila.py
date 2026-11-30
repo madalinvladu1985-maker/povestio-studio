@@ -23,7 +23,7 @@ CLIP = dict(
   dict(tip="hook", il="7ad24969-c5ff-431e-a701-c993c7f93be1", eticheta="TOATĂ LUMEA FACE ASTA", culoare_eticheta="coral",
        ecran="Prelungitorul pe blat?\n*Invers.*", marime_ecran=90,
        camera={"de": [0.5, 0.66, 1.26], "la": [0.5, 0.6, 1.0]},
-       voce="Toată lumea pune prelungitorul pe blat. Ar trebui invers. Priza, în blat. Dar întâi, două lucruri simple.", pauza=0.3),
+       voce="Toată lumea lasă prelungitorul pe blat. Ar trebui invers. Priza, în blat. Dar întâi, două lucruri simple.", pauza=0.3),
   dict(tip="explica", il="bf22026a-760f-4440-8078-e899b9f38781", eticheta="1", culoare_eticheta="albastru",
        ecran="Pe blat,\n*doar ce folosești zilnic*", marime_ecran=86,
        camera={"de": [0.45, 0.6, 1.0], "la": [0.55, 0.62, 1.22]},
