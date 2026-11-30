@@ -1,0 +1,51 @@
+{
+ "id": "AA_DEMO_20261130_PrizaSedinta2Min",
+ "voce_id": "bIHbv24MWmeRgasZH58o",
+ "voce_masculina": true,
+ "potrivire": 0.937,
+ "probleme": [
+  {
+   "scris": "sedinta",
+   "auzit": "Shedința",
+   "secunda": 0.0,
+   "p_min": 0.78,
+   "blocheaza": true
+  },
+  {
+   "scris": "la suta",
+   "auzit": "",
+   "secunda": 3.0,
+   "p_min": 0.0,
+   "blocheaza": true
+  },
+  {
+   "scris": "sedinta",
+   "auzit": "Shedința",
+   "secunda": 30.32,
+   "p_min": 0.78,
+   "blocheaza": true
+  },
+  {
+   "scris": "atentales",
+   "auzit": "Attent ALS",
+   "secunda": 37.76,
+   "p_min": 0.57,
+   "blocheaza": true
+  },
+  {
+   "scris": "sali",
+   "auzit": "săl",
+   "secunda": 40.1,
+   "p_min": 0.91,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "și",
+   "secunda": 5.82,
+   "p": 0.27
+  }
+ ],
+ "verdict": "respins"
+}
