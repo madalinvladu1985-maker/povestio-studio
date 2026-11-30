@@ -16,4 +16,4 @@ perie-cu-aer-cald-4-in-1-1200-w-2-seruri
 perie-rotativa-4-in-1-cu-aer-cald-1200-w
 perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa
 set-profesional-de-coafat-3-in-1-trusa-cadou
-ondulator-automat-de-par-rotire-in-ambele-sensuri
+# ondulator-automat-de-par-rotire-in-ambele-sensuri  (30.11: NU e roz — portocaliu/argintiu pe planșă; sari peste)

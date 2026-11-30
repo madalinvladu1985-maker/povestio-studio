@@ -52,3 +52,12 @@ Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa
 - Cadre Pexels noi: 6235606 (cadou sub brad), 6185447 (masa de Crăciun cu artificii); scos 6032730 și 34848391 (folosite la 11:30). Pozele de pe site fără promisiuni: imagini[0] și imagini[4] (nu [2]/[3], care au „rezultate de salon”, „coafuri nelimitate”).
 - Voce refăcută de 5 ori: „să-i iei soacrei” → „să cumperi iar prosoape pentru soacra ta”, „dă volum” → „face volum”, „Găsește/Vezi” (citite „Căsește”/„Veți”) → „Alege”, „îi iei” → „alege”, „de pus în dulap” → „ce stă în dulap”. Final: `de_ascultat` („cumpări”, „stă-n dulap” legat), fără blocări.
 - fal.ai: tot 403 (Kling nepermis pe cheie) → hook pe Pexels 6185028.
+
+## Stare după rularea de 05:13 (30.11)
+- Programate în plus (Atent Ales 8391098, 5 rețele + Pinterest):
+  - 13:00 PrizaLaborator — priză pop-up 5 în 1 ATOMKIT One Z negru mat, Daniel, registru `lista_rapida`, avatar profesorul / administratorul laboratorului de informatică, hook `cifra`. Refăcut 1× pentru voce („Atent Ales caută” → Daniel „scaută”; acum „La Atent Ales alegem lucruri utile.”). Metricool: 447133458, Pinterest 447133473.
+  - 14:00 TrusaColega — set de coafat 3 în 1 roz mat (trusă cadou), Aria, registru `intrebari`, avatar colega de birou la tragerea la sorți, hook `greseala`. Refăcut 1× („placă și ondulator” → Aria „o în dulator”; acum „Un ondulator, o placă și o perie…”). Metricool: 447134571, Pinterest 447134580.
+- Planul inițial pentru 14:00 era ondulatorul automat (`par-ondulatoare`), dar pe planșa de poze e portocaliu-argintiu, nu roz → înlocuit cu trusa 3 în 1 (`par-seturi`, roz mat).
+- Total 30.11: 7/10. Rămân 15:30 (Matilda, `soapta`), 18:30 (prize, Callum, `umor`), 20:30 (Jessica, `contrast`) — pentru rularea de 10:13, înainte de ziua de 01.12.
+- fal.ai: tot 403 → hook-uri pe rezerva Pexels (31667566, 6245894).
+- Cadru refolosit cu motiv: 5745613 (fusese doar în demo-ul nepublicat CadouUscator).
