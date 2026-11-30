@@ -1,0 +1,234 @@
+{
+ "id": "AA_DEMO_20261130_PerieRotundaMama",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "3 motive pentru cadoul pe care mama nu-l cere niciodată; produsul arătat cu pozele de pe site în 3 scene",
+ "stare_emotionala": "grija pentru mama, apoi bucuria dimineții de Crăciun",
+ "produs": {
+  "handle": "perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa",
+  "url": "https://atentales.ro/products/perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-1.webp?v=1794145960",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-1.webp?v=1794145960",
+  "fapte_din_fisa": [
+   "perie cu aer cald 1200 W, cap oval de 75 mm",
+   "funcții: uscare, netezire, volum, finisare",
+   "3 setări din selectorul de pe mâner: aer rece, cald la viteză mică, cald la viteză mare",
+   "în pachet: săculeț de depozitare și cutie de prezentare",
+   "culoare roz pudrat cu accente champagne"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o perie cu aer cald",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "XrExE9yKIg1WjnnlVkGX",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 3011
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 58 with a short silver-grey bob, warm smile lines, wearing a dusty-rose knitted cardigan over a cream blouse, stands in a cozy bedroom on a December morning in front of a round mirror, looking at her reflection with a gentle, slightly tired smile, a small decorated Christmas tree by the window. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "CADOU PENTRU MAMA",
+   "culoare_eticheta": "coral",
+   "ecran": "Mama nu-ți cere\n*niciodată asta*",
+   "marime_ecran": 92,
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    760
+   ],
+   "voce": "Mama nu-ți cere niciodată asta de Crăciun. Așa că ți-o spun eu. Trei motive. Al treilea e în cutie.",
+   "subtitlu": "Mama nu-ți cere niciodată asta de Crăciun. Așa că ți-o spun eu. 3 motive. Al treilea e în cutie.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 58 with a short silver-grey bob, warm smile lines, wearing a dusty-rose knitted cardigan over a cream blouse, with damp hair, stands in a small bathroom in a hurry, holding a plain unbranded hair dryer in one hand and a plain round hairbrush in the other, both hands busy, a clock on the wall. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.64,
+     1.2
+    ]
+   },
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Dimineața ei:\n*două mâini ocupate*",
+   "marime_ecran": 90,
+   "voce": "Primul. Dimineața, ține uscătorul într-o mână și peria în cealaltă. Și se grăbește.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-3.webp?v=1794145960",
+    "intreaga": true
+   },
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Un singur aparat\n*în loc de două*",
+   "marime_ecran": 90,
+   "voce": "Al doilea. O perie cu aer cald le face pe amândouă. Usucă, netezește și dă volum.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-5.webp?v=1794145960",
+    "intreaga": true
+   },
+   "eticheta": "DIN MÂNER",
+   "culoare_eticheta": "albastru",
+   "ecran": "3 setări\n*alese din mâner*",
+   "marime_ecran": 96,
+   "voce": "Are trei setări, alese din mâner. Aer rece, cald la viteză mică și cald la viteză mare.",
+   "subtitlu": "Are 3 setări, alese din mâner. Aer rece, cald la viteză mică și cald la viteză mare.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa-1.webp?v=1794145960",
+    "intreaga": true
+   },
+   "eticheta": "AL TREILEA",
+   "culoare_eticheta": "coral",
+   "ecran": "Vine gata\n*de pus sub brad*",
+   "marime_ecran": 96,
+   "voce": "Și al treilea motiv? Vine în cutie de prezentare, cu săculeț. Nu mai cauți ambalaj.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 58 with a short silver-grey bob, warm smile lines, wearing a dusty-rose knitted cardigan over a cream blouse, sits by a decorated Christmas tree on Christmas morning, opening a plain pink wrapped gift box with a ribbon, smiling with joy, warm golden light, a cup of tea beside her. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui îi caută cadoul mamei*",
+   "marime_ecran": 78,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Mama nu-ți cere niciodată asta. Trimite clipul cuiva care încă îi caută cadoul. La Atent Ales alegem cadouri care se folosesc.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Cadoul pe care\n*nu ți-l cere.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o perie cu aer cald",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege peria rotundă pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "cap de 75 mm",
+     "3 setări",
+     "cu săculeț"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "mama, ~58 de ani, bob scurt argintiu, cardigan roz prăfuit peste bluză crem",
+ "varianta": {
+  "hook_tip": "cadou_motiv",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "grija_pentru_mama",
+  "avatar": "fiica sau fiul care caută cadou de Crăciun pentru mama",
+  "unghi": "3 motive pentru cadoul pe care mama nu-l cere niciodată; produsul arătat cu pozele de pe site în 3 scene",
+  "registru": "prietena"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+  },
+  "instagram": {
+   "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+  },
+  "facebook": {
+   "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PerieRotundaMama\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrumama #coafuraacasa #craciun #atentales"
+  },
+  "threads": {
+   "text": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru mama: ce nu-ți cere niciodată",
+   "descriere": "Mama nu-ți cere niciodată asta de Crăciun. 🎁\n1. Dimineața ține uscătorul într-o mână și peria în cealaltă.\n2. O perie cu aer cald usucă, netezește și dă volum, dintr-un singur aparat.\n3. Vine în cutie de prezentare, cu săculeț.\nAlege peria rotundă pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PerieRotundaMama\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadoul de Crăciun pe care mama nu-l cere niciodată 🎁 Perie rotundă cu aer cald, 3 setări, în cutie de prezentare cu săculeț. Alege peria rotundă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261130_PerieRotundaMama"
+  },
+  "first_comment": "Ce i-ai lua tu mamei anul ăsta? 🎄"
+ },
+ "titlu_scurt": "Mama nu-ți cere niciodată asta"
+}
