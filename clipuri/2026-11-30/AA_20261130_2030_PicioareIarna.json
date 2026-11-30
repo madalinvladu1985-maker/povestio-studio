@@ -1,0 +1,299 @@
+{
+ "id": "AA_20261130_2030_PicioareIarna",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "primele zece minute acasă într-o seară de iarnă: 2 obiceiuri simple + al treilea, amânat mereu: picioarele (aparatul doar la final)",
+ "stare_emotionala": "frig și oboseală la intrarea în casă, apoi căldură și liniște",
+ "produs": {
+  "handle": "aparat-de-masaj-pentru-picioare-cu-incalzire-reincarcabil",
+  "url": "https://atentales.ro/products/aparat-de-masaj-pentru-picioare-cu-incalzire-reincarcabil",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2eb778b716ffe994472df79ca4feb09d.jpg?v=1795561352",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2eb778b716ffe994472df79ca4feb09d.jpg?v=1795561352",
+  "fapte_din_fisa": [
+   "vibrații și încălzire blândă",
+   "3 tipuri de masaj, 3 moduri de vibrație",
+   "3 trepte de încălzire, cu temperatură constantă",
+   "fără fir, baterie reîncărcabilă 2500 mAh, până la 20 de utilizări după o încărcare",
+   "exterior din ABS și material textil, gri"
+  ]
+ },
+ "cta": {
+  "sus": "Caută un aparat pentru picioare",
+  "categorie": "Masaj și relaxare",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/confort-masaj"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 524,
+ "voce_id": "N2lVS1w4EtoT3dr4eOWO",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 2030
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 45 with long dark hair with grey streaks in a loose side braid, wearing a navy knitted cardigan over a cream top and soft plaid lounge trousers, with a dark winter coat over her clothes and a few snowflakes on her shoulders, has just closed the front door of her apartment on a winter evening, tired, cheeks pink from the cold, a bag on her shoulder, a dark blue window with falling snow beside the door. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "SEARA DE IARNĂ",
+   "culoare_eticheta": "albastru",
+   "ecran": "Primele 10 minute\n*decid toată seara*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.26
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "voce": "Primele zece minute acasă, iarna, decid toată seara. Fă trei lucruri. Al treilea e cel pe care îl amâni mereu.",
+   "subtitlu": "Primele 10 minute acasă, iarna, decid toată seara. Fă 3 lucruri. Al treilea e cel pe care îl amâni mereu.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 45 with long dark hair with grey streaks in a loose side braid, wearing a navy knitted cardigan over a cream top and soft plaid lounge trousers, sits on a small bench in the hallway, pulling on thick cozy wool socks, her boots set aside, a calm relieved face, warm hallway light. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "1",
+   "culoare_eticheta": "coral",
+   "ecran": "Ciorapi groși,\n*imediat ce intri*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.64,
+     1.22
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Groși și uscați",
+     "x": 540,
+     "y": 520,
+     "latime": 480,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Ciorapi groși și uscați, imediat ce intri. Ca o pătură, doar că pentru picioare.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 45 with long dark hair with grey streaks in a loose side braid, wearing a navy knitted cardigan over a cream top and soft plaid lounge trousers, is switching on a warm table lamp in a cozy living room while placing her phone face-down into a small drawer, a cup of steaming tea on the side table, calm evening mood. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Lumină caldă.\n*Telefonul, deoparte.*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.46,
+     0.6,
+     1.02
+    ]
+   },
+   "etichete": [
+    {
+     "text": "10 minute doar pentru tine",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Al doilea. Lumină caldă și telefonul pus deoparte. Zece minute doar pentru tine.",
+   "subtitlu": "Al doilea. Lumină caldă și telefonul pus deoparte. 10 minute doar pentru tine.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Close view of a plain unbranded soft grey foot warmer massager shaped like a padded open slipper pad, lying on a cozy rug in front of a sofa, a soft warm glow around it, a folded knitted blanket nearby. No people. The object is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "eticheta": "AL TREILEA",
+   "culoare_eticheta": "coral",
+   "ecran": "Cel amânat:\n*picioarele tale*",
+   "marime_ecran": 94,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.24
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    1120
+   ],
+   "voce": "Și al treilea, cel amânat? Picioarele tale. Un aparat pentru picioare, cu vibrații și încălzire blândă.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Close view of a plain unbranded soft grey foot warmer massager shaped like a padded open slipper pad, lying on a cozy rug in front of a sofa, a soft warm glow around it, a folded knitted blanket nearby. No people. The object is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "eticheta": "DETALIUL",
+   "culoare_eticheta": "albastru",
+   "ecran": "Fără fir,\n*lângă canapea*",
+   "marime_ecran": 96,
+   "camera": {
+    "de": [
+     0.42,
+     0.54,
+     1.3
+    ],
+    "la": [
+     0.55,
+     0.62,
+     1.06
+    ]
+   },
+   "etichete": [
+    {
+     "text": "3 trepte de încălzire",
+     "x": 540,
+     "y": 520,
+     "latime": 600,
+     "accent": true
+    }
+   ],
+   "voce": "Are trei trepte de încălzire și merge fără fir, pe baterie reîncărcabilă.",
+   "subtitlu": "Are 3 trepte de încălzire și merge fără fir, pe baterie reîncărcabilă.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 45 with long dark hair with grey streaks in a loose side braid, wearing a navy knitted cardigan over a cream top and soft plaid lounge trousers, is relaxing on a cozy sofa under a knitted blanket with eyes half closed and a soft smile, her feet in wool socks resting on a plain grey padded foot warmer on the rug, warm lamp light, snowy window in the background. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "REȚINE",
+   "culoare_eticheta": "teal",
+   "ecran": "Salvează clipul\n*pentru seara asta*",
+   "marime_ecran": 84,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "pasi": [
+    "Ciorapi",
+    "Lumină caldă",
+    "Picioarele"
+   ],
+   "voce": "Salvează clipul pentru primele zece minute acasă, chiar din seara asta.",
+   "subtitlu": "Salvează clipul pentru primele 10 minute acasă, chiar din seara asta.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Seara începe\n*de la picioare*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un aparat pentru picioare",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește aparate pentru picioare pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 trepte de căldură",
+     "Fără fir",
+     "3 moduri de vibrație"
+    ],
+    "buton": "Găsește-l pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~45 de ani, păr lung închis la culoare cu fire argintii, împletit lejer într-o parte, cardigan bleumarin, pantaloni de casă în carouri",
+ "varianta": {
+  "hook_tip": "cifra",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "confort-masaj",
+  "stil": "poveste_ilustrata",
+  "stare": "frig_seara",
+  "avatar": "",
+  "unghi": "primele zece minute acasă într-o seară de iarnă: 2 obiceiuri simple + al treilea, amânat mereu: picioarele (aparatul doar la final)",
+  "registru": ""
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nGăsește aparate pentru picioare pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales"
+  },
+  "instagram": {
+   "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nGăsește aparate pentru picioare pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales"
+  },
+  "facebook": {
+   "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nGăsește aparate pentru picioare pe AtentAles.ro. https://atentales.ro/collections/confort-masaj?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_PicioareIarna\nConținut realizat cu ajutorul AI.\n#seradupamunca #relaxareacasa #seradeiarna #timppentrutine #atentales"
+  },
+  "threads": {
+   "text": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nGăsește aparate pentru picioare pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primele 10 minute acasă într-o seară de iarnă: 3 obiceiuri simple",
+   "descriere": "Primele 10 minute acasă, iarna, decid toată seara. ❄️\n1. Ciorapi groși și uscați, imediat ce intri.\n2. Lumină caldă și telefonul pus deoparte.\n3. Cel amânat mereu: picioarele tale. Un aparat cu vibrații și 3 trepte de încălzire, fără fir.\nGăsește aparate pentru picioare pe AtentAles.ro. https://atentales.ro/collections/confort-masaj?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_PicioareIarna\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Primele 10 minute acasă, iarna, decid toată seara ❄️ Trei obiceiuri simple, iar al treilea e pentru picioarele tale. Găsește aparate pentru picioare pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/confort-masaj?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_2030_PicioareIarna"
+  },
+  "first_comment": "Tu ce faci primul lucru când ajungi acasă iarna? ☕"
+ },
+ "titlu_scurt": "Primele 10 minute acasă, iarna"
+}

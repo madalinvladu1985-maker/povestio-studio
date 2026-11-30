@@ -1,0 +1,306 @@
+{
+ "id": "AA_20261130_1800_PompaBidon",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "dimineața de luni: bidonul de 20 l ridicat în fiecare dimineață; 2 obiceiuri de bun-simț + pompa abia la final",
+ "stare_emotionala": "oboseala de luni dimineața, apoi liniștea unei dimineți fără efort",
+ "produs": {
+  "handle": "pompa-electrica-pentru-bidon-de-apa-reincarcabila-usb",
+  "url": "https://atentales.ro/products/pompa-electrica-pentru-bidon-de-apa-reincarcabila-usb",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4def14a94342bf8522313fd20678161d.jpg?v=1795585459",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4def14a94342bf8522313fd20678161d.jpg?v=1795585459",
+  "fapte_din_fisa": [
+   "se montează direct pe bidon, umpli paharul sau ibricul fără să ridici bidonul",
+   "acumulator, încărcare USB, fără priză",
+   "buton tactil, 2 moduri, afișaj LED",
+   "furtun din silicon",
+   "bidoane de 5, 10, 15 și 20 l"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o pompă pentru bidon",
+  "categorie": "Bucătărie",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-bucatarie"
+ },
+ "programare": {
+  "data": "2026-11-30",
+  "ora": "18:00"
+ },
+ "tinta_caractere_voce": 539,
+ "voce_id": "JBFqnCBsd6RMkjVDRZzb",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 1800
+  },
+  "pasi_y": 1120
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 40 with a short platinum-blonde bob and round glasses, wearing a soft lilac knitted cardigan over a white t-shirt and grey trousers, is in a small cozy kitchen at winter dawn, struggling with both arms to tip a big heavy plain unbranded 20-litre blue water jug over a small kettle on the counter, a few drops of water splashing, her face tired and a little annoyed. A window with pale blue dawn light behind her. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "ÎN FIECARE DIMINEAȚĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Bidonul de 20 l\n*nu e de ridicat zilnic*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "efect": "picaturi",
+   "efect_poz": [
+    620,
+    1150
+   ],
+   "voce": "Bidonul de douăzeci de litri nu e de ridicat în fiecare dimineață. Două obiceiuri schimbă asta. Iar pe al doilea aproape nimeni nu-l știe.",
+   "subtitlu": "Bidonul de 20 de litri nu e de ridicat în fiecare dimineață. 2 obiceiuri schimbă asta. Iar pe al doilea aproape nimeni nu-l știe.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 40 with a short platinum-blonde bob and round glasses, wearing a soft lilac knitted cardigan over a white t-shirt and grey trousers, is placing a big plain unbranded 20-litre blue water jug on the floor of a shaded pantry corner, far from a sunny window and far from a radiator, calm satisfied face. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Locul lui:\n*la umbră*",
+   "marime_ecran": 96,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.64,
+     1.22
+    ]
+   },
+   "etichete": [
+    {
+     "text": "NU: lângă geam sau calorifer",
+     "x": 540,
+     "y": 500,
+     "latime": 760
+    },
+    {
+     "text": "DA: într-un colț răcoros",
+     "x": 540,
+     "y": 620,
+     "latime": 680,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Bidonul stă la umbră. Departe de geam și de calorifer. Ca uleiul de gătit.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 40 with a short platinum-blonde bob and round glasses, wearing a soft lilac knitted cardigan over a white t-shirt and grey trousers, is wiping the neck of a big plain unbranded 20-litre blue water jug with a clean white cloth, close view of her hands and the jug, focused calm face, small kitchen. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "DETALIUL",
+   "culoare_eticheta": "teal",
+   "ecran": "Gâtul bidonului,\n*șters la schimb*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.46,
+     0.6,
+     1.02
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Cu o lavetă curată",
+     "x": 540,
+     "y": 520,
+     "latime": 560,
+     "accent": true
+    }
+   ],
+   "voce": "La schimb, ștergi gâtul bidonului cu o lavetă curată.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Close view of a plain unbranded small black electric pump with a short silicone hose mounted on top of a big blue 20-litre water jug standing on a kitchen counter, a clear glass under the hose being filled with water, soft morning light. No people. The object is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "eticheta": "2",
+   "culoare_eticheta": "coral",
+   "ecran": "Bidonul\n*nu se mai ridică*",
+   "marime_ecran": 96,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.22
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Pompa stă pe bidon",
+     "x": 540,
+     "y": 520,
+     "latime": 560,
+     "accent": true
+    }
+   ],
+   "voce": "Și al doilea? Nu-l mai ridici deloc. O pompă stă direct pe bidon și umple paharul.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Close view of a plain unbranded small black electric pump with a short silicone hose mounted on top of a big blue 20-litre water jug standing on a kitchen counter, a clear glass under the hose being filled with water, soft morning light. No people. The object is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "eticheta": "FĂRĂ PRIZĂ",
+   "culoare_eticheta": "albastru",
+   "ecran": "Pe acumulator,\n*încărcat prin USB*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.42,
+     0.52,
+     1.3
+    ],
+    "la": [
+     0.55,
+     0.6,
+     1.06
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Buton tactil · 2 moduri",
+     "x": 540,
+     "y": 520,
+     "latime": 640,
+     "accent": true
+    }
+   ],
+   "voce": "Merge pe acumulator, încărcat prin USB. Fără priză lângă bidon.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 40 with a short platinum-blonde bob and round glasses, wearing a soft lilac knitted cardigan over a white t-shirt and grey trousers, is smiling, relaxed, holding a warm cup of tea at the kitchen counter in soft golden morning light, the blue water jug standing calmly in the background, a small plant on the windowsill. She is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui încă ridică bidonul*",
+   "marime_ecran": 80,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    880
+   ],
+   "voce": "Trimite asta cuiva care încă ridică bidonul în fiecare dimineață.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Dimineți fără\n*bidonul în brațe*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o pompă pentru bidon",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Găsește pompe pentru bidon pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "Fără priză",
+     "2 moduri",
+     "Bidoane 5–20 l"
+    ],
+    "buton": "Găsește-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie de ~40 de ani, bob scurt blond-platinat, ochelari rotunzi, cardigan lila tricotat peste tricou alb, pantaloni gri",
+ "varianta": {
+  "hook_tip": "recunoastere",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-bucatarie",
+  "stil": "poveste_ilustrata",
+  "stare": "oboseala_dimineata",
+  "avatar": "",
+  "unghi": "dimineața de luni: bidonul de 20 l ridicat în fiecare dimineață; 2 obiceiuri de bun-simț + pompa abia la final",
+  "registru": ""
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață. 💧\n1. Ține-l la umbră, departe de geam și de calorifer.\n2. Când îl schimbi, șterge-i gâtul cu o lavetă curată.\n3. Pune pe el o pompă: umpli paharul sau ibricul fără să-l mai ridici.\nGăsește pompe pentru bidon pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#bucatarie #organizarebucatarie #dimineata #sfaturicasa #atentales"
+  },
+  "instagram": {
+   "text": "Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață. 💧\n1. Ține-l la umbră, departe de geam și de calorifer.\n2. Când îl schimbi, șterge-i gâtul cu o lavetă curată.\n3. Pune pe el o pompă: umpli paharul sau ibricul fără să-l mai ridici.\nGăsește pompe pentru bidon pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#bucatarie #organizarebucatarie #dimineata #sfaturicasa #atentales"
+  },
+  "facebook": {
+   "text": "Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață. 💧\n1. Ține-l la umbră, departe de geam și de calorifer.\n2. Când îl schimbi, șterge-i gâtul cu o lavetă curată.\n3. Pune pe el o pompă: umpli paharul sau ibricul fără să-l mai ridici.\nGăsește pompe pentru bidon pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-bucatarie?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1800_PompaBidon\nConținut realizat cu ajutorul AI.\n#bucatarie #organizarebucatarie #dimineata #sfaturicasa #atentales"
+  },
+  "threads": {
+   "text": "Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață. 💧\n1. Ține-l la umbră, departe de geam și de calorifer.\n2. Când îl schimbi, șterge-i gâtul cu o lavetă curată.\n3. Pune pe el o pompă: umpli paharul sau ibricul fără să-l mai ridici.\nGăsește pompe pentru bidon pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Bidonul de 20 de litri: 2 obiceiuri și cum nu-l mai ridici dimineața",
+   "descriere": "Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață. 💧\n1. Ține-l la umbră, departe de geam și de calorifer.\n2. Când îl schimbi, șterge-i gâtul cu o lavetă curată.\n3. Pune pe el o pompă: umpli paharul sau ibricul fără să-l mai ridici.\nGăsește pompe pentru bidon pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-bucatarie?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1800_PompaBidon\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Bidonul de 20 de litri nu e făcut să-l ridici în fiecare dimineață 💧 Două obiceiuri simple și o pompă care se montează direct pe bidon. Găsește pompe pentru bidon pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-bucatarie?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1800_PompaBidon"
+  },
+  "first_comment": "Tu cum torni apa din bidon dimineața? 😅"
+ },
+ "titlu_scurt": "Bidonul de 20 l, fără efort"
+}
