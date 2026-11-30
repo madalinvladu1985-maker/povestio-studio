@@ -1,18 +1,18 @@
 [ 0.00- 4.00] Bidonul de 20 de litri nu trebuie ridicat în fiecare dimineață.
-    Bidonul(0.00,p=0.85) de(0.82,p=0.99) 20(0.98,p=0.96) de(1.42,p=0.78) litri(1.72,p=0.99) nu(2.12,p=0.95) trebuie(2.36,p=1.00) ridicat(2.64,p=0.91) în(3.10,p=0.85) fiecare(3.28,p=1.00) dimineață.(3.60,p=0.99)
-[ 4.88- 9.38] Două obiceiuri schimbă asta, iar pe al doilea, aproape nimeni nu-l știe.
-    Două(4.88,p=0.90) obiceiuri(5.10,p=1.00) schimbă(5.72,p=0.98) asta,(6.12,p=0.99) iar(6.80,p=0.99) pe(6.98,p=0.99) al(7.16,p=0.84) doilea,(7.30,p=0.96) aproape(7.98,p=0.99) nimeni(8.30,p=0.98) nu(8.66,p=1.00) -l(8.82,p=0.82) știe.(9.04,p=0.99)
+    Bidonul(0.00,p=0.84) de(0.82,p=0.99) 20(0.98,p=0.96) de(1.42,p=0.77) litri(1.72,p=0.99) nu(2.12,p=0.95) trebuie(2.36,p=1.00) ridicat(2.64,p=0.90) în(3.10,p=0.88) fiecare(3.28,p=1.00) dimineață.(3.60,p=0.99)
+[ 4.86- 9.54] Două obiceiuri schimbă asta, iar pe al doilea aproape nimeni nu-l știe.
+    Două(4.86,p=0.90) obiceiuri(5.10,p=1.00) schimbă(5.72,p=0.98) asta,(6.12,p=0.99) iar(6.80,p=0.99) pe(7.00,p=0.99) al(7.16,p=0.86) doilea(7.30,p=0.97) aproape(7.88,p=0.78) nimeni(8.32,p=0.98) nu(8.66,p=0.99) -l(8.82,p=0.85) știe.(9.02,p=0.99)
 [ 9.98-15.06] Primul, bidonul stă la umbră, departe de geam și de calorifer, ca uleiul de gătit.
-    Primul,(9.98,p=0.89) bidonul(10.62,p=0.98) stă(11.18,p=0.99) la(11.26,p=1.00) umbră,(11.46,p=0.98) departe(12.10,p=0.96) de(12.42,p=1.00) geam(12.56,p=0.98) și(12.78,p=0.99) de(12.90,p=0.99) calorifer,(13.10,p=0.98) ca(13.94,p=1.00) uleiul(14.04,p=0.99) de(14.46,p=0.99) gătit.(14.60,p=0.99)
-[15.46-18.74] La schimb, ștergi gâtul bidonului cu o lavetă curată.
-    La(15.46,p=1.00) schimb,(15.70,p=1.00) ștergi(16.28,p=0.95) gâtul(16.56,p=0.87) bidonului(16.96,p=1.00) cu(17.54,p=0.99) o(17.64,p=1.00) lavetă(17.76,p=0.84) curată.(18.12,p=1.00)
+    Primul,(9.98,p=0.89) bidonul(10.64,p=0.98) stă(11.18,p=0.99) la(11.26,p=1.00) umbră,(11.46,p=0.98) departe(12.10,p=0.96) de(12.42,p=1.00) geam(12.56,p=0.98) și(12.78,p=0.99) de(12.90,p=0.98) calorifer,(13.10,p=0.98) ca(13.92,p=1.00) uleiul(14.04,p=0.99) de(14.44,p=0.99) gătit.(14.60,p=0.99)
+[15.46-18.72] La schimb, ștergi gâtul bidonului cu o lavetă curată.
+    La(15.46,p=1.00) schimb,(15.70,p=1.00) ștergi(16.28,p=0.95) gâtul(16.56,p=0.88) bidonului(16.96,p=1.00) cu(17.54,p=0.99) o(17.64,p=1.00) lavetă(17.76,p=0.85) curată.(18.12,p=1.00)
 [19.06-21.06] Și al doilea, nu-l mai ridici deloc.
-    Și(19.06,p=0.96) al(19.22,p=0.99) doilea,(19.40,p=1.00) nu(19.90,p=0.99) -l(20.06,p=0.93) mai(20.08,p=1.00) ridici(20.26,p=0.93) deloc.(20.54,p=1.00)
-[21.52-24.30] O pompă stă direct pe bidon și umple paharul.
-    O(21.52,p=0.99) pompă(21.74,p=0.99) stă(22.10,p=0.99) direct(22.20,p=0.99) pe(22.52,p=1.00) bidon(22.70,p=1.00) și(23.18,p=0.98) umple(23.42,p=0.94) paharul.(23.70,p=0.98)
+    Și(19.06,p=0.96) al(19.24,p=0.99) doilea,(19.40,p=1.00) nu(19.90,p=0.99) -l(20.06,p=0.93) mai(20.08,p=1.00) ridici(20.26,p=0.92) deloc.(20.54,p=1.00)
+[21.52-24.36] O pompă stă direct pe bidon și umple paharul.
+    O(21.52,p=0.99) pompă(21.74,p=0.99) stă(22.10,p=0.99) direct(22.20,p=0.99) pe(22.52,p=1.00) bidon(22.70,p=1.00) și(23.18,p=0.98) umple(23.42,p=0.94) paharul.(23.68,p=0.98)
 [24.84-29.08] Merge pe acumulator, încărcat prin USB, fără priză lângă bidon.
-    Merge(24.84,p=0.99) pe(25.12,p=1.00) acumulator,(25.30,p=0.95) încărcat(26.20,p=0.99) prin(26.68,p=0.99) USB,(26.86,p=1.00) fără(27.88,p=1.00) priză(28.10,p=0.91) lângă(28.38,p=0.99) bidon.(28.58,p=1.00)
+    Merge(24.84,p=0.99) pe(25.12,p=1.00) acumulator,(25.30,p=0.95) încărcat(26.20,p=0.99) prin(26.68,p=0.99) USB,(26.86,p=1.00) fără(27.88,p=1.00) priză(28.10,p=0.92) lângă(28.38,p=0.99) bidon.(28.56,p=1.00)
 [29.08-33.08] Trimite asta cuiva, care încă ridică bidonul în fiecare dimineață.
-    Trimite(29.08,p=0.82) asta(30.04,p=0.92) cuiva,(30.38,p=0.97) care(30.92,p=0.98) încă(31.02,p=0.74) ridică(31.32,p=0.79) bidonul(31.66,p=0.99) în(32.14,p=0.99) fiecare(32.30,p=0.99) dimineață.(32.66,p=0.99)
-[33.92-37.78] Alege o pompă pentru bidon pe www.attentaleeshergis.ro
-    Alege(33.92,p=0.78) o(34.16,p=0.99) pompă(34.42,p=0.96) pentru(34.82,p=0.97) bidon(35.10,p=1.00) pe(35.48,p=0.93) www(35.76,p=0.36) .attentaleeshergis(36.00,p=0.63) .ro(37.06,p=1.00)
+    Trimite(29.08,p=0.83) asta(30.02,p=0.97) cuiva,(30.38,p=0.96) care(30.92,p=0.97) încă(31.00,p=0.73) ridică(31.32,p=0.81) bidonul(31.66,p=0.99) în(32.12,p=0.99) fiecare(32.30,p=0.99) dimineață.(32.66,p=0.99)
+[33.92-37.20] Alege o pompă pentru bidon, pe atentales.ro.
+    Alege(33.92,p=0.82) o(34.16,p=0.99) pompă(34.34,p=0.92) pentru(34.66,p=1.00) bidon,(34.96,p=0.98) pe(35.76,p=0.99) atentales(35.88,p=0.61) .ro.(36.44,p=0.98)

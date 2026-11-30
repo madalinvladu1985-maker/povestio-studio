@@ -2,16 +2,8 @@
  "id": "AA_20261130_1800_PompaBidon",
  "voce_id": "JBFqnCBsd6RMkjVDRZzb",
  "voce_masculina": true,
- "potrivire": 0.984,
- "probleme": [
-  {
-   "scris": "atentales",
-   "auzit": "attentaleeshergis",
-   "secunda": 36.0,
-   "p_min": 0.63,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 1.0,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }

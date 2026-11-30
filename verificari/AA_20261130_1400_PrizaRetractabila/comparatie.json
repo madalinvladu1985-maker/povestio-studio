@@ -2,29 +2,8 @@
  "id": "AA_20261130_1400_PrizaRetractabila",
  "voce_id": "onwK4e9ZLuTAKqWW03F9",
  "voce_masculina": true,
- "potrivire": 0.98,
- "probleme": [
-  {
-   "scris": "prelungitorul",
-   "auzit": "pelungitorul",
-   "secunda": 1.18,
-   "p_min": 0.79,
-   "blocheaza": true
-  },
-  {
-   "scris": "doua",
-   "auzit": "2",
-   "secunda": 30.44,
-   "p_min": 0.9,
-   "blocheaza": true
-  }
- ],
- "de_ascultat": [
-  {
-   "cuvant": "3",
-   "secunda": 29.22,
-   "p": 0.45
-  }
- ],
- "verdict": "respins"
+ "potrivire": 1.0,
+ "probleme": [],
+ "de_ascultat": [],
+ "verdict": "ok"
 }
