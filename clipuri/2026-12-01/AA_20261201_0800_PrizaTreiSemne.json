@@ -1,0 +1,239 @@
+{
+ "id": "AA_20261201_0800_PrizaTreiSemne",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "lista „3 semne”: semnele pe masa de lucru a unei firme mici, apoi priza din blat cu buton, arătată cu pozele de pe site în 3 scene",
+ "stare_emotionala": "dimineața agitată cu cabluri pe masă, apoi mândria unui loc de muncă ordonat",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "fapte_din_fisa": [
+   "2 prize Schuko, până la 2400 W",
+   "2 porturi USB-A (5 V / 2 A) și 1 port USB-C",
+   "buton ON/OFF pentru întreruperea alimentării",
+   "doză de încastrare inclusă",
+   "cablu de 1,8 m, cu ștecher european",
+   "montaj încastrat în blat sau mobilier; conectarea la rețea, recomandat un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Caută o priză de blat",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-01",
+  "ora": "08:00"
+ },
+ "tinta_caractere_voce": 520,
+ "voce_id": "JBFqnCBsd6RMkjVDRZzb",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 4108
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 52 with short grey hair, rectangular glasses and a clean-shaven face, wearing a mustard-yellow cardigan over a white shirt and dark brown trousers, stands at a wooden work desk in a small bright shop office in the morning, holding a coffee mug, frowning at a plain white extension cord lying on the desk next to the keyboard with several chargers plugged in and tangled cables. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "3 SEMNE",
+   "culoare_eticheta": "coral",
+   "ecran": "3 semne că masa ta\n*cere altă priză*",
+   "marime_ecran": 86,
+   "efect": "intrebari",
+   "efect_poz": [
+    780,
+    760
+   ],
+   "voce": "Trei semne că masa ta de lucru cere altă priză. Al treilea e pe jos.",
+   "subtitlu": "3 semne că masa ta de lucru cere altă priză. Al 3-lea e pe jos.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 52 with short grey hair, rectangular glasses and a clean-shaven face, wearing a mustard-yellow cardigan over a white shirt and dark brown trousers, sits at the same desk, leaning sideways to charge his phone on a chair seat beside him, cables crossing the floor between the chair legs, a little annoyed. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.66,
+     1.2
+    ]
+   },
+   "eticheta": "1 · 2 · 3",
+   "culoare_eticheta": "albastru",
+   "ecran": "Prelungitor pe masă,\n*telefonul pe scaun*",
+   "marime_ecran": 84,
+   "voce": "Primul. Prelungitorul stă lângă tastatură. Al doilea. Telefonul se încarcă pe scaun. Al treilea? Cablurile trec pe jos.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cea2d513089b9c2172f327130993157e.jpg?v=1795130326",
+    "intreaga": true
+   },
+   "eticheta": "ÎN BLAT",
+   "culoare_eticheta": "teal",
+   "ecran": "Cinci conexiuni\n*într-un singur loc*",
+   "marime_ecran": 90,
+   "voce": "Rezolvarea stă în blat. Două prize și trei porturi USB.",
+   "subtitlu": "Rezolvarea stă în blat. 2 prize și 3 porturi USB.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cf15b6bf71ebae7ccf575d89f4fdf38b.jpg?v=1795130324",
+    "intreaga": true
+   },
+   "eticheta": "BUTON",
+   "culoare_eticheta": "coral",
+   "ecran": "Pornești și oprești\n*dintr-o apăsare*",
+   "marime_ecran": 90,
+   "voce": "Și seara? O apăsare pe buton și alimentarea e întreruptă.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_448f0fb93f4f0565884fe1166c725af8.jpg?v=1795130325",
+    "intreaga": true
+   },
+   "eticheta": "MONTAJ",
+   "culoare_eticheta": "albastru",
+   "ecran": "Doza de montaj\n*e în cutie*",
+   "marime_ecran": 92,
+   "voce": "Doza de montaj e inclusă. Legarea o face un electrician autorizat.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 52 with short grey hair, rectangular glasses and a clean-shaven face, wearing a mustard-yellow cardigan over a white shirt and dark brown trousers, stands proudly behind the same wooden desk, now clean and tidy, smiling and greeting a customer, a laptop and a phone plugged into a small black socket panel set flush into the desktop, no cables on the floor, warm morning light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cuiva cu prelungitorul pe masă*",
+   "marime_ecran": 76,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Trei semne. Niciunul nu mai e pe masa ta de lucru. Trimite clipul cuiva cu prelungitorul pe masă. Atent Ales adună lucruri practice.",
+   "subtitlu": "3 semne. Niciunul nu mai e pe masa ta de lucru. Trimite clipul cuiva cu prelungitorul pe masă. Atent Ales adună lucruri practice.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Masa liberă,\n*cablurile ascunse.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută o priză de blat",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege o priză de blat pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "2 prize",
+     "3 porturi USB",
+     "buton ON/OFF"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "bărbat ~52 de ani, păr scurt grizonat, ochelari dreptunghiulari, cardigan galben-muștar peste cămașă albă",
+ "varianta": {
+  "hook_tip": "lista",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "nevoie_de_ordine",
+  "avatar": "patronul de firmă mică, la masa de lucru din atelier / recepție",
+  "unghi": "lista „3 semne”: semnele pe masa de lucru a unei firme mici, apoi priza din blat cu buton, arătată cu pozele de pe site în 3 scene",
+  "registru": "lista_rapida"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "3 semne că masa ta de lucru cere altă priză. 🔌\n1️⃣ Prelungitorul stă lângă tastatură.\n2️⃣ Telefonul se încarcă pe scaun.\n3️⃣ Cablurile trec pe jos.\nRezolvarea: o priză încastrată în blat, cu 2 prize, 3 porturi USB și buton ON/OFF.\nAlege o priză de blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #firmamica #cabluri #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "3 semne că masa ta de lucru cere altă priză. 🔌\n1️⃣ Prelungitorul stă lângă tastatură.\n2️⃣ Telefonul se încarcă pe scaun.\n3️⃣ Cablurile trec pe jos.\nRezolvarea: o priză încastrată în blat, cu 2 prize, 3 porturi USB și buton ON/OFF.\nAlege o priză de blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #firmamica #cabluri #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "3 semne că masa ta de lucru cere altă priză. 🔌\n1️⃣ Prelungitorul stă lângă tastatură.\n2️⃣ Telefonul se încarcă pe scaun.\n3️⃣ Cablurile trec pe jos.\nRezolvarea: o priză încastrată în blat, cu 2 prize, 3 porturi USB și buton ON/OFF.\nAlege o priză de blat pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_0800_PrizaTreiSemne\nConținut realizat cu ajutorul AI.\n#organizarebirou #firmamica #cabluri #amenajare #atentales"
+  },
+  "threads": {
+   "text": "3 semne că masa ta de lucru cere altă priză. 🔌\n1️⃣ Prelungitorul stă lângă tastatură.\n2️⃣ Telefonul se încarcă pe scaun.\n3️⃣ Cablurile trec pe jos.\nRezolvarea: o priză încastrată în blat, cu 2 prize, 3 porturi USB și buton ON/OFF.\nAlege o priză de blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "3 semne că masa ta de lucru cere altă priză (al treilea e pe jos)",
+   "descriere": "3 semne că masa ta de lucru cere altă priză. 🔌\n1️⃣ Prelungitorul stă lângă tastatură.\n2️⃣ Telefonul se încarcă pe scaun.\n3️⃣ Cablurile trec pe jos.\nRezolvarea: o priză încastrată în blat, cu 2 prize, 3 porturi USB și buton ON/OFF.\nAlege o priză de blat pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_0800_PrizaTreiSemne\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Masa de lucru fără prelungitor 🔌 Priză încastrată în blat: 2 prize, 3 porturi USB, buton ON/OFF, doză de montaj inclusă. Alege o priză de blat pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_0800_PrizaTreiSemne"
+  },
+  "first_comment": "Câte din 3 bifezi? Spune sincer. 😅"
+ },
+ "titlu_scurt": "3 semne că masa ta cere altă priză",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
