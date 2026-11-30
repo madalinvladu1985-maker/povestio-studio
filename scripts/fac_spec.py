@@ -60,7 +60,12 @@ spec = {
  "titlu_scurt": C["titlu"],
 }
 if C.get("cadre_refolosite_motiv"): spec["cadre_refolosite_motiv"] = C["cadre_refolosite_motiv"]
-out = f"{REPO}/clipuri/{data}/{cid}.json"
+# 30.11 (Mădălin): vocile masculine pe modelul Multilingual — pronunță româna corect (Flash: „Shedința”, „Attent ALS”)
+_v = B.get("voce", {})
+if C["voce_id"] in {x["id"] for x in _v.get("voci_masculine", [])} and _v.get("elevenlabs_model_masculin"):
+    spec["voce_setari"] = {"elevenlabs_model": _v["elevenlabs_model_masculin"]}
+if C.get("voce_setari"): spec["voce_setari"] = C["voce_setari"]
+out = f"{REPO}/clipuri/{'demo' if '_DEMO_' in cid else data}/{cid}.json"
 os.makedirs(os.path.dirname(out), exist_ok=True)
 json.dump(spec, open(out, "w"), ensure_ascii=False, indent=1)
 print(out, "voce:", sum(len(s["voce"]) for s in scene), "ig:", len(spec["platforme"]["instagram"]["text"]))

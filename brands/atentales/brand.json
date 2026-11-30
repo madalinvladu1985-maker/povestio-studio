@@ -100,7 +100,8 @@
     "voci_excluse": {
       "Matilda": "30.11: „perie”→„pere”, „Atent Ales”→„Attent Atlas”",
       "Callum": "30.11: „AtentAles” citit greșit de 4 ori"
-    }
+    },
+    "elevenlabs_model_masculin": "eleven_multilingual_v2"
   },
   "publicare": {
     "metricool_blog_id": "",
