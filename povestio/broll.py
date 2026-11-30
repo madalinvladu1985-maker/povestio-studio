@@ -68,20 +68,21 @@ def imagine_produs(im_cfg, cache):
     return out
 
 
-def imagine_intreaga(im_cfg, cache, latime=840, y=495, fond=(254, 250, 242)):
+def imagine_intreaga(im_cfg, cache, latime=720, y=670, fond=(254, 250, 242), cx=495, inaltime_max=700):
     """Poza de pe site, ÎNTREAGĂ, exact cum e expusă acolo (fără decupare, zoom sau estompare; doar micșorată
     proporțional), pe fond crem simplu. Cerut de Mădălin pe 29.11."""
     cache = Path(cache); cache.mkdir(parents=True, exist_ok=True)
     url = im_cfg["url"]
-    out = cache / ("intreaga_" + hashlib.sha1(f"{url}|{latime}|{y}".encode()).hexdigest()[:14] + ".png")
+    out = cache / ("intreaga_" + hashlib.sha1(f"{url}|{latime}|{y}|{cx}|{inaltime_max}".encode()).hexdigest()[:14] + ".png")
     if out.exists():
         return out
     u = url if "width=" in url else url + ("&" if "?" in url else "?") + "width=1600"
     src = _descarca(u, cache / ("img_" + hashlib.sha1(u.encode()).hexdigest()[:14]))
     im = Image.open(src).convert("RGB")
-    k = latime / im.width
-    im = im.resize((latime, int(im.height * k)), Image.LANCZOS)
+    # zona sigură (30.11): poza stă în x 135–855, y 670–1370 (sub titlu, deasupra subtitrării)
+    k = min(latime / im.width, inaltime_max / im.height)
+    im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
     c = Image.new("RGB", (W, H), fond)
-    c.paste(im, ((W - latime) // 2, y))
+    c.paste(im, (cx - im.width // 2, y))
     c.save(out)
     return out

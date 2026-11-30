@@ -120,7 +120,7 @@
     "tiktok_continut_comercial_brand_propriu": true
   },
   "aspect": {
-    "subtitlu_y": 1345,
+    "subtitlu_y": 1400,
     "cta_y": 1250,
     "subtitlu_accent_hook": true,
     "voce_impact": true,
@@ -129,7 +129,19 @@
       "durata": 2.2,
       "slogan": "Produse atent alese pentru casa ta."
     },
-    "cta_stil": "studio"
+    "cta_stil": "studio",
+    "zona_sigura": {
+      "x": [
+        120,
+        960
+      ],
+      "y": [
+        280,
+        1630
+      ],
+      "dreapta_sub_680": 870,
+      "nota": "Mădălin 30.11: nimic expus în afara zonei verzi TikTok"
+    }
   },
   "program": {
     "sloturi": [

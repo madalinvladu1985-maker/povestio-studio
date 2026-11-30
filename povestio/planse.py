@@ -98,9 +98,12 @@ class Plansa:
     def titlu(self, y, randuri, px=92, latime=940, marker=True, text=True, cutie=False):
         """Randuri de titlu; cuvintele intre *...* primesc marcaj galben desenat.
         cutie=True: caseta inchisa in spatele randului si text alb (pentru fundaluri intunecate)."""
-        f = font(FONT_TITLU, px, 900)
         for rand in randuri:
             bucati = rand.split("*")
+            p2 = px; f = font(FONT_TITLU, p2, 900)
+            # zona sigură (30.11): titlul nu iese din x 120–960 → cel mult ~820 px lățime
+            while p2 > 50 and sum(f.getlength(b) for b in bucati) / S > min(latime, 820):
+                p2 -= 2; f = font(FONT_TITLU, p2, 900)
             total = sum(f.getlength(b) for b in bucati) / S
             x = (W - total) / 2
             if cutie and marker:

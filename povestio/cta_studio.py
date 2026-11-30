@@ -12,8 +12,9 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 RAD = Path(__file__).resolve().parent.parent
 W, H = 1080, 1920
 CREM = (255, 250, 242); INK = (24, 28, 40); TEAL = (23, 110, 104); GRI = (110, 112, 120)
-PS = 820          # latura maximă a pozei produsului
-Y_PRODUS = 870    # centrul pozei
+PS = 640          # latura maximă a pozei produsului (zona sigură 30.11)
+Y_PRODUS = 930    # centrul pozei
+CX = 495          # centrul elementelor de jos (zona sigură: x 120–870 sub y=680)
 
 
 def _f(nume, px):
@@ -65,28 +66,28 @@ def construieste(sc, poza_cale):
     def cap(d):
         tr = 8; w = sum(fCap.getlength(c) for c in eticheta) + tr * (len(eticheta) - 1); x = W / 2 - w / 2
         for c in eticheta:
-            d.text((x, 150), c, font=fCap, fill=TEAL); x += fCap.getlength(c) + tr
-        d.rectangle([W / 2 - 40, 205, W / 2 + 40, 208], fill=TEAL)
+            d.text((x, 300), c, font=fCap, fill=TEAL); x += fCap.getlength(c) + tr
+        d.rectangle([W / 2 - 40, 355, W / 2 + 40, 358], fill=TEAL)
     L = {"fundal": _fundal(), "poza": P, "cap": _strat(cap), "titlu": []}
     for i, r in enumerate(rand):
         nume = "CrimsonText-SemiBold.ttf" if i == 0 else "CrimsonText-Italic.ttf"
-        f = _potriveste(nume, 92, r, 980)
-        L["titlu"].append(_strat(lambda d, r=r, f=f, i=i: d.text((W / 2, 235 + i * 100), r, font=f,
+        f = _potriveste(nume, 92, r, 820)
+        L["titlu"].append(_strat(lambda d, r=r, f=f, i=i: d.text((W / 2, 385 + i * 100), r, font=f,
                                                                     fill=INK if i == 0 else TEAL, anchor="ma")))
     yjos = Y_PRODUS + P.height / 2
     L["umbra_y"] = yjos
     if fapte:
-        f = _potriveste("Inter-Medium.otf", 34, fapte, 1000)
-        L["fapte"] = _strat(lambda d: d.text((W / 2, yjos + 30), fapte, font=f, fill=GRI, anchor="ma"))
-    fB = _potriveste("Inter-SemiBold.otf", 44, buton, 860)
+        f = _potriveste("Inter-Medium.otf", 34, fapte, 720)
+        L["fapte"] = _strat(lambda d: d.text((CX, yjos + 30), fapte, font=f, fill=GRI, anchor="ma"))
+    fB = _potriveste("Inter-SemiBold.otf", 44, buton, 620)
 
     def btn(d):
-        w = fB.getlength(buton) + 110; y0 = min(yjos + 95, 1370)
-        d.rounded_rectangle([W / 2 - w / 2, y0, W / 2 + w / 2, y0 + 100], 50, fill=INK)
-        d.text((W / 2, y0 + 50), buton, font=fB, fill=(255, 255, 255), anchor="mm")
+        w = fB.getlength(buton) + 110; y0 = min(yjos + 95, 1500)
+        d.rounded_rectangle([CX - w / 2, y0, CX + w / 2, y0 + 100], 50, fill=INK)
+        d.text((CX, y0 + 50), buton, font=fB, fill=(255, 255, 255), anchor="mm")
     L["buton"] = _strat(btn)
     um = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(um).ellipse([W / 2 - P.width * 0.44, yjos - 55, W / 2 + P.width * 0.44, yjos + 5], fill=80)
+    ImageDraw.Draw(um).ellipse([CX - P.width * 0.44, yjos - 55, CX + P.width * 0.44, yjos + 5], fill=80)
     L["umbra"] = um.filter(ImageFilter.GaussianBlur(40))
     return L
 
@@ -113,7 +114,7 @@ def deseneaza(L, lt, D):
         m = Image.new("L", p.size, 0); x0 = -300 + sw * (p.width + 600)
         ImageDraw.Draw(m).polygon([(x0, 0), (x0 + 120, 0), (x0 - 180, p.height), (x0 - 300, p.height)], fill=70)
         p = Image.composite(Image.new("RGB", p.size, (255, 255, 255)), p, m.filter(ImageFilter.GaussianBlur(30)))
-    x = int(W / 2 - p.width / 2); y = int(Y_PRODUS - p.height / 2)
+    x = int(CX - p.width / 2); y = int(Y_PRODUS - p.height / 2)
     x0, y0 = max(x, 0), max(y, 0)
     p = p.crop((x0 - x, y0 - y, x0 - x + min(p.width, W - x0), y0 - y + min(p.height, H - y0)))
     sub = c.crop((x0, y0, x0 + p.width, y0 + p.height))

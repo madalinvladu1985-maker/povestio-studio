@@ -104,6 +104,13 @@ def fraze(text, max_cuv=6):
     return rez
 
 
+# ---------- ZONA SIGURĂ (cerută de Mădălin pe 30.11, după capturile TikTok) ----------
+# Pe cadrul 1080x1920 nimic din ce expunem (texte, etichete, subtitrări, poze de produs, logo) nu iese din:
+# x 120–960 și y 280–1630; sub y=680 marginea dreaptă e x=870 (coloana cu iconițe TikTok).
+Z_ST, Z_DR_SUS, Z_DR, Z_SUS, Z_JOS, Z_PRAG = 120, 960, 870, 280, 1630, 680
+CX_JOS = (Z_ST + Z_DR) // 2        # 495: centrul elementelor de sub y=680
+
+
 def strat_eticheta_ai(text="Realizat cu AI"):
     """Eticheta permanenta, discreta, in coltul din dreapta sus (transparenta AI)."""
     f = font(FONT_TITLU, 30, 800)
@@ -114,15 +121,18 @@ def strat_eticheta_ai(text="Realizat cu AI"):
     d.rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=inalt, fill=CERNEALA + (190,))
     d.text((im.width / 2, im.height / 2 + 1), text, font=f, fill=ALB, anchor="mm")
     im = im.resize((lat, inalt), Image.LANCZOS)
-    return (im, W - lat - 36, 40)
+    return (im, Z_DR_SUS - lat, Z_SUS + 12)
 
 
 def strat_subtitlu(text, y=1720, accent=False):
     """Subtitrare pe pastilă închisă. y = marginea de sus a pastilei.
     1720 = jos (vechi, acoperit de descrierea TikTok); ~1345 = deasupra descrierii, spre centru."""
-    f = font(FONT_TITLU, 54 if accent else 50, 900 if accent else 850)
+    px = 54 if accent else 50
+    f = font(FONT_TITLU, px, 900 if accent else 850)
+    while px > 30 and f.getlength(text) / 2 + 80 > Z_DR - Z_ST:
+        px -= 2; f = font(FONT_TITLU, px, 900 if accent else 850)
     tw = f.getlength(text) / 2
-    lat = min(int(tw + 80), 1000)
+    lat = min(int(tw + 80), Z_DR - Z_ST)
     inalt = 124 if accent else 120
     im = Image.new("RGBA", (lat * 2, inalt * 2), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -130,7 +140,7 @@ def strat_subtitlu(text, y=1720, accent=False):
                         outline=(GALBEN + (255,)) if accent else None, width=8 if accent else 0)
     d.text((im.width / 2, im.height / 2 + 2), text, font=f, fill=GALBEN if accent else ALB, anchor="mm")
     im = im.resize((lat, inalt), Image.LANCZOS)
-    return (im, (W - lat) // 2, int(y))
+    return (im, CX_JOS - lat // 2, int(min(y, Z_JOS - inalt)))
 
 
 def strat_outro(brand_id, slogan):
@@ -140,8 +150,8 @@ def strat_outro(brand_id, slogan):
     logo = None
     if lp.exists():
         logo = Image.open(lp).convert("RGBA")
-        k = 860 / logo.width
-        logo = logo.resize((860, int(logo.height * k)), Image.LANCZOS)
+        k = 680 / logo.width
+        logo = logo.resize((680, int(logo.height * k)), Image.LANCZOS)
     sl = None
     if slogan:
         f = font(FONT_TITLU, 46, 800)  # fontul e la scară 2x, ca la subtitrări
@@ -157,9 +167,9 @@ def deseneaza_outro(o, lt):
     fr = fr.copy()
     if logo is not None:
         s = 0.8 + 0.2 * ease_out_back(lt / 0.6)
-        pune(fr, (logo, (W - logo.width) // 2, 760), a=ease(lt / 0.35), s=s)
+        pune(fr, (logo, CX_JOS - logo.width // 2, 760), a=ease(lt / 0.35), s=s)
     if sl is not None:
-        pune(fr, (sl, (W - sl.width) // 2, 1040), a=ease((lt - 0.5) / 0.4), dy=20 * (1 - ease((lt - 0.5) / 0.5)))
+        pune(fr, (sl, CX_JOS - sl.width // 2, 1040), a=ease((lt - 0.5) / 0.4), dy=20 * (1 - ease((lt - 0.5) / 0.5)))
     return fr
 
 
@@ -226,10 +236,10 @@ def construieste(sc, idx, produs_cale):
                 sc = dict(sc, produs=dict(sc["produs"], din_blat=False))
             L["sc"] = sc
 
-    ytit = 250 if sc.get("eticheta") else 200
+    ytit = 410 if sc.get("eticheta") else 330
     if sc.get("eticheta"):
         c = CULORI.get(sc.get("culoare_eticheta", "albastru"), ALBASTRU)
-        L["eticheta"] = strat(lambda p: p.eticheta(60, 110, sc["eticheta"], c))
+        L["eticheta"] = strat(lambda p: p.eticheta(Z_ST + 10, Z_SUS + 15, sc["eticheta"], c))
     if sc.get("ecran"):
         rand = sc["ecran"].split("\n")
         px = sc.get("marime_ecran", 92)
@@ -263,6 +273,9 @@ def construieste(sc, idx, produs_cale):
     L["etichete"] = []
     for e in sc.get("etichete", []):
         cx, cy, lat = e.get("x", 540), e["y"], e.get("latime", 460)
+        if cy < 900:
+            cy += 160                     # titlul a coborât la y=410 (zona sigură)
+        lat = min(lat, Z_DR - Z_ST - 20); cx = CX_JOS if cy + 96 > Z_PRAG else cx
         fond = GALBEN if e.get("accent") else ALB
         L["etichete"].append(strat(lambda p, e=e, cx=cx, cy=cy, lat=lat, fond=fond: (
             p.drept(cx - lat / 2, cy, lat, 96, fond, gros=6, raza=48),
@@ -273,9 +286,9 @@ def construieste(sc, idx, produs_cale):
     culori_pasi = [ALBASTRU, TEAL, CORAL, GALBEN]
     for k, txt in enumerate(sc.get("pasi", [])):
         n = len(sc["pasi"])
-        cx = W / 2 + (k - (n - 1) / 2) * 350
+        cx = CX_JOS + (k - (n - 1) / 2) * 250
         L["pasi"].append(strat(lambda p, k=k, cx=cx, txt=txt: (
-            p.drept(cx - 160, sc.get("_pasi_y", 1530) + 58, 320, 72, ALB, gros=5, raza=36),
+            p.drept(cx - 115, sc.get("_pasi_y", 1530) + 58, 230, 72, ALB, gros=5, raza=36),
             p.numar(cx, sc.get("_pasi_y", 1530), k + 1, culori_pasi[k % 4]),
             p.text(cx, sc.get("_pasi_y", 1530) + 70, txt, 44, ancora="ma", greutate=800))))
 
