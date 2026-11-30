@@ -1,0 +1,42 @@
+{
+ "id": "AA_20261201_1030_StylerMitRomantic",
+ "voce_id": "XB0fDUnXU5powFXDhCwa",
+ "voce_masculina": false,
+ "potrivire": 0.951,
+ "probleme": [
+  {
+   "scris": "cer cleste",
+   "auzit": "cercleste",
+   "secunda": 20.34,
+   "p_min": 0.84,
+   "blocheaza": false
+  },
+  {
+   "scris": "incepi",
+   "auzit": "Incep",
+   "secunda": 28.1,
+   "p_min": 0.85,
+   "blocheaza": false
+  },
+  {
+   "scris": "in unu",
+   "auzit": "si 9",
+   "secunda": 38.48,
+   "p_min": 0.14,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "in",
+   "secunda": 10.5,
+   "p": 0.43
+  },
+  {
+   "cuvant": "Al",
+   "secunda": 11.52,
+   "p": 0.17
+  }
+ ],
+ "verdict": "respins"
+}
