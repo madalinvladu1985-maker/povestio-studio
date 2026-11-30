@@ -1,0 +1,56 @@
+{
+ "id": "AA_20261130_1700_CadouPerieRotativa",
+ "voce_id": "pFZP5JQG7iQjIQuC4Bku",
+ "voce_masculina": false,
+ "potrivire": 0.953,
+ "probleme": [
+  {
+   "scris": "",
+   "auzit": "iei soacre",
+   "secunda": 1.88,
+   "p_min": 0.5,
+   "blocheaza": true
+  },
+  {
+   "scris": "iei soacrei",
+   "auzit": "",
+   "secunda": 2.7,
+   "p_min": 0.0,
+   "blocheaza": true
+  },
+  {
+   "scris": "ii",
+   "auzit": "",
+   "secunda": 13.76,
+   "p_min": 0.0,
+   "blocheaza": false
+  },
+  {
+   "scris": "da",
+   "auzit": "de",
+   "secunda": 21.44,
+   "p_min": 0.88,
+   "blocheaza": false
+  },
+  {
+   "scris": "gaseste",
+   "auzit": "Căsește",
+   "secunda": 36.82,
+   "p_min": 0.89,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "in",
+   "secunda": 19.3,
+   "p": 0.38
+  },
+  {
+   "cuvant": "Vine",
+   "secunda": 27.54,
+   "p": 0.49
+  }
+ ],
+ "verdict": "respins"
+}

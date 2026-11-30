@@ -1,0 +1,18 @@
+[ 0.00- 8.06] Ascultă-mă înainte să iei soacre-i încă un set de prosoape, am un pont, iar a doua parte te surprinde.
+    Ascultă(0.00,p=0.70) -mă(0.92,p=0.98) înainte(1.10,p=0.92) să(1.66,p=0.99) iei(1.88,p=0.81) soacre(2.30,p=0.50) -i(2.70,p=0.77) încă(2.96,p=0.95) un(3.26,p=0.98) set(3.48,p=0.99) de(3.62,p=1.00) prosoape,(3.86,p=0.93) am(4.70,p=0.91) un(4.86,p=0.99) pont,(5.12,p=0.92) iar(5.84,p=0.99) a(6.10,p=0.99) doua(6.30,p=0.98) parte(6.54,p=0.99) te(6.84,p=0.99) surprinde.(7.06,p=0.85)
+[ 8.42-13.40] Între noi, ea are grijă de toți de sărbători. Pentru ea își ia rar ceva.
+    Între(8.42,p=0.94) noi,(8.64,p=1.00) ea(9.28,p=0.98) are(9.56,p=0.99) grijă(9.80,p=0.93) de(10.18,p=1.00) toți(10.42,p=0.95) de(10.62,p=0.96) sărbători.(10.80,p=0.97) Pentru(11.74,p=0.99) ea(12.04,p=0.99) își(12.26,p=0.95) ia(12.48,p=0.79) rar(12.64,p=0.99) ceva.(12.94,p=1.00)
+[13.76-17.30] Deci iei ceva ce folosește zilnic, nu de pus în dulap.
+    Deci(13.76,p=0.99) iei(14.18,p=0.74) ceva(14.44,p=1.00) ce(14.74,p=0.99) folosește(14.86,p=0.99) zilnic,(15.38,p=0.99) nu(16.32,p=0.99) de(16.46,p=0.50) pus(16.64,p=0.96) în(16.80,p=0.51) dulap.(16.94,p=0.85)
+[17.74-22.68] O perie rotativă 4 in 1, usucă, îndreaptă de volum și face bucle.
+    O(17.74,p=0.96) perie(17.94,p=1.00) rotativă(18.24,p=0.98) 4(18.98,p=0.53) in(19.30,p=0.38) 1,(19.52,p=0.98) usucă,(20.18,p=0.88) îndreaptă(20.96,p=0.97) de(21.44,p=0.88) volum(21.58,p=0.97) și(21.92,p=0.96) face(22.12,p=0.98) bucle.(22.32,p=0.96)
+[23.24-27.54] Și știi ce o să-i placă? Peria se rotește singură, în ambele direcții.
+    Și(23.24,p=0.91) știi(23.40,p=0.97) ce(23.56,p=0.97) o(23.66,p=0.87) să(23.76,p=0.99) -i(23.88,p=0.97) placă?(24.02,p=0.96) Peria(24.70,p=0.98) se(25.08,p=0.99) rotește(25.24,p=0.94) singură,(25.64,p=0.99) în(26.30,p=1.00) ambele(26.62,p=0.99) direcții.(27.04,p=0.99)
+[27.54-30.88] Vine în cutie de prezentare, o pui direct sub brad.
+    Vine(27.54,p=0.49) în(28.16,p=0.75) cutie(28.30,p=0.95) de(28.54,p=1.00) prezentare,(28.76,p=0.99) o(29.50,p=0.98) pui(29.64,p=0.98) direct(29.82,p=0.97) sub(30.12,p=0.96) brad.(30.34,p=0.89)
+[31.18-34.20] Crede-mă, e mai bine decât încă un set de prosoape.
+    Crede(31.18,p=0.96) -mă,(31.52,p=0.95) e(31.66,p=0.98) mai(31.78,p=1.00) bine(32.00,p=1.00) decât(32.32,p=0.99) încă(32.70,p=0.98) un(32.98,p=0.99) set(33.18,p=1.00) de(33.38,p=1.00) prosoape.(33.62,p=0.94)
+[34.52-36.26] ATENTALES adună cadouri practice.
+    ATENTALES(34.52,p=0.77) adună(34.90,p=0.91) cadouri(35.34,p=0.77) practice.(35.68,p=0.56)
+[36.82-39.54] Căsește perii rotative pe www.atentales.ro
+    Căsește(36.82,p=0.89) perii(37.22,p=0.87) rotative(37.50,p=0.97) pe(37.94,p=0.99) www(38.12,p=0.75) .atentales(38.12,p=0.82) .ro(38.66,p=1.00)
