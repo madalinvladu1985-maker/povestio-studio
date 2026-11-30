@@ -1,0 +1,60 @@
+{
+  "id": "AA_20261130_1130_PlacaMit",
+  "brand": "atentales",
+  "spec": "clipuri/2026-11-30/AA_20261130_1130_PlacaMit.json",
+  "programare": {
+    "data": "2026-11-30",
+    "ora": "11:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Mit: o placă de păr e un cadou fără suflet. 🎁\nAdevăr: un cadou bun se folosește, nu stă în dulap.\nMit: toate plăcile sunt la fel.\nAdevăr: plăcile late prind șuvițe mai mari la fiecare trecere.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruprietena #parfrumos #coafuraacasa #atentales"
+    },
+    "instagram": {
+      "text": "Mit: o placă de păr e un cadou fără suflet. 🎁\nAdevăr: un cadou bun se folosește, nu stă în dulap.\nMit: toate plăcile sunt la fel.\nAdevăr: plăcile late prind șuvițe mai mari la fiecare trecere.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruprietena #parfrumos #coafuraacasa #atentales"
+    },
+    "facebook": {
+      "text": "Mit: o placă de păr e un cadou fără suflet. 🎁\nAdevăr: un cadou bun se folosește, nu stă în dulap.\nMit: toate plăcile sunt la fel.\nAdevăr: plăcile late prind șuvițe mai mari la fiecare trecere.\nGăsește plăci de păr pe AtentAles.ro. https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1130_PlacaMit\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruprietena #parfrumos #coafuraacasa #atentales"
+    },
+    "threads": {
+      "text": "Mit: o placă de păr e un cadou fără suflet. 🎁\nAdevăr: un cadou bun se folosește, nu stă în dulap.\nMit: toate plăcile sunt la fel.\nAdevăr: plăcile late prind șuvițe mai mari la fiecare trecere.\nGăsește plăci de păr pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Mit sau adevăr: placa de păr e un cadou fără suflet?",
+      "descriere": "Mit: o placă de păr e un cadou fără suflet. 🎁\nAdevăr: un cadou bun se folosește, nu stă în dulap.\nMit: toate plăcile sunt la fel.\nAdevăr: plăcile late prind șuvițe mai mari la fiecare trecere.\nGăsește plăci de păr pe AtentAles.ro. https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1130_PlacaMit\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Placa de păr, cadou fără suflet? Fals. Plăci late, ecran cu 7 trepte și husă roz din catifea 🎁 Găsește plăci de păr pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261130_1130_PlacaMit"
+    },
+    "first_comment": "Ce alt mit ai auzit despre cadourile de Crăciun? 🎄"
+  },
+  "produs": {
+    "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+    "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "fapte_din_fisa": [
+      "plăci din aluminiu de 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere",
+      "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+      "culoare roz pudrat cu accente aurii",
+      "set: husă roz din catifea, 2 clame profesionale, 1 elastic de păr"
+    ]
+  },
+  "actualizat": "2026-11-30T00:00:21+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 36.4,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261130_1130_PlacaMit.mp4",
+    "jpg": "AA_20261130_1130_PlacaMit.jpg",
+    "srt": "AA_20261130_1130_PlacaMit.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1130_PlacaMit.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1130_PlacaMit.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-11-30/AA_20261130_1130_PlacaMit.srt"
+}
