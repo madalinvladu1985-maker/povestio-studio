@@ -25,7 +25,7 @@
       "elevenlabs",
       "azure"
     ],
-    "elevenlabs_model": "eleven_flash_v2_5",
+    "elevenlabs_model": "eleven_multilingual_v2",
     "elevenlabs_voice_id": "gbLy9ep70G3JW53cTzFC",
     "stabilitate": 0.5,
     "similaritate": 0.8,
@@ -37,58 +37,50 @@
     "buget_credite_luna": 30000,
     "voci_feminine": [
       {
-        "nume": "Corina",
+        "nume": "Corina Ioana",
         "id": "gbLy9ep70G3JW53cTzFC"
       },
       {
-        "nume": "Jessica",
-        "id": "cgSgspJ2msm6clMCkdW9"
+        "nume": "Andreea",
+        "id": "QtObtrglHRaER8xlDZsr"
       },
       {
-        "nume": "Charlotte",
-        "id": "XB0fDUnXU5powFXDhCwa"
+        "nume": "Gabriela",
+        "id": "kZXTQfulCLOSFsxuZQHx"
       },
       {
-        "nume": "Lily",
-        "id": "pFZP5JQG7iQjIQuC4Bku"
+        "nume": "Cristina Amza",
+        "id": "uRxQlQMA1BPSSdj5gXIK"
       },
       {
-        "nume": "Aria",
-        "id": "9BWtsMINqrJLrRacOk9x"
+        "nume": "Corina Capuccina",
+        "id": "RjgBjNgGkuZd49zyCxIq"
       },
       {
-        "nume": "Sarah",
-        "id": "EXAVITQu4vr4xnSDxMaL"
+        "nume": "Stela",
+        "id": "Qweusd8gxjdsP8dWKMSG"
       },
       {
-        "nume": "Alice",
-        "id": "Xb7hH8MSUJpSbSDYk0k2"
-      },
-      {
-        "nume": "Laura",
-        "id": "FGY2WhTYpPnrIDTdsKH5"
+        "nume": "Antonia",
+        "id": "3z9q8Y7plHbvhDZehEII"
       }
     ],
     "voci_masculine": [
       {
-        "nume": "Will",
-        "id": "bIHbv24MWmeRgasZH58o"
+        "nume": "Daniel Mihai",
+        "id": "0okaJWIq26j9LWMEOE8N"
       },
       {
-        "nume": "Adam",
-        "id": "pNInz6obpgDQGcFmaJgB"
+        "nume": "Bogdan Gamaleț",
+        "id": "NKQBjfoAhInP7Bjx6P7l"
       },
       {
-        "nume": "Charlie",
-        "id": "IKne3meq5aSn9XLyUdCD"
+        "nume": "Liviu Mihai",
+        "id": "Q1khAM9K4Mi6p5TK0ueC"
       },
       {
-        "nume": "Daniel",
-        "id": "onwK4e9ZLuTAKqWW03F9"
-      },
-      {
-        "nume": "George",
-        "id": "JBFqnCBsd6RMkjVDRZzb"
+        "nume": "Cristi Romana",
+        "id": "sGcPNcpR5PikknzyXcy7"
       }
     ],
     "sold_manual": {
@@ -101,7 +93,66 @@
       "Matilda": "30.11: „perie”→„pere”, „Atent Ales”→„Attent Atlas”",
       "Callum": "30.11: „AtentAles” citit greșit de 4 ori"
     },
-    "elevenlabs_model_masculin": "eleven_multilingual_v2"
+    "elevenlabs_model_masculin": "eleven_multilingual_v2",
+    "voci_vechi_englezesti": {
+      "feminine": [
+        {
+          "nume": "Corina",
+          "id": "gbLy9ep70G3JW53cTzFC"
+        },
+        {
+          "nume": "Jessica",
+          "id": "cgSgspJ2msm6clMCkdW9"
+        },
+        {
+          "nume": "Charlotte",
+          "id": "XB0fDUnXU5powFXDhCwa"
+        },
+        {
+          "nume": "Lily",
+          "id": "pFZP5JQG7iQjIQuC4Bku"
+        },
+        {
+          "nume": "Aria",
+          "id": "9BWtsMINqrJLrRacOk9x"
+        },
+        {
+          "nume": "Sarah",
+          "id": "EXAVITQu4vr4xnSDxMaL"
+        },
+        {
+          "nume": "Alice",
+          "id": "Xb7hH8MSUJpSbSDYk0k2"
+        },
+        {
+          "nume": "Laura",
+          "id": "FGY2WhTYpPnrIDTdsKH5"
+        }
+      ],
+      "masculine": [
+        {
+          "nume": "Will",
+          "id": "bIHbv24MWmeRgasZH58o"
+        },
+        {
+          "nume": "Adam",
+          "id": "pNInz6obpgDQGcFmaJgB"
+        },
+        {
+          "nume": "Charlie",
+          "id": "IKne3meq5aSn9XLyUdCD"
+        },
+        {
+          "nume": "Daniel",
+          "id": "onwK4e9ZLuTAKqWW03F9"
+        },
+        {
+          "nume": "George",
+          "id": "JBFqnCBsd6RMkjVDRZzb"
+        }
+      ]
+    },
+    "voci_romanesti": "30.11: voci native românești din biblioteca ElevenLabs, testate în verificari/mostre_voci_romanesti/rezultate.json"
   },
   "publicare": {
     "metricool_blog_id": "",

@@ -47,7 +47,7 @@ def _zi_incompleta(zi: date) -> bool:
         return False          # brandul n-a avut clipuri în ziua aceea (ex. prima zi a unui brand nou)
     gata = sum(1 for f in d.glob(f"{PREFIX}_*.json") if (RAD / "publicat" / f.name).exists())
     return gata < n_plan
-CREDIT_PE_CARACTER = 0.5        # eleven_flash_v2_5 prin API
+CREDIT_PE_CARACTER = 1.0        # eleven_multilingual_v2 (voci românești, din 30.11 seara)
 CARACTERE_PE_SECUNDA = 16       # masurat pe vocea Corina (355 caractere ~ 22 s voce)
 MIN_CAR, MAX_CAR = 470, 620     # aprobat 29.11: clipuri de 35-45 s (~29-38 s de voce + finalul de studio + logo)
 MEDIE_OPTIMA_CAR = 560          # ~35 s de voce -> clip de ~40 s
@@ -140,7 +140,7 @@ def tinte_zi(zi: date | str):
         f = r.uniform(0.90, 1.10)
         baza = min(medie / CREDIT_PE_CARACTER, MEDIE_OPTIMA_CAR)
         car = int(max(MIN_CAR, min(MAX_CAR, baza * f_zi * f)))
-        out.append({"ora": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "tiktok": s in (_PROG or {}).get("tiktok", SLOTURI), "caractere_voce": car, "credite": round(car * (1.0 if TIPURI_SLOT.get(s) == "prize" else CREDIT_PE_CARACTER)),
+        out.append({"ora": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "tiktok": s in (_PROG or {}).get("tiktok", SLOTURI), "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
                     "secunde_voce_aprox": round(car / CARACTERE_PE_SECUNDA)})
     return {"zi": zi.isoformat(), "numar_clipuri": n, "motiv_numar": motiv, "sursa_sold": sursa, "credite_ramase": ramase, "resetare": reset.isoformat(),
             "clipuri_ramase": clipuri_ramase, "medie_credite_pe_clip": round(medie), "sloturi": out,
