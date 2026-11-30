@@ -1,26 +1,28 @@
-[ 0.00- 3.60] Ai tras-o la sorti pe colega de birou? Nu alege greșit.
-    Ai(0.00,p=0.39) tras(0.56,p=0.96) -o(0.74,p=0.99) la(0.88,p=0.98) sorti(1.04,p=0.71) pe(1.34,p=0.99) colega(1.44,p=0.68) de(1.74,p=1.00) birou?(1.96,p=0.95) Nu(2.46,p=0.95) alege(2.64,p=0.93) greșit.(2.92,p=0.86)
-[ 3.72- 6.74] A sau B? Varianta A, încă o cană cu mesaj.
-    A(3.72,p=0.84) sau(3.84,p=0.98) B?(3.96,p=0.97) Varianta(4.76,p=0.93) A,(5.08,p=0.98) încă(5.56,p=0.88) o(5.90,p=0.99) cană(6.00,p=0.99) cu(6.16,p=0.99) mesaj.(6.32,p=0.99)
-[ 6.90-10.08] Varianta B, ceva ce folosește în fiecare dimineață.
-    Varianta(6.90,p=1.00) B,(7.36,p=0.99) ceva(7.98,p=0.98) ce(8.24,p=0.99) folosește(8.34,p=0.97) în(8.82,p=0.99) fiecare(9.00,p=1.00) dimineață.(9.30,p=0.99)
-[10.22-12.70] Unde e cana de anul trecut? Probabil într-un dulap.
-    Unde(10.22,p=0.99) e(10.40,p=0.93) cana(10.54,p=0.77) de(10.78,p=0.99) anul(10.80,p=0.98) trecut?(11.02,p=1.00) Probabil(11.48,p=0.99) într(11.86,p=0.99) -un(12.06,p=1.00) dulap.(12.16,p=0.86)
-[12.86-14.76] Și întrebarea grea, nu știi cum își face părul?
-    Și(12.86,p=0.97) întrebarea(13.00,p=0.89) grea,(13.38,p=0.99) nu(13.58,p=0.94) știi(13.74,p=0.99) cum(13.86,p=1.00) își(14.00,p=0.99) face(14.24,p=0.99) părul?(14.38,p=0.95)
-[15.18-16.30] Atunci îi dai de toate.
-    Atunci(15.18,p=0.98) îi(15.46,p=0.82) dai(15.60,p=0.99) de(15.70,p=1.00) toate.(15.92,p=1.00)
-[16.56-18.54] Perie cu aer cald, placă și-o în dulator.
-    Perie(16.56,p=0.81) cu(16.84,p=0.99) aer(16.96,p=0.99) cald,(17.20,p=0.99) placă(17.64,p=0.97) și(17.88,p=0.98) -o(17.96,p=0.61) în(18.04,p=0.56) dulator.(18.10,p=0.86)
-[19.02-21.50] Toate în roz mat, cu pieptene și două clame.
-    Toate(19.02,p=0.99) în(19.34,p=0.91) roz(19.50,p=0.93) mat,(19.70,p=0.61) cu(20.06,p=1.00) pieptene(20.24,p=0.97) și(20.68,p=0.98) două(20.82,p=0.95) clame.(21.16,p=0.91)
-[22.10-23.46] Vine ambalată pentru cadou.
-    Vine(22.10,p=0.76) ambalată(22.28,p=0.90) pentru(22.84,p=1.00) cadou.(23.10,p=0.96)
-[23.80-26.22] Deci, ai tras-o la sorti pe colega de birou?
-    Deci,(23.80,p=0.99) ai(24.24,p=0.99) tras(24.44,p=1.00) -o(24.60,p=1.00) la(24.72,p=0.99) sorti(24.90,p=1.00) pe(25.16,p=1.00) colega(25.26,p=0.98) de(25.58,p=1.00) birou?(25.74,p=0.99)
-[26.52-28.08] Trimite clipul cuiva care ezită.
-    Trimite(26.52,p=0.91) clipul(26.80,p=0.98) cuiva(27.18,p=0.96) care(27.44,p=0.98) ezită.(27.62,p=0.74)
-[28.08-31.34] ATENTALES pune deoparte cadouri ușor de dăruit.
-    ATENTALES(28.08,p=0.73) pune(29.14,p=0.81) deoparte(29.38,p=0.99) cadouri(29.82,p=0.39) ușor(30.18,p=0.70) de(30.52,p=0.99) dăruit.(30.64,p=0.90)
-[31.56-34.06] Alege un set de coafat pe www.atentales.ro
-    Alege(31.56,p=0.73) un(31.80,p=0.97) set(31.96,p=0.96) de(32.08,p=0.99) coafat(32.28,p=0.79) pe(32.68,p=0.99) www(32.80,p=0.61) .atentales(32.80,p=0.89) .ro(33.38,p=0.99)
+[ 0.00- 3.60] Ai tras-o la sorți pe colegă de birou? Nu alege greșit.
+    Ai(0.00,p=0.39) tras(0.56,p=0.95) -o(0.74,p=0.99) la(0.88,p=0.98) sorți(1.04,p=0.62) pe(1.28,p=1.00) colegă(1.46,p=0.61) de(1.78,p=0.99) birou?(1.94,p=0.93) Nu(2.48,p=0.94) alege(2.64,p=0.95) greșit.(2.94,p=0.99)
+[ 3.72- 4.50] A sau B?
+    A(3.72,p=0.86) sau(3.84,p=0.98) B?(3.96,p=0.96)
+[ 4.76- 6.74] Varianta A, încă o cană cu mesaj.
+    Varianta(4.76,p=0.89) A,(5.08,p=0.98) încă(5.58,p=0.88) o(5.90,p=0.98) cană(6.00,p=0.99) cu(6.16,p=0.99) mesaj.(6.32,p=0.98)
+[ 6.94-10.08] Varianta B, ceva ce folosește în fiecare dimineață.
+    Varianta(6.94,p=0.99) B,(7.36,p=0.99) ceva(7.98,p=0.98) ce(8.24,p=1.00) folosește(8.34,p=0.98) în(8.82,p=0.99) fiecare(9.00,p=1.00) dimineață.(9.30,p=0.99)
+[10.24-12.74] Unde e cană de anul trecut? Probabil într-un dulap.
+    Unde(10.24,p=0.98) e(10.40,p=0.93) cană(10.56,p=0.82) de(10.76,p=0.98) anul(10.80,p=0.99) trecut?(11.02,p=1.00) Probabil(11.46,p=0.99) într(11.86,p=0.99) -un(12.06,p=0.99) dulap.(12.16,p=0.87)
+[12.86-14.92] Și întrebarea grea, nu știi cum își face părul?
+    Și(12.86,p=0.97) întrebarea(13.00,p=0.91) grea,(13.38,p=0.99) nu(13.58,p=0.95) știi(13.74,p=0.99) cum(13.86,p=1.00) își(14.00,p=0.99) face(14.24,p=0.99) părul?(14.38,p=0.95)
+[15.18-16.28] Atunci îi dai de toate.
+    Atunci(15.18,p=0.97) îi(15.46,p=0.99) dai(15.70,p=0.99) de(15.76,p=1.00) toate.(15.98,p=1.00)
+[16.42-18.94] Un ondulator, o placă și o perie cu aer cald.
+    Un(16.42,p=0.98) ondulator,(16.58,p=0.85) o(17.12,p=1.00) placă(17.30,p=0.95) și(17.52,p=0.88) o(17.62,p=0.87) perie(17.78,p=0.88) cu(17.96,p=0.99) aer(18.14,p=0.98) cald.(18.44,p=0.98)
+[19.22-21.68] Toate în roz mat, cu pieptene și două clame.
+    Toate(19.22,p=1.00) în(19.52,p=0.92) roz(19.68,p=0.94) mat,(19.90,p=0.28) cu(20.26,p=1.00) pieptene(20.42,p=0.96) și(20.86,p=0.99) două(21.00,p=0.96) clame.(21.34,p=0.93)
+[22.28-23.66] Vine ambalată pentru cadou.
+    Vine(22.28,p=0.85) ambalată(22.46,p=0.89) pentru(23.04,p=1.00) cadou.(23.28,p=0.92)
+[24.00-26.52] Deci, ai tras-o la sorți pe colegă de birou?
+    Deci,(24.00,p=0.99) ai(24.44,p=0.99) tras(24.62,p=1.00) -o(24.80,p=1.00) la(24.92,p=0.99) sorți(25.08,p=0.96) pe(25.30,p=1.00) colegă(25.46,p=0.97) de(25.78,p=1.00) birou?(25.92,p=0.98)
+[26.72-28.24] Trimite clipul cuiva care ezită.
+    Trimite(26.72,p=0.91) clipul(26.98,p=0.96) cuiva(27.36,p=0.97) care(27.62,p=0.98) ezită.(27.82,p=0.72)
+[28.24-31.50] ATENTALES pune deoparte cadouri ușor de dăruit.
+    ATENTALES(28.24,p=0.72) pune(29.32,p=0.84) deoparte(29.56,p=0.99) cadouri(30.02,p=0.33) ușor(30.36,p=0.72) de(30.70,p=0.99) dăruit.(30.82,p=0.93)
+[31.76-34.44] Alege un set de coafat pe www.atentales.ro
+    Alege(31.76,p=0.80) un(31.98,p=0.96) set(32.16,p=0.94) de(32.26,p=1.00) coafat(32.46,p=0.77) pe(32.86,p=0.99) www(33.00,p=0.69) .atentales(33.00,p=0.86) .ro(33.56,p=0.99)

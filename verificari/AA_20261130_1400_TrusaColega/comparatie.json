@@ -2,16 +2,8 @@
  "id": "AA_20261130_1400_TrusaColega",
  "voce_id": "9BWtsMINqrJLrRacOk9x",
  "voce_masculina": false,
- "potrivire": 0.976,
- "probleme": [
-  {
-   "scris": "ondulator",
-   "auzit": "o în dulator",
-   "secunda": 17.96,
-   "p_min": 0.56,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 0.995,
+ "probleme": [],
  "de_ascultat": [
   {
    "cuvant": "Ai",
@@ -19,10 +11,15 @@
    "p": 0.39
   },
   {
+   "cuvant": "mat,",
+   "secunda": 19.9,
+   "p": 0.28
+  },
+  {
    "cuvant": "cadouri",
-   "secunda": 29.82,
-   "p": 0.39
+   "secunda": 30.02,
+   "p": 0.33
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
