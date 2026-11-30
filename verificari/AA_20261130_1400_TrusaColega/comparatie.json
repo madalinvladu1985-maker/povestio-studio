@@ -1,0 +1,28 @@
+{
+ "id": "AA_20261130_1400_TrusaColega",
+ "voce_id": "9BWtsMINqrJLrRacOk9x",
+ "voce_masculina": false,
+ "potrivire": 0.976,
+ "probleme": [
+  {
+   "scris": "ondulator",
+   "auzit": "o în dulator",
+   "secunda": 17.96,
+   "p_min": 0.56,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Ai",
+   "secunda": 0.0,
+   "p": 0.39
+  },
+  {
+   "cuvant": "cadouri",
+   "secunda": 29.82,
+   "p": 0.39
+  }
+ ],
+ "verdict": "respins"
+}
