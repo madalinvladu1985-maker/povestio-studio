@@ -139,13 +139,13 @@
    "eticheta": "TRIMITE",
    "culoare_eticheta": "coral",
    "ecran": "Trimite clipul\n*profesorului de informatică*",
-   "marime_ecran": 80,
+   "marime_ecran": 68,
    "efect": "sclipiri",
    "efect_poz": [
     540,
     700
    ],
-   "voce": "Trei semne că laboratorul tău are o problemă. Trimite clipul profesorului de informatică. Atent Ales caută lucruri practice.",
+   "voce": "Trei semne că laboratorul tău are o problemă. Trimite clipul profesorului de informatică. La Atent Ales alegem lucruri utile.",
    "pauza": 0.2,
    "decor": "hartie"
   },
