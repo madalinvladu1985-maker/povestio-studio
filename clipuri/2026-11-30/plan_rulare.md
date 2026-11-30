@@ -74,3 +74,14 @@ Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa
   - 18:00 PompaBidon (FLUX, George; refăcut 2×) 447339299 / 447339326
   - 20:30 PicioareIarna (FLUX; Callum a citit greșit „AtentAles” de 4 ori → voce Sarah) 447350113 / 447350139
 - Figma: creditele s-au terminat după 9 ilustrații (resetare 01.12 00:00 UTC). FLUX (fal-ai/flux/schnell) a mers; peste ilustrațiile FLUX se pune `titlu_cutie` (capul personajului ajunge sub titlu).
+
+## Formatul nou aplicat, 30.11 ~12:55 (confirmat de Mădălin)
+- În ciornă (Metricool): toate postările vechi de la 14:00, 16:00, 18:00, 20:30. Spec-urile lor sunt în `anulate/2026-11-30/`.
+- Programate azi în formatul nou (Atent Ales 8391098, 5 rețele + Pinterest), toate în ZONA SIGURĂ:
+  - 14:00 priză încastrată wireless Qi — demo `AA_DEMO_20261130_PrizaSedinta2Min` (Will, Multilingual, hook „cronometru”)
+  - 16:00 perie rotundă cu husă — demo `AA_DEMO_20261130_PerieRotundaMama` (Corina, hook „nu_cere”)
+  - 18:00 `AA_20261130_1800_PrizaMitBirou` — priză retractabilă argintie (Adam, Multilingual, hook „mit”)
+  - 20:30 `AA_20261130_2030_StylerScrisoare` — styler 7 în 1 (Aria, hook „scrisoare”)
+- Publicate deja azi: 07:00, 08:30, 10:40 (test post-procesare), 12:00 (ilustrat Figma).
+- `STOP.txt` scos: rulările automate continuă din 00:13 cu 6 clipuri/zi pentru 01.12 (prompt-ul sarcinii programate actualizat).
+- Pozele evitate: ondulator triplu (aproape toate au promisiuni), perie ondulantă LCD (pozele nu corespund fișei: 14 trepte/1200 W vs 60 W).
