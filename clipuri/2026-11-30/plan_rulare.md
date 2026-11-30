@@ -46,3 +46,9 @@ Produse folosite pe 28–29.11 (nu le repeta pe 30.11): placa plăci late, placa
 - Programate în plus (Atent Ales 8391098, 5 rețele + Pinterest): 10:00 UscatorElena (uscător roz 2200 W, Corina, registru `poveste`, voce ok din prima), 11:30 PlacaMit (placă LCD cu set cadou, Sarah, registru `mit`, refăcut 1× pentru voce: „prind șuvițe” → „iau șuvițe”).
 - Total 30.11: 4/10 programate (07:00, 08:30, 10:00, 11:30). Rămân: 13:00 (prize, Daniel), 14:00 (Aria), 15:30 (Matilda), 17:00 (rezervat peria rotativă, Lily; spec-ul încă lipsește din `clipuri/`), 18:30 (prize, Callum), 20:30 (Jessica).
 - fal.ai: tot pe rezerva Pexels la hook. Notă: două push-uri cu spec-uri la 30 s distanță au dat conflict la salvarea manifestului (run 55); rezolvat cu `workflow_dispatch`. Push-urile de spec-uri: unul câte unul, după ce randarea precedentă s-a terminat.
+
+## Clipul de 17:00 (sesiunea de chat, 02:04–02:28)
+- Programat (Atent Ales 8391098, 5 rețele + Pinterest): 17:00 CadouPerieRotativa — perie rotativă 4 în 1, Lily, registru `prietena`, avatar „nora care caută cadou pentru soacră”, 44,1 s. Metricool: principal 447005264, Pinterest 447005283.
+- Cadre Pexels noi: 6235606 (cadou sub brad), 6185447 (masa de Crăciun cu artificii); scos 6032730 și 34848391 (folosite la 11:30). Pozele de pe site fără promisiuni: imagini[0] și imagini[4] (nu [2]/[3], care au „rezultate de salon”, „coafuri nelimitate”).
+- Voce refăcută de 5 ori: „să-i iei soacrei” → „să cumperi iar prosoape pentru soacra ta”, „dă volum” → „face volum”, „Găsește/Vezi” (citite „Căsește”/„Veți”) → „Alege”, „îi iei” → „alege”, „de pus în dulap” → „ce stă în dulap”. Final: `de_ascultat` („cumpări”, „stă-n dulap” legat), fără blocări.
+- fal.ai: tot 403 (Kling nepermis pe cheie) → hook pe Pexels 6185028.
