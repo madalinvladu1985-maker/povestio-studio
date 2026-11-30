@@ -1,0 +1,31 @@
+{
+ "id": "AA_20261130_2030_StylerScrisoare",
+ "voce_id": "9BWtsMINqrJLrRacOk9x",
+ "voce_masculina": false,
+ "potrivire": 0.938,
+ "probleme": [
+  {
+   "scris": "cadoul",
+   "auzit": "cadour",
+   "secunda": 34.44,
+   "p_min": 0.78,
+   "blocheaza": false
+  },
+  {
+   "scris": "cadouri",
+   "auzit": "cadour",
+   "secunda": 37.06,
+   "p_min": 0.94,
+   "blocheaza": false
+  },
+  {
+   "scris": "stylerul sapte in unu",
+   "auzit": "Styler711",
+   "secunda": 39.14,
+   "p_min": 0.61,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

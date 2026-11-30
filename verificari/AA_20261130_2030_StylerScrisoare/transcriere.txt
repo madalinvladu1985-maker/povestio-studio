@@ -1,0 +1,26 @@
+[ 0.00- 3.30] Dragă moș Crăciun, anul ăsta nu-mi mai aduce prosoape.
+    Dragă(0.00,p=0.63) moș(0.76,p=0.86) Crăciun,(0.94,p=0.93) anul(1.62,p=0.90) ăsta(1.80,p=0.99) nu(2.04,p=0.99) -mi(2.18,p=0.64) mai(2.26,p=1.00) aduce(2.44,p=0.99) prosoape.(2.68,p=0.90)
+[ 3.52- 5.28] Am o listă scurtă, trei rânduri.
+    Am(3.52,p=0.98) o(3.62,p=1.00) listă(3.76,p=0.99) scurtă,(4.02,p=0.93) trei(4.66,p=0.80) rânduri.(4.92,p=1.00)
+[ 5.80-10.38] Primul rând, vreau dimineți fără trei aparate pe chiuvetă, uscător, perie, placă.
+    Primul(5.80,p=0.77) rând,(6.10,p=1.00) vreau(6.56,p=0.94) dimineți(6.78,p=0.75) fără(7.20,p=0.99) trei(7.42,p=0.87) aparate(7.70,p=0.96) pe(7.98,p=1.00) chiuvetă,(8.16,p=0.88) uscător,(8.78,p=0.99) perie,(9.48,p=0.96) placă.(9.86,p=0.95)
+[10.62-13.86] Al doilea rând, un singur aparat, cu șapte accesorii.
+    Al(10.62,p=0.83) doilea(10.80,p=0.98) rând,(11.06,p=0.99) un(11.42,p=1.00) singur(11.56,p=0.99) aparat,(11.84,p=0.98) cu(12.52,p=1.00) șapte(12.66,p=0.92) accesorii.(13.00,p=0.99)
+[14.20-16.98] Usucă, netezește, dă volum și face bucle.
+    Usucă,(14.20,p=0.95) netezește,(14.78,p=0.85) dă(15.68,p=0.99) volum(15.76,p=0.92) și(16.16,p=0.99) face(16.34,p=0.99) bucle.(16.64,p=0.97)
+[17.52-21.78] Și buclele, două capete. Unul spre stânga, altul spre dreapta.
+    Și(17.52,p=0.98) buclele,(17.68,p=0.98) două(18.56,p=0.97) capete.(18.88,p=0.99) Unul(19.74,p=0.95) spre(19.96,p=0.99) stânga,(20.14,p=0.99) altul(20.90,p=0.99) spre(21.12,p=1.00) dreapta.(21.30,p=0.99)
+[22.22-24.28] Le răsucește aerul, cu efect coandă.
+    Le(22.22,p=0.99) răsucește(22.34,p=0.85) aerul,(22.94,p=0.99) cu(23.38,p=1.00) efect(23.54,p=0.98) coandă.(23.74,p=0.74)
+[24.72-27.74] Al treilea rând, trei trepte de căldură, trei de viteză.
+    Al(24.72,p=0.96) treilea(24.86,p=1.00) rând,(25.18,p=1.00) trei(25.62,p=0.97) trepte(25.88,p=0.98) de(26.14,p=1.00) căldură,(26.28,p=0.99) trei(26.84,p=1.00) de(27.04,p=1.00) viteză.(27.16,p=0.97)
+[27.90-29.42] Și să vină într-un ambalaj de cadou.
+    Și(27.90,p=0.98) să(28.02,p=0.98) vină(28.20,p=0.99) într(28.38,p=0.99) -un(28.52,p=1.00) ambalaj(28.60,p=0.88) de(29.00,p=1.00) cadou.(29.16,p=0.97)
+[29.42-32.60] Dragă moș Crăciun, fără prosoape, anul ăsta.
+    Dragă(29.42,p=0.83) moș(30.26,p=0.79) Crăciun,(30.46,p=0.97) fără(30.88,p=0.99) prosoape,(31.12,p=0.88) anul(31.88,p=0.98) ăsta.(32.06,p=0.99)
+[33.12-34.84] Trimite clipul celui care îți face cadour.
+    Trimite(33.12,p=0.88) clipul(33.38,p=0.94) celui(33.72,p=0.88) care(33.96,p=1.00) îți(34.10,p=0.88) face(34.28,p=0.98) cadour.(34.44,p=0.78)
+[35.78-38.52] La ATTENTALES alegem cadour pentru dimineți.
+    La(35.78,p=0.99) ATTENTALES(36.10,p=0.55) alegem(36.66,p=0.84) cadour(37.06,p=0.94) pentru(37.46,p=0.82) dimineți.(37.78,p=0.94)
+[38.84-41.78] Alege Styler711 pe attentales.ro
+    Alege(38.84,p=0.70) Styler711(39.14,p=0.61) pe(39.98,p=0.97) attentales(40.20,p=0.77) .ro(40.68,p=1.00)

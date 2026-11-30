@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261130_1800_PrizaMitBirou",
+ "voce_id": "pNInz6obpgDQGcFmaJgB",
+ "voce_masculina": true,
+ "potrivire": 0.975,
+ "probleme": [
+  {
+   "scris": "atentales",
+   "auzit": "Attent",
+   "secunda": 41.8,
+   "p_min": 0.63,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
