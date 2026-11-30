@@ -2,23 +2,8 @@
  "id": "AA_20261130_1130_PlacaMit",
  "voce_id": "EXAVITQu4vr4xnSDxMaL",
  "voce_masculina": false,
- "potrivire": 0.957,
- "probleme": [
-  {
-   "scris": "par",
-   "auzit": "pări",
-   "secunda": 1.5,
-   "p_min": 0.81,
-   "blocheaza": false
-  },
-  {
-   "scris": "par",
-   "auzit": "pări",
-   "secunda": 30.4,
-   "p_min": 0.9,
-   "blocheaza": false
-  }
- ],
+ "potrivire": 0.984,
+ "probleme": [],
  "de_ascultat": [],
  "verdict": "ok"
 }

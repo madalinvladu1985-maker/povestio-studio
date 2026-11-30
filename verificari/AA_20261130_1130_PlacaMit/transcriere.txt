@@ -1,30 +1,26 @@
-[ 0.00- 3.02] Se zice că o placă de pări e un cadou fără suflet.
-    Se(0.00,p=0.53) zice(0.52,p=0.99) că(0.74,p=0.68) o(0.86,p=1.00) placă(1.06,p=0.97) de(1.30,p=1.00) pări(1.50,p=0.81) e(1.70,p=0.93) un(1.80,p=0.98) cadou(2.00,p=0.97) fără(2.26,p=0.99) suflet.(2.58,p=0.97)
+[ 0.00- 3.02] Se zice că o placă de păr e un cadou fără suflet.
+    Se(0.00,p=0.56) zice(0.52,p=0.99) că(0.74,p=0.68) o(0.86,p=1.00) placă(1.06,p=0.97) de(1.30,p=1.00) păr(1.50,p=0.83) e(1.68,p=0.93) un(1.80,p=0.98) cadou(2.00,p=0.96) fără(2.26,p=0.99) suflet.(2.60,p=0.97)
 [ 3.20- 4.42] Fals! Două motive.
-    Fals!(3.20,p=0.86) Două(3.82,p=0.95) motive.(4.04,p=0.98)
+    Fals!(3.20,p=0.84) Două(3.82,p=0.94) motive.(4.04,p=0.98)
 [ 4.68- 6.00] Al doilea te surprinde.
-    Al(4.68,p=0.90) doilea(4.82,p=0.98) te(5.06,p=0.99) surprinde.(5.18,p=0.77)
+    Al(4.68,p=0.88) doilea(4.82,p=0.97) te(5.06,p=0.99) surprinde.(5.18,p=0.77)
 [ 6.24- 8.78] Primul. Un cadou bun nu stă în dulap. Se folosește.
-    Primul.(6.24,p=0.81) Un(6.62,p=0.99) cadou(6.78,p=1.00) bun(7.06,p=1.00) nu(7.24,p=1.00) stă(7.44,p=0.96) în(7.52,p=0.90) dulap.(7.64,p=0.81) Se(7.94,p=1.00) folosește.(8.12,p=0.99)
+    Primul.(6.24,p=0.82) Un(6.60,p=0.99) cadou(6.80,p=1.00) bun(7.06,p=1.00) nu(7.24,p=0.99) stă(7.44,p=0.97) în(7.52,p=0.89) dulap.(7.64,p=0.80) Se(7.94,p=1.00) folosește.(8.12,p=0.99)
 [ 9.08-12.06] Și al doilea. Toate plăcile sunt la fel? Nu. Uită-te la lățime.
-    Și(9.08,p=0.91) al(9.30,p=0.68) doilea.(9.38,p=1.00) Toate(9.72,p=0.99) plăcile(9.94,p=0.98) sunt(10.28,p=0.99) la(10.50,p=1.00) fel?(10.70,p=1.00) Nu.(10.92,p=0.99) Uită(11.18,p=0.92) -te(11.40,p=1.00) la(11.50,p=1.00) lățime.(11.62,p=0.95)
+    Și(9.08,p=0.92) al(9.30,p=0.74) doilea.(9.38,p=1.00) Toate(9.72,p=0.99) plăcile(9.94,p=0.98) sunt(10.28,p=0.99) la(10.50,p=1.00) fel?(10.70,p=1.00) Nu.(10.92,p=0.99) Uită(11.18,p=0.90) -te(11.42,p=1.00) la(11.50,p=1.00) lățime.(11.62,p=0.96)
 [12.50-14.20] Plăcile late iau șuvițe mai mari.
-    Plăcile(12.50,p=0.99) late(12.86,p=0.90) iau(13.14,p=0.92) șuvițe(13.40,p=0.87) mai(13.76,p=1.00) mari.(13.98,p=0.99)
-[14.60-15.96] Ecranul arată temperatura.
-    Ecranul(14.60,p=0.84) arată(15.02,p=1.00) temperatura.(15.34,p=0.99)
-[16.24-17.24] 7 trepte.
-    7(16.24,p=0.53) trepte.(16.52,p=0.95)
-[17.36-18.88] Și arată deja a cadou.
-    Și(17.36,p=0.99) arată(17.52,p=1.00) deja(17.88,p=0.97) a(18.18,p=0.62) cadou.(18.44,p=0.95)
-[19.18-20.00] Husă roz din catifea.
-    Husă(19.18,p=0.77) roz(19.60,p=0.83) din(19.72,p=0.99) catifea.(19.90,p=0.96)
-[20.76-22.06] Două clame. Un elastic.
-    Două(20.76,p=0.96) clame.(21.02,p=0.89) Un(21.42,p=0.99) elastic.(21.64,p=0.96)
-[22.50-24.12] Deci nu e un cadou fără suflet.
-    Deci(22.50,p=1.00) nu(22.72,p=0.89) e(22.80,p=0.93) un(22.90,p=0.99) cadou(23.02,p=1.00) fără(23.30,p=1.00) suflet.(23.60,p=1.00)
+    Plăcile(12.50,p=0.98) late(12.86,p=0.90) iau(13.14,p=0.94) șuvițe(13.40,p=0.88) mai(13.76,p=1.00) mari.(13.98,p=0.99)
+[14.60-17.24] Ecranul arată temperatura, șapte trepte.
+    Ecranul(14.60,p=0.83) arată(15.02,p=1.00) temperatura,(15.34,p=0.99) șapte(16.26,p=0.82) trepte.(16.56,p=0.99)
+[17.38-18.88] Și arată deja a cadou.
+    Și(17.38,p=0.99) arată(17.52,p=1.00) deja(17.88,p=0.97) a(18.16,p=0.62) cadou.(18.44,p=0.95)
+[19.18-22.06] Husă roz din catifea, două clame, un elastic.
+    Husă(19.18,p=0.79) roz(19.60,p=0.84) din(19.72,p=0.99) catifea,(19.90,p=0.95) două(20.78,p=0.97) clame,(21.04,p=0.88) un(21.42,p=0.99) elastic.(21.64,p=0.95)
+[22.52-24.12] Deci nu e un cadou fără suflet.
+    Deci(22.52,p=1.00) nu(22.70,p=0.93) e(22.80,p=0.94) un(22.90,p=0.99) cadou(23.02,p=1.00) fără(23.30,p=1.00) suflet.(23.58,p=1.00)
 [24.24-26.44] Trimite clipul cuiva care încă crede asta.
     Trimite(24.24,p=0.93) clipul(24.58,p=0.98) cuiva(25.02,p=0.96) care(25.34,p=0.97) încă(25.56,p=0.99) crede(25.86,p=0.98) asta.(26.20,p=1.00)
 [26.76-29.36] Atent ales, caută lucruri care se folosesc.
-    Atent(26.76,p=0.95) ales,(27.02,p=0.96) caută(27.42,p=0.96) lucruri(27.70,p=0.98) care(28.08,p=1.00) se(28.28,p=0.99) folosesc.(28.50,p=0.99)
-[29.36-31.68] Găsește plăci de pări pe www.atentales.ro
-    Găsește(29.36,p=0.95) plăci(29.94,p=0.96) de(30.18,p=1.00) pări(30.40,p=0.90) pe(30.54,p=1.00) www(30.66,p=0.43) .atentales(30.66,p=0.80) .ro(31.12,p=0.97)
+    Atent(26.76,p=0.95) ales,(27.02,p=0.94) caută(27.42,p=0.97) lucruri(27.70,p=0.99) care(28.08,p=1.00) se(28.28,p=0.99) folosesc.(28.50,p=0.98)
+[29.36-31.68] Găsește plăci de păr pe atentales.ro
+    Găsește(29.36,p=0.95) plăci(29.92,p=0.96) de(30.18,p=1.00) păr(30.38,p=0.76) pe(30.52,p=1.00) atentales(30.68,p=0.55) .ro(31.12,p=0.97)
