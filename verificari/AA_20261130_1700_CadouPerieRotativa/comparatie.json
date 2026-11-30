@@ -2,43 +2,34 @@
  "id": "AA_20261130_1700_CadouPerieRotativa",
  "voce_id": "pFZP5JQG7iQjIQuC4Bku",
  "voce_masculina": false,
- "potrivire": 0.937,
+ "potrivire": 0.971,
  "probleme": [
   {
    "scris": "cumperi",
    "auzit": "cumpări",
    "secunda": 1.84,
-   "p_min": 0.86,
+   "p_min": 0.82,
    "blocheaza": false
   },
   {
-   "scris": "surprinde",
-   "auzit": "surprende",
-   "secunda": 7.6,
-   "p_min": 0.68,
-   "blocheaza": false
-  },
-  {
-   "scris": "de pus in dulap",
-   "auzit": "depusându' lap",
-   "secunda": 17.0,
-   "p_min": 0.84,
-   "blocheaza": false
-  },
-  {
-   "scris": "vezi",
-   "auzit": "Veți",
-   "secunda": 37.48,
-   "p_min": 0.86,
-   "blocheaza": false
+   "scris": "ii iei",
+   "auzit": "e",
+   "secunda": 14.76,
+   "p_min": 0.32,
+   "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "in",
-   "secunda": 19.86,
-   "p": 0.37
+   "secunda": 19.82,
+   "p": 0.41
+  },
+  {
+   "cuvant": "soacra",
+   "secunda": 34.16,
+   "p": 0.44
   }
  ],
- "verdict": "de_ascultat"
+ "verdict": "respins"
 }
