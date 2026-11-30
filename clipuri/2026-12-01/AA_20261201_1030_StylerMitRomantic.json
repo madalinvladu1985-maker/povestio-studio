@@ -1,0 +1,236 @@
+{
+ "id": "AA_20261201_1030_StylerMitRomantic",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mit vs adevăr: „un cadou practic nu poate fi romantic”; trei mituri răsturnate, stylerul 5 în 1 arătat cu pozele de pe site în 3 scene",
+ "stare_emotionala": "nesiguranța celui care alege cadoul, apoi bucuria dimineții de Crăciun",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+  "fapte_din_fisa": [
+   "styler și uscător 5 în 1, 1000 W",
+   "funcții: uscare, îndreptare, ondulare, volum, netezire, definire",
+   "2 capete de ondulare automată cu efect Coandă, sens orar și antiorar, fără presarea părului între suprafețe fierbinți",
+   "3 trepte de temperatură (61–120 °C); recomandat să începi cu treapta cea mai mică",
+   "accesorii interschimbabile, cu buton de eliberare pe mâner",
+   "pachet: aparatul, accesoriul de uscare, 2 capete de ondulare, perie rotundă pentru volum, perie de îndreptare"
+  ]
+ },
+ "cta": {
+  "sus": "Caută un styler 5 în 1",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-01",
+  "ora": "10:30"
+ },
+ "tinta_caractere_voce": 537,
+ "voce_id": "XB0fDUnXU5powFXDhCwa",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 4130
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 38 with short wavy chestnut hair and light stubble, wearing a burgundy hoodie and dark jeans, sits on a sofa in a cosy living room in December, scrolling on his phone with a puzzled face, a half-decorated Christmas tree beside him with an empty spot underneath it. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Practic înseamnă\n*neromantic?*",
+   "marime_ecran": 92,
+   "efect": "intrebari",
+   "efect_poz": [
+    780,
+    760
+   ],
+   "voce": "Un cadou practic nu poate fi romantic? Fals. Trei mituri. Pe ultimul îl crezi și tu.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 36 with long straight black hair, wearing a soft lilac bathrobe, stands in a small bright bathroom in the morning, in a hurry, holding a plain hair dryer in one hand and a plain round brush in the other, wet hair, a wall clock nearby. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.66,
+     1.2
+    ]
+   },
+   "eticheta": "ADEVĂR",
+   "culoare_eticheta": "teal",
+   "ecran": "Uscătorul într-o mână,\n*peria în cealaltă*",
+   "marime_ecran": 82,
+   "voce": "Primul mit. Are deja uscător. Adevărul? Ține uscătorul într-o mână și peria în cealaltă.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-3.webp?v=1794145783",
+    "intreaga": true
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Un aparat,\n*cinci accesorii*",
+   "marime_ecran": 96,
+   "voce": "Al doilea. Un aparat, o singură treabă. Nu. Cinci accesorii. Usucă, netezește, face volum și bucle.",
+   "subtitlu": "Al doilea. Un aparat, o singură treabă. Nu. 5 accesorii. Usucă, netezește, face volum și bucle.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-6.webp?v=1794145783",
+    "intreaga": true
+   },
+   "eticheta": "ADEVĂR",
+   "culoare_eticheta": "teal",
+   "ecran": "Bucle cu aer,\n*în două direcții*",
+   "marime_ecran": 96,
+   "voce": "Și al treilea? Buclele cer clește fierbinte. De fapt, aerul înfășoară șuvița. Spre stânga sau spre dreapta.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-7.webp?v=1794145783",
+    "intreaga": true
+   },
+   "eticheta": "3 TREPTE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Trei trepte,\n*începi cu cea mică*",
+   "marime_ecran": 92,
+   "voce": "Are trei trepte de temperatură. Începi cu cea mai mică.",
+   "subtitlu": "Are 3 trepte de temperatură. Începi cu cea mai mică.",
+   "pauza": 0.12,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 36 with long straight black hair, wearing a soft lilac bathrobe, sits by the decorated Christmas tree on Christmas morning, opening a plain gift box wrapped in red paper with a gold ribbon, smiling with surprise, and a man of about 38 with short wavy chestnut hair and light stubble, wearing a burgundy hoodie and dark jeans sits next to her, smiling, warm golden light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "coral",
+   "ecran": "Trimite clipul\n*cuiva care încă îi caută cadoul*",
+   "marime_ecran": 76,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Deci un cadou practic poate fi romantic. Trimite-l cuiva care încă îi caută cadoul. Atent Ales alege lucruri care se folosesc.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Practic,\n*și totuși romantic.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută un styler 5 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege stylerul cinci în unu pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "5 accesorii",
+     "bucle stânga-dreapta",
+     "3 trepte"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege stylerul 5 în 1 pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "bărbat ~38 de ani, păr castaniu ondulat scurt, hanorac vișiniu; soția: păr negru lung, halat lila",
+ "varianta": {
+  "hook_tip": "mit",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "grija_pentru_cei_dragi",
+  "avatar": "soțul care nu știe ce să-i ia soției de Crăciun",
+  "unghi": "mit vs adevăr: „un cadou practic nu poate fi romantic”; trei mituri răsturnate, stylerul 5 în 1 arătat cu pozele de pe site în 3 scene",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Un cadou practic nu poate fi romantic? Fals. 🎁\nMit: are deja uscător. Adevăr: ține uscătorul într-o mână și peria în cealaltă.\nMit: un aparat face un singur lucru. Adevăr: stylerul 5 în 1 usucă, netezește, face volum și bucle.\nMit: buclele cer clește fierbinte. Adevăr: aici aerul înfășoară șuvița.\nAlege stylerul 5 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusotie #coafuraacasa #craciun #atentales"
+  },
+  "instagram": {
+   "text": "Un cadou practic nu poate fi romantic? Fals. 🎁\nMit: are deja uscător. Adevăr: ține uscătorul într-o mână și peria în cealaltă.\nMit: un aparat face un singur lucru. Adevăr: stylerul 5 în 1 usucă, netezește, face volum și bucle.\nMit: buclele cer clește fierbinte. Adevăr: aici aerul înfășoară șuvița.\nAlege stylerul 5 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusotie #coafuraacasa #craciun #atentales"
+  },
+  "facebook": {
+   "text": "Un cadou practic nu poate fi romantic? Fals. 🎁\nMit: are deja uscător. Adevăr: ține uscătorul într-o mână și peria în cealaltă.\nMit: un aparat face un singur lucru. Adevăr: stylerul 5 în 1 usucă, netezește, face volum și bucle.\nMit: buclele cer clește fierbinte. Adevăr: aici aerul înfășoară șuvița.\nAlege stylerul 5 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1030_StylerMitRomantic\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusotie #coafuraacasa #craciun #atentales"
+  },
+  "threads": {
+   "text": "Un cadou practic nu poate fi romantic? Fals. 🎁\nMit: are deja uscător. Adevăr: ține uscătorul într-o mână și peria în cealaltă.\nMit: un aparat face un singur lucru. Adevăr: stylerul 5 în 1 usucă, netezește, face volum și bucle.\nMit: buclele cer clește fierbinte. Adevăr: aici aerul înfășoară șuvița.\nAlege stylerul 5 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru soție: 3 mituri despre cadourile practice",
+   "descriere": "Un cadou practic nu poate fi romantic? Fals. 🎁\nMit: are deja uscător. Adevăr: ține uscătorul într-o mână și peria în cealaltă.\nMit: un aparat face un singur lucru. Adevăr: stylerul 5 în 1 usucă, netezește, face volum și bucle.\nMit: buclele cer clește fierbinte. Adevăr: aici aerul înfășoară șuvița.\nAlege stylerul 5 în 1 pe AtentAles.ro. https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1030_StylerMitRomantic\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Un cadou practic poate fi și romantic 🎁 Styler și uscător 5 în 1, cu bucle cu aer spre stânga și spre dreapta și 3 trepte de temperatură. Alege stylerul 5 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1030_StylerMitRomantic"
+  },
+  "first_comment": "Ce alt mit ai auzit despre cadourile practice? 🎄"
+ },
+ "titlu_scurt": "Cadou practic = neromantic? Fals."
+}
