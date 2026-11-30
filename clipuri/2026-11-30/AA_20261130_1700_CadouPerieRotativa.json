@@ -177,36 +177,6 @@
   },
   {
    "tip": "explica",
-   "eticheta": "BUCLE",
-   "culoare_eticheta": "teal",
-   "ecran": "ea ține aparatul,\n*peria face bucla*",
-   "marime_ecran": 84,
-   "camera": {
-    "de": [
-     0.4,
-     0.5,
-     1.3
-    ],
-    "la": [
-     0.55,
-     0.6,
-     1.05
-    ]
-   },
-   "efect_poz": [
-    560,
-    820
-   ],
-   "voce": "Ea ține aparatul. Peria face bucla. La final, aer rece.",
-   "pauza": 0.3,
-   "imagine": {
-    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-8.webp?v=1794145959",
-    "intreaga": true
-   },
-   "decor": "hartie"
-  },
-  {
-   "tip": "explica",
    "eticheta": "SUB BRAD",
    "culoare_eticheta": "coral",
    "ecran": "direct\n*sub brad*",
@@ -330,5 +300,6 @@
   },
   "first_comment": "Etichetează prietena care are nevoie de pontul ăsta. 👀"
  },
- "titlu_scurt": "Pontul pentru cadoul soacrei"
+ "titlu_scurt": "Pontul pentru cadoul soacrei",
+ "revizie": "2"
 }
