@@ -114,7 +114,7 @@
      1.02
     ]
    },
-   "voce": "Deci îi iei ceva ce folosește zilnic. Nu ceva ce stă în dulap.",
+   "voce": "Deci alege ceva ce folosește zilnic. Nu ceva ce stă în dulap.",
    "pauza": 0.25,
    "video": {
     "pexels": 12703251,
@@ -301,5 +301,5 @@
   "first_comment": "Etichetează prietena care are nevoie de pontul ăsta. 👀"
  },
  "titlu_scurt": "Pontul pentru cadoul soacrei",
- "revizie": "5"
+ "revizie": "6"
 }
