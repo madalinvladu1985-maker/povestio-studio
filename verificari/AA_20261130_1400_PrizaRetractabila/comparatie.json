@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261130_1400_PrizaRetractabila",
+ "voce_id": "onwK4e9ZLuTAKqWW03F9",
+ "voce_masculina": true,
+ "potrivire": 0.969,
+ "probleme": [
+  {
+   "scris": "in trei",
+   "auzit": "între i",
+   "secunda": 20.44,
+   "p_min": 0.64,
+   "blocheaza": true
+  },
+  {
+   "scris": "atentales",
+   "auzit": "atenteales",
+   "secunda": 42.54,
+   "p_min": 0.63,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

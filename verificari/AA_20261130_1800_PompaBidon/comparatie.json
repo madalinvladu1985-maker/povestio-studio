@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261130_1800_PompaBidon",
+ "voce_id": "JBFqnCBsd6RMkjVDRZzb",
+ "voce_masculina": true,
+ "potrivire": 0.973,
+ "probleme": [
+  {
+   "scris": "de ridicat",
+   "auzit": "deridicat",
+   "secunda": 2.3,
+   "p_min": 0.72,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

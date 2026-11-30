@@ -1,0 +1,18 @@
+[ 0.00- 4.50] Bidonul de 20 de litri nu e deridicat în fiecare dimineață.
+    Bidonul(0.00,p=0.86) de(0.84,p=0.99) 20(1.02,p=0.97) de(1.46,p=0.73) litri(1.74,p=0.99) nu(1.98,p=0.97) e(2.14,p=0.92) deridicat(2.30,p=0.72) în(2.82,p=0.93) fiecare(3.02,p=1.00) dimineață.(3.40,p=0.99)
+[ 4.72- 9.10] Două obiceiuri schimbă asta, iar pe al doilea, aproape nimeni nu-l știe.
+    Două(4.72,p=0.93) obiceiuri(4.96,p=0.99) schimbă(5.58,p=0.98) asta,(6.00,p=0.99) iar(6.68,p=0.99) pe(6.88,p=0.99) al(7.04,p=0.80) doilea,(7.20,p=0.97) aproape(7.78,p=1.00) nimeni(8.04,p=0.99) nu(8.36,p=0.99) -l(8.50,p=0.84) știe.(8.70,p=0.99)
+[ 9.64-14.68] Primul, bidonul stă la umbră, departe de geam și de calorifer, ca uleiul de gătit.
+    Primul,(9.64,p=0.90) bidonul(10.30,p=0.98) stă(10.86,p=0.99) la(10.94,p=1.00) umbră,(11.14,p=0.98) departe(11.76,p=0.96) de(12.08,p=1.00) geam(12.26,p=0.98) și(12.46,p=0.99) de(12.58,p=0.98) calorifer,(12.78,p=0.99) ca(13.60,p=1.00) uleiul(13.70,p=0.99) de(14.14,p=0.99) gătit.(14.28,p=0.99)
+[15.14-18.40] La schimb, ștergi gâtul bidonului cu o lavetă curată.
+    La(15.14,p=1.00) schimb,(15.36,p=1.00) ștergi(15.98,p=0.95) gâtul(16.22,p=0.86) bidonului(16.64,p=1.00) cu(17.22,p=0.98) o(17.34,p=1.00) lavetă(17.44,p=0.87) curată.(17.80,p=1.00)
+[18.74-20.74] Și al doilea, nu-l mai ridici deloc.
+    Și(18.74,p=0.96) al(18.92,p=0.98) doilea,(19.06,p=1.00) nu(19.58,p=0.99) -l(19.74,p=0.95) mai(19.74,p=1.00) ridici(19.92,p=0.94) deloc.(20.22,p=1.00)
+[21.18-23.98] O pompă stă direct pe bidon și umple paharul.
+    O(21.18,p=0.99) pompă(21.40,p=0.99) stă(21.78,p=0.99) direct(21.88,p=0.98) pe(22.20,p=1.00) bidon(22.36,p=1.00) și(22.86,p=0.97) umple(23.08,p=0.94) paharul.(23.36,p=0.98)
+[24.50-28.74] Merge pe acumulator, încărcat prin USB, fără priză lângă bidon.
+    Merge(24.50,p=0.99) pe(24.80,p=1.00) acumulator,(24.98,p=0.94) încărcat(25.88,p=0.99) prin(26.36,p=1.00) USB,(26.52,p=0.99) fără(27.56,p=1.00) priză(27.78,p=0.89) lângă(28.06,p=0.98) bidon.(28.24,p=1.00)
+[28.74-32.74] Trimite asta cuiva, care încă ridică bidonul în fiecare dimineață.
+    Trimite(28.74,p=0.87) asta(29.70,p=0.97) cuiva,(30.04,p=0.94) care(30.60,p=0.99) încă(30.68,p=0.76) ridică(30.98,p=0.80) bidonul(31.34,p=0.99) în(31.82,p=0.99) fiecare(31.98,p=0.99) dimineață.(32.34,p=0.99)
+[33.50-36.62] Găsește pompe pentru bidon pe attentales.ro
+    Găsește(33.50,p=0.99) pompe(33.98,p=0.99) pentru(34.30,p=1.00) bidon(34.62,p=0.99) pe(34.98,p=0.96) attentales(35.28,p=0.56) .ro(35.86,p=1.00)

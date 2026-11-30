@@ -1,0 +1,44 @@
+[ 0.00- 4.34] Primele zece minute acasă, iarna, decid toată seara.
+    Primele(0.00,p=0.79) zece(0.80,p=0.61) minute(1.10,p=0.99) acasă,(1.36,p=0.87) iarna,(2.40,p=0.98) decid(3.08,p=0.94) toată(3.24,p=0.92) seara.(3.66,p=0.95)
+[ 4.56- 5.66] Fă trei lucruri.
+    Fă(4.56,p=0.98) trei(4.70,p=0.97) lucruri.(5.00,p=0.99)
+[ 5.94- 8.00] Al treilea e cel pe care îl amâni mereu.
+    Al(5.94,p=0.92) treilea(6.18,p=0.99) e(6.60,p=0.96) cel(6.78,p=0.97) pe(7.00,p=0.98) care(7.22,p=1.00) îl(7.38,p=0.75) amâni(7.52,p=0.76) mereu.(7.76,p=1.00)
+[ 8.90- 9.50] Primul.
+    Primul.(8.90,p=0.93)
+[ 9.74-12.10] Ciorapi groși și uscați.
+    Ciorapi(9.74,p=0.79) groși(10.34,p=0.89) și(11.16,p=0.95) uscați.(11.30,p=0.98)
+[12.38-13.96] Imediat ce intri.
+    Imediat(12.38,p=0.81) ce(12.86,p=0.99) intri.(13.08,p=0.82)
+[14.16-16.50] Ca o pătură. Doar că pentru picioare.
+    Ca(14.16,p=0.95) o(14.32,p=0.99) pătură.(14.52,p=0.98) Doar(15.42,p=0.99) că(15.62,p=0.97) pentru(15.78,p=1.00) picioare.(16.02,p=0.97)
+[17.14-17.98] Al doilea.
+    Al(17.14,p=0.99) doilea.(17.44,p=0.99)
+[18.04-20.00] Lumină caldă și telefonul pus deoparte.
+    Lumină(18.04,p=0.93) caldă(18.50,p=0.99) și(18.86,p=0.98) telefonul(19.02,p=1.00) pus(19.70,p=0.99) deoparte.(19.86,p=0.98)
+[21.08-22.78] Zece minute doar pentru tine.
+    Zece(21.08,p=1.00) minute(21.42,p=0.99) doar(21.68,p=0.99) pentru(22.00,p=1.00) tine.(22.32,p=1.00)
+[23.24-25.74] Și al treilea ce l-a mânat?
+    Și(23.24,p=0.97) al(23.44,p=0.95) treilea(24.00,p=0.88) ce(24.88,p=0.25) l(25.12,p=0.62) -a(25.26,p=0.93) mânat?(25.28,p=0.88)
+[27.06-28.00] Picioarele tale.
+    Picioarele(27.06,p=0.82) tale.(27.66,p=0.92)
+[28.00-30.04] Un aparat pentru picioare
+    Un(28.00,p=0.21) aparat(28.60,p=0.95) pentru(29.00,p=1.00) picioare(29.40,p=0.98)
+[30.04-32.00] cu vibrații și încălzire blândă.
+    cu(30.04,p=0.80) vibrații(30.24,p=0.90) și(30.82,p=0.99) încălzire(31.02,p=0.98) blândă.(31.58,p=0.93)
+[32.82-34.40] Are trei trepte de încălzire
+    Are(32.82,p=0.97) trei(33.00,p=0.78) trepte(33.36,p=0.99) de(33.64,p=1.00) încălzire(33.82,p=1.00)
+[34.40-35.70] și merge fără fir
+    și(34.40,p=0.98) merge(34.66,p=0.97) fără(34.98,p=1.00) fir(35.42,p=0.68)
+[35.70-37.80] pe baterie reîncărcabilă.
+    pe(35.70,p=0.51) baterie(35.98,p=1.00) reîncărcabilă.(36.58,p=0.99)
+[38.16-39.12] Salvează clipul
+    Salvează(38.16,p=0.99) clipul(38.62,p=0.93)
+[39.12-41.50] pentru primele zece minute acasă,
+    pentru(39.12,p=0.97) primele(39.56,p=1.00) zece(40.06,p=0.56) minute(40.38,p=0.98) acasă,(40.64,p=0.99)
+[41.60-42.96] chiar din seara asta.
+    chiar(41.60,p=1.00) din(41.76,p=1.00) seara(42.00,p=0.98) asta.(42.34,p=0.99)
+[43.44-45.28] Căsește aparate pentru picioare
+    Căsește(43.44,p=0.91) aparate(43.92,p=0.92) pentru(44.44,p=0.99) picioare(44.76,p=0.99)
+[45.28-47.00] pe etentales.ro
+    pe(45.28,p=0.99) etentales(45.50,p=0.48) .ro(46.12,p=0.94)
