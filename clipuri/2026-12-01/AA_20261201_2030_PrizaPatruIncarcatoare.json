@@ -32,7 +32,7 @@
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
-   "seed": 6311
+   "seed": 6423
   },
   "pasi_y": 1120,
   "titlu_cutie": true
@@ -40,17 +40,17 @@
  "scene": [
   {
    "tip": "hook",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits at a small home-office desk in the evening, the desk completely covered with four plain unbranded chargers, tangled cables, a plain grey laptop with a completely blank lid (no logo of any kind), a phone and a desk lamp, holding a mug of tea in the air with nowhere to put it, an exaggerated puzzled face, a small decorated Christmas tree in the corner. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits at a small home-office desk in the evening, the desk completely covered with four plain unbranded chargers, tangled cables, a phone, a paper notebook and a desk lamp (no computer on the desk), holding a mug of tea in the air with nowhere to put it, an exaggerated puzzled face, a small decorated Christmas tree in the corner. He is shown full-body and fairly small, far from the camera, sitting low in the frame; his head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
      0.5,
-     0.64,
-     1.25
+     0.66,
+     1.12
     ],
     "la": [
      0.5,
-     0.58,
+     0.6,
      1.0
     ]
    },
@@ -137,7 +137,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits relaxed at a tidy, almost empty home-office desk in the evening, only a plain grey laptop with a completely blank lid (no logo of any kind) and a mug of tea on it, smiling proudly, a cat sleeping on the desk, a small decorated Christmas tree in the corner, warm lamp light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits relaxed at a tidy, almost empty home-office desk in the evening, only a paper notebook and a mug of tea on it (no computer on the desk), smiling proudly, a cat sleeping on the desk, a small decorated Christmas tree in the corner, warm lamp light. He is shown full-body and fairly small, far from the camera, sitting low in the frame; his head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
