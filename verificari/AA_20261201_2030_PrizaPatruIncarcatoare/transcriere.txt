@@ -1,18 +1,20 @@
-[ 0.00- 6.56] Pe biroul meu sunt patru încărcătoare și niciun loc pentru cană. Am rezolvat fără prelungitor.
-    Pe(0.00,p=0.53) biroul(0.56,p=0.86) meu(0.98,p=0.99) sunt(1.22,p=0.99) patru(1.48,p=0.88) încărcătoare(1.90,p=0.94) și(2.76,p=0.69) niciun(3.04,p=0.90) loc(3.42,p=1.00) pentru(3.60,p=1.00) cană.(3.96,p=0.98) Am(4.52,p=0.99) rezolvat(4.64,p=0.99) fără(5.40,p=0.97) prelungitor.(5.82,p=0.90)
-[ 7.32-12.84] Prelungitorul stă sub masă. Eu, la fel, cu lanterna. Ne vedem mai des decât cu prietenii.
-    Prelungitorul(7.32,p=0.98) stă(7.84,p=0.96) sub(7.94,p=0.97) masă.(8.26,p=0.99) Eu,(9.00,p=0.99) la(9.48,p=1.00) fel,(9.58,p=0.99) cu(10.00,p=1.00) lanterna.(10.16,p=0.97) Ne(10.88,p=1.00) vedem(11.04,p=1.00) mai(11.28,p=1.00) des(11.52,p=0.99) decât(11.68,p=0.99) cu(12.02,p=1.00) prietenii.(12.20,p=1.00)
-[13.10-17.76] Apoi am dat de asta. Stă ascunsă în blat. Apește pe ea și urcă.
-    Apoi(13.10,p=0.99) am(13.46,p=0.87) dat(13.70,p=0.99) de(13.96,p=0.98) asta.(14.20,p=0.97) Stă(14.88,p=0.94) ascunsă(15.00,p=0.85) în(15.52,p=0.84) blat.(15.60,p=0.96) Apește(16.16,p=0.92) pe(16.48,p=0.96) ea(16.62,p=1.00) și(16.92,p=0.70) urcă.(17.12,p=0.97)
-[17.90-22.18] Și partea bună, sus încarcă telefonul fără fir. 15 W.
-    Și(17.90,p=0.94) partea(18.10,p=0.97) bună,(18.54,p=1.00) sus(18.98,p=0.97) încarcă(19.16,p=0.97) telefonul(19.66,p=0.99) fără(20.18,p=1.00) fir.(20.48,p=0.57) 15(21.00,p=0.43) W.(21.52,p=0.41)
-[22.62-27.86] Pe laterale, trei prize, un USB-A și un USB-C. Când termin, o apăs la loc.
-    Pe(22.62,p=0.99) laterale,(22.88,p=0.99) trei(23.50,p=0.76) prize,(23.76,p=0.97) un(24.20,p=0.97) USB(24.40,p=0.94) -A(24.76,p=0.89) și(24.92,p=0.97) un(25.08,p=0.97) USB(25.26,p=1.00) -C.(25.72,p=1.00) Când(26.18,p=0.98) termin,(26.44,p=0.99) o(26.86,p=1.00) apăs(27.08,p=0.98) la(27.38,p=1.00) loc.(27.58,p=0.91)
-[27.86-31.14] Patru încărcătoare pe birou. Numai.
-    Patru(27.86,p=0.55) încărcătoare(28.82,p=0.96) pe(29.60,p=1.00) birou.(29.78,p=0.97) Numai.(30.68,p=0.81)
-[31.40-35.24] Acum am loc pentru cană. Trimite clipul colegului de sub masă.
-    Acum(31.40,p=0.96) am(31.76,p=0.99) loc(31.90,p=1.00) pentru(32.12,p=1.00) cană.(32.52,p=0.93) Trimite(33.18,p=0.91) clipul(33.56,p=0.97) colegului(34.00,p=0.97) de(34.48,p=0.99) sub(34.60,p=0.95) masă.(34.80,p=0.92)
-[35.52-37.76] ATENTALES adună lucruri care fac loc.
-    ATENTALES(35.52,p=0.65) adună(35.98,p=0.86) lucruri(36.46,p=1.00) care(36.84,p=1.00) fac(37.08,p=0.99) loc.(37.36,p=0.97)
-[38.34-41.44] Alege priza ascunsă în blat pe www.atentales.ro
-    Alege(38.34,p=0.79) priza(38.64,p=0.98) ascunsă(38.98,p=0.83) în(39.46,p=0.98) blat(39.56,p=0.94) pe(39.70,p=0.98) www(39.96,p=0.46) .atentales(39.96,p=0.86) .ro(40.72,p=0.99)
+[ 0.00- 6.58] Pe biroul meu sunt patru încărcătoare și niciun loc pentru cană. Am rezolvat fără prelungitor.
+    Pe(0.00,p=0.61) biroul(0.56,p=0.85) meu(1.00,p=0.99) sunt(1.22,p=0.99) patru(1.48,p=0.88) încărcătoare(1.90,p=0.95) și(2.72,p=0.67) niciun(3.04,p=0.90) loc(3.42,p=1.00) pentru(3.58,p=1.00) cană.(3.96,p=0.99) Am(4.52,p=0.99) rezolvat(4.64,p=0.99) fără(5.38,p=0.96) prelungitor.(5.82,p=0.89)
+[ 7.34-12.84] Prelungitorul stă sub masă. Eu, la fel, cu lanterna. Ne vedem mai des decât cu prietenii.
+    Prelungitorul(7.34,p=0.98) stă(7.82,p=0.95) sub(7.94,p=0.98) masă.(8.26,p=0.99) Eu,(9.00,p=0.99) la(9.48,p=1.00) fel,(9.60,p=0.99) cu(10.00,p=1.00) lanterna.(10.16,p=0.97) Ne(10.88,p=1.00) vedem(11.04,p=1.00) mai(11.28,p=1.00) des(11.52,p=0.99) decât(11.68,p=0.99) cu(12.00,p=1.00) prietenii.(12.20,p=1.00)
+[13.14-14.46] Apoi am dat de asta.
+    Apoi(13.14,p=0.99) am(13.40,p=0.91) dat(13.64,p=1.00) de(13.88,p=0.99) asta.(14.12,p=0.98)
+[14.90-18.22] Stă ascunsă în blat. O apăs. Și urcă.
+    Stă(14.90,p=0.96) ascunsă(15.04,p=0.83) în(15.56,p=0.92) blat.(15.68,p=0.96) O(16.32,p=0.99) apăs.(16.50,p=0.98) Și(17.32,p=0.97) urcă.(17.46,p=0.99)
+[18.42-22.76] Și partea bună, sus încarcă telefonul fără fir. Doar îl pui deasupra.
+    Și(18.42,p=0.92) partea(18.56,p=0.95) bună,(18.98,p=1.00) sus(19.40,p=0.97) încarcă(19.60,p=0.96) telefonul(20.08,p=0.99) fără(20.60,p=1.00) fir.(20.88,p=0.58) Doar(21.24,p=1.00) îl(21.48,p=0.98) pui(21.70,p=0.99) deasupra.(21.88,p=1.00)
+[22.88-28.08] Pe laterale, trei prize, un USB-A și un USB-C. Când termin, o apăs la loc.
+    Pe(22.88,p=0.99) laterale,(23.12,p=0.99) trei(23.74,p=0.90) prize,(24.00,p=0.98) un(24.42,p=0.98) USB(24.62,p=0.91) -A(24.94,p=0.90) și(25.14,p=0.97) un(25.30,p=0.98) USB(25.48,p=1.00) -C.(25.96,p=1.00) Când(26.40,p=0.98) termin,(26.64,p=0.99) o(27.06,p=1.00) apăs(27.28,p=1.00) la(27.62,p=0.99) loc.(27.84,p=0.98)
+[28.08-30.96] Patru încărcătoare pe birou. Gata.
+    Patru(28.08,p=0.56) încărcătoare(28.96,p=0.97) pe(29.62,p=1.00) birou.(29.82,p=0.97) Gata.(30.62,p=0.94)
+[31.30-34.98] Acum am loc pentru cană. Trimite clipul colegului de sub masă.
+    Acum(31.30,p=0.99) am(31.58,p=1.00) loc(31.76,p=1.00) pentru(31.96,p=1.00) cană.(32.36,p=0.94) Trimite(32.96,p=0.91) clipul(33.32,p=0.98) colegului(33.72,p=0.97) de(34.20,p=1.00) sub(34.34,p=0.95) masă.(34.54,p=0.91)
+[35.28-37.52] ATENTALES adună lucruri care fac loc.
+    ATENTALES(35.28,p=0.64) adună(35.74,p=0.80) lucruri(36.24,p=1.00) care(36.62,p=1.00) fac(36.86,p=0.99) loc.(37.10,p=0.97)
+[38.02-41.10] Alege priza ascunsă în blat pe www.atentales.ro
+    Alege(38.02,p=0.76) priza(38.32,p=0.98) ascunsă(38.64,p=0.85) în(39.10,p=0.96) blat(39.22,p=0.95) pe(39.38,p=0.99) www(39.62,p=0.51) .atentales(39.62,p=0.89) .ro(40.38,p=0.99)
