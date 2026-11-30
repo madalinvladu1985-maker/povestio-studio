@@ -100,7 +100,7 @@
    "tip": "explica",
    "eticheta": "REGULA",
    "culoare_eticheta": "teal",
-   "ecran": "ceva de folosit,\n*nu ceva ce stă în dulap*",
+   "ecran": "de folosit zilnic,\n*nu de dulap*",
    "marime_ecran": 86,
    "camera": {
     "de": [
@@ -301,5 +301,5 @@
   "first_comment": "Etichetează prietena care are nevoie de pontul ăsta. 👀"
  },
  "titlu_scurt": "Pontul pentru cadoul soacrei",
- "revizie": "6"
+ "revizie": "7"
 }
