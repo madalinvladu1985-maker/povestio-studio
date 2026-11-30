@@ -10,3 +10,11 @@ Vocile fixate la rularea de 15:13 din 30.11 (`studio.py voci 2026-12-01 casa-buc
 
 Produse folosite pe 30.11 (nu le repeta pe 01.12): perie rotundă cu husă, styler 7 în 1, perie rotativă, priză wireless Qi cu capac, priză retractabilă în mobilier (1 Schuko), priză pop-up HDMI.
 Ilustrații: Figma fără credite până la 01.12 00:00 UTC → fal FLUX cu `titlu_cutie`.
+
+## Stare după rularea de 15:13 (30.11)
+- Programate (Atent Ales 8391098, 5 rețele + Pinterest), ambele verificate în zona sigură și la voce:
+  - 08:00 PrizaTreiSemne — priză în blat 2 Schuko + 3 USB, buton ON/OFF; George; hook `lista` („Trei semne că masa ta de lucru cere altă priză.”); voce ok din prima. Metricool 447746493 / Pinterest 447746528.
+  - 10:30 StylerMitRomantic — styler 5 în 1 Coandă negru-auriu (poze 0, 1, 4, 5; evitate 2 „90°” și 7 „60.000 rot/min”, care nu sunt în fișă); Charlotte; hook `mit` („Un cadou practic nu poate fi romantic? Fals.”); refăcut 1× pentru voce („cinci în unu” → „cu cinci accesorii”). Metricool 447753408 / Pinterest 447753442.
+- Motor: titlurile lungi cu casetă ieșeau cu ~13 px din zona sigură → `planse.titlu` limitează textul la 780 px cu casetă (800 fără). Ambele clipuri rerandate (vocea din cache, fără credite în plus).
+- `scripts/metricool_postare.py` refăcut pentru formatul actual al spec-ului: `python scripts/metricool_postare.py <id> <v>`.
+- Rămân pentru rulările următoare: 13:00 (prize, Will, `umor`), 15:30 (cadou, Alice, `scrisoare`), 18:00 (prize, Adam, `intrebari`), 20:30 (cadou, Corina, `soapta`). Hook-uri folosite: `lista`, `mit` → alege altele. Cadouri rămase bune pentru 01.12: placa LCD cu set cadou, ondulatorul afro (verifică pozele), placa+ondulator 4 în 1 cilindru 36 mm.
