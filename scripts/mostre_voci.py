@@ -15,27 +15,14 @@ if GEN == "male":
             "Chris": "iP95p4xoKVk53GoZ742B", "Eric": "cjVigY5qzO86Huf0OWal", "Liam": "TX3LPaxmHKxFdv7VdQ7U",
             "Roger": "CwhRBWXzGAHq8TQ4Fs5s", "Will": "bIHbv24MWmeRgasZH58o", "Bill": "pqHfZKP75CvOlQylNhV4"}
 if GEN == "ro":
-    # 30.11 (Mădălin): voci ROMÂNEȘTI native din biblioteca publică ElevenLabs, adăugate în cont și testate pe Multilingual
-    VOCI = {}
-    for gen in ("male", "female"):
-        u = f"https://api.elevenlabs.io/v1/shared-voices?page_size=12&language=ro&gender={gen}&sort=usage_character_count_1y"
-        try:
-            lst = json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"xi-api-key": K}), timeout=60)).get("voices", [])
-        except Exception as e:
-            print("shared-voices", gen, e); lst = []
-        for v in lst[:6]:
-            nume = f"{gen[0].upper()}_{v.get('name','?')[:24]}"
-            vid = v["voice_id"]
-            try:
-                body = json.dumps({"new_name": f"RO {v.get('name','')[:30]}"}).encode()
-                r = json.load(urllib.request.urlopen(urllib.request.Request(
-                    f"https://api.elevenlabs.io/v1/voices/add/{v['public_owner_id']}/{vid}", data=body,
-                    headers={"xi-api-key": K, "Content-Type": "application/json"}), timeout=60))
-                vid = r.get("voice_id", vid)
-            except Exception as e:
-                print("add", nume, e)
-            VOCI[nume] = vid
-            print(nume, vid, v.get("accent"), v.get("descriptive"), v.get("use_case"), v.get("description", "")[:80])
+    # 30.11 (Mădălin): voci ROMÂNEȘTI native din biblioteca publică ElevenLabs (ID-uri din json2video.com, neverificate);
+    # cheia API nu are drept de citire a bibliotecii (401), așa că încercăm TTS direct pe ID
+    VOCI = {"M_Serban_Popescu": "8nBBDfYxYXmDNaqTCxPH", "M_Bogdan_Gamalet": "NKQBjfoAhInP7Bjx6P7l", "M_Claudiu": "HPdbgrGubKiBta6Pq21b",
+            "M_Daniel_Mihai": "0okaJWIq26j9LWMEOE8N", "M_Liviu_Mihai": "Q1khAM9K4Mi6p5TK0ueC", "M_Cristi_Romana": "sGcPNcpR5PikknzyXcy7",
+            "M_ZaTurk": "mKd8xk6RaHtL3G1oKomo",
+            "F_Corina_Ioana": "gbLy9ep70G3JW53cTzFC", "F_Antonia": "3z9q8Y7plHbvhDZehEII", "F_Corina_Capuccina": "RjgBjNgGkuZd49zyCxIq",
+            "F_Gabriela": "kZXTQfulCLOSFsxuZQHx", "F_Andreea": "QtObtrglHRaER8xlDZsr", "F_Cristina_Amza": "uRxQlQMA1BPSSdj5gXIK",
+            "F_Stela": "Qweusd8gxjdsP8dWKMSG", "F_Ana_Maria": "urzoE6aZYmSRdFQ6215h"}
 TEXT_B = "Știai că priza poate sta ascunsă chiar în blat? Iese când ai nevoie și coboară la loc când termini. Vezi toate prizele încorporabile pe Atent Ales punct ro."
 TEXT = "Seara asta e doar despre tine. Lasă telefonul deoparte, aprinde o lumină caldă și fă-ți un ceai. Găsește aparate de masaj pe Atent Ales punct ro."
 if GEN == "male":
