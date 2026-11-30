@@ -55,6 +55,9 @@ def _transcriere(cale: Path):
         for m in re.finditer(r"(\S+)\(([\d.]+),p=([\d.]+)\)", l):
             for bucata in re.split(r"[\-.]+", m.group(1)):
                 n = _norm(bucata)
+                if bucata.strip() == "%":   # „3 %” cu procentul separat
+                    out.extend([("la", float(m.group(2)), float(m.group(3)), "%"), ("suta", float(m.group(2)), float(m.group(3)), "%")])
+                    continue
                 if n:
                     cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))
                     out.append((cuv, float(m.group(2)), float(m.group(3)), bucata))

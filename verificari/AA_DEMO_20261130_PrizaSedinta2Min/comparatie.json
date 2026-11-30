@@ -2,22 +2,24 @@
  "id": "AA_DEMO_20261130_PrizaSedinta2Min",
  "voce_id": "bIHbv24MWmeRgasZH58o",
  "voce_masculina": true,
- "potrivire": 0.985,
- "probleme": [
-  {
-   "scris": "la suta",
-   "auzit": "",
-   "secunda": 2.82,
-   "p_min": 0.0,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 0.995,
+ "probleme": [],
  "de_ascultat": [
+  {
+   "cuvant": "%",
+   "secunda": 3.04,
+   "p": 0.28
+  },
+  {
+   "cuvant": "%",
+   "secunda": 3.04,
+   "p": 0.28
+  },
   {
    "cuvant": "și",
    "secunda": 6.04,
    "p": 0.4
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
