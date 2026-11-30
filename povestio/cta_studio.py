@@ -13,7 +13,7 @@ RAD = Path(__file__).resolve().parent.parent
 W, H = 1080, 1920
 CREM = (255, 250, 242); INK = (24, 28, 40); TEAL = (23, 110, 104); GRI = (110, 112, 120)
 PS = 640          # latura maximă a pozei produsului (zona sigură 30.11)
-Y_PRODUS = 930    # centrul pozei
+Y_PRODUS = 960    # centrul pozei
 CX = 495          # centrul elementelor de jos (zona sigură: x 120–870 sub y=680)
 
 
@@ -66,13 +66,13 @@ def construieste(sc, poza_cale):
     def cap(d):
         tr = 8; w = sum(fCap.getlength(c) for c in eticheta) + tr * (len(eticheta) - 1); x = W / 2 - w / 2
         for c in eticheta:
-            d.text((x, 300), c, font=fCap, fill=TEAL); x += fCap.getlength(c) + tr
-        d.rectangle([W / 2 - 40, 355, W / 2 + 40, 358], fill=TEAL)
+            d.text((x, 350), c, font=fCap, fill=TEAL); x += fCap.getlength(c) + tr
+        d.rectangle([W / 2 - 40, 405, W / 2 + 40, 408], fill=TEAL)
     L = {"fundal": _fundal(), "poza": P, "cap": _strat(cap), "titlu": []}
     for i, r in enumerate(rand):
         nume = "CrimsonText-SemiBold.ttf" if i == 0 else "CrimsonText-Italic.ttf"
         f = _potriveste(nume, 92, r, 820)
-        L["titlu"].append(_strat(lambda d, r=r, f=f, i=i: d.text((W / 2, 385 + i * 100), r, font=f,
+        L["titlu"].append(_strat(lambda d, r=r, f=f, i=i: d.text((W / 2, 430 + i * 95), r, font=f,
                                                                     fill=INK if i == 0 else TEAL, anchor="ma")))
     yjos = Y_PRODUS + P.height / 2
     L["umbra_y"] = yjos

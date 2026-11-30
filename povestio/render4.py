@@ -154,7 +154,9 @@ def strat_outro(brand_id, slogan):
         logo = logo.resize((680, int(logo.height * k)), Image.LANCZOS)
     sl = None
     if slogan:
-        f = font(FONT_TITLU, 46, 800)  # fontul e la scară 2x, ca la subtitrări
+        px = 46; f = font(FONT_TITLU, px, 800)  # fontul e la scară 2x, ca la subtitrări
+        while px > 30 and f.getlength(slogan) / 2 + 30 > (Z_DR - Z_ST) - 60:   # zona sigură
+            px -= 2; f = font(FONT_TITLU, px, 800)
         tw = int(f.getlength(slogan)) + 60
         sl = Image.new("RGBA", (tw, 200), (0, 0, 0, 0))
         ImageDraw.Draw(sl).text((tw / 2, 100), slogan, font=f, fill=CERNEALA + (255,), anchor="mm")
