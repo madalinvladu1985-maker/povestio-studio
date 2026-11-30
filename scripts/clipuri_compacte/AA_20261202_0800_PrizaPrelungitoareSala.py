@@ -25,7 +25,7 @@ CLIP = {'id': 'AA_20261202_0800_PrizaPrelungitoareSala', 'data': '2026-12-02', '
   {'tip': 'explica',
    'ilustratie': STIL + PERS + "stands in a meeting room, wincing with a funny embarrassed face, while a colleague in a grey suit trips comically over a cable stretched across the floor and a smiling visitor in a beige coat watches politely from the door. A plain unbranded power strip lies on the floor. No computer in the scene. The people are shown full-body and fairly small, low in the frame, heads well below the empty top third." + FIN,
    'ilustratie_personaj': False, 'camera': {'de': [0.45, 0.6, 1.0], 'la': [0.55, 0.66, 1.2]},
-   'eticheta': 'CLIENTUL', 'culoare_eticheta': 'albastru', 'ecran': 'Clientul se uita.\n*Politicos.* 😅', 'marime_ecran': 84,
+   'eticheta': 'CLIENTUL', 'culoare_eticheta': 'albastru', 'ecran': 'Clientul se uita.\n*Politicos.*', 'marime_ecran': 84,
    'voce': 'Cineva se împiedica de el. Altul îl trăgea spre el. Iar clientul se uita. Politicos.',
    'pauza': 0.12},
   {'tip': 'explica', 'imagine': {'url': I[5], 'intreaga': True},
