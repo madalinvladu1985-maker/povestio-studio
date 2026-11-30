@@ -32,7 +32,7 @@
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
-   "seed": 6207
+   "seed": 6311
   },
   "pasi_y": 1120,
   "titlu_cutie": true
@@ -40,7 +40,7 @@
  "scene": [
   {
    "tip": "hook",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits at a small home-office desk in the evening, the desk completely covered with four plain unbranded chargers, tangled cables, a laptop, a phone and a desk lamp, holding a mug of tea in the air with nowhere to put it, an exaggerated puzzled face, a small decorated Christmas tree in the corner. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits at a small home-office desk in the evening, the desk completely covered with four plain unbranded chargers, tangled cables, a plain grey laptop with a completely blank lid (no logo of any kind), a phone and a desk lamp, holding a mug of tea in the air with nowhere to put it, an exaggerated puzzled face, a small decorated Christmas tree in the corner. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -54,13 +54,13 @@
      1.0
     ]
    },
-   "eticheta": "4 LA 1",
+   "eticheta": "BIROUL MEU",
    "culoare_eticheta": "coral",
    "ecran": "Patru încărcătoare.\n*Zero loc pentru cană.*",
    "marime_ecran": 84,
    "efect": "intrebari",
    "efect_poz": [
-    780,
+    690,
     760
    ],
    "voce": "Pe biroul meu sunt patru încărcătoare. Și niciun loc pentru cană. Am rezolvat. Fără prelungitor.",
@@ -100,9 +100,9 @@
    },
    "eticheta": "APASĂ",
    "culoare_eticheta": "teal",
-   "ecran": "Apeși.\n*Urcă din blat.*",
+   "ecran": "O apeși.\n*Urcă din blat.*",
    "marime_ecran": 96,
-   "voce": "Apoi am dat de asta. Stă ascunsă în blat. Apeși pe ea. Și urcă.",
+   "voce": "Apoi am dat de asta. Stă ascunsă în blat. O apăs. Și urcă.",
    "pauza": 0.12,
    "decor": "hartie"
   },
@@ -116,8 +116,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Telefonul sus,\n*fără fir*",
    "marime_ecran": 96,
-   "voce": "Și partea bună? Sus încarcă telefonul fără fir. Cincisprezece wați.",
-   "subtitlu": "Și partea bună? Sus încarcă telefonul fără fir. 15 W.",
+   "voce": "Și partea bună? Sus încarcă telefonul fără fir. Doar îl pui deasupra.",
    "pauza": 0.12,
    "decor": "hartie"
   },
@@ -138,7 +137,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits relaxed at a tidy, almost empty home-office desk in the evening, only a laptop and two mugs of tea on it, smiling proudly, a cat sleeping on the desk, a small decorated Christmas tree in the corner, warm lamp light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 42 with short salt-and-pepper hair, round glasses and a neat short beard, wearing a dark-teal flannel shirt and grey trousers, sits relaxed at a tidy, almost empty home-office desk in the evening, only a plain grey laptop with a completely blank lid (no logo of any kind) and a mug of tea on it, smiling proudly, a cat sleeping on the desk, a small decorated Christmas tree in the corner, warm lamp light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -161,8 +160,8 @@
     560,
     900
    ],
-   "voce": "Patru încărcătoare pe birou? Nu mai. Acum am loc pentru cană. Trimite clipul colegului de sub masă. Atent Ales adună lucruri care fac loc.",
-   "subtitlu": "4 încărcătoare pe birou? Nu mai. Acum am loc pentru cană. Trimite clipul colegului de sub masă. Atent Ales adună lucruri care fac loc.",
+   "voce": "Patru încărcătoare pe birou? Gata. Acum am loc pentru cană. Trimite clipul colegului de sub masă. Atent Ales adună lucruri care fac loc.",
+   "subtitlu": "4 încărcătoare pe birou? Gata. Acum am loc pentru cană. Trimite clipul colegului de sub masă. Atent Ales adună lucruri care fac loc.",
    "pauza": 0.2,
    "decor": "hartie"
   },

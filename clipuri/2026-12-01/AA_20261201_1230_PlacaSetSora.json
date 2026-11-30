@@ -60,7 +60,7 @@
    "marime_ecran": 92,
    "efect": "intrebari",
    "efect_poz": [
-    780,
+    690,
     760
    ],
    "voce": "Ajunul Crăciunului. Ana desface cutia de la sora ei. Și tace. Iată de ce.",
@@ -161,7 +161,7 @@
     560,
     900
    ],
-   "voce": "Ana desface cutia și tace. Apoi râde. Trimite clipul surorii tale. Atent Ales strânge cadouri pentru diminețile ei.",
+   "voce": "Ana desface cutia și tace. Apoi râde. Trimite clipul surorii tale. Atent Ales adună daruri practice pentru ea.",
    "pauza": 0.2,
    "decor": "hartie"
   },
