@@ -1,0 +1,236 @@
+{
+ "id": "AA_20261201_1230_PlacaSetSora",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mini-poveste: Ioana alege cadoul pentru sora ei, Ana; placa cu ecran LCD și set cadou arătată cu pozele de pe site în 3 scene (detalii, ecranul, setul din cutie)",
+ "stare_emotionala": "nesiguranța celei care alege cadoul, apoi liniștea din Ajun",
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "fapte_din_fisa": [
+   "plăci din aluminiu de 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere",
+   "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+   "oprire automată după 60 de minute",
+   "cablu de 2,5 m, rotativ la 360°",
+   "set cadou: husă roz din catifea, 2 clame profesionale, 1 elastic de păr"
+  ]
+ },
+ "cta": {
+  "sus": "Caută placa cu set cadou",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-01",
+  "ora": "12:30"
+ },
+ "tinta_caractere_voce": 528,
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 5121
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 33 with very long straight dark-brown hair, wearing a navy-blue pajama set with white dots, sits on the floor by a decorated Christmas tree on Christmas Eve, holding an opened plain pink gift box on her lap, looking down into it, silent and moved, warm fairy lights around. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.64,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "eticheta": "AJUNUL",
+   "culoare_eticheta": "coral",
+   "ecran": "Ana desface cutia.\n*Și tace.*",
+   "marime_ecran": 92,
+   "efect": "intrebari",
+   "efect_poz": [
+    780,
+    760
+   ],
+   "voce": "Ajunul Crăciunului. Ana desface cutia de la sora ei. Și tace. Iată de ce.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 29 with a short copper-red bob haircut, wearing a mustard-yellow wool coat and a grey knitted scarf, stands in a snowy city street in early December, looking at her phone with a puzzled face, shopping bags in one hand, shop windows with warm lights behind her. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.66,
+     1.2
+    ]
+   },
+   "eticheta": "CU 3 SĂPTĂMÂNI ÎNAINTE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Ioana nu știa\n*ce să-i ia*",
+   "marime_ecran": 92,
+   "voce": "Cu trei săptămâni înainte, Ioana nu știa ce să-i ia. Știa doar atât. Ana își îndreaptă părul zilnic. În grabă.",
+   "subtitlu": "Cu 3 săptămâni înainte, Ioana nu știa ce să-i ia. Știa doar atât. Ana își îndreaptă părul zilnic. În grabă.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "PRIMUL INDICIU",
+   "culoare_eticheta": "teal",
+   "ecran": "Plăci late,\n*din aluminiu*",
+   "marime_ecran": 96,
+   "voce": "Întâi, plăcile. Late, din aluminiu. Iau o șuviță mai mare la fiecare trecere.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "AL DOILEA",
+   "culoare_eticheta": "coral",
+   "ecran": "Șapte trepte,\n*pe ecran*",
+   "marime_ecran": 96,
+   "voce": "Și ce a hotărât-o? Ecranul. Șapte trepte de temperatură. Iar după o oră se oprește singură.",
+   "subtitlu": "Și ce a hotărât-o? Ecranul. 7 trepte de temperatură. Iar după o oră se oprește singură.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "ÎN CUTIE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Husă, două clame\n*și un elastic*",
+   "marime_ecran": 88,
+   "voce": "În cutie, setul. Husă roz din catifea, două clame și un elastic.",
+   "subtitlu": "În cutie, setul. Husă roz din catifea, 2 clame și un elastic.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 33 with very long straight dark-brown hair, wearing a navy-blue pajama set with white dots, hugs her sister by the Christmas tree on Christmas Eve, both smiling, an opened plain pink gift box on the sofa next to them. Her sister: a woman of about 29 with a short copper-red bob haircut, wearing a mustard-yellow wool coat and a grey knitted scarf, now without the coat, in a cream sweater. Warm golden light. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*surorii tale*",
+   "marime_ecran": 88,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Ana desface cutia și tace. Apoi râde. Trimite clipul surorii tale. Atent Ales strânge cadouri pentru diminețile ei.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Cutia din Ajun,\n*pentru sora ta.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută placa cu set cadou",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege placa cu set cadou pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "plăci 100 × 45 mm",
+     "7 trepte",
+     "husă și clame"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   },
+   "subtitlu": "Alege placa cu set cadou pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "Ioana ~29 de ani, bob roșcat-arămiu, palton muștar; Ana ~33 de ani, păr castaniu lung și drept, pijama bleumarin",
+ "varianta": {
+  "hook_tip": "scena",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "grija_pentru_cei_dragi",
+  "avatar": "sora care caută cadou pentru sora ei",
+  "unghi": "mini-poveste: Ioana alege cadoul pentru sora ei, Ana; placa cu ecran LCD și set cadou arătată cu pozele de pe site în 3 scene (detalii, ecranul, setul din cutie)",
+  "registru": "poveste"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ana a desfăcut cutia și a tăcut. Tu ce crezi că era înăuntru? 👀 Alege placa cu set cadou pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusora #placadepar #coafuraacasa #atentales"
+  },
+  "instagram": {
+   "text": "Salvează pentru când îi cauți cadoul surorii tale. 🎄\nCe a ales Ioana pentru Ana:\n🎀 plăci late din aluminiu, de 100 × 45 mm\n🎀 ecran cu 7 trepte de temperatură\n🎀 husă roz din catifea, 2 clame și un elastic, în cutie\nAlege placa cu set cadou pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusora #placadepar #coafuraacasa #atentales"
+  },
+  "facebook": {
+   "text": "Cu trei săptămâni înainte de Crăciun, Ioana nu știa ce să-i ia surorii ei. Știa doar că Ana își îndreaptă părul în fiecare dimineață, mereu în grabă. A ales o placă cu plăci late, ecran cu 7 trepte și un set cadou cu husă și clame. În Ajun, Ana a desfăcut cutia și a tăcut. Apoi a râs.\nAlege placa cu set cadou pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1230_PlacaSetSora\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentrusora #placadepar #coafuraacasa #atentales"
+  },
+  "threads": {
+   "text": "Cadourile pentru surori sunt cele mai grele. Le știi prea bine ca să le iei orice. 😅 Voi ce i-ați luat surorii anul trecut?\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru sora ta: placa de păr cu set cadou",
+   "descriere": "Cadou de Crăciun pentru sora ta: o placă de păr cu ecran LCD, 7 trepte de temperatură și set cadou (husă din catifea, 2 clame, elastic). Alege placa cu set cadou pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1230_PlacaSetSora\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru sora ta 🎁 Placă de păr cu plăci late, ecran cu 7 trepte și set cu husă roz, clame și elastic. Alege placa cu set cadou pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1230_PlacaSetSora"
+  },
+  "first_comment": "Ce i-ai luat surorii tale anul trecut? 🎄"
+ },
+ "titlu_scurt": "Ana desface cutia. Și tace."
+}
