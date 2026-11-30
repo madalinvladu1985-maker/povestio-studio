@@ -36,7 +36,7 @@ CLIP = {'id': 'AA_20261130_1400_TrusaColega', 'data': '2026-11-30', 'ora': '14:0
    'pauza': 0.15},
   {'tip': 'explica', 'imagine': {'url': P + '6.webp?v=1794145961', 'intreaga': True},
    'eticheta': 'RĂSPUNS: B', 'culoare_eticheta': 'teal', 'ecran': 'Trei aparate\n*într-o trusă*', 'marime_ecran': 96,
-   'voce': 'Atunci îi dai de toate. Perie cu aer cald, placă și ondulator.',
+   'voce': 'Atunci îi dai de toate. Un ondulator, o placă și o perie cu aer cald.',
    'pauza': 0.15},
   {'tip': 'explica', 'imagine': {'url': P + '1.webp?v=1794145962', 'intreaga': True},
    'eticheta': 'ROZ MAT', 'culoare_eticheta': 'albastru', 'ecran': 'Gata\n*de dăruit*', 'marime_ecran': 100,
