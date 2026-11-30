@@ -1,0 +1,25 @@
+{
+ "id": "AA_20261130_1600_TrusaColega",
+ "voce_id": "9BWtsMINqrJLrRacOk9x",
+ "voce_masculina": false,
+ "potrivire": 0.995,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "Ai",
+   "secunda": 0.0,
+   "p": 0.34
+  },
+  {
+   "cuvant": "mat,",
+   "secunda": 19.9,
+   "p": 0.23
+  },
+  {
+   "cuvant": "cadouri",
+   "secunda": 30.02,
+   "p": 0.37
+  }
+ ],
+ "verdict": "de_ascultat"
+}
