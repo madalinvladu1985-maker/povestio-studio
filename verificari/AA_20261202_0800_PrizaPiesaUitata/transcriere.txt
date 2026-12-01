@@ -1,0 +1,18 @@
+[ 0.70- 7.10] Încărcătorul tău are o piesă de care nu mai ai nevoie, iar biroul are un loc pe care nu îl folosește nimeni.
+    Încărcătorul(0.70,p=0.99) tău(1.22,p=1.00) are(1.36,p=0.99) o(1.52,p=1.00) piesă(1.78,p=0.92) de(2.04,p=0.99) care(2.26,p=1.00) nu(2.52,p=0.99) mai(2.80,p=1.00) ai(2.94,p=1.00) nevoie,(3.10,p=1.00) iar(3.84,p=0.99) biroul(4.08,p=0.89) are(4.48,p=0.99) un(4.68,p=0.99) loc(4.92,p=1.00) pe(5.06,p=0.98) care(5.32,p=1.00) nu(5.56,p=0.98) îl(5.94,p=0.82) folosește(6.14,p=0.99) nimeni.(6.64,p=0.99)
+[ 7.78-12.84] Pe scurt, cablurile scurte rămân pe birou, cele lungi ajung pe jos și se încurcă.
+    Pe(7.78,p=0.99) scurt,(7.96,p=0.98) cablurile(8.50,p=0.97) scurte(8.96,p=0.96) rămân(9.34,p=0.88) pe(9.56,p=1.00) birou,(9.74,p=0.86) cele(10.38,p=0.98) lungi(10.60,p=0.98) ajung(10.96,p=0.99) pe(11.18,p=1.00) jos(11.44,p=0.99) și(11.66,p=0.98) se(11.86,p=1.00) încurcă.(12.06,p=0.99)
+[13.40-18.64] Apoi, toate încărcătoarele într-un singur loc, nu în trei prize diferite.
+    Apoi,(13.40,p=0.99) toate(14.18,p=0.99) încărcătoarele(14.32,p=0.99) într(15.16,p=0.65) -un(15.36,p=0.97) singur(15.50,p=0.99) loc,(16.00,p=1.00) nu(16.96,p=0.99) în(17.18,p=0.90) trei(17.40,p=0.92) prize(17.68,p=0.97) diferite.(18.00,p=0.98)
+[19.26-22.34] Dar știi care e piesa? Cubul alb din priză.
+    Dar(19.26,p=0.99) știi(19.54,p=0.94) care(19.76,p=0.99) e(19.94,p=0.97) piesa?(20.12,p=0.98) Cubul(20.82,p=0.98) alb(21.34,p=0.99) din(21.56,p=0.99) priză.(21.84,p=0.99)
+[22.50-27.88] Dacă priza are port USB, îți ajunge cablul, iar locul uitat e chiar blatul.
+    Dacă(22.50,p=1.00) priza(22.80,p=0.91) are(23.14,p=0.99) port(23.34,p=0.98) USB,(23.62,p=0.95) îți(24.42,p=0.98) ajunge(24.56,p=0.99) cablul,(24.98,p=0.98) iar(25.92,p=0.99) locul(26.20,p=1.00) uitat(26.54,p=0.68) e(26.92,p=0.92) chiar(27.08,p=1.00) blatul.(27.34,p=0.97)
+[27.88-33.50] Priza intră în el. Trei prize, două porturi USB și un capac.
+    Priza(27.88,p=0.88) intră(28.60,p=0.93) în(29.06,p=0.99) el.(29.28,p=0.98) Trei(30.00,p=0.81) prize,(30.34,p=0.98) două(31.04,p=0.96) porturi(31.20,p=1.00) USB(31.66,p=0.97) și(32.14,p=0.91) un(32.84,p=0.99) capac.(33.08,p=0.93)
+[34.30-38.46] Trimite asta cuiva care are încă piesa de care nu mai are nevoie.
+    Trimite(34.30,p=0.93) asta(34.60,p=0.99) cuiva(34.90,p=0.97) care(35.26,p=0.97) are(35.58,p=0.96) încă(35.94,p=0.97) piesa(36.20,p=0.95) de(36.58,p=0.99) care(36.78,p=1.00) nu(37.06,p=0.98) mai(37.52,p=1.00) are(37.64,p=0.99) nevoie.(37.84,p=1.00)
+[38.78-41.18] Le-am ales atent pentru casă și birou.
+    Le(38.78,p=0.99) -am(38.86,p=0.98) ales(39.00,p=0.99) atent(39.22,p=0.87) pentru(39.68,p=0.97) casă(40.04,p=0.97) și(40.48,p=0.98) birou.(40.66,p=0.91)
+[41.74-44.80] Alege priza cu capac pe atentales.ro
+    Alege(41.74,p=0.82) priza(42.16,p=0.72) cu(42.54,p=0.98) capac(42.76,p=1.00) pe(43.16,p=0.99) atentales(43.46,p=0.76) .ro(44.02,p=0.98)

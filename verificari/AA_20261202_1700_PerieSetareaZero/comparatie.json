@@ -1,0 +1,51 @@
+{
+ "id": "AA_20261202_1700_PerieSetareaZero",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "voce_masculina": false,
+ "potrivire": 0.939,
+ "probleme": [
+  {
+   "scris": "n o",
+   "auzit": "nu",
+   "secunda": 3.36,
+   "p_min": 0.54,
+   "blocheaza": true
+  },
+  {
+   "scris": "unu",
+   "auzit": "unul",
+   "secunda": 5.62,
+   "p_min": 0.8,
+   "blocheaza": false
+  },
+  {
+   "scris": "burete stors",
+   "auzit": "buret estors",
+   "secunda": 11.94,
+   "p_min": 0.62,
+   "blocheaza": false
+  },
+  {
+   "scris": "unu",
+   "auzit": "unul",
+   "secunda": 17.68,
+   "p_min": 0.83,
+   "blocheaza": false
+  },
+  {
+   "scris": "fixezi",
+   "auzit": "fixez",
+   "secunda": 25.4,
+   "p_min": 0.83,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "zero",
+   "secunda": 36.3,
+   "p": 0.42
+  }
+ ],
+ "verdict": "respins"
+}
