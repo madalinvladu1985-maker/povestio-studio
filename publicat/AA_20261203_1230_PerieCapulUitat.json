@@ -1,0 +1,65 @@
+{
+  "id": "AA_20261203_1230_PerieCapulUitat",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-03/AA_20261203_1230_PerieCapulUitat.json",
+  "programare": {
+    "data": "2026-12-03",
+    "ora": "12:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "A sau B? Unul dintre capetele periei nu iese niciodată din cutie. 💇‍♀️ Răspunsul e în clip. Alege peria cu patru capete pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#periecuaercald #coafuraacasa #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "instagram": {
+      "text": "Peria cu aer cald vine cu patru capete. Unul nu iese niciodată din cutie. 💇‍♀️\n1. Începi de la rădăcini, acolo părul e cel mai ud.\n2. Peria coboară de la rădăcină spre vârfuri. Niciodată invers.\n3. Capul uitat: duza subțire. Cu ea usuci întâi, peria vine după.\nȘi aerul rece de pe mâner, la final.\nUn cadou pentru prietena ta. Alege peria cu patru capete pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#periecuaercald #coafuraacasa #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "facebook": {
+      "text": "Peria cu aer cald vine cu patru capete. Unul nu iese niciodată din cutie. 💇‍♀️\n1. Începi de la rădăcini, acolo părul e cel mai ud.\n2. Peria coboară de la rădăcină spre vârfuri. Niciodată invers, ca atunci când mângâi o pisică.\n3. Capul uitat: duza subțire. Cu ea usuci întâi, peria vine după.\nȘi aerul rece de pe mâner, la final.\nUn cadou pentru prietena ta. Alege peria cu patru capete pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1230_PerieCapulUitat\nConținut realizat cu ajutorul AI.\n#periecuaercald #coafuraacasa #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "threads": {
+      "text": "Test rapid: din cele patru capete ale unei perii cu aer cald, care crezi că stă mereu în cutie? A, peria rotundă. B, duza subțire. Scrie litera. 👇\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "A sau B? Capul periei cu aer cald pe care aproape nimeni nu-l scoate din cutie",
+      "descriere": "Cum usuci părul cu o perie rotativă cu aer cald: de la rădăcini, de sus în jos și capul pe care aproape nimeni nu-l folosește, duza. Perie rotativă 4 în 1, 1200 W, 4 accesorii, aer rece pe mâner, săculeț și cutie de prezentare. Cadou de Crăciun pentru prietena ta. Alege peria cu patru capete pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1230_PerieCapulUitat\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "A sau B? Capul periei cu aer cald care rămâne mereu în cutie 💇‍♀️ Perie rotativă cu 4 accesorii și aer rece pe mâner, cadou pentru prietena ta. Alege peria cu patru capete pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1230_PerieCapulUitat"
+    },
+    "first_comment": "A sau B? Scrie litera înainte să vezi răspunsul. 👇"
+  },
+  "produs": {
+    "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "fapte_din_fisa": [
+      "perie rotativă cu aer cald, 1200 W",
+      "4 accesorii: duză concentratoare pentru uscare, perie pentru îndreptare, perie pentru volum, perie rotundă pentru bucle",
+      "accesoriile se schimbă în funcție de etapa de coafare",
+      "2 trepte de aer cald și aer rece, reglaje pe mâner",
+      "rotație automată în ambele direcții",
+      "săculeț de depozitare și cutie de prezentare",
+      "roz pudrat cu detalii aurii"
+    ]
+  },
+  "actualizat": "2026-12-01T22:22:29+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 107 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 45.6,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261203_1230_PerieCapulUitat.mp4",
+    "jpg": "AA_20261203_1230_PerieCapulUitat.jpg",
+    "srt": "AA_20261203_1230_PerieCapulUitat.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_1230_PerieCapulUitat.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_1230_PerieCapulUitat.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_1230_PerieCapulUitat.srt"
+}
