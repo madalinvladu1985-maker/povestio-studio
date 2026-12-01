@@ -45,3 +45,7 @@ Ilustrații: Figma fără credite până la 01.12 00:00 UTC → fal FLUX cu `tit
 - Program nou: 08:00 prize (+TikTok) · 12:30 cadou · 17:00 cadou (+TikTok) — `brand.json` → `program`.
 - 01.12: 17:00 → `AA_20261201_1700_StylerButonUitat` (styler 5 în 1 Coandă, voce Corina Ioana după ce Antonia a spus „atentaless.ru” și Stela „punct RAW”; v4, 46 s, voce ok). Metricool 449244763 (IG/FB/YT/Threads) + TikTok 449244809 + Pinterest 449244840. 20:30 PrizaPatruIncarcatoare anulată (Metricool: draft 449190773 + 449190799). Specurile vechi în `anulate/2026-12-01/`.
 - Postarea principală Metricool folosește textul `instagram` pentru IG/FB/YT/Threads → `texte.instagram` = stilul numerotat al câștigătorului (≤ 500 caractere pentru Threads).
+## Rularea de 15:13 (01.12) — nimic de produs
+- Programul activ e cel din 01.12 (3 clipuri/zi, `brand.json` → `program`), care înlocuiește cele 4 din promptul programat.
+- Metricool verificat: 01.12 17:00 StylerButonUitat (principala + TikTok + Pinterest) programat; 20:30 rămâne draft (anulat). 02.12: 08:00 PrizaPiesaUitata, 12:30 PlacaTreaptaUitata, 17:00 PerieSetareaZero — toate 3/3 programate (TikTok la 08:00 și 17:00). 02.12 20:30 rămâne draft (anulat).
+- Clipurile pentru 03.12 le fac rulările de după miezul nopții (producția se face doar pentru ziua de mâine).
