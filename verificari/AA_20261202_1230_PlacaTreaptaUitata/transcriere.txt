@@ -1,20 +1,16 @@
 [ 0.00- 6.14] Placa de păr are o treaptă pe care aproape nimeni n-o folosește, și o piesă pe care n-ai închis-o niciodată.
-    Placa(0.00,p=0.86) de(0.68,p=0.98) păr(0.90,p=0.80) are(1.02,p=0.94) o(1.20,p=1.00) treaptă(1.42,p=0.97) pe(1.70,p=0.99) care(1.88,p=1.00) aproape(2.04,p=1.00) nimeni(2.42,p=0.99) n(2.72,p=0.59) -o(2.86,p=0.99) folosește,(2.94,p=0.95) și(3.72,p=0.95) o(3.84,p=0.97) piesă(3.98,p=0.98) pe(4.24,p=1.00) care(4.42,p=1.00) n(4.56,p=0.94) -ai(4.70,p=0.97) închis(4.74,p=0.95) -o(5.04,p=0.99) niciodată.(5.14,p=0.99)
-[ 6.38-12.44] Primul, placa merge doar pe păr complet uscat, ca fierul de călcat pe o cămașă udă, nu ajută.
-    Primul,(6.38,p=0.90) placa(6.98,p=0.94) merge(7.22,p=0.99) doar(7.52,p=1.00) pe(7.78,p=1.00) păr(7.96,p=0.99) complet(8.18,p=0.99) uscat,(8.58,p=0.98) ca(9.26,p=0.98) fierul(9.40,p=0.99) de(9.76,p=0.41) călcat(9.92,p=0.99) pe(10.22,p=0.97) o(10.36,p=0.99) cămașă(10.54,p=0.98) udă,(10.96,p=0.99) nu(11.50,p=0.98) ajută.(11.72,p=0.97)
-[12.72-18.48] Apoi, șubițe subțiri, prinse cu clame, le iei una câte una, ca paginile unei cărți.
-    Apoi,(12.72,p=1.00) șubițe(13.24,p=0.92) subțiri,(13.68,p=0.96) prinse(14.44,p=0.79) cu(14.70,p=1.00) clame,(14.98,p=0.93) le(15.56,p=0.99) iei(15.74,p=0.89) una(15.94,p=0.99) câte(16.16,p=0.82) una,(16.48,p=0.98) ca(16.90,p=0.94) paginile(17.06,p=0.93) unei(17.54,p=0.98) cărți.(17.90,p=0.99)
-[18.72-20.82] Dar știi care e treapta? Cea de jos.
-    Dar(18.72,p=0.91) știi(18.92,p=0.98) care(19.14,p=1.00) e(19.30,p=0.97) treapta?(19.42,p=0.99) Cea(20.06,p=0.94) de(20.30,p=1.00) jos.(20.50,p=0.99)
-[21.04-24.66] Pornești de acolo, urci doar dacă șubița nu se îndreaptă.
-    Pornești(21.04,p=0.87) de(21.46,p=0.99) acolo,(21.70,p=0.88) urci(22.20,p=0.98) doar(22.48,p=0.99) dacă(22.74,p=0.99) șubița(22.94,p=0.99) nu(23.44,p=1.00) se(23.62,p=0.99) îndreaptă.(23.74,p=0.98)
-[24.82-26.70] Iar piesa uitată e închizătoarea.
-    Iar(24.82,p=0.99) piesa(25.04,p=0.93) uitată(25.36,p=0.98) e(25.84,p=0.97) închizătoarea.(25.96,p=0.97)
-[26.70-32.00] Blochezi plăcile și placa intră ușor în sertar și se oprește singură după o oră.
-    Blochezi(26.70,p=0.31) plăcile(27.30,p=0.75) și(27.72,p=0.88) placa(27.98,p=0.95) intră(28.28,p=0.96) ușor(28.58,p=0.98) în(28.92,p=0.99) sertar(29.12,p=0.83) și(29.54,p=0.89) se(29.80,p=0.99) oprește(30.02,p=0.99) singură(30.44,p=0.99) după(31.02,p=0.98) o(31.24,p=0.93) oră.(31.52,p=0.99)
-[32.32-37.00] Trimite asta mamei, ca treapta pe care nimeni n-o folosește să nu mai fie uitată.
-    Trimite(32.32,p=0.90) asta(32.66,p=0.94) mamei,(32.98,p=0.96) ca(33.66,p=0.97) treapta(33.80,p=0.93) pe(34.18,p=0.99) care(34.38,p=1.00) nimeni(34.54,p=0.99) n(34.92,p=0.24) -o(35.04,p=1.00) folosește(35.16,p=0.99) să(35.72,p=1.00) nu(35.90,p=1.00) mai(36.02,p=0.99) fie(36.22,p=0.99) uitată.(36.36,p=0.99)
-[37.12-39.68] Le-am ales atent ca să fie ușor de dăruit.
-    Le(37.12,p=0.99) -am(37.18,p=0.95) ales(37.32,p=0.99) atent(37.58,p=0.97) ca(38.00,p=0.72) să(38.20,p=1.00) fie(38.38,p=1.00) ușor(38.50,p=1.00) de(38.92,p=0.80) dăruit.(39.06,p=0.91)
-[40.14-43.18] Alege placa cu patru coafuri pe atentales.ro
-    Alege(40.14,p=0.77) placa(40.46,p=0.99) cu(40.80,p=1.00) patru(41.02,p=0.93) coafuri(41.36,p=0.98) pe(41.76,p=0.99) atentales(41.98,p=0.61) .ro(42.52,p=0.94)
+    Placa(0.00,p=0.91) de(0.68,p=0.99) păr(0.92,p=0.76) are(1.02,p=0.95) o(1.20,p=1.00) treaptă(1.42,p=0.97) pe(1.72,p=0.99) care(1.88,p=1.00) aproape(2.04,p=1.00) nimeni(2.40,p=0.99) n(2.72,p=0.50) -o(2.86,p=0.99) folosește,(2.96,p=0.95) și(3.72,p=0.95) o(3.82,p=0.97) piesă(3.98,p=0.98) pe(4.26,p=1.00) care(4.42,p=1.00) n(4.56,p=0.93) -ai(4.70,p=0.92) închis(4.74,p=0.95) -o(5.06,p=0.99) niciodată.(5.16,p=0.99)
+[ 6.40-12.42] Primul, placa merge doar pe păr complet uscat, ca fierul decălcat pe o cămașă udă, nu ajută.
+    Primul,(6.40,p=0.94) placa(6.98,p=0.95) merge(7.22,p=0.99) doar(7.52,p=1.00) pe(7.78,p=1.00) păr(7.96,p=0.99) complet(8.16,p=0.99) uscat,(8.58,p=0.98) ca(9.28,p=0.98) fierul(9.40,p=0.99) decălcat(9.76,p=0.87) pe(10.22,p=0.98) o(10.36,p=0.99) cămașă(10.54,p=0.98) udă,(10.96,p=0.99) nu(11.50,p=0.99) ajută.(11.72,p=0.98)
+[12.74-18.98] Apoi, părul pe bucăți subțiri, prinse cu clame, le iei una câte una, ca paginile unei cărți.
+    Apoi,(12.74,p=0.99) părul(13.36,p=0.99) pe(13.62,p=0.97) bucăți(13.80,p=0.99) subțiri,(14.16,p=0.95) prinse(14.74,p=0.76) cu(15.06,p=1.00) clame,(15.34,p=0.89) le(15.90,p=1.00) iei(16.08,p=0.91) una(16.38,p=0.99) câte(16.58,p=0.83) una,(16.88,p=0.98) ca(17.52,p=0.89) paginile(17.68,p=0.93) unei(18.18,p=0.98) cărți.(18.54,p=0.99)
+[19.52-25.08] Dar știi care e treapta? Cea de jos. Pornești de acolo, urci doar dacă părul nu se îndreaptă.
+    Dar(19.52,p=0.97) știi(19.74,p=0.98) care(19.94,p=1.00) e(20.10,p=0.95) treapta?(20.24,p=0.99) Cea(20.94,p=0.93) de(21.22,p=1.00) jos.(21.38,p=1.00) Pornești(21.96,p=0.90) de(22.36,p=0.99) acolo,(22.62,p=0.91) urci(23.10,p=0.98) doar(23.40,p=1.00) dacă(23.64,p=0.98) părul(23.82,p=0.99) nu(24.16,p=1.00) se(24.34,p=0.99) îndreaptă.(24.48,p=0.98)
+[25.08-32.62] Iar piesa uitată e închizătoarea. Blochezi plăcile și placa intră ușor în sertar și se oprește singură după o oră.
+    Iar(25.08,p=0.69) piesa(25.70,p=0.90) uitată(26.00,p=0.74) e(26.50,p=0.94) închizătoarea.(26.62,p=0.96) Blochezi(27.54,p=0.54) plăcile(27.94,p=0.95) și(28.38,p=0.94) placa(28.62,p=0.95) intră(28.94,p=0.95) ușor(29.22,p=0.98) în(29.56,p=0.99) sertar(29.76,p=0.77) și(30.18,p=0.84) se(30.46,p=0.99) oprește(30.64,p=0.99) singură(31.10,p=0.99) după(31.68,p=0.99) o(31.88,p=0.93) oră.(32.14,p=0.99)
+[32.96-37.64] Trimite asta mamei, ca treapta pe care nimeni n-o folosește să nu mai fie uitată.
+    Trimite(32.96,p=0.91) asta(33.30,p=0.92) mamei,(33.62,p=0.96) ca(34.32,p=0.98) treapta(34.46,p=0.91) pe(34.82,p=0.99) care(35.02,p=1.00) nimeni(35.20,p=0.99) n(35.58,p=0.25) -o(35.70,p=1.00) folosește(35.82,p=0.99) să(36.38,p=1.00) nu(36.56,p=1.00) mai(36.68,p=1.00) fie(36.86,p=0.99) uitată.(36.98,p=1.00)
+[37.76-40.26] Le-am ales atent ca să fie ușor de dăruit.
+    Le(37.76,p=0.99) -am(37.84,p=0.96) ales(37.98,p=0.99) atent(38.24,p=0.91) ca(38.66,p=0.74) să(38.86,p=0.99) fie(39.04,p=1.00) ușor(39.16,p=1.00) de(39.56,p=0.86) dăruit.(39.72,p=0.88)
+[40.80-43.84] Alege placa cu patru coafuri pe atentales.ro
+    Alege(40.80,p=0.75) placa(41.10,p=0.98) cu(41.44,p=1.00) patru(41.66,p=0.90) coafuri(42.00,p=0.98) pe(42.42,p=0.98) atentales(42.64,p=0.56) .ro(43.18,p=0.92)

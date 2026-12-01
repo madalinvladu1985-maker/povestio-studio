@@ -1,28 +1,30 @@
-[ 0.00- 2.70] Peria cu aer cald are trei pozitii.
-    Peria(0.00,p=0.63) cu(0.76,p=1.00) aer(0.92,p=0.99) cald(1.16,p=1.00) are(1.42,p=0.94) trei(1.60,p=0.67) pozitii.(1.96,p=0.86)
-[ 3.04- 4.84] Pe una nu apasa aproape nimeni?
-    Pe(3.04,p=0.62) una(3.16,p=0.96) nu(3.36,p=0.54) apasa(3.50,p=0.74) aproape(3.86,p=0.99) nimeni?(4.24,p=0.99)
-[ 5.20- 8.00] Zero, unul sau doi? Răspunde în gând.
-    Zero,(5.20,p=0.62) unul(5.62,p=0.80) sau(5.88,p=1.00) doi?(6.10,p=0.98) Răspunde(6.66,p=0.88) în(7.04,p=0.53) gând.(7.20,p=0.96)
-[ 8.36-11.30] Primul. Întâi scoți apa cu prosopul.
-    Primul.(8.36,p=0.82) Întâi(9.16,p=0.96) scoți(9.56,p=0.95) apa(9.86,p=0.99) cu(10.22,p=1.00) prosopul.(10.48,p=0.98)
-[11.62-13.78] Ca un buret estors înainte de vase.
-    Ca(11.62,p=0.88) un(11.76,p=0.97) buret(11.94,p=0.62) estors(12.28,p=0.77) înainte(12.68,p=0.98) de(13.14,p=1.00) vase.(13.38,p=0.94)
-[14.32-15.46] Abia apoi peria.
-    Abia(14.32,p=0.94) apoi(14.56,p=0.93) peria.(14.82,p=0.99)
-[15.86-19.40] Apoi, doi e pentru păr gros, unul pentru păr fin. Nu invers.
-    Apoi,(15.86,p=0.98) doi(16.42,p=0.94) e(16.64,p=0.96) pentru(16.74,p=1.00) păr(17.00,p=0.99) gros,(17.18,p=0.96) unul(17.68,p=0.83) pentru(17.90,p=1.00) păr(18.14,p=0.99) fin.(18.44,p=0.99) Nu(18.84,p=0.98) invers.(19.02,p=0.98)
-[20.10-22.84] Și răspunsul? Zero. Aerul rece.
-    Și(20.10,p=0.96) răspunsul?(20.26,p=0.99) Zero.(21.38,p=0.98) Aerul(22.12,p=0.74) rece.(22.52,p=0.96)
-[23.42-26.36] La final, câteva secunde, ca să fixez coafura.
-    La(23.42,p=1.00) final,(23.66,p=1.00) câteva(24.14,p=0.99) secunde,(24.48,p=0.98) ca(25.12,p=0.99) să(25.22,p=0.99) fixez(25.40,p=0.83) coafura.(25.82,p=0.92)
-[27.00-31.64] Iar piesa uitată e săculețul din cutie, peria stă în el, nu aruncată în sertar.
-    Iar(27.00,p=0.71) piesa(27.30,p=0.70) uitată(27.56,p=0.83) e(27.96,p=0.85) săculețul(28.08,p=0.85) din(28.64,p=1.00) cutie,(28.84,p=0.96) peria(29.48,p=0.93) stă(29.74,p=0.74) în(29.94,p=0.99) el,(30.18,p=0.98) nu(30.44,p=0.99) aruncată(30.50,p=0.83) în(31.04,p=0.96) sertar.(31.14,p=0.81)
-[32.24-33.02] Ai ghicit?
-    Ai(32.24,p=0.95) ghicit?(32.34,p=0.60)
-[33.56-36.56] Trimite asta cuiva, care n-a apăsat niciodată pe zero.
-    Trimite(33.56,p=0.90) asta(33.86,p=0.98) cuiva,(34.12,p=0.96) care(34.76,p=0.98) n(34.88,p=0.73) -a(35.02,p=0.99) apăsat(35.10,p=0.98) niciodată(35.56,p=0.99) pe(36.12,p=0.99) zero.(36.30,p=0.42)
-[37.08-39.82] Le-am ales atent, ca să fie ușor de dăruit.
-    Le(37.08,p=0.99) -am(37.20,p=0.96) ales(37.34,p=0.99) atent,(37.58,p=0.71) ca(38.28,p=0.99) să(38.38,p=0.99) fie(38.52,p=1.00) ușor(38.64,p=0.99) de(39.00,p=0.75) dăruit.(39.16,p=0.87)
-[40.40-43.04] Alege peria cu trei setări pe atentales.ro
-    Alege(40.40,p=0.79) peria(40.66,p=0.99) cu(40.98,p=0.98) trei(41.16,p=0.68) setări(41.44,p=0.99) pe(41.70,p=0.70) atentales(41.88,p=0.57) .ro(42.32,p=0.97)
+[ 0.00- 2.84] Peria cu aer cald are trei pozitii.
+    Peria(0.00,p=0.70) cu(0.78,p=1.00) aer(0.94,p=0.98) cald(1.14,p=1.00) are(1.42,p=0.95) trei(1.64,p=0.68) pozitii.(2.02,p=0.90)
+[ 3.08- 5.18] Pe una dintre ele, aproape nimeni nu apasa.
+    Pe(3.08,p=0.93) una(3.14,p=0.99) dintre(3.34,p=1.00) ele,(3.60,p=1.00) aproape(3.88,p=0.99) nimeni(4.14,p=0.99) nu(4.40,p=0.98) apasa.(4.56,p=0.96)
+[ 5.66- 8.40] Zero, unu sau doi. Răspunde în gând.
+    Zero,(5.66,p=0.42) unu(6.10,p=0.82) sau(6.44,p=0.97) doi.(6.66,p=0.99) Răspunde(7.20,p=0.87) în(7.60,p=0.87) gând.(7.80,p=0.97)
+[ 8.90-11.76] Primul. Întâi scoți apa cu prosopul.
+    Primul.(8.90,p=0.84) Întâi(9.72,p=0.94) scoți(10.08,p=0.95) apa(10.42,p=0.99) cu(10.78,p=1.00) prosopul.(11.02,p=0.98)
+[12.18-14.34] Ca un buret estors înainte de vase.
+    Ca(12.18,p=0.80) un(12.32,p=0.99) buret(12.50,p=0.82) estors(12.84,p=0.79) înainte(13.26,p=0.97) de(13.70,p=1.00) vase.(13.96,p=0.94)
+[14.90-16.00] Abia apoi peria.
+    Abia(14.90,p=0.97) apoi(15.12,p=0.93) peria.(15.38,p=0.99)
+[16.44-19.98] Apoi, doi e pentru păr gros, unu pentru păr fin. Nu invers.
+    Apoi,(16.44,p=0.98) doi(17.00,p=0.97) e(17.22,p=0.95) pentru(17.30,p=1.00) păr(17.56,p=0.99) gros,(17.74,p=0.96) unu(18.22,p=0.95) pentru(18.46,p=1.00) păr(18.70,p=0.99) fin.(19.00,p=0.98) Nu(19.40,p=0.99) invers.(19.60,p=0.98)
+[20.68-23.42] Și răspunsul? Zero. Aerul rece.
+    Și(20.68,p=0.95) răspunsul?(20.80,p=0.99) Zero.(21.98,p=0.97) Aerul(22.68,p=0.75) rece.(23.08,p=0.95)
+[24.00-26.92] La final, câteva secunde, ca să fixez coafura.
+    La(24.00,p=1.00) final,(24.22,p=1.00) câteva(24.70,p=0.99) secunde,(25.04,p=0.98) ca(25.66,p=0.99) să(25.78,p=0.99) fixez(25.94,p=0.88) coafura.(26.38,p=0.94)
+[26.92-29.86] Iar piesa uitată e săculețul din cutie.
+    Iar(26.92,p=0.75) piesa(27.86,p=0.81) uitată(28.12,p=0.84) e(28.52,p=0.86) săculețul(28.64,p=0.87) din(29.20,p=1.00) cutie.(29.38,p=0.95)
+[30.00-32.14] Peria stă în el, nu aruncată în sertar.
+    Peria(30.00,p=0.74) stă(30.30,p=0.64) în(30.50,p=0.99) el,(30.74,p=0.98) nu(30.94,p=0.99) aruncată(31.06,p=0.79) în(31.60,p=0.96) sertar.(31.70,p=0.81)
+[32.78-33.44] Ai ghicit?
+    Ai(32.78,p=0.94) ghicit?(32.90,p=0.53)
+[34.12-37.12] Trimite asta cuiva, care n-a apăsat niciodată pe zero.
+    Trimite(34.12,p=0.91) asta(34.42,p=0.98) cuiva,(34.68,p=0.96) care(35.32,p=0.98) n(35.44,p=0.68) -a(35.58,p=0.98) apăsat(35.66,p=0.97) niciodată(36.12,p=0.99) pe(36.66,p=0.99) zero.(36.86,p=0.45)
+[37.64-40.36] Le-am ales atent, ca să fie ușor te dăruit.
+    Le(37.64,p=0.99) -am(37.76,p=0.95) ales(37.90,p=0.99) atent,(38.14,p=0.64) ca(38.84,p=0.99) să(38.94,p=0.99) fie(39.08,p=1.00) ușor(39.20,p=0.99) te(39.56,p=0.60) dăruit.(39.72,p=0.97)
+[40.96-43.66] Alege peria cu trei setări pe atentales.ro
+    Alege(40.96,p=0.80) peria(41.22,p=0.99) cu(41.54,p=0.98) trei(41.70,p=0.68) setări(41.98,p=0.99) pe(42.26,p=0.80) atentales(42.46,p=0.57) .ro(42.88,p=0.97)

@@ -2,38 +2,21 @@
  "id": "AA_20261202_1230_PlacaTreaptaUitata",
  "voce_id": "gbLy9ep70G3JW53cTzFC",
  "voce_masculina": false,
- "potrivire": 0.984,
+ "potrivire": 0.988,
  "probleme": [
   {
-   "scris": "suvite",
-   "auzit": "șubițe",
-   "secunda": 13.24,
-   "p_min": 0.92,
-   "blocheaza": false
-  },
-  {
-   "scris": "suvita",
-   "auzit": "șubița",
-   "secunda": 22.94,
-   "p_min": 0.99,
+   "scris": "de calcat",
+   "auzit": "decălcat",
+   "secunda": 9.76,
+   "p_min": 0.87,
    "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
-   "cuvant": "de",
-   "secunda": 9.76,
-   "p": 0.41
-  },
-  {
-   "cuvant": "Blochezi",
-   "secunda": 26.7,
-   "p": 0.31
-  },
-  {
    "cuvant": "n",
-   "secunda": 34.92,
-   "p": 0.24
+   "secunda": 35.58,
+   "p": 0.25
   }
  ],
  "verdict": "de_ascultat"
