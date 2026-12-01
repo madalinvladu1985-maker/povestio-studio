@@ -1,0 +1,38 @@
+[ 0.00- 6.10] Biroul tău are un loc pe care nu-l folosește nimeni, și telefonul are un fir de prisos.
+    Biroul(0.00,p=0.59) tău(0.82,p=0.88) are(1.02,p=0.98) un(1.20,p=0.98) loc(1.40,p=1.00) pe(1.56,p=0.99) care(1.80,p=1.00) nu(2.02,p=0.98) -l(2.26,p=0.76) folosește(2.44,p=0.97) nimeni,(2.90,p=1.00) și(3.60,p=0.91) telefonul(3.82,p=1.00) are(4.50,p=0.98) un(4.64,p=0.99) fir(4.94,p=0.74) de(5.06,p=0.91) prisos.(5.32,p=0.83)
+[ 6.50- 6.74] Mit.
+    Mit.(6.50,p=0.17)
+[ 7.34- 9.90] Birou ordonat înseamnă birou gol.
+    Birou(7.34,p=0.88) ordonat(7.80,p=0.96) înseamnă(8.54,p=0.99) birou(9.16,p=0.95) gol.(9.56,p=0.99)
+[10.58-10.94] Fals.
+    Fals.(10.58,p=0.91)
+[11.74-13.64] Fiecare lucru are locul lui.
+    Fiecare(11.74,p=0.99) lucru(12.20,p=1.00) are(12.64,p=0.99) locul(12.90,p=1.00) lui.(13.32,p=1.00)
+[14.30-16.08] Ca atacâmurile în sertar.
+    Ca(14.30,p=0.77) atacâmurile(14.58,p=0.81) în(15.38,p=0.97) sertar.(15.60,p=0.77)
+[16.82-17.14] Mit.
+    Mit.(16.82,p=0.97)
+[17.66-19.06] Firele trebuie ascunse.
+    Firele(17.66,p=0.83) trebuie(18.12,p=1.00) ascunse.(18.48,p=0.95)
+[19.62-20.22] Fals.
+    Fals.(19.62,p=0.99)
+[20.46-21.70] Trebuie recunoscute.
+    Trebuie(20.46,p=0.99) recunoscute.(20.88,p=0.91)
+[22.20-25.02] Pune o bandă colorată pe fiecare încărcător.
+    Pune(22.20,p=0.96) o(22.32,p=0.97) bandă(22.60,p=1.00) colorată(22.88,p=0.99) pe(23.46,p=1.00) fiecare(23.78,p=0.99) încărcător.(24.28,p=1.00)
+[25.74-27.28] Dar știi care e locul uitat?
+    Dar(25.74,p=0.97) știi(25.98,p=0.92) care(26.20,p=0.98) e(26.40,p=0.87) locul(26.48,p=1.00) uitat?(26.82,p=0.76)
+[27.28-31.44] Chiar blatul biroului, priza intră în el și are capac glisant.
+    Chiar(27.28,p=0.96) blatul(27.66,p=0.95) biroului,(28.08,p=0.94) priza(28.80,p=0.99) intră(28.98,p=0.89) în(29.26,p=0.95) el(29.44,p=1.00) și(29.62,p=0.71) are(29.86,p=0.99) capac(30.08,p=0.93) glisant.(30.60,p=0.95)
+[31.84-33.54] Iar firul de prisos e la telefon.
+    Iar(31.84,p=0.98) firul(32.04,p=0.91) de(32.34,p=1.00) prisos(32.50,p=0.80) e(32.78,p=0.88) la(32.92,p=1.00) telefon.(33.12,p=1.00)
+[33.90-36.38] Dacă se încarcă fără fir, îl așez pe priză.
+    Dacă(33.90,p=1.00) se(34.08,p=1.00) încarcă(34.30,p=0.98) fără(34.64,p=1.00) fir,(34.92,p=0.75) îl(35.24,p=0.99) așez(35.46,p=0.90) pe(35.70,p=1.00) priză.(35.94,p=0.99)
+[36.52-38.76] Plus două prize și trei porturi USB.
+    Plus(36.52,p=0.96) două(36.76,p=0.88) prize(37.08,p=0.99) și(37.38,p=0.99) trei(37.62,p=0.88) porturi(37.96,p=1.00) USB.(38.30,p=0.98)
+[39.36-42.36] Trimite asta cuiva care are încă un fir de prisos.
+    Trimite(39.36,p=0.92) asta(39.70,p=0.99) cuiva(39.98,p=0.96) care(40.34,p=0.99) are(40.54,p=0.99) încă(40.82,p=0.94) un(41.28,p=0.99) fir(41.54,p=0.88) de(41.68,p=1.00) prisos.(41.94,p=1.00)
+[42.80-45.48] Am ales-o atent pentru birou și bucătărie.
+    Am(42.80,p=0.99) ales(42.96,p=0.99) -o(43.16,p=0.98) atent(43.34,p=0.71) pentru(43.66,p=1.00) birou(44.06,p=0.95) și(44.54,p=0.99) bucătărie.(44.80,p=1.00)
+[46.30-49.88] Alege priza care încarcă telefonul pe atentales.ro
+    Alege(46.30,p=0.79) priza(46.62,p=0.99) care(46.98,p=0.97) încarcă(47.18,p=0.99) telefonul(47.70,p=1.00) pe(48.16,p=1.00) atentales(48.44,p=0.62) .ro(49.12,p=0.98)

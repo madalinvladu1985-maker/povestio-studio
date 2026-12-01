@@ -1,0 +1,30 @@
+{
+ "id": "AA_20261203_0800_PrizaFirulDePrisos",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "voce_masculina": true,
+ "potrivire": 0.982,
+ "probleme": [
+  {
+   "scris": "tacamurile",
+   "auzit": "atacâmurile",
+   "secunda": 14.58,
+   "p_min": 0.81,
+   "blocheaza": true
+  },
+  {
+   "scris": "asezi",
+   "auzit": "așez",
+   "secunda": 35.46,
+   "p_min": 0.9,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Mit",
+   "secunda": 6.5,
+   "p": 0.17
+  }
+ ],
+ "verdict": "respins"
+}
