@@ -1,0 +1,237 @@
+{
+ "id": "AA_20261202_2030_PrizaMitBlatBucatarie",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mit vs adevăr în bucătărie: „mai multe prize = mai multă dezordine”; priza cu capac glisant arătată cu pozele de pe site în 3 scene (în blatul bucătăriei, porturile USB, capacul închis)",
+ "stare_emotionala": "iritarea serii de iarnă cu prelungitorul pe blat, apoi blatul liber",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+  "fapte_din_fisa": [
+   "2 prize Schuko, pentru laptop, monitor sau electrocasnice mici",
+   "2 porturi USB-A și 1 port USB-C (2 A)",
+   "capac glisant anti-praf, acoperă prizele când nu le folosești",
+   "panou din aluminiu, cablu de 1,8 m",
+   "încastrată în blat, pentru birou, bucătărie sau masa de lucru",
+   "culoare neagră"
+  ]
+ },
+ "cta": {
+  "sus": "Caută priza cu capac glisant",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-02",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 555,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 6604
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 45 with short salt-and-pepper hair, round dark-framed glasses and a trimmed grey stubble, wearing a navy-blue cardigan over a light-grey t-shirt and beige trousers, stands in a small modern kitchen on a winter evening, frowning with crossed arms at the countertop, where a plain unbranded white power strip lies tangled with cables between a plain unbranded coffee machine, a toaster and a phone charger, some bread crumbs around it. A window with snow outside. No computer anywhere. He is shown full-body and fairly small, far from the camera, low in the frame; his head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.15
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Mai multe prize,\n*mai multă dezordine?*",
+   "marime_ecran": 84,
+   "efect": "intrebari",
+   "efect_poz": [
+    690,
+    760
+   ],
+   "voce": "Mai multe prize înseamnă mai multă dezordine? Fals. Trei mituri. Ultimul e despre praf.",
+   "subtitlu": "Mai multe prize înseamnă mai multă dezordine? Fals. 3 mituri. Ultimul e despre praf.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 45 with short salt-and-pepper hair, round dark-framed glasses and a trimmed grey stubble, wearing a navy-blue cardigan over a light-grey t-shirt and beige trousers, kneels by the kitchen counter in the evening, pulling a long tangled extension cord out from behind a plain unbranded coffee machine, with a tired, ironic expression; cables hang over the edge of the counter. No computer anywhere. He is shown full-body and fairly small, far from the camera, low in the frame; his head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.45,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.66,
+     1.2
+    ]
+   },
+   "eticheta": "MIT 1",
+   "culoare_eticheta": "coral",
+   "ecran": "Prelungitorul\n*e doar provizoriu*",
+   "marime_ecran": 88,
+   "voce": "Primul mit. Prelungitorul e provizoriu. Nu. Stă pe blat ani buni.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0004-6856127250820030595.jpg?v=1795133468",
+    "intreaga": true
+   },
+   "eticheta": "ADEVĂR",
+   "culoare_eticheta": "teal",
+   "ecran": "Priza stă\n*în blat*",
+   "marime_ecran": 96,
+   "voce": "Adevărul. Priza poate sta în blat. Două prize Schuko.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0007-6856127250820030595.jpg?v=1795133468",
+    "intreaga": true
+   },
+   "eticheta": "MIT 2",
+   "culoare_eticheta": "albastru",
+   "ecran": "Încă un încărcător?\n*Nu.*",
+   "marime_ecran": 88,
+   "voce": "Al doilea mit. Telefonul cere încă un încărcător. Fals. Ai două porturi USB-A și unul USB-C.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0006-6856127250820030595.jpg?v=1795133468",
+    "intreaga": true
+   },
+   "eticheta": "MIT 3",
+   "culoare_eticheta": "coral",
+   "ecran": "Și praful?\n*Capacul glisant.*",
+   "marime_ecran": 92,
+   "voce": "Și praful? Capacul glisant acoperă prizele când nu le folosești.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A man of about 45 with short salt-and-pepper hair, round dark-framed glasses and a trimmed grey stubble, wearing a navy-blue cardigan over a light-grey t-shirt and beige trousers, now relaxed and smiling, leans on a clean, tidy kitchen counter in the evening holding a mug of hot tea; the counter is clear, with only a small closed flat black panel set flush into it, a plain unbranded coffee machine nearby, warm Christmas fairy lights on the window, snow outside. No computer anywhere. He is shown full-body and fairly small, far from the camera, low in the frame; his head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui își face bucătăria*",
+   "marime_ecran": 80,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Mai multe prize. Niciun prelungitor pe blat. Trimite clipul cuiva care își face bucătăria. La Atent Ales alegem lucruri practice.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Mai multe prize.\n*Blatul liber.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută priza cu capac glisant",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege priza cu capac glisant pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Priza din clip",
+    "fapte": [
+     "2 prize Schuko",
+     "2 USB-A + 1 USB-C",
+     "capac glisant"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "bărbat ~45 de ani, păr scurt grizonat, ochelari rotunzi, barbă scurtă grizonată, cardigan bleumarin",
+ "varianta": {
+  "hook_tip": "mit",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "nevoie_de_ordine",
+  "avatar": "omul care își amenajează bucătăria și lucrează uneori de acasă",
+  "unghi": "mit vs adevăr în bucătărie: „mai multe prize = mai multă dezordine”; priza cu capac glisant arătată cu pozele de pe site în 3 scene (în blatul bucătăriei, porturile USB, capacul închis)",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Mai multe prize înseamnă mai multă dezordine? Fals. 🔌\nMit: prelungitorul e provizoriu. Adevăr: priza poate sta în blat.\nMit: telefonul cere încă un încărcător. Adevăr: are 2 porturi USB-A și unul USB-C.\nMit: prizele adună praf. Adevăr: capacul glisant le acoperă.\nAlege priza cu capac glisant pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebucatarie #prizaincorporabila #bucatariemoderna #cabluri #atentales"
+  },
+  "instagram": {
+   "text": "Mai multe prize = mai multă dezordine? Fals. 🔌\n❌ Mit: prelungitorul e provizoriu. ✅ Adevăr: priza stă în blat.\n❌ Mit: încă un încărcător pe blat. ✅ Adevăr: 2 porturi USB-A și unul USB-C.\n❌ Mit: prizele adună praf. ✅ Adevăr: capacul glisant le acoperă.\nAlege priza cu capac glisant pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebucatarie #prizaincorporabila #bucatariemoderna #cabluri #atentales"
+  },
+  "facebook": {
+   "text": "Înainte: prelungitorul alb pe blat, între cafetieră și prăjitor, cu firimituri în jur.\nAcum: 2 prize Schuko și 3 porturi USB direct în blat, iar capacul glisant le acoperă când nu le folosești.\nAlege priza cu capac glisant pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_2030_PrizaMitBlatBucatarie\nConținut realizat cu ajutorul AI.\n#organizarebucatarie #prizaincorporabila #bucatariemoderna #cabluri #atentales"
+  },
+  "threads": {
+   "text": "Părerea mea: prelungitorul de pe blatul din bucătărie nu e niciodată „doar pentru acum”. Stă acolo ani. 😅 La voi unde stă?\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priză încorporabilă în blatul bucătăriei: 3 mituri despre prize",
+   "descriere": "2 prize, 3 porturi USB, un capac glisant. Priză încorporabilă în blat pentru bucătărie, birou sau masa de lucru: 2 prize Schuko, 2 USB-A și 1 USB-C, panou din aluminiu, cablu de 1,8 m. Alege priza cu capac glisant pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_2030_PrizaMitBlatBucatarie\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Bucătăria fără prelungitor pe blat 🔌 Priză încorporabilă cu 2 prize Schuko, 2 USB-A, 1 USB-C și capac glisant care le acoperă. Alege priza cu capac glisant pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_2030_PrizaMitBlatBucatarie"
+  },
+  "first_comment": "Ce alt mit ai auzit despre prizele din bucătărie? 🔌"
+ },
+ "titlu_scurt": "Mai multe prize = mai multă dezordine? Fals.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
