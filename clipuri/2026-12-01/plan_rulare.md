@@ -49,3 +49,9 @@ Ilustrații: Figma fără credite până la 01.12 00:00 UTC → fal FLUX cu `tit
 - Programul activ e cel din 01.12 (3 clipuri/zi, `brand.json` → `program`), care înlocuiește cele 4 din promptul programat.
 - Metricool verificat: 01.12 17:00 StylerButonUitat (principala + TikTok + Pinterest) programat; 20:30 rămâne draft (anulat). 02.12: 08:00 PrizaPiesaUitata, 12:30 PlacaTreaptaUitata, 17:00 PerieSetareaZero — toate 3/3 programate (TikTok la 08:00 și 17:00). 02.12 20:30 rămâne draft (anulat).
 - Clipurile pentru 03.12 le fac rulările de după miezul nopții (producția se face doar pentru ziua de mâine).
+
+## Rularea de 20:13 (01.12) — nimic de produs, raport trimis
+- Metricool verificat: 02.12 08:00 PrizaPiesaUitata, 12:30 PlacaTreaptaUitata, 17:00 PerieSetareaZero — 3/3 programate (nu draft), TikTok la 08:00 și 17:00, Pinterest la toate. 01.12 20:30 și 02.12 20:30 rămân draft (anulate).
+- Metricile pentru postările din 01.12 încă nu apar în Metricool; ultimele date: 30.11 (UscatorButon 5 485 viz. FB).
+- Sold ElevenLabs estimat (`studio.py buget`): ~65 087 credite, resetare 29.12. Colecția „Cadouri de Crăciun” încă nu e în catalog.
+- 03.12 se face la rulările de după miezul nopții.
