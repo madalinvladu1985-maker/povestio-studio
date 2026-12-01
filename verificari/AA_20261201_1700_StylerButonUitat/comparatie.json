@@ -2,30 +2,36 @@
  "id": "AA_20261201_1700_StylerButonUitat",
  "voce_id": "Qweusd8gxjdsP8dWKMSG",
  "voce_masculina": false,
- "potrivire": 0.976,
+ "potrivire": 0.961,
  "probleme": [
   {
    "scris": "il",
    "auzit": "l",
    "secunda": 3.14,
-   "p_min": 0.48,
+   "p_min": 0.52,
    "blocheaza": true
   },
   {
    "scris": "il",
    "auzit": "l",
    "secunda": 36.1,
-   "p_min": 0.81,
+   "p_min": 0.78,
    "blocheaza": false
   },
   {
-   "scris": "atentales",
-   "auzit": "atenteles",
-   "secunda": 41.24,
-   "p_min": 0.47,
+   "scris": "atentales ro",
+   "auzit": "RAW",
+   "secunda": 42.48,
+   "p_min": 0.48,
    "blocheaza": true
   }
  ],
- "de_ascultat": [],
+ "de_ascultat": [
+  {
+   "cuvant": "și",
+   "secunda": 3.92,
+   "p": 0.24
+  }
+ ],
  "verdict": "respins"
 }
