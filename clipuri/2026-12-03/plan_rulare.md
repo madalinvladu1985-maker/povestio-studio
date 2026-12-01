@@ -5,3 +5,4 @@ Registre: 08:00 `mit` · 12:30 `intrebari` · 17:00 `contrast`.
 
 ## Rularea de 00:13 (02.12)
 - 08:00 prize (+TikTok) · `AA_20261203_0800_PrizaFirulDePrisos` — priză în blat wireless Qi, 2 Schuko, 1 USB-C + 2 USB-A, capac glisant (folosită prima dată); registru `mit`, hook `locul_uitat` („Biroul tău are un loc pe care nu-l folosește nimeni. Și telefonul are un fir de prisos.”); voce Liviu Mihai.
+- 12:30 cadou · `AA_20261203_1230_PerieCapulUitat` — perie rotativă 4 în 1 cu aer cald; registru `intrebari` (A sau B), hook `piesa_uitata` („Peria cu aer cald vine cu patru capete. Unul nu iese niciodată din cutie.”); avatar: prietena / sora; voce Andreea.
