@@ -62,6 +62,9 @@ def _transcriere(cale: Path):
                 if bucata.strip() == "%":   # „3 %” cu procentul separat
                     out.extend([("la", float(m.group(2)), float(m.group(3)), "%"), ("suta", float(m.group(2)), float(m.group(3)), "%")])
                     continue
+                if n in ("niciun", "nicio"):   # textul e normalizat la „nici un” / „nici o”
+                    out.extend([("nici", float(m.group(2)), float(m.group(3)), bucata), (n[4:], float(m.group(2)), float(m.group(3)), bucata)])
+                    continue
                 if n:
                     cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))
                     out.append((cuv, float(m.group(2)), float(m.group(3)), bucata))
