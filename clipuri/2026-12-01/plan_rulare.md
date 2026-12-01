@@ -32,3 +32,9 @@ Ilustrații: Figma fără credite până la 01.12 00:00 UTC → fal FLUX cu `tit
 - 20:30 prize · `AA_20261201_2030_PrizaPatruIncarcatoare` — priză pop-up 5 în 1 One Z negru mat; registru `umor`, hook `cifra` („Pe biroul meu sunt patru încărcătoare.”); voce Liviu Mihai; poze 7, 3, 4 (evitate PD 20W / QC 3.0, protecție copii, stropire — nu sunt în fișă). Voce: respins 1× („Apeși”→„Apește”, „wați”, „Nu mai”→„Numai”) → reformulat, ok (v3). Metricool 448242164 + Pinterest 448242195. Fără TikTok.
 - Lecții: FLUX a desenat logo Apple pe laptop → în prompturi fără laptop („no computer on the desk”); fața personajului ieșea sub titlu → „head at the vertical center… well below the empty top third” + camera de 1.12; semnele întrebării la `efect_poz` [780,760] ating coloana TikTok → [690,760].
 - Liviu Mihai: evită „Apeși” la început de propoziție, „nu mai” (citit „numai”), „wați”.
+
+## Rularea de 10:13 (01.12) — analiză, fără producție (01.12 și 02.12 sunt 4/4 în Metricool)
+- Metricool verificat: 01.12 12:30/17:00/20:30 și 02.12 08:00/12:30/17:00/20:30 programate (principala + TikTok la 08:00/17:00 + Pinterest).
+- Metrici înregistrate: `performanta/metrici/2026-12-01.json` (40 măsurători; 28.11 la 72 h, 29.11 la 48 h, 30.11 la 24 h). Ținta 5 000: 0/6.
+- **TikTok s-a prăbușit:** 28.11 ~490–570 viz./clip → 29.11 după-amiază ~150–170 → de la 29.11 seara și tot 30.11: 2–29 viz./clip (cu 7–10 postări/zi). Trecerea la 2 TikTok/zi (din 01.12) e corectă; urmărește dacă 01.12 08:00 și 17:00 își revin. De pus în raportul de 20:13.
+- Instagram 30.11 (24 h): cele mai văzute — UscatorButon 128 (hook „butonul uitat”, listă numerotată), PerieRotundaMama 111 (hook „mama nu cere”); slabe — StylerScrisoare 6, PerieMama 7, CadouPerieRotativa 8, PrizaSedinta 10. Skip-rate mare (>80 %) la StylerScrisoare și PrizaSedinta2Min → deschiderea nu reține.

@@ -12,7 +12,60 @@
     "exploatare": 2,
     "explorare": 1
   },
-  "castigatori": {},
+  "castigatori": {
+    "deschidere": {
+      "valoare": "personaj_situatie",
+      "mediana_vizualizari": 305.5,
+      "esantion": 6,
+      "toate": {
+        "personaj_problema": [
+          155,
+          4
+        ],
+        "personaj_situatie": [
+          306,
+          6
+        ]
+      }
+    },
+    "mix_scene": {
+      "valoare": "ilustratii_miscatoare",
+      "mediana_vizualizari": 155.0,
+      "esantion": 10,
+      "toate": {
+        "ilustratii_miscatoare": [
+          155,
+          10
+        ]
+      }
+    },
+    "durata": {
+      "valoare": "30-35",
+      "mediana_vizualizari": 155.0,
+      "esantion": 10,
+      "toate": {
+        "30-35": [
+          155,
+          10
+        ]
+      }
+    },
+    "retea": {
+      "valoare": "tiktok",
+      "mediana_vizualizari": 525,
+      "esantion": 5,
+      "toate": {
+        "tiktok": [
+          525,
+          5
+        ],
+        "instagram": [
+          108,
+          5
+        ]
+      }
+    }
+  },
   "de_testat": {
     "hook_tip": [
       "stiai_ca",
@@ -44,8 +97,8 @@
     ]
   },
   "observatii": [
-    "Tinta 5000: 0/0 din ultimele clipuri mature au trecut-o (e nevoie de 3/6)."
+    "Tinta 5000: 0/6 din ultimele clipuri mature au trecut-o (e nevoie de 3/6)."
   ],
-  "actualizat": "2026-11-29T00:19:19+00:00",
-  "clipuri_mature": 0
+  "actualizat": "2026-12-01T08:15:30+00:00",
+  "clipuri_mature": 10
 }
