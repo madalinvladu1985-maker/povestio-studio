@@ -44,7 +44,7 @@
     ]
   },
   "actualizat": "2026-12-01T03:40:39+00:00",
-  "status": "gata_de_programat",
+  "status": "anulat",
   "avertismente": [],
   "durata_s": 41.3,
   "voce": [
@@ -58,5 +58,6 @@
   },
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_2030_PrizaMitBlatBucatarie.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_2030_PrizaMitBlatBucatarie.jpg",
-  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_2030_PrizaMitBlatBucatarie.srt"
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_2030_PrizaMitBlatBucatarie.srt",
+  "motiv_anulare": "01.12: Mădălin a cerut refacerea clipurilor pe formula „butonul uitat” și 3 clipuri/zi"
 }

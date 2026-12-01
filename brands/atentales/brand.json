@@ -198,14 +198,12 @@
     "sloturi": [
       "08:00",
       "12:30",
-      "17:00",
-      "20:30"
+      "17:00"
     ],
     "tipuri": {
       "08:00": "prize",
       "12:30": "cadou",
-      "17:00": "cadou",
-      "20:30": "prize"
+      "17:00": "cadou"
     },
     "tiktok": [
       "08:00",
@@ -213,9 +211,8 @@
     ],
     "minim": 2,
     "renunta_in_ordine": [
-      "20:30",
       "12:30"
     ],
-    "nota": "Mădălin 30.11 (seara): 4 clipuri/zi (2 prize + 2 cadouri) pe Instagram, Facebook, YouTube, Threads, Pinterest; pe TikTok doar 2: 08:00 (priză) și 17:00 (cadou)."
+    "nota": "Mădălin 01.12 (după clipul UscatorButon, 5.500+ viz. pe Facebook): 3 clipuri/zi (1 prize + 2 cadouri) pe Instagram, Facebook, YouTube, Threads, Pinterest; pe TikTok doar 2: 08:00 (priză) și 17:00 (cadou). Formula de hook: „butonul / piesa uitată”."
   }
 }

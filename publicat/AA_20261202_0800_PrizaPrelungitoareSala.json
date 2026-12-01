@@ -44,7 +44,7 @@
     ]
   },
   "actualizat": "2026-11-30T22:48:39+00:00",
-  "status": "gata_de_programat",
+  "status": "anulat",
   "avertismente": [],
   "durata_s": 41.2,
   "voce": [
@@ -58,5 +58,6 @@
   },
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPrelungitoareSala.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPrelungitoareSala.jpg",
-  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPrelungitoareSala.srt"
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPrelungitoareSala.srt",
+  "motiv_anulare": "01.12: Mădălin a cerut refacerea clipurilor pe formula „butonul uitat” și 3 clipuri/zi"
 }

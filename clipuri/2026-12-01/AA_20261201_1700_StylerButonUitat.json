@@ -1,0 +1,302 @@
+{
+ "id": "AA_20261201_1700_StylerButonUitat",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "formula câștigătoare 30.11: butonul uitat (eliberarea accesoriilor de pe mâner) + piesa uitată (cele 2 capete de bucle, stânga și dreapta); sfaturi de folosire; stylerul doar în finalul studio",
+ "stare_emotionala": "curiozitate, apoi mândria unor bucle reușite acasă",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+  "fapte_din_fisa": [
+   "styler și uscător 5 în 1, 1000 W",
+   "funcții: uscare, îndreptare, ondulare, volum, netezire, definire",
+   "2 capete de ondulare automată cu efect Coandă, sens orar și antiorar, fără presarea părului între suprafețe fierbinți",
+   "3 trepte de temperatură (61–120 °C); recomandat să începi cu treapta cea mai mică",
+   "accesorii interschimbabile, cu buton de eliberare pe mâner",
+   "pachet: aparatul, accesoriul de uscare, 2 capete de ondulare, perie rotundă pentru volum, perie de îndreptare"
+  ]
+ },
+ "cta": {
+  "sus": "Caută stylerul cu 5 accesorii",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-01",
+  "ora": "17:00"
+ },
+ "tinta_caractere_voce": 620,
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 6121
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 28 with long straight dark-brown hair, wearing a soft lilac cardigan and light-blue jeans, sits at a small dressing table on a winter evening, holding a plain unbranded black-and-gold hair styler wand and looking curiously at a small button on its handle; a few detachable attachments lie on the table in front of her, a tiny Christmas tree in the corner. She is shown fairly small, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.55,
+     0.66,
+     1.26
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "eticheta": "BUTONUL UITAT",
+   "culoare_eticheta": "coral",
+   "ecran": "Butonul pe care\n*nimeni nu-l apasă*",
+   "marime_ecran": 88,
+   "efect": "intrebari",
+   "efect_poz": [
+    690,
+    820
+   ],
+   "voce": "Stylerul are un buton pe care aproape nimeni nu-l apasă. Și două capete pe care toată lumea le folosește la fel.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 28 with long straight dark-brown hair, wearing a soft lilac cardigan and light-blue jeans, sits at the same dressing table and gently turns a small dial on the handle of the plain black-and-gold styler to the lowest setting, calm and focused face, warm lamp light. She is shown fairly small, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.62,
+     1.22
+    ]
+   },
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Pornești\n*de la treapta mică*",
+   "marime_ecran": 90,
+   "etichete": [
+    {
+     "text": "Ca volumul muzicii",
+     "x": 540,
+     "y": 520,
+     "latime": 600,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Pornești de la treapta cea mai mică. Ca la volumul muzicii. Urci doar la nevoie.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 28 with long straight dark-brown hair, wearing a soft lilac cardigan and light-blue jeans, holds a thin strand of her hair close to a plain cylindrical styler attachment; soft curved lines of air swirl around it and gently wrap the strand around the barrel, she watches with a small smile. She is shown fairly small, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.48,
+     0.62,
+     1.25
+    ],
+    "la": [
+     0.52,
+     0.58,
+     1.02
+    ]
+   },
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Șuvițe subțiri.\n*Aerul o înfășoară.*",
+   "marime_ecran": 88,
+   "etichete": [
+    {
+     "text": "Fără să strângi părul",
+     "x": 540,
+     "y": 520,
+     "latime": 640,
+     "accent": true
+    }
+   ],
+   "voce": "Apoi, șuvițe subțiri. Aerul le prinde și le înfășoară singur. Fără să strângi părul între plăci.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Close view of two hands pressing a small release button on the handle of a plain unbranded black-and-gold hair styler while sliding off a round brush attachment; other plain attachments rest on a cream towel. No face. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.6,
+     0.62,
+     1.3
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.08
+    ]
+   },
+   "eticheta": "BUTONUL",
+   "culoare_eticheta": "albastru",
+   "ecran": "Apeși\n*și schimbi capul*",
+   "marime_ecran": 92,
+   "etichete": [
+    {
+     "text": "Butonul de pe mâner",
+     "x": 540,
+     "y": 520,
+     "latime": 620,
+     "accent": true
+    }
+   ],
+   "voce": "Dar știi care e butonul? Cel de pe mâner. Îl apeși și schimbi capul dintr-o mișcare.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. Two identical plain black-and-gold cylindrical hair curling attachments lying side by side on a cream towel, mirrored, with soft swirling lines of air around each one turning in opposite directions. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.24
+    ]
+   },
+   "eticheta": "PIESA UITATĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Un cap spre stânga.\n*Unul spre dreapta.*",
+   "marime_ecran": 86,
+   "etichete": [
+    {
+     "text": "Bucle în oglindă",
+     "x": 540,
+     "y": 520,
+     "latime": 520,
+     "accent": true
+    }
+   ],
+   "voce": "Iar cele două capete de bucle nu sunt la fel. Unul răsucește spre stânga, celălalt spre dreapta. Câte unul pe fiecare parte a feței.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. A woman of about 28 with long straight dark-brown hair, wearing a soft lilac cardigan and light-blue jeans, now with soft symmetrical curls on both sides of her face, smiles and holds her phone as if sending a message to a friend; warm Christmas fairy lights behind her. She is shown fairly small, low in the frame; her head is at the vertical center of the image, well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui are stylerul în sertar*",
+   "marime_ecran": 80,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Trimite asta cuiva care are pe styler un buton pe care nu-l apasă. Le-am ales atent, ca să-ți fie ușor.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Butonul de pe mâner\n*nu mai e uitat*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută stylerul cu 5 accesorii",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege stylerul cu cinci accesorii pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Stylerul din clip",
+    "fapte": [
+     "5 accesorii",
+     "bucle 2 sensuri",
+     "3 trepte"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege stylerul cu 5 accesorii pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie ~28 de ani, păr lung drept șaten închis, cardigan lila, blugi deschiși",
+ "varianta": {
+  "hook_tip": "buton_uitat",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "femeia care are deja un styler sau vrea să-l dăruiască",
+  "unghi": "formula câștigătoare 30.11: butonul uitat (eliberarea accesoriilor de pe mâner) + piesa uitată (cele 2 capete de bucle, stânga și dreapta); sfaturi de folosire; stylerul doar în finalul studio",
+  "registru": "specialist"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Butonul de pe styler pe care aproape nimeni nu-l apasă. 💇‍♀️ Tu îl știai? Alege stylerul cu cinci accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #bucle #stylerdepar #cadouridecraciun #atentales"
+  },
+  "instagram": {
+   "text": "Salvează pentru seara în care îți faci buclele. 💇‍♀️\n✅ Pornești de la treapta cea mai mică și urci doar dacă e nevoie.\n✅ Butonul de pe mâner schimbă capul dintr-o mișcare.\n✅ Un cap de bucle răsucește spre stânga, celălalt spre dreapta: câte unul pe fiecare parte a feței.\nAlege stylerul cu cinci accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#coafuraacasa #bucle #stylerdepar #cadouridecraciun #atentales"
+  },
+  "facebook": {
+   "text": "Stylerul are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Pornești de la treapta cea mai mică. Urci doar dacă e nevoie.\n2. Șuvițe subțiri, apropiate de cap: aerul le înfășoară singur.\n3. Butonul de pe mâner: îl apeși și schimbi capul dintr-o mișcare.\nȘi piesa uitată: cele două capete de bucle. Unul spre stânga, unul spre dreapta, ca buclele să iasă în oglindă.\nAlege stylerul cu cinci accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1700_StylerButonUitat\nConținut realizat cu ajutorul AI.\n#coafuraacasa #bucle #stylerdepar #cadouridecraciun #atentales"
+  },
+  "threads": {
+   "text": "Recunosc: am aflat abia acum că stylerul are două capete de bucle care se rotesc în sensuri opuse. Câte unul pe fiecare parte a feței. Voi știați? 😄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Butonul de pe styler pe care aproape nimeni nu-l apasă (și cele 2 capete de bucle)",
+   "descriere": "Cum folosești un styler cu aer cald 5 în 1: treapta de temperatură, butonul de eliberare a accesoriilor și cele două capete de bucle (sens orar și antiorar). Idee de cadou de Crăciun. Alege stylerul cu cinci accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1700_StylerButonUitat\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Butonul de pe styler pe care aproape nimeni nu-l apasă 💇‍♀️ Treapta mică, șuvițe subțiri și cele două capete de bucle, spre stânga și spre dreapta. Alege stylerul cu cinci accesorii pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261201_1700_StylerButonUitat"
+  },
+  "first_comment": "Tu știai de butonul de pe mâner sau l-ai descoperit acum? 😄"
+ },
+ "titlu_scurt": "Butonul uitat de pe styler"
+}
