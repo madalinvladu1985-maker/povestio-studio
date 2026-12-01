@@ -1,0 +1,64 @@
+{
+  "id": "AA_20261202_0800_PrizaPiesaUitata",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-02/AA_20261202_0800_PrizaPiesaUitata.json",
+  "programare": {
+    "data": "2026-12-02",
+    "ora": "08:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Piesa din încărcător de care nu mai ai nevoie. 🔌 Tu câte ai pe birou? Alege priza cu capac pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #birouacasa #cabluri #prizaincorporabila #atentales"
+    },
+    "instagram": {
+      "text": "Încărcătorul tău are o piesă de care nu mai ai nevoie. 🔌\n1. Cablurile scurte rămân pe birou. Cele lungi ajung pe jos și se încurcă.\n2. Toate încărcătoarele într-un singur loc, nu în trei prize diferite.\n3. Piesa uitată: cubul alb. Dacă priza are USB, îți ajunge cablul.\nIar locul uitat e blatul: o priză încorporată, cu 3 prize, USB-A, USB-C și capac.\nAlege priza cu capac pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #birouacasa #cabluri #prizaincorporabila #atentales"
+    },
+    "facebook": {
+      "text": "Încărcătorul tău are o piesă de care nu mai ai nevoie. 🔌\n1. Cablurile scurte rămân pe birou. Cele lungi ajung pe jos și se încurcă.\n2. Toate încărcătoarele într-un singur loc, nu în trei prize diferite.\n3. Piesa uitată: cubul alb. Dacă priza are USB, îți ajunge cablul.\nIar locul uitat e blatul: o priză încorporată, cu 3 prize, USB-A, USB-C și capac.\nAlege priza cu capac pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_0800_PrizaPiesaUitata\nConținut realizat cu ajutorul AI.\n#organizarebirou #birouacasa #cabluri #prizaincorporabila #atentales"
+    },
+    "threads": {
+      "text": "Am numărat cuburile albe de încărcător de pe biroul nostru. Patru. Și niciunul nu era necesar. La voi câte sunt? 😅\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Piesa din încărcător de care nu mai ai nevoie (și locul uitat de pe birou)",
+      "descriere": "Priză încorporabilă în blat cu USB-A și USB-C: cum scapi de adaptoarele de încărcător și de cablurile de pe jos, pe birou sau în bucătărie. 3 prize, porturi USB de 18 W, capac de protecție. Alege priza cu capac pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_0800_PrizaPiesaUitata\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Piesa din încărcător de care nu mai ai nevoie 🔌 Priză încorporabilă în blat, cu 3 prize, USB-A, USB-C și capac. Alege priza cu capac pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261202_0800_PrizaPiesaUitata"
+    },
+    "first_comment": "Câte cuburi albe de încărcător ai acum pe birou? 🔌"
+  },
+  "produs": {
+    "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+    "fapte_din_fisa": [
+      "3 prize standard",
+      "1 port USB-C și 1 port USB-A, 18 W",
+      "capac de protecție",
+      "montaj discret în blat, fixare cu șuruburi",
+      "pentru birou, bucătărie, sală de conferințe sau locuință",
+      "culoare neagră"
+    ]
+  },
+  "actualizat": "2026-12-01T11:13:53+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 108 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 48.6,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261202_0800_PrizaPiesaUitata.mp4",
+    "jpg": "AA_20261202_0800_PrizaPiesaUitata.jpg",
+    "srt": "AA_20261202_0800_PrizaPiesaUitata.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPiesaUitata.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPiesaUitata.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-02/AA_20261202_0800_PrizaPiesaUitata.srt"
+}
