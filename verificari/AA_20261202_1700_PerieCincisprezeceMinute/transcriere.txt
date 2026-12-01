@@ -1,0 +1,18 @@
+[ 0.00- 6.76] 15 minute pana pleci. Si parul e ud. Conteaza doua detalii. Al doilea sta pe maner.
+    15(0.00,p=0.54) minute(0.86,p=0.93) pana(1.58,p=0.83) pleci.(1.90,p=0.98) Si(2.66,p=0.91) parul(2.84,p=0.97) e(3.22,p=0.94) ud.(3.32,p=0.93) Conteaza(3.82,p=0.95) doua(4.30,p=0.74) detalii.(4.68,p=1.00) Al(5.30,p=0.91) doilea(5.46,p=0.99) sta(5.82,p=0.57) pe(5.94,p=1.00) maner.(6.16,p=0.83)
+[ 6.98-11.34] Ai doar doua mani. Una tine aerul, alta peria, iar ceasul merge.
+    Ai(6.98,p=0.93) doar(7.16,p=1.00) doua(7.42,p=0.96) mani.(7.64,p=0.84) Una(8.10,p=0.95) tine(8.32,p=0.95) aerul,(8.64,p=0.97) alta(9.32,p=0.99) peria,(9.60,p=0.98) iar(10.28,p=0.98) ceasul(10.52,p=0.97) merge.(11.00,p=0.95)
+[11.96-18.22] Primul detaliu. Peria sufla ea aerul cald. Usuca netezeste si da volum, cu o singura mana.
+    Primul(11.96,p=0.93) detaliu.(12.32,p=0.98) Peria(13.14,p=0.98) sufla(13.50,p=0.91) ea(13.92,p=0.92) aerul(14.24,p=0.99) cald.(14.58,p=1.00) Usuca(15.26,p=0.83) netezeste(15.68,p=0.89) si(16.34,p=1.00) da(16.52,p=0.93) volum,(16.66,p=0.93) cu(17.28,p=1.00) o(17.44,p=0.99) singura(17.56,p=0.99) mana.(17.92,p=0.92)
+[18.82-23.70] Capul e oval de 70 si 5 de milimetri. Ridica parul de la radacina.
+    Capul(18.82,p=0.99) e(19.18,p=0.96) oval(19.28,p=0.89) de(19.60,p=0.80) 70(19.82,p=0.92) si(20.40,p=0.57) 5(20.58,p=0.99) de(20.94,p=0.43) milimetri.(21.16,p=0.81) Ridica(22.00,p=0.99) parul(22.38,p=0.99) de(22.82,p=1.00) la(22.96,p=1.00) radacina.(23.08,p=0.99)
+[23.70-30.40] Si detaliul de pe maner. 3 pozitii. Cald si tare pentru pari gros. Cald si incet pentru pari fin.
+    Si(23.70,p=0.25) detaliul(24.46,p=0.96) de(24.88,p=0.99) pe(25.02,p=0.94) maner.(25.16,p=0.75) 3(25.78,p=0.75) pozitii.(25.96,p=0.90) Cald(26.92,p=0.80) si(27.12,p=0.98) tare(27.28,p=0.98) pentru(27.52,p=0.99) pari(27.88,p=0.60) gros.(28.24,p=0.98) Cald(28.76,p=0.99) si(29.04,p=1.00) incet(29.20,p=0.99) pentru(29.54,p=1.00) pari(29.86,p=0.75) fin.(30.28,p=0.96)
+[30.88-33.32] La final aer rece, ca sa fixezi.
+    La(30.88,p=0.99) final(31.14,p=1.00) aer(31.42,p=0.53) rece,(31.84,p=0.98) ca(32.30,p=0.98) sa(32.42,p=0.99) fixezi.(32.60,p=0.79)
+[33.72-38.16] 15 minute pana pleci. O singura perie salveaza clipul pentru cadoul tau.
+    15(33.72,p=0.55) minute(34.12,p=0.96) pana(34.88,p=0.99) pleci.(35.16,p=0.98) O(35.76,p=0.94) singura(35.80,p=0.97) perie(36.16,p=1.00) salveaza(36.48,p=0.97) clipul(36.92,p=0.97) pentru(37.28,p=1.00) cadoul(37.56,p=0.72) tau.(37.90,p=0.96)
+[38.70-40.76] ATENTALES s-aduna lucruri practice.
+    ATENTALES(38.70,p=0.62) s(39.14,p=0.34) -aduna(39.30,p=0.96) lucruri(39.54,p=0.99) practice.(39.98,p=0.70)
+[41.18-43.80] Alege peria cu 3 setari pe www.atentales.ro
+    Alege(41.18,p=0.71) peria(41.42,p=0.99) cu(41.74,p=1.00) 3(41.90,p=0.89) setari(42.10,p=0.75) pe(42.40,p=0.94) www(42.54,p=0.83) .atentales(42.54,p=0.89) .ro(43.12,p=0.99)

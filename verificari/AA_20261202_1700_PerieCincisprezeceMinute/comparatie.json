@@ -1,0 +1,56 @@
+{
+ "id": "AA_20261202_1700_PerieCincisprezeceMinute",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.954,
+ "probleme": [
+  {
+   "scris": "maini",
+   "auzit": "mani",
+   "secunda": 7.64,
+   "p_min": 0.84,
+   "blocheaza": false
+  },
+  {
+   "scris": "saptezeci",
+   "auzit": "70",
+   "secunda": 19.82,
+   "p_min": 0.92,
+   "blocheaza": false
+  },
+  {
+   "scris": "par",
+   "auzit": "pari",
+   "secunda": 27.88,
+   "p_min": 0.6,
+   "blocheaza": false
+  },
+  {
+   "scris": "par",
+   "auzit": "pari",
+   "secunda": 29.86,
+   "p_min": 0.75,
+   "blocheaza": false
+  },
+  {
+   "scris": "",
+   "auzit": "s",
+   "secunda": 39.14,
+   "p_min": 0.34,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "de",
+   "secunda": 20.94,
+   "p": 0.43
+  },
+  {
+   "cuvant": "Si",
+   "secunda": 23.7,
+   "p": 0.25
+  }
+ ],
+ "verdict": "respins"
+}
