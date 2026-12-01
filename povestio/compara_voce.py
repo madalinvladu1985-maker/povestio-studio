@@ -30,15 +30,19 @@ def _norm(w: str) -> str:
 NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "cinci", "6": "sase", "7": "sapte",
           "8": "opt", "9": "noua", "10": "zece", "12": "doisprezece", "14": "paisprezece", "15": "cincisprezece",
           "18": "optsprezece", "20": "douazeci", "24": "douazecisipatru", "30": "treizeci", "36": "treizecisisase",
-          "48": "patruzecisiopt", "100": "suta"}
+          "48": "patruzecisiopt", "70": "saptezeci", "100": "suta"}
 
 
 # forme scrise diferit pentru același număr (Whisper scrie „2” pentru „două”)
-ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece"}
+ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
+         "shuko": "schuko", "suko": "schuko", "schucko": "schuko"}   # Whisper scrie „shuko” pentru „Schuko”
 
 
 def _cuvinte(text: str):
     text = re.sub(r"(?i)atent\s+ales", "atentales", text)
+    # Whisper scrie „nici un” / „nici o” pentru „niciun” / „nicio” — ortografie, nu pronunție
+    text = re.sub(r"(?i)\bniciun\b", "nici un", text)
+    text = re.sub(r"(?i)\bnicio\b", "nici o", text)
     out = []
     for w in re.split(r"[\s\-.]+", text):
         n = _norm(w)

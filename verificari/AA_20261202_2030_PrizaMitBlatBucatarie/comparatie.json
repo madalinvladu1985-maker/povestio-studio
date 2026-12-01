@@ -2,27 +2,13 @@
  "id": "AA_20261202_2030_PrizaMitBlatBucatarie",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.956,
+ "potrivire": 0.983,
  "probleme": [
   {
    "scris": "ani",
    "auzit": "an",
    "secunda": 9.74,
    "p_min": 0.67,
-   "blocheaza": true
-  },
-  {
-   "scris": "schuko",
-   "auzit": "shuko",
-   "secunda": 13.32,
-   "p_min": 0.54,
-   "blocheaza": true
-  },
-  {
-   "scris": "niciun",
-   "auzit": "Nici un",
-   "secunda": 26.96,
-   "p_min": 0.66,
    "blocheaza": true
   }
  ],

@@ -28,7 +28,7 @@ CLIP = {'id': 'AA_20261202_2030_PrizaMitBlatBucatarie', 'data': '2026-12-02', 'o
    'ilustratie': STIL + PERS + "kneels by the kitchen counter in the evening, pulling a long tangled extension cord out from behind a plain unbranded coffee machine, with a tired, ironic expression; cables hang over the edge of the counter. No computer anywhere." + JOS + FIN,
    'ilustratie_personaj': False, 'camera': {'de': [0.45, 0.6, 1.0], 'la': [0.55, 0.66, 1.2]},
    'eticheta': 'MIT 1', 'culoare_eticheta': 'coral', 'ecran': 'Prelungitorul\n*e doar provizoriu*', 'marime_ecran': 88,
-   'voce': 'Primul mit. Prelungitorul e provizoriu. Nu. Stă pe blat ani buni.',
+   'voce': 'Primul mit. Prelungitorul e provizoriu. Nu. Rămâne pe blat mereu.',
    'pauza': 0.15},
   {'tip': 'explica', 'imagine': {'url': I[2], 'intreaga': True},
    'eticheta': 'ADEVĂR', 'culoare_eticheta': 'teal', 'ecran': 'Priza stă\n*în blat*', 'marime_ecran': 96,
@@ -52,7 +52,7 @@ CLIP = {'id': 'AA_20261202_2030_PrizaMitBlatBucatarie', 'data': '2026-12-02', 'o
  'cta_sus': 'Caută priza cu capac glisant', 'cta_ecran': 'Mai multe prize.\n*Blatul liber.*',
  'cta_voce': 'Alege priza cu capac glisant pe AtentAles.ro.',
  'cta_eticheta': 'Priza din clip',
- 'fapte_scurte': ['2 prize Schuko', '2 USB-A + 1 USB-C', 'capac glisant'], 'cta_buton': 'Alege-o pe AtentAles.ro',
+ 'fapte_scurte': ['2 prize', '3 porturi USB', 'capac glisant'], 'cta_buton': 'Alege-o pe AtentAles.ro',
  'text': 'Mai multe prize înseamnă mai multă dezordine? Fals. 🔌\nMit: prelungitorul e provizoriu. Adevăr: priza poate sta în blat.\nMit: telefonul cere încă un încărcător. Adevăr: are 2 porturi USB-A și unul USB-C.\nMit: prizele adună praf. Adevăr: capacul glisant le acoperă.\nAlege priza cu capac glisant pe AtentAles.ro.',
  'texte': {
   'instagram': 'Mai multe prize = mai multă dezordine? Fals. 🔌\n❌ Mit: prelungitorul e provizoriu. ✅ Adevăr: priza stă în blat.\n❌ Mit: încă un încărcător pe blat. ✅ Adevăr: 2 porturi USB-A și unul USB-C.\n❌ Mit: prizele adună praf. ✅ Adevăr: capacul glisant le acoperă.\nAlege priza cu capac glisant pe AtentAles.ro.',

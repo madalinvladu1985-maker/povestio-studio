@@ -89,7 +89,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Prelungitorul\n*e doar provizoriu*",
    "marime_ecran": 88,
-   "voce": "Primul mit. Prelungitorul e provizoriu. Nu. Stă pe blat ani buni.",
+   "voce": "Primul mit. Prelungitorul e provizoriu. Nu. Rămâne pe blat mereu.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -185,8 +185,8 @@
    "studio": {
     "eticheta": "Priza din clip",
     "fapte": [
-     "2 prize Schuko",
-     "2 USB-A + 1 USB-C",
+     "2 prize",
+     "3 porturi USB",
      "capac glisant"
     ],
     "buton": "Alege-o pe AtentAles.ro"
