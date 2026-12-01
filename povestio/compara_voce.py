@@ -36,7 +36,8 @@ NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "
 # forme scrise diferit pentru același număr (Whisper scrie „2” pentru „două”)
 ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "l": "il",   # „nu-l” transcris „nu l-…”
-         "shuko": "schuko", "suko": "schuko", "schucko": "schuko"}   # Whisper scrie „shuko” pentru „Schuko”
+         "shuko": "schuko", "suko": "schuko", "schucko": "schuko",
+         "meet": "mit"}   # Whisper scrie „shuko” pentru „Schuko”
 
 
 def _cuvinte(text: str):

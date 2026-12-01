@@ -6,3 +6,10 @@ Registre: 08:00 `mit` · 12:30 `intrebari` · 17:00 `contrast`.
 ## Rularea de 00:13 (02.12)
 - 08:00 prize (+TikTok) · `AA_20261203_0800_PrizaFirulDePrisos` — priză în blat wireless Qi, 2 Schuko, 1 USB-C + 2 USB-A, capac glisant (folosită prima dată); registru `mit`, hook `locul_uitat` („Biroul tău are un loc pe care nu-l folosește nimeni. Și telefonul are un fir de prisos.”); voce Liviu Mihai.
 - 12:30 cadou · `AA_20261203_1230_PerieCapulUitat` — perie rotativă 4 în 1 cu aer cald; registru `intrebari` (A sau B), hook `piesa_uitata` („Peria cu aer cald vine cu patru capete. Unul nu iese niciodată din cutie.”); avatar: prietena / sora; voce Andreea.
+
+## Stare după rularea de 00:13 (02.12) — 03.12: 2/3 programate
+- 08:00 PrizaFirulDePrisos (v2, 50 s, Liviu Mihai): IG/FB/YT/Threads 450199701 + TikTok separat 450199724 + Pinterest 450199745. v1 respins: „Ca tacâmurile” → „atacâmurile” (scris „Ca hainele în dulap”), „îl așezi” → „așez” (scris „îl pui”); ilustrația finală avea monitor + titlul peste față → refăcută (fotoliu, fără computer). „Mit” transcris „Meet” = doar transcriere → `compara_voce.py` (ECHIV meet→mit). Zona sigură verificată pe 7 cadre.
+- 12:30 PerieCapulUitat (v1, 46 s, Andreea): IG/FB/YT/Threads 450192814 + Pinterest 450192841. Voce `de_ascultat` (feminină, nimic blocant: „Ghicești” p 0,61). Zona sigură verificată pe 8 cadre.
+- Stiluri de descriere: 08:00 TikTok `mit_adevar`, IG/FB numerotat (formula), Threads `marturisire`, YT `cautare`; 12:30 IG/FB numerotat, Threads `test_A_B`, YT `cautare`. La 17:00 alege alt stil pe TikTok (nu mit) și pe Threads.
+- Rămâne: **17:00 cadou (+TikTok)** — registru `contrast`, voce Corina Capuccina, produs propus: styler și uscător 7 în 1 perie cu aer cald (ultima dată 30.11). Nu perie rotativă (12:30), nu placa 4 în 1 / peria rotundă (02.12).
+- Lecție: fal FLUX pune fața personajului sus, sub titlu, chiar cu JOS → la scenele cu personaj, „sits in an armchair… whole body visible and small in the bottom half” a mers.

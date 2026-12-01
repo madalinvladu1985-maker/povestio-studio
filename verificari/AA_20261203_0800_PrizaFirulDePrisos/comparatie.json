@@ -2,23 +2,14 @@
  "id": "AA_20261203_0800_PrizaFirulDePrisos",
  "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
  "voce_masculina": true,
- "potrivire": 0.982,
- "probleme": [
+ "potrivire": 1.0,
+ "probleme": [],
+ "de_ascultat": [
   {
-   "scris": "mit",
-   "auzit": "Meet",
+   "cuvant": "Meet",
    "secunda": 6.48,
-   "p_min": 0.06,
-   "blocheaza": true
-  },
-  {
-   "scris": "mit",
-   "auzit": "Meet",
-   "secunda": 14.04,
-   "p_min": 0.95,
-   "blocheaza": true
+   "p": 0.06
   }
  ],
- "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
