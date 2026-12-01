@@ -38,3 +38,10 @@ Ilustrații: Figma fără credite până la 01.12 00:00 UTC → fal FLUX cu `tit
 - Metrici înregistrate: `performanta/metrici/2026-12-01.json` (40 măsurători; 28.11 la 72 h, 29.11 la 48 h, 30.11 la 24 h). Ținta 5 000: 0/6.
 - **TikTok s-a prăbușit:** 28.11 ~490–570 viz./clip → 29.11 după-amiază ~150–170 → de la 29.11 seara și tot 30.11: 2–29 viz./clip (cu 7–10 postări/zi). Trecerea la 2 TikTok/zi (din 01.12) e corectă; urmărește dacă 01.12 08:00 și 17:00 își revin. De pus în raportul de 20:13.
 - Instagram 30.11 (24 h): cele mai văzute — UscatorButon 128 (hook „butonul uitat”, listă numerotată), PerieRotundaMama 111 (hook „mama nu cere”); slabe — StylerScrisoare 6, PerieMama 7, CadouPerieRotativa 8, PrizaSedinta 10. Skip-rate mare (>80 %) la StylerScrisoare și PrizaSedinta2Min → deschiderea nu reține.
+
+## Sesiune live cu Mădălin (01.12, ~12:45) — FORMULA CÂȘTIGĂTOARE + 3 clipuri/zi
+- Analiza: `AA_20261130_1200_UscatorButon` („Uscătorul tău are un buton pe care aproape nimeni nu-l apasă”) = **5.485+ viz. pe Facebook Reels** (restul ~200), și primul pe Instagram (128 viz., 7 aprecieri). TikTok tot 2–30/clip. Ce l-a făcut să meargă: obiect pe care îl ai deja + „butonul/piesa uitată” (curiozitate), sfaturi utile oricui, produsul doar la final, cerere de trimitere, text numerotat 1/2/3.
+- Mădălin: refaci tot (inclusiv azi) pe această formulă; **3 clipuri/zi pe toate rețelele, TikTok 2**; analiză zilnică și acord să schimb hook-ul/prezentarea după date; produsele rămân prize + cele 9 cadouri (fără uscător).
+- Program nou: 08:00 prize (+TikTok) · 12:30 cadou · 17:00 cadou (+TikTok) — `brand.json` → `program`.
+- 01.12: 17:00 → `AA_20261201_1700_StylerButonUitat` (styler 5 în 1 Coandă, voce Stela după ce Antonia a spus „atentaless.ru”). 20:30 PrizaPatruIncarcatoare anulată (Metricool: draft 449190773 + 449190799). Specurile vechi în `anulate/2026-12-01/`.
+- Postarea principală Metricool folosește textul `instagram` pentru IG/FB/YT/Threads → `texte.instagram` = stilul numerotat al câștigătorului (≤ 500 caractere pentru Threads).

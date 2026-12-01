@@ -25,3 +25,10 @@ Registre (`studio.py registre`): 08:00 `umor` · 12:30 `soapta` · 17:00 `mit` �
 - Workflow randare: două push-uri la rând → al doilea pică la „Salvare manifeste” (conflict); re-run-ul re-randează tot și pică din nou → mai bine un push nou în `clipuri/`.
 - Stiluri de descriere 17:00: TikTok `numar`, IG `contrast`, FB `mini_poveste`, Threads `intrebare_deschisa`, YT `cautare`. 20:30: IG `lista_emoji` (mit/adevăr), FB `contrast`, Threads `conversatie`, YT `numar`.
 - Ilustrații: fal FLUX (ca la rulările precedente).
+
+## REFĂCUT în sesiunea live cu Mădălin (01.12 după-amiază) — 3 clipuri, formula „butonul / piesa uitată”
+- Clipurile vechi (PrelungitoareSala, PlacaMamaSeara, PerieCincisprezeceMinute, PrizaMitBlatBucatarie) → `anulate/2026-12-02/`; 20:30 pus pe draft în Metricool (449190883 + 449190903).
+- 08:00 prize (+TikTok) · `AA_20261202_0800_PrizaPiesaUitata` — priza 3 prize + USB-A/USB-C 18 W, capac; hook „Încărcătorul tău are o piesă de care nu mai ai nevoie” (cubul alb); registru `sef_practic`; voce Daniel Mihai; v2 (v1 avea un laptop cu logo în ilustrație). Metricool 449229321 + TikTok 449229350 + Pinterest 449229413.
+- 12:30 cadou · `AA_20261202_1230_PlacaTreaptaUitata` — placă și ondulator 4 în 1; hook „Placa de păr are o treaptă pe care aproape nimeni n-o folosește”; registru `specialist`; voce Corina Ioana („șuvițe” → „părul”, ea spune „șubițe”); v2. Metricool 449229464 + Pinterest 449229516.
+- 17:00 cadou (+TikTok) · `AA_20261202_1700_PerieSetareaZero` — perie rotundă cu husă; ghicitoarea „Zero, unu sau doi?” (registru `intrebari`, varianta de explorare a formulei); voce Gabriela; v2 (v1: ilustrație neagră la TRIMITE; „n-o apasă” → „nu apasă”). Metricool 449229564 + TikTok 449229592 + Pinterest 449229623.
+- Lecții: FLUX desenează laptopuri cu logo chiar cu „no computer” → pune în STIL „There are no computers, laptops, monitors, screens or brand logos anywhere”; „showing her phone screen to a friend” → imagine neagră (filtru) → evită.
