@@ -1,0 +1,18 @@
+[ 0.00- 7.02] Stylerul are un buton pe care aproape nimeni nu îl apasă și două capete pe care toată lumea le folosește la fel.
+    Stylerul(0.00,p=0.64) are(1.08,p=0.98) un(1.30,p=0.99) buton(1.50,p=0.93) pe(1.76,p=0.99) care(1.94,p=1.00) aproape(2.10,p=0.99) nimeni(2.42,p=0.99) nu(2.74,p=0.99) îl(2.92,p=0.55) apasă(3.06,p=0.75) și(3.76,p=0.53) două(4.00,p=0.91) capete(4.38,p=0.97) pe(4.70,p=1.00) care(4.88,p=1.00) toată(5.10,p=0.99) lumea(5.40,p=1.00) le(5.58,p=0.99) folosește(5.80,p=0.96) la(6.30,p=0.99) fel.(6.60,p=1.00)
+[ 7.60-10.44] Primul, pornești de la treapta cea mai mică.
+    Primul,(7.60,p=0.94) pornești(8.52,p=0.97) de(9.00,p=0.99) la(9.14,p=1.00) treapta(9.30,p=0.98) cea(9.60,p=0.99) mai(9.84,p=1.00) mică.(10.00,p=1.00)
+[10.66-13.68] Ca la volumul muzicii, urci doar la nevoie.
+    Ca(10.66,p=0.95) la(10.78,p=1.00) volumul(10.94,p=0.99) muzicii,(11.38,p=0.99) urci(11.96,p=0.98) doar(12.34,p=0.99) la(12.62,p=1.00) nevoie.(12.80,p=1.00)
+[13.88-20.38] Apoi, șuvițe subțiri, aerul le prinde și le înfășoară singur, fără să strângi părul între plăci.
+    Apoi,(13.88,p=0.99) șuvițe(14.48,p=0.88) subțiri,(14.90,p=0.94) aerul(15.80,p=0.98) le(16.12,p=0.99) prinde(16.28,p=0.99) și(16.60,p=0.99) le(16.78,p=1.00) înfășoară(16.88,p=0.97) singur,(17.38,p=0.99) fără(18.26,p=1.00) să(18.48,p=1.00) strângi(18.78,p=0.98) părul(19.08,p=0.99) între(19.44,p=0.99) plăci.(19.86,p=0.98)
+[20.82-25.86] Dar știi care e butonul? Cel de pe mâner. Îl apeși și schimbi capul dintr-o mișcare.
+    Dar(20.82,p=0.98) știi(21.10,p=0.96) care(21.30,p=0.99) e(21.44,p=0.96) butonul?(21.52,p=0.97) Cel(22.28,p=0.98) de(22.50,p=1.00) pe(22.68,p=0.99) mâner.(22.82,p=0.86) Îl(23.44,p=0.97) apeși(23.68,p=0.86) și(24.06,p=0.98) schimbi(24.26,p=0.83) capul(24.50,p=0.99) dintr(24.92,p=0.95) -o(25.14,p=1.00) mișcare.(25.20,p=0.98)
+[26.38-29.12] Iar cele două capete de bucle nu sunt la fel.
+    Iar(26.38,p=0.82) cele(26.68,p=1.00) două(26.92,p=0.51) capete(27.24,p=0.97) de(27.60,p=0.99) bucle(27.86,p=0.94) nu(28.10,p=0.99) sunt(28.34,p=0.99) la(28.56,p=1.00) fel.(28.82,p=0.99)
+[29.62-35.10] Unul răsucește spre stânga, celălalt spre dreapta, câte unul pe fiecare parte a feței.
+    Unul(29.62,p=1.00) răsucește(29.90,p=0.89) spre(30.60,p=0.99) stânga,(30.82,p=0.98) celălalt(31.38,p=0.99) spre(31.82,p=0.99) dreapta,(32.10,p=0.99) câte(33.00,p=0.97) unul(33.20,p=0.98) pe(33.48,p=0.97) fiecare(33.70,p=0.99) parte(34.10,p=0.99) a(34.46,p=0.98) feței.(34.70,p=0.91)
+[35.80-41.92] Trimite asta cuiva care are pe Styler un buton pe care nu îl apasă, le-am ales atent ca să-ți fie ușor.
+    Trimite(35.80,p=0.93) asta(36.14,p=0.85) cuiva(36.42,p=0.96) care(36.78,p=0.96) are(37.00,p=0.98) pe(37.24,p=0.99) Styler(37.52,p=0.75) un(37.84,p=0.99) buton(38.12,p=0.92) pe(38.42,p=0.99) care(38.58,p=1.00) nu(38.74,p=1.00) îl(38.86,p=0.62) apasă,(39.04,p=0.99) le(39.86,p=0.99) -am(39.92,p=0.97) ales(40.06,p=0.99) atent(40.28,p=0.83) ca(40.68,p=0.55) să(40.90,p=0.99) -ți(41.04,p=0.81) fie(41.10,p=0.96) ușor.(41.24,p=0.99)
+[42.44-46.28] Alege Stylerul cu 5 accesorii pe atentaless.ru.
+    Alege(42.44,p=0.75) Stylerul(42.78,p=0.75) cu(43.38,p=0.99) 5(43.52,p=0.63) accesorii(43.84,p=0.99) pe(44.42,p=0.97) atentaless(44.78,p=0.44) .ru.(45.54,p=0.88)

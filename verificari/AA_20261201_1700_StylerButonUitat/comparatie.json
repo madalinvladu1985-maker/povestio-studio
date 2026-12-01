@@ -1,0 +1,31 @@
+{
+ "id": "AA_20261201_1700_StylerButonUitat",
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "voce_masculina": false,
+ "potrivire": 0.968,
+ "probleme": [
+  {
+   "scris": "l",
+   "auzit": "îl",
+   "secunda": 2.92,
+   "p_min": 0.55,
+   "blocheaza": true
+  },
+  {
+   "scris": "l",
+   "auzit": "îl",
+   "secunda": 38.86,
+   "p_min": 0.62,
+   "blocheaza": false
+  },
+  {
+   "scris": "atentales ro",
+   "auzit": "atentaless ru",
+   "secunda": 44.78,
+   "p_min": 0.44,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
