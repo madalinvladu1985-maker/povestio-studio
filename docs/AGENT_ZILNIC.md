@@ -1,6 +1,28 @@
 # Agentul zilnic Povestio — Atent Ales
 
-## ⚠️ FORMATUL NOU (aprobat de Mădălin pe 30.11, după demo) — are prioritate față de tot ce urmează mai jos
+## ⭐ FORMULA CÂȘTIGĂTOARE + PROGRAMUL DIN 01.12 (Mădălin, 01.12) — are prioritate față de TOT restul documentului
+**De ce:** `AA_20261130_1200_UscatorButon` („Uscătorul tău are un buton pe care aproape nimeni nu-l apasă”) a trecut de **5.500 de vizualizări pe Facebook Reels** în ~24 h, când toate celelalte clipuri au ~200 pe Facebook, ~5–150 pe Instagram și 2–30 pe TikTok. Același clip a fost și primul pe Instagram (128 viz., 7 aprecieri — cele mai multe). Deci e conținutul, nu norocul.
+
+**PROGRAMUL: 3 clipuri pe zi = 1 priză + 2 cadouri: 08:00 prize · 12:30 cadou · 17:00 cadou** (`brand.json` → `program`; `studio.py buget`).
+- Instagram (REEL), Facebook (REEL), YouTube (short), Threads și Pinterest: toate 3.
+- **TikTok: doar 2 — 08:00 și 17:00**, ca postare Metricool separată, cu textul ei.
+- Produse: prize = `casa-bucatarie-prize`; cadouri = DOAR cele 9 din `catalog/pool_cadouri.txt`. Nicio altă categorie (uscătorul NU intră — regula lui Mădălin). Nu repeta un produs mai devreme de 2 zile.
+
+**Formula (o urmezi la fiecare clip; modelele: `scripts/clipuri_compacte/AA_20261130_1200_UscatorButon.py` = originalul, `AA_20261201_1700_StylerButonUitat.py`, `AA_20261202_0800_PrizaPiesaUitata.py`, `AA_20261202_1230_PlacaTreaptaUitata.py`, `AA_20261202_1700_PerieSetareaZero.py`):**
+1. **Hook = un obiect pe care privitorul îl are deja / îl cunoaște** (uscătorul, placa, peria, stylerul, încărcătorul, prelungitorul, biroul) + **„butonul / treapta / piesa / locul pe care aproape nimeni nu-l folosește”** + a doua buclă deschisă („Și o piesă pe care n-ai curățat-o niciodată.”). NU începe cu cadoul, cu persoana care primește cadoul sau cu produsul.
+2. **Sfaturi utile oricui**, chiar dacă nu cumpără nimic: „Primul. …” + o comparație din casă („ca pe un pulover de lână”, „ca fierul de călcat pe o cămașă udă”).
+3. **Plata buclei la mijloc**: „Dar știi care e butonul? …”.
+4. **„Piesa uitată” = un fapt din fișa produsului** (filtrul detașabil, cele 2 capete de bucle, închizătoarea plăcilor, portul USB din priză, săculețul).
+5. **Cerere de trimitere care reia hook-ul**: „Trimite asta cuiva care are pe uscător un buton pe care nu-l apasă.” + propoziția de brand („Le-am ales atent, …”).
+6. CTA studio „Alege … pe AtentAles.ro.”
+- **Vizual: doar ilustrații 2D** (fal FLUX cu `titlu_cutie`, sau Figma), pe etichete-card: BUTONUL UITAT / 1 / 2 / BUTONUL / PIESA UITATĂ / TRIMITE. **Produsul apare doar în finalul studio** (ca în clipul câștigător) — fără cele 3 scene cu pozele de pe site.
+- **Textul de Facebook = hook-ul + listă numerotată 1/2/3 + „piesa uitată” + CTA cu link** (exact stilul clipului câștigător). Pe celelalte rețele rotești stilurile de descriere.
+- Variante de testat în cadrul formulei (schimbi O SINGURĂ variabilă pe zi față de câștigător): ghicitoarea „0, 1 sau 2?” (registru `intrebari`), „treapta uitată”, „locul uitat”, ora, vocea.
+- Vocile: românești native (regula lui Mădălin). Clipul câștigător avea vocea Jessica (engleză) — de testat doar dacă Mădălin cere.
+
+**Analiza ZILNICĂ (Mădălin, 01.12: „fă analiza în fiecare zi … ai acordul meu să schimbi stilul de hook și prezentarea așa cum rezultă”):** la rularea de 10:13 iei metricile din Metricool pe TOATE rețelele (TikTok `TKPO*`, Instagram `IGRE*`, **Facebook Reels `FBRE*`**, YouTube `YTVP*`), le înregistrezi, compari clipurile și **adaptezi formula singur** (hook, prezentare, text) când datele arată ceva mai bun. Notezi schimbarea și motivul în `clipuri/<data>/plan_rulare.md` și aici, în această secțiune. Facebook e acum rețeaua cu cea mai mare acoperire — urmărește-o prima.
+
+## ⚠️ FORMATUL DIN 30.11 (programul de 4 clipuri și scenele cu pozele produsului sunt ÎNLOCUITE de secțiunea de mai sus; restul regulilor rămân)
 - **PROGRAMUL (actualizat de Mădălin pe 30.11 seara): 4 clipuri pe zi = 2 prize + 2 cadouri**: 08:00 prize · 12:30 cadou · 17:00 cadou · 20:30 prize (`brand.json` → `program`; `studio.py buget` le dă, cu câmpul `tiktok`).
   - **Instagram (REEL), Facebook (REEL), YouTube (short), Threads și Pinterest: toate 4.**
   - **TikTok: DOAR 2 pe zi — 08:00 (priza) și 17:00 (cadoul)**, adică sloturile cu `"tiktok": true`, ca **postare Metricool SEPARATĂ**, cu textul ei scurt (`texte.tiktok`, stil `fraza_unica` / `intrebare_deschisa` / `numar`). Postarea principală are DOAR instagram, facebook, youtube, threads; Pinterest separat. `python scripts/metricool_postare.py <id> <v> [ora]` scoate exact postările de creat (principala, TikTok doar unde e cazul, Pinterest).
