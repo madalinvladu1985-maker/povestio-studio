@@ -1,5 +1,5 @@
 # 02.12 08:00 prize (+TikTok) — formula câștigătoare 30.11 („butonul / piesa uitată”), refăcut la cererea lui Mădălin (01.12).
-STIL = "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. "
+STIL = "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. "
 PERS = "A man of about 38 with short dark hair and a short beard, wearing a navy sweater over a light-blue shirt, "
 FIN = " The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark."
 JOS = " He is shown fairly small, low in the frame; his head is at the vertical center of the image, well below the empty top third."
@@ -24,7 +24,7 @@ CLIP = {'id': 'AA_20261202_0800_PrizaPiesaUitata', 'data': '2026-12-02', 'ora': 
    'voce': 'Încărcătorul tău are o piesă de care nu mai ai nevoie. Iar biroul are un loc pe care nu-l folosește nimeni.',
    'pauza': 0.3},
   {'tip': 'explica',
-   'ilustratie': STIL + PERS + "gathers several short phone cables neatly on top of the wooden desk while long cables hang tangled down to the floor under it; focused face, morning light, no computer on the desk." + JOS + FIN,
+   'ilustratie': STIL + PERS + "stands next to a plain empty wooden table and lifts a long tangled cable off the floor, while two short neat cables lie on the table top; focused face, morning light, bare wall behind him." + JOS + FIN,
    'ilustratie_personaj': False, 'camera': {'de': [0.5, 0.6, 1.0], 'la': [0.45, 0.62, 1.22]},
    'eticheta': '1', 'culoare_eticheta': 'albastru', 'ecran': 'Cabluri scurte.\n*Pe birou, nu pe jos.*', 'marime_ecran': 88,
    'etichete': [{'text': 'Ca firele de căști în buzunar', 'x': 540, 'y': 520, 'latime': 720, 'accent': True}],
@@ -44,7 +44,7 @@ CLIP = {'id': 'AA_20261202_0800_PrizaPiesaUitata', 'data': '2026-12-02', 'ora': 
    'voce': 'Dar știi care e piesa? Cubul alb din priză. Dacă priza are port USB, îți ajunge cablul.',
    'pauza': 0.25},
   {'tip': 'explica',
-   'ilustratie': STIL + "Close view of a clean wooden desk surface with a flat black power socket set into the desk top, its small protective lid half open; a coffee mug and a notebook nearby, no cables on the floor. No people." + OBIECT,
+   'ilustratie': STIL + "Top-down close view of a clean horizontal wooden desk top with a rectangular black power socket unit set flush into the desk surface itself, its small protective lid half open; a coffee mug and a notebook nearby. No wall sockets. No people." + OBIECT,
    'ilustratie_personaj': False, 'fara_personaj': True, 'camera': {'de': [0.5, 0.62, 1.0], 'la': [0.5, 0.64, 1.24]},
    'eticheta': 'LOCUL UITAT', 'culoare_eticheta': 'coral', 'ecran': 'Priza intră\n*în blat*', 'marime_ecran': 92,
    'etichete': [{'text': 'Cu capac', 'x': 540, 'y': 520, 'latime': 360, 'accent': True}],

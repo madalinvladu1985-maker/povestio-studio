@@ -57,7 +57,7 @@ CLIP = {'id': 'AA_20261202_1700_PerieSetareaZero', 'data': '2026-12-02', 'ora': 
    'voce': 'Iar piesa uitată e săculețul din cutie. Peria stă în el, nu aruncată în sertar.',
    'pauza': 0.25},
   {'tip': 'explica',
-   'ilustratie': STIL + PERS + "with smooth, voluminous wavy hair, laughs while showing her phone screen to a friend sitting next to her on a sofa, Christmas tree with warm lights in the background." + JOS + FIN,
+   'ilustratie': STIL + PERS + "with smooth, voluminous wavy hair, stands next to a decorated Christmas tree with warm lights, smiling and holding a small wrapped gift box with a ribbon, cozy living room." + JOS + FIN,
    'ilustratie_personaj': False, 'camera': {'de': [0.5, 0.62, 1.18], 'la': [0.5, 0.64, 1.0]},
    'eticheta': 'TRIMITE', 'culoare_eticheta': 'teal', 'ecran': 'Trimite clipul\n*cui n-a apăsat pe zero*', 'marime_ecran': 80,
    'efect': 'sclipiri', 'efect_poz': [540, 860],
