@@ -1,0 +1,66 @@
+{
+  "id": "AA_20261203_0800_PrizaFirulDePrisos",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-03/AA_20261203_0800_PrizaFirulDePrisos.json",
+  "programare": {
+    "data": "2026-12-03",
+    "ora": "08:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Mit: firele se ascund. Fals: se recunosc. 🔌 Și locul uitat de pe birou e chiar blatul. Alege priza care încarcă telefonul pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #birouacasa #incarcarewireless #prizaincorporabila #atentales"
+    },
+    "instagram": {
+      "text": "Biroul tău are un loc pe care nu-l folosește nimeni. 🔌\n1. Mit: birou ordonat = birou gol. Fals: fiecare lucru are locul lui.\n2. Mit: firele trebuie ascunse. Fals: pune o bandă colorată pe fiecare încărcător.\n3. Locul uitat: blatul. Priza intră în el, cu capac glisant.\nIar firul de prisos: telefonul compatibil Qi îl așezi pe priză.\nAlege priza care încarcă telefonul pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #birouacasa #incarcarewireless #prizaincorporabila #atentales"
+    },
+    "facebook": {
+      "text": "Biroul tău are un loc pe care nu-l folosește nimeni. 🔌\n1. Birou ordonat nu înseamnă birou gol. Fiecare lucru are locul lui, ca hainele în dulap.\n2. Firele nu se ascund, se recunosc: o bandă colorată pe fiecare încărcător.\n3. Locul uitat: blatul. Priza intră în el, cu capac glisant.\nȘi firul de prisos: la telefoanele compatibile Qi, îl așezi pe priză și se încarcă.\nAlege priza care încarcă telefonul pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_0800_PrizaFirulDePrisos\nConținut realizat cu ajutorul AI.\n#organizarebirou #birouacasa #incarcarewireless #prizaincorporabila #atentales"
+    },
+    "threads": {
+      "text": "Mit pe care l-am crezut și noi: un birou ordonat e un birou gol. Fals. E un birou în care fiecare lucru are locul lui. Al vostru cum arată la 8 dimineața? ☕\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Locul de pe birou pe care nu-l folosește nimeni (și firul de prisos de la telefon)",
+      "descriere": "Ordine pe birou fără prelungitor pe jos: 2 mituri despre fire și locul uitat, blatul. Priză încorporabilă în blat cu încărcare wireless Qi pentru telefoanele compatibile, 2 prize Schuko, 1 USB-C, 2 USB-A și capac glisant. Alege priza care încarcă telefonul pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_0800_PrizaFirulDePrisos\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Locul uitat de pe birou: blatul 🔌 Priză încorporabilă cu încărcare wireless Qi, 2 prize Schuko, 3 porturi USB și capac glisant. Alege priza care încarcă telefonul pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_0800_PrizaFirulDePrisos"
+    },
+    "first_comment": "Mit sau adevăr: un birou ordonat e un birou gol? 🔌"
+  },
+  "produs": {
+    "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+    "fapte_din_fisa": [
+      "2 prize Schuko, putere totală 2400 W",
+      "1 port USB-C și 2 porturi USB-A",
+      "încărcare wireless Qi pentru telefoanele compatibile",
+      "capac glisant care protejează prizele de praf",
+      "cablu de 1,8 m",
+      "montaj încastrat în blat, fixare cu șuruburi",
+      "pentru birou, bucătărie sau mobilier"
+    ]
+  },
+  "actualizat": "2026-12-01T22:27:49+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 111 cuvinte (ținta v3: 55–90).",
+    "6 secvențe de 5 cuvinte identice cu AA_20261202_0800_PrizaPiesaUitata."
+  ],
+  "durata_s": 50.0,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261203_0800_PrizaFirulDePrisos.mp4",
+    "jpg": "AA_20261203_0800_PrizaFirulDePrisos.jpg",
+    "srt": "AA_20261203_0800_PrizaFirulDePrisos.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_0800_PrizaFirulDePrisos.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_0800_PrizaFirulDePrisos.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_0800_PrizaFirulDePrisos.srt"
+}
