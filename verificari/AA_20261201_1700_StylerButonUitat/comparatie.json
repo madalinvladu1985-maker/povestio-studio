@@ -1,37 +1,24 @@
 {
  "id": "AA_20261201_1700_StylerButonUitat",
- "voce_id": "Qweusd8gxjdsP8dWKMSG",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
  "voce_masculina": false,
- "potrivire": 0.961,
+ "potrivire": 0.984,
  "probleme": [
   {
-   "scris": "il",
-   "auzit": "l",
-   "secunda": 3.14,
-   "p_min": 0.52,
-   "blocheaza": true
-  },
-  {
-   "scris": "il",
-   "auzit": "l",
-   "secunda": 36.1,
-   "p_min": 0.78,
+   "scris": "schimbi",
+   "auzit": "schimb",
+   "secunda": 22.5,
+   "p_min": 0.82,
    "blocheaza": false
   },
   {
-   "scris": "atentales ro",
-   "auzit": "RAW",
-   "secunda": 42.48,
-   "p_min": 0.48,
-   "blocheaza": true
+   "scris": "alege",
+   "auzit": "Alece",
+   "secunda": 39.3,
+   "p_min": 0.71,
+   "blocheaza": false
   }
  ],
- "de_ascultat": [
-  {
-   "cuvant": "și",
-   "secunda": 3.92,
-   "p": 0.24
-  }
- ],
- "verdict": "respins"
+ "de_ascultat": [],
+ "verdict": "ok"
 }
