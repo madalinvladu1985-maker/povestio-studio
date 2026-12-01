@@ -5,26 +5,20 @@
  "potrivire": 0.982,
  "probleme": [
   {
-   "scris": "tacamurile",
-   "auzit": "atacâmurile",
-   "secunda": 14.58,
-   "p_min": 0.81,
+   "scris": "mit",
+   "auzit": "Meet",
+   "secunda": 6.48,
+   "p_min": 0.06,
    "blocheaza": true
   },
   {
-   "scris": "asezi",
-   "auzit": "așez",
-   "secunda": 35.46,
-   "p_min": 0.9,
+   "scris": "mit",
+   "auzit": "Meet",
+   "secunda": 14.04,
+   "p_min": 0.95,
    "blocheaza": true
   }
  ],
- "de_ascultat": [
-  {
-   "cuvant": "Mit",
-   "secunda": 6.5,
-   "p": 0.17
-  }
- ],
+ "de_ascultat": [],
  "verdict": "respins"
 }
