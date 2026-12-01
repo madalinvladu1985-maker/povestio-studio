@@ -1,0 +1,14 @@
+[ 0.00- 5.82] Peria cu aer cald vine cu patru capete. Unul nu iese niciodata din cutie. Ghecești care?
+    Peria(0.00,p=0.82) cu(0.76,p=0.99) aer(0.92,p=0.99) cald(1.10,p=0.99) vine(1.42,p=0.91) cu(1.58,p=1.00) patru(1.76,p=0.86) capete.(2.12,p=0.99) Unul(3.00,p=0.99) nu(3.22,p=0.99) iese(3.42,p=0.72) niciodata(3.70,p=0.99) din(4.16,p=1.00) cutie.(4.36,p=0.98) Ghecești(5.02,p=0.61) care?(5.50,p=0.98)
+[ 6.60-12.58] Primul. Încep de la rădăcini. Acolo părul e cel mai ud. Lungimile se usucă oricum mai repede.
+    Primul.(6.60,p=0.86) Încep(7.34,p=0.91) de(7.64,p=0.98) la(7.82,p=1.00) rădăcini.(7.94,p=0.97) Acolo(8.80,p=0.99) părul(9.08,p=0.97) e(9.42,p=0.93) cel(9.56,p=1.00) mai(9.78,p=1.00) ud.(9.88,p=0.98) Lungimile(10.42,p=0.98) se(10.94,p=1.00) usucă(11.16,p=0.99) oricum(11.48,p=0.99) mai(11.78,p=1.00) repede.(12.04,p=1.00)
+[13.34-19.14] Apoi. Peria coboară de la rădăcină spre vârfuri. Niciodată invers, ca atunci când mângă-i o pisică.
+    Apoi.(13.34,p=0.98) Peria(14.06,p=0.99) coboară(14.32,p=0.99) de(14.74,p=1.00) la(14.88,p=1.00) rădăcină(15.02,p=0.98) spre(15.56,p=0.97) vârfuri.(15.72,p=0.97) Niciodată(16.56,p=0.92) invers,(17.08,p=0.98) ca(17.46,p=0.99) atunci(17.62,p=1.00) când(17.88,p=0.99) mângă(18.02,p=0.87) -i(18.24,p=0.66) o(18.34,p=0.99) pisică.(18.50,p=0.92)
+[19.70-26.32] Acum capul uitat. A. peria rotundă sau B. duza subțire răspunde în gând. Răspunsul e B. Duza.
+    Acum(19.70,p=0.94) capul(19.98,p=0.81) uitat.(20.36,p=0.98) A.(20.90,p=0.96) peria(21.06,p=0.74) rotundă(21.34,p=0.97) sau(21.84,p=0.63) B.(22.06,p=0.91) duza(22.44,p=0.94) subțire(22.68,p=0.93) răspunde(23.20,p=0.82) în(23.66,p=0.94) gând.(23.84,p=0.98) Răspunsul(24.86,p=0.99) e(25.38,p=0.97) B.(25.42,p=0.92) Duza.(25.90,p=0.82)
+[26.32-31.38] Cu ea usuci întâi peria vine după și aerul rece de pe mâner la final.
+    Cu(26.32,p=0.87) ea(27.14,p=0.58) usuci(27.38,p=0.61) întâi(27.72,p=0.61) peria(27.98,p=0.95) vine(28.26,p=0.92) după(28.48,p=0.97) și(29.00,p=0.49) aerul(29.30,p=0.89) rece(29.70,p=0.98) de(29.94,p=0.99) pe(30.10,p=0.87) mâner(30.22,p=0.84) la(30.48,p=0.52) final.(30.92,p=1.00)
+[31.96-38.36] Trimite asta prietenei la care Duza nu iese niciodată din cutie. Noi am ales-o atent. Tu doar o dăruiești.
+    Trimite(31.96,p=0.86) asta(32.28,p=0.52) prietenei(32.54,p=0.87) la(33.08,p=0.98) care(33.22,p=0.97) Duza(33.44,p=0.52) nu(33.70,p=1.00) iese(33.82,p=0.97) niciodată(34.06,p=1.00) din(34.56,p=1.00) cutie.(34.70,p=0.96) Noi(35.66,p=0.95) am(35.80,p=0.99) ales(35.96,p=0.99) -o(36.16,p=0.97) atent.(36.30,p=0.94) Tu(37.00,p=0.99) doar(37.14,p=0.99) o(37.36,p=0.99) dăruiești.(37.50,p=0.96)
+[38.76-41.52] Alege peria cu patru capete pe atentales.ro
+    Alege(38.76,p=0.79) peria(39.06,p=0.99) cu(39.36,p=1.00) patru(39.56,p=0.92) capete(39.90,p=0.99) pe(40.22,p=0.93) atentales(40.40,p=0.63) .ro(40.90,p=0.95)
