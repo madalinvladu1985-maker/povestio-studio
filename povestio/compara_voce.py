@@ -43,6 +43,8 @@ def _cuvinte(text: str):
     # Whisper scrie „nici un” / „nici o” pentru „niciun” / „nicio” — ortografie, nu pronunție
     text = re.sub(r"(?i)\bniciun\b", "nici un", text)
     text = re.sub(r"(?i)\bnicio\b", "nici o", text)
+    # „nu-l” / „nu îl” se aud la fel; Whisper scrie „nu îl”
+    text = re.sub(r"(?i)\bnu-l\b", "nu îl", text)
     out = []
     for w in re.split(r"[\s\-.]+", text):
         n = _norm(w)

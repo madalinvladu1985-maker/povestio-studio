@@ -12,7 +12,7 @@ CLIP = {'id': 'AA_20261201_1700_StylerButonUitat', 'data': '2026-12-01', 'ora': 
  'unghi': 'formula câștigătoare 30.11: butonul uitat (eliberarea accesoriilor de pe mâner) + piesa uitată (cele 2 capete de bucle, stânga și dreapta); sfaturi de folosire; stylerul doar în finalul studio',
  'avatar': 'femeia care are deja un styler sau vrea să-l dăruiască',
  'stare_txt': 'curiozitate, apoi mândria unor bucle reușite acasă', 'stare': 'curiozitate',
- 'registru': 'specialist', 'hook_tip': 'buton_uitat', 'tinta': 620, 'voce_id': '3z9q8Y7plHbvhDZehEII',
+ 'registru': 'specialist', 'hook_tip': 'buton_uitat', 'tinta': 620, 'voce_id': 'Qweusd8gxjdsP8dWKMSG',
  'personaj': 'femeie ~28 de ani, păr lung drept șaten închis, cardigan lila, blugi deschiși',
  'aspect': {'fundal_ai': {'model': 'fal-ai/flux/schnell', 'seed': 6121}, 'titlu_cutie': True, 'pasi_y': 1120},
  'fapte': ['styler și uscător 5 în 1, 1000 W', 'funcții: uscare, îndreptare, ondulare, volum, netezire, definire',
