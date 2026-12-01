@@ -1,38 +1,34 @@
-[ 0.00- 2.74] Mai multe prize înseamnă mai multă dezordine?
-    Mai(0.00,p=0.61) multe(0.58,p=0.99) prize(0.94,p=0.91) înseamnă(1.18,p=0.88) mai(1.60,p=0.97) multă(1.84,p=1.00) dezordine?(2.16,p=0.94)
-[ 3.56- 3.92] Fals.
-    Fals.(3.56,p=0.68)
-[ 4.30- 6.48] Trei mituri. Ultimul e despre praf.
-    Trei(4.30,p=0.79) mituri.(4.56,p=0.99) Ultimul(4.92,p=0.98) e(5.36,p=0.86) despre(5.48,p=1.00) praf.(5.84,p=0.98)
-[ 6.76- 8.82] Primul mit. Prelungitorul e provizoriu.
-    Primul(6.76,p=0.82) mit.(7.08,p=0.99) Prelungitorul(7.54,p=0.97) e(8.14,p=0.90) provizoriu.(8.30,p=0.96)
-[ 8.94-10.58] Nu, stă pe blat an buni.
-    Nu,(8.94,p=0.90) stă(9.34,p=0.97) pe(9.42,p=1.00) blat(9.60,p=0.76) an(9.74,p=0.67) buni.(9.98,p=0.75)
-[10.72-11.22] Adevărul.
-    Adevărul.(10.72,p=0.87)
-[11.44-12.50] Priza poate sta în blat.
-    Priza(11.44,p=0.96) poate(11.70,p=0.99) sta(12.06,p=0.99) în(12.10,p=0.97) blat.(12.28,p=0.99)
-[12.80-13.72] Două prize shuko.
-    Două(12.80,p=0.94) prize(13.02,p=1.00) shuko.(13.32,p=0.54)
-[14.18-14.92] Al doilea mit.
-    Al(14.18,p=0.80) doilea(14.36,p=0.99) mit.(14.66,p=0.98)
-[15.42-17.24] Telefonul cere încă un încărcător.
-    Telefonul(15.42,p=0.99) cere(15.94,p=0.92) încă(16.14,p=0.99) un(16.44,p=1.00) încărcător.(16.60,p=0.99)
-[17.66-18.10] Fals.
-    Fals.(17.66,p=0.99)
-[18.24-20.92] Ai două porturi USB-A și unul USB-C.
-    Ai(18.24,p=0.98) două(18.40,p=0.93) porturi(18.66,p=0.99) USB(19.10,p=0.66) -A(19.54,p=0.86) și(19.74,p=0.94) unul(19.88,p=0.99) USB(20.16,p=0.98) -C.(20.46,p=1.00)
-[21.34-21.94] Și praful?
-    Și(21.34,p=0.94) praful?(21.52,p=0.94)
-[22.30-25.62] Capacul glisant acoperă prizele când nu le folosești.
-    Capacul(22.30,p=0.98) glisant(22.84,p=0.94) acoperă(23.32,p=0.99) prizele(23.70,p=1.00) când(24.12,p=0.98) nu(24.40,p=0.99) le(24.56,p=1.00) folosești.(24.74,p=0.99)
-[25.84-26.76] Mai multe prize.
-    Mai(25.84,p=1.00) multe(26.00,p=1.00) prize.(26.38,p=1.00)
-[26.96-28.40] Nici un prelungitor pe blat.
-    Nici(26.96,p=0.74) un(27.18,p=0.66) prelungitor(27.34,p=0.98) pe(27.96,p=1.00) blat.(28.18,p=0.99)
-[28.90-31.22] Trimite clipul cuiva care își face bucătăria.
-    Trimite(28.90,p=0.75) clipul(29.34,p=0.98) cuiva(29.72,p=0.93) care(30.04,p=0.99) își(30.22,p=0.67) face(30.44,p=0.99) bucătăria.(30.60,p=0.99)
-[31.52-33.54] La ATENTALES alegem lucruri practice.
-    La(31.52,p=0.99) ATENTALES(31.64,p=0.72) alegem(32.20,p=0.79) lucruri(32.62,p=0.98) practice.(33.06,p=0.44)
-[34.28-37.00] Alege priza cu capac glisant pe www.atentales.ro
-    Alege(34.28,p=0.75) priza(34.54,p=0.99) cu(34.80,p=0.99) capac(35.00,p=0.74) glisant(35.24,p=0.73) pe(35.74,p=0.97) www(35.88,p=0.77) .atentales(35.88,p=0.89) .ro(36.46,p=0.98)
+[ 0.00- 2.72] Mai multe prize înseamnă mai multă dezordine?
+    Mai(0.00,p=0.51) multe(0.58,p=0.99) prize(0.94,p=0.93) înseamnă(1.18,p=0.91) mai(1.60,p=0.98) multă(1.84,p=1.00) dezordine?(2.16,p=0.96)
+[ 3.56- 4.12] FALS
+    FALS(3.56,p=0.57)
+[ 4.12- 6.56] Trei mituri. Ultimul e despre praf.
+    Trei(4.12,p=0.52) mituri.(4.54,p=0.97) Ultimul(4.98,p=0.98) e(5.36,p=0.86) despre(5.48,p=1.00) praf.(5.84,p=0.97)
+[ 6.78- 8.86] Primul mit. Prelungitorul e provizoriu.
+    Primul(6.78,p=0.88) mit.(7.06,p=0.99) Prelungitorul(7.58,p=0.97) e(8.18,p=0.89) provizoriu.(8.34,p=0.97)
+[ 9.00-10.86] Nu, rămâne pe blat mereu.
+    Nu,(9.00,p=0.89) rămâne(9.52,p=0.99) pe(9.72,p=1.00) blat(9.94,p=0.96) mereu.(10.06,p=0.99)
+[10.96-12.78] Adevărul. Priza poate sta în blat.
+    Adevărul.(10.96,p=0.81) Priza(11.72,p=0.96) poate(11.94,p=0.99) sta(12.26,p=0.99) în(12.32,p=0.97) blat.(12.52,p=0.99)
+[13.06-14.12] Două prize Shuko.
+    Două(13.06,p=0.94) prize(13.26,p=1.00) Shuko.(13.56,p=0.54)
+[14.46-15.34] Al doilea mit.
+    Al(14.46,p=0.80) doilea(14.58,p=0.99) mit.(14.90,p=0.96)
+[15.66-17.48] Telefonul cere încă un încărcător.
+    Telefonul(15.66,p=0.99) cere(16.20,p=0.91) încă(16.36,p=0.99) un(16.66,p=1.00) încărcător.(16.82,p=0.99)
+[17.90-21.36] FALS. Ai două porturi USB-A și unul USB-C.
+    FALS.(17.90,p=0.99) Ai(18.56,p=0.98) două(18.64,p=0.94) porturi(18.88,p=0.99) USB(19.34,p=0.61) -A(19.78,p=0.91) și(19.96,p=0.95) unul(20.12,p=0.98) USB(20.40,p=0.99) -C.(20.70,p=1.00)
+[21.60-22.18] Și praful?
+    Și(21.60,p=0.92) praful?(21.76,p=0.95)
+[22.54-25.84] Capacul glisant acoperă prizele când nu le folosești.
+    Capacul(22.54,p=0.98) glisant(23.06,p=0.92) acoperă(23.56,p=0.98) prizele(23.94,p=0.99) când(24.36,p=0.98) nu(24.62,p=0.99) le(24.80,p=1.00) folosești.(24.98,p=0.99)
+[26.08-26.98] Mai multe prize.
+    Mai(26.08,p=1.00) multe(26.24,p=0.99) prize.(26.62,p=1.00)
+[27.20-28.62] Niciun prelungitor pe blat.
+    Niciun(27.20,p=0.69) prelungitor(27.56,p=0.98) pe(28.20,p=1.00) blat.(28.40,p=0.99)
+[28.62-31.46] Trimite clipul cuiva care își face bucătăria.
+    Trimite(28.62,p=0.76) clipul(29.58,p=0.98) cuiva(29.96,p=0.94) care(30.28,p=0.99) își(30.46,p=0.69) face(30.66,p=0.99) bucătăria.(30.82,p=0.99)
+[31.74-33.78] La ATENTALES alegem lucruri practice.
+    La(31.74,p=0.99) ATENTALES(31.86,p=0.71) alegem(32.44,p=0.75) lucruri(32.86,p=0.99) practice.(33.30,p=0.48)
+[34.50-37.84] Alege priza cu capac glisant pe www.atentales.ro.
+    Alege(34.50,p=0.80) priza(34.76,p=0.99) cu(35.02,p=1.00) capac(35.22,p=0.82) glisant(35.46,p=0.74) pe(35.96,p=0.97) www(36.12,p=0.79) .atentales(36.12,p=0.87) .ro.(36.70,p=0.99)

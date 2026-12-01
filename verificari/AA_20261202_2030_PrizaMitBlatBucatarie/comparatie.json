@@ -2,21 +2,21 @@
  "id": "AA_20261202_2030_PrizaMitBlatBucatarie",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.983,
+ "potrivire": 0.978,
  "probleme": [
   {
-   "scris": "ani",
-   "auzit": "an",
-   "secunda": 9.74,
-   "p_min": 0.67,
+   "scris": "nici un",
+   "auzit": "Niciun",
+   "secunda": 27.2,
+   "p_min": 0.69,
    "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "practice",
-   "secunda": 33.06,
-   "p": 0.44
+   "secunda": 33.3,
+   "p": 0.48
   }
  ],
  "verdict": "respins"
