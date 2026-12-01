@@ -64,7 +64,7 @@ CLIP = {'id': 'AA_20261201_1700_StylerButonUitat', 'data': '2026-12-01', 'ora': 
    'voce': 'Trimite asta cuiva care are pe styler un buton pe care nu-l apasă. Le-am ales atent, ca să-ți fie ușor.',
    'pauza': 0.3}],
  'cta_sus': 'Caută stylerul cu 5 accesorii', 'cta_ecran': 'Butonul de pe mâner\n*nu mai e uitat*',
- 'cta_voce': 'Alege stylerul cu cinci accesorii pe AtentAles.ro.', 'subtitlu_cta': 'Alege stylerul cu 5 accesorii pe AtentAles.ro.',
+ 'cta_voce': 'Alege stylerul cu cinci accesorii. Pe AtentAles.ro.', 'subtitlu_cta': 'Alege stylerul cu 5 accesorii pe AtentAles.ro.',
  'cta_eticheta': 'Stylerul din clip',
  'fapte_scurte': ['5 accesorii', 'bucle 2 sensuri', '3 trepte'], 'cta_buton': 'Alege-l pe AtentAles.ro',
  'text': 'Stylerul are un buton pe care aproape nimeni nu-l apasă. 💇‍♀️\n1. Pornești de la treapta cea mai mică.\n2. Șuvițe subțiri: aerul le înfășoară singur.\n3. Butonul de pe mâner schimbă capul dintr-o mișcare.\nȘi cele două capete de bucle: unul spre stânga, unul spre dreapta.\nAlege stylerul cu cinci accesorii pe AtentAles.ro.',
