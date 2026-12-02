@@ -113,6 +113,10 @@ def compara(id_: str):
         p_min = min([x[2] for x in spus], default=0.0)
         lipsa_reala = not spus and any(len(w) >= 3 for w in scris)
         grav = masc or (spus and p_min < 0.6) or lipsa_reala
+        # 02.12: la clipurile-listă („Trei. … Doi. … Unu.”) Whisper inventează numerotarea segmentelor („2.” cu p≈0)
+        # — o cifră în plus, fără nimic scris în loc și cu încredere aproape zero, e doar transcriere
+        if not scris and spus and all(re.fullmatch(r"\d+\.?", x[3]) and x[2] < 0.1 for x in spus):
+            grav = False
         probleme.append({"scris": " ".join(asteptat[i1:i2]), "auzit": " ".join(x[3] for x in spus),
                          "secunda": spus[0][1] if spus else (auzit[j1 - 1][1] if j1 else 0), "p_min": round(p_min, 2),
                          "blocheaza": grav})

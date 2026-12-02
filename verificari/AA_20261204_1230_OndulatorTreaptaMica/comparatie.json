@@ -37,7 +37,7 @@
    "auzit": "2",
    "secunda": 28.06,
    "p_min": 0.0,
-   "blocheaza": true
+   "blocheaza": false
   },
   {
    "scris": "nefolosit",
@@ -66,5 +66,5 @@
    "p": 0.44
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
