@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261205_1900_StylerMariaUnulSingur",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-05/AA_20261205_1900_StylerMariaUnulSingur.json",
+  "programare": {
+    "data": "2026-12-05",
+    "ora": "19:00"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+    "fapte_din_fisa": [
+      "set multifuncțional de 1000 W pentru uscare și coafare, motor fără perii",
+      "cinci accesorii interschimbabile, cu buton de eliberare pe mâner: accesoriu pentru uscare, 2 capete de ondulare automată cu sensuri opuse, perie rotundă pentru volum, perie pentru îndreptare și netezire",
+      "capetele de ondulare folosesc fluxul de aer pentru a înfășura șuvița, fără ca părul să fie presat între suprafețe fierbinți; sens orar sau antiorar",
+      "3 trepte de temperatură (61–120 °C); recomandare: începe cu treapta cea mai mică",
+      "mod de utilizare: usucă ușor părul cu prosopul, împarte părul în șuvițe, lasă accesoriul să se răcească înainte de schimbare",
+      "tehnologie cu ioni negativi"
+    ]
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Câte accesorii folosești din cutia stylerului? 🙋‍♀️ Maria folosea unul. Restul e în clip. Alege stylerul cu cinci accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "instagram": {
+      "text": "Maria are un styler cu cinci accesorii și folosește unul singur. ✨\nVineri seara îl desface din nou: prosopul, treapta mică, părul împărțit în șuvițe.\nIar cele două capete de bucle lasă aerul să înfășoare singur șuvița.\nAlege stylerul cu cinci accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "facebook": {
+      "text": "Maria are un styler cu cinci accesorii. Folosește unul singur. ✨\n1. Usucă ușor părul cu prosopul.\n2. Pornește de la treapta mică. Urcă doar la nevoie.\n3. Împarte părul în șuvițe, ca feliile unei portocale.\nȘi piesa uitată: cele două capete de bucle. Aerul înfășoară singur șuvița, fără ca părul să fie presat între plăci fierbinți. Unul răsucește într-un sens, celălalt în sens invers.\nStylerul din clip are 1000 W, 3 trepte și cinci accesorii care se schimbă din butonul de pe mâner. Un cadou pe care ți-l poți face și singură.\nAlege stylerul cu cinci accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1900_StylerMariaUnulSingur\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "threads": {
+      "text": "Părerea mea: un styler cu cinci accesorii merită desfăcut până la capăt. Mai ales capetele de bucle, unde aerul face treaba. Voi câte folosiți din cutie? 😅\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Stylerul cu 5 accesorii din care folosești unul: capetele de bucle cu aer uitate în cutie",
+      "descriere": "Cum folosești toate accesoriile stylerului cu aer cald: părul uscat ușor cu prosopul, treapta mică întâi, părul împărțit în șuvițe și capetele de ondulare automată, care înfășoară șuvița cu aer, fără plăci fierbinți. Styler și uscător de păr 5 în 1 cu efect Coandă, 1000 W, 3 trepte de temperatură, ioni negativi, 5 accesorii interschimbabile. Cadou de Crăciun pentru ea. Alege stylerul cu cinci accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1900_StylerMariaUnulSingur\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cinci accesorii, unul folosit? ✨ Prosop, treapta mică, șuvițe și capetele de bucle care înfășoară șuvița cu aer, fără plăci fierbinți. Styler și uscător 5 în 1 cu efect Coandă, 1000 W, 3 trepte. Alege stylerul cu cinci accesorii pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1900_StylerMariaUnulSingur"
+    },
+    "first_comment": "Cum se termină povestea la tine: câte accesorii folosești? ✨"
+  },
+  "actualizat": "2026-12-02T22:24:43+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 40.3,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261205_1900_StylerMariaUnulSingur.mp4",
+    "jpg": "AA_20261205_1900_StylerMariaUnulSingur.jpg",
+    "srt": "AA_20261205_1900_StylerMariaUnulSingur.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-05/AA_20261205_1900_StylerMariaUnulSingur.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-05/AA_20261205_1900_StylerMariaUnulSingur.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-05/AA_20261205_1900_StylerMariaUnulSingur.srt",
+  "nota": "manifest refăcut manual: randarea 46983599939 a urcat fișierele în release, dar push-ul manifestului a eșuat (conflict)"
+}
