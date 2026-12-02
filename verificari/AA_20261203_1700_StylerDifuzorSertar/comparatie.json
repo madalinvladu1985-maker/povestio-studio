@@ -2,62 +2,57 @@
  "id": "AA_20261203_1700_StylerDifuzorSertar",
  "voce_id": "RjgBjNgGkuZd49zyCxIq",
  "voce_masculina": false,
- "potrivire": 0.944,
+ "potrivire": 0.953,
  "probleme": [
-  {
-   "scris": "sertar",
-   "auzit": "ser tari",
-   "secunda": 4.22,
-   "p_min": 0.39,
-   "blocheaza": true
-  },
   {
    "scris": "e",
    "auzit": "i",
-   "secunda": 5.94,
-   "p_min": 0.68,
-   "blocheaza": false
-  },
-  {
-   "scris": "leoarca",
-   "auzit": "leuarcă,",
-   "secunda": 9.84,
-   "p_min": 0.73,
+   "secunda": 6.28,
+   "p_min": 0.7,
    "blocheaza": false
   },
   {
    "scris": "esarfa",
    "auzit": "ieșarfă",
-   "secunda": 13.08,
-   "p_min": 0.78,
+   "secunda": 13.44,
+   "p_min": 0.79,
    "blocheaza": false
   },
   {
-   "scris": "uzi",
-   "auzit": "usi",
-   "secunda": 18.88,
-   "p_min": 0.45,
-   "blocheaza": true
+   "scris": "misti",
+   "auzit": "miji",
+   "secunda": 17.84,
+   "p_min": 0.61,
+   "blocheaza": false
   },
   {
-   "scris": "sertar",
-   "auzit": "ser tari",
-   "secunda": 36.48,
-   "p_min": 0.02,
-   "blocheaza": true
+   "scris": "difuzorul",
+   "auzit": "Diffuzorul",
+   "secunda": 22.18,
+   "p_min": 0.82,
+   "blocheaza": false
+  },
+  {
+   "scris": "prietenei",
+   "auzit": "prietenii",
+   "secunda": 34.6,
+   "p_min": 0.82,
+   "blocheaza": false
+  },
+  {
+   "scris": "noi",
+   "auzit": "Nu",
+   "secunda": 37.76,
+   "p_min": 0.88,
+   "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "și",
-   "secunda": 5.56,
-   "p": 0.41
-  },
-  {
-   "cuvant": "ud",
-   "secunda": 9.64,
-   "p": 0.19
+   "secunda": 3.34,
+   "p": 0.44
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
