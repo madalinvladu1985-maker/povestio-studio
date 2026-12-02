@@ -1,0 +1,12 @@
+[ 0.00- 7.14] Maria are un styler cu 5 accesorii, folosește unul singur, iar două n-au ieșit niciodată din cutie.
+    Maria(0.00,p=0.89) are(0.72,p=0.92) un(0.92,p=0.99) styler(1.20,p=0.85) cu(1.50,p=1.00) 5(1.68,p=0.80) accesorii,(1.96,p=0.99) folosește(2.96,p=0.74) unul(3.38,p=1.00) singur,(3.70,p=1.00) iar(4.66,p=0.98) două(4.96,p=0.90) n(5.22,p=0.87) -au(5.34,p=1.00) ieșit(5.46,p=0.99) niciodată(5.74,p=0.99) din(6.32,p=1.00) cutie.(6.48,p=0.97)
+[ 7.72-14.76] Primul. Maria usucă ușor părul cu prosopul, pornește de la treapta mică, urcă doar la nevoie.
+    Primul.(7.72,p=0.93) Maria(8.54,p=0.99) usucă(8.84,p=0.97) ușor(9.32,p=0.96) părul(9.76,p=0.98) cu(10.14,p=1.00) prosopul,(10.36,p=0.98) pornește(11.32,p=0.99) de(11.78,p=0.99) la(11.92,p=1.00) treapta(12.10,p=0.99) mică,(12.44,p=1.00) urcă(13.08,p=0.98) doar(13.42,p=1.00) la(13.68,p=1.00) nevoie.(13.84,p=1.00)
+[14.90-18.86] Al doilea, împarte părul în șuvițe, ca feliile unei portocale.
+    Al(14.90,p=0.77) doilea,(15.10,p=0.93) împarte(15.64,p=0.99) părul(16.02,p=0.99) în(16.34,p=0.99) șuvițe,(16.52,p=0.94) ca(17.32,p=0.99) feliile(17.46,p=0.80) unei(17.86,p=0.99) portocale.(18.20,p=0.97)
+[19.42-25.90] Dar cele două din cutie, capetele de bucle, aerul în fășoară singur șuvița, fără plăci fierbinți.
+    Dar(19.42,p=0.97) cele(19.66,p=0.99) două(19.96,p=0.97) din(20.12,p=0.99) cutie,(20.28,p=1.00) capetele(20.84,p=0.99) de(21.26,p=0.99) bucle,(21.44,p=0.98) aerul(22.34,p=0.92) în(22.72,p=0.70) fășoară(22.84,p=0.87) singur(23.26,p=0.98) șuvița,(23.60,p=0.98) fără(24.50,p=1.00) plăci(24.74,p=0.97) fierbinți.(25.02,p=0.83)
+[25.90-32.88] Trimite asta cuiva care folosește unul singur. La atent ales, le alegem atent, ca darul să fie folosit.
+    Trimite(25.90,p=0.93) asta(26.64,p=0.99) cuiva(26.90,p=0.97) care(27.24,p=0.97) folosește(27.46,p=0.79) unul(27.98,p=1.00) singur.(28.30,p=1.00) La(29.22,p=0.99) atent(29.42,p=0.54) ales,(29.78,p=0.80) le(30.26,p=0.98) alegem(30.42,p=0.88) atent,(30.76,p=0.84) ca(31.28,p=1.00) darul(31.40,p=0.98) să(31.76,p=0.98) fie(31.94,p=1.00) folosit.(32.12,p=1.00)
+[33.46-36.56] Alege stylerul cu 5 accesorii pe www.atentales.ro
+    Alege(33.46,p=0.65) stylerul(33.78,p=0.67) cu(34.30,p=1.00) 5(34.46,p=0.75) accesorii(34.70,p=0.99) pe(35.20,p=0.98) www(35.38,p=0.37) .atentales(35.38,p=0.88) .ro(35.90,p=0.98)

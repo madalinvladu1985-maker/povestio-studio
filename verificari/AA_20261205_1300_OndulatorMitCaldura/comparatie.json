@@ -1,0 +1,72 @@
+{
+ "id": "AA_20261205_1300_OndulatorMitCaldura",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "voce_masculina": false,
+ "potrivire": 0.874,
+ "probleme": [
+  {
+   "scris": "buclele",
+   "auzit": "Puclele",
+   "secunda": 0.0,
+   "p_min": 0.74,
+   "blocheaza": false
+  },
+  {
+   "scris": "cablu",
+   "auzit": "cablul",
+   "secunda": 2.98,
+   "p_min": 0.66,
+   "blocheaza": false
+  },
+  {
+   "scris": "inel uitat",
+   "auzit": "ineluitat",
+   "secunda": 3.8,
+   "p_min": 0.88,
+   "blocheaza": false
+  },
+  {
+   "scris": "bucla",
+   "auzit": "puclă",
+   "secunda": 7.04,
+   "p_min": 0.95,
+   "blocheaza": false
+  },
+  {
+   "scris": "par fin o suta treizeci",
+   "auzit": "Părfin, 130",
+   "secunda": 12.38,
+   "p_min": 0.97,
+   "blocheaza": false
+  },
+  {
+   "scris": "suvita",
+   "auzit": "Juvita",
+   "secunda": 18.36,
+   "p_min": 0.45,
+   "blocheaza": true
+  },
+  {
+   "scris": "suvite",
+   "auzit": "Juvite",
+   "secunda": 22.02,
+   "p_min": 0.96,
+   "blocheaza": false
+  },
+  {
+   "scris": "ies",
+   "auzit": "e",
+   "secunda": 23.98,
+   "p_min": 0.94,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Mit",
+   "secunda": 5.24,
+   "p": 0.38
+  }
+ ],
+ "verdict": "respins"
+}
