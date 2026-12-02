@@ -1,0 +1,16 @@
+[ 0.00- 6.68] Prelungitorul de pe masă lucrează zece minute pe zi, și ocupă locul toată ziua.
+    Prelungitorul(0.00,p=0.93) de(1.18,p=1.00) pe(1.32,p=1.00) masă(1.54,p=0.97) lucrează(1.82,p=0.98) zece(2.56,p=0.57) minute(3.00,p=0.98) pe(3.34,p=0.99) zi,(3.64,p=1.00) și(4.24,p=0.95) ocupă(4.40,p=0.86) locul(4.80,p=1.00) toată(5.44,p=0.99) ziua.(5.84,p=0.99)
+[ 6.94-12.98] 3. Ce nu folosești zilnic, pleacă de pe masă, ca hainele de vară în debara.
+    3.(6.94,p=0.42) Ce(7.58,p=0.98) nu(7.78,p=1.00) folosești(8.00,p=0.99) zilnic,(8.68,p=0.99) pleacă(9.58,p=0.99) de(9.92,p=1.00) pe(10.14,p=1.00) masă,(10.34,p=1.00) ca(10.98,p=0.99) hainele(11.16,p=0.99) de(11.66,p=1.00) vară(11.86,p=0.99) în(12.28,p=0.79) debara.(12.52,p=0.90)
+[13.58-20.62] 2. Laptopul stă aproape de priză, cablul nu traversează masa, ca o sfoară pe drum.
+    2.(13.58,p=1.00) Laptopul(14.16,p=0.97) stă(14.84,p=1.00) aproape(15.24,p=0.99) de(15.78,p=1.00) priză,(16.04,p=0.97) cablul(16.84,p=0.94) nu(17.40,p=1.00) traversează(17.66,p=0.87) masa,(18.42,p=0.68) ca(19.36,p=1.00) o(19.50,p=0.99) sfoară(19.78,p=0.99) pe(20.12,p=0.99) drum.(20.34,p=0.99)
+[21.22-27.72] 1. Priza care coboară complet în blat. Trei prize și două porturi USB.
+    1.(21.22,p=0.96) Priza(22.24,p=0.97) care(22.68,p=0.96) coboară(23.00,p=1.00) complet(23.56,p=1.00) în(24.00,p=0.99) blat.(24.30,p=0.95) Trei(25.16,p=0.54) prize(25.52,p=1.00) și(25.98,p=0.98) două(26.20,p=0.96) porturi(26.52,p=0.99) USB.(27.12,p=0.97)
+[27.72-33.80] 2. Iar încărcătorul de prizos? Pui telefonul compatibil deasupra. Se încarcă fără fir.
+    2.(27.72,p=0.00) Iar(28.24,p=0.80) încărcătorul(28.64,p=0.98) de(29.30,p=0.98) prizos?(29.46,p=0.74) Pui(30.16,p=0.93) telefonul(30.40,p=0.99) compatibil(31.08,p=0.97) deasupra.(31.66,p=0.99) Se(32.58,p=0.78) încarcă(32.74,p=0.99) fără(33.26,p=1.00) fir.(33.60,p=0.73)
+[34.40-38.32] 3. Trimite asta cuiva al cărui prelungitor ocupă locul toată ziua.
+    3.(34.40,p=0.83) Trimite(34.50,p=0.90) asta(34.78,p=0.99) cuiva(35.08,p=0.95) al(35.42,p=0.90) cărui(35.60,p=0.94) prelungitor(35.92,p=0.94) ocupă(36.60,p=0.84) locul(37.10,p=1.00) toată(37.60,p=0.99) ziua.(37.96,p=0.99)
+[38.60-41.70] La ATENTALES alegem lucruri care fac loc.
+    La(38.60,p=0.73) ATENTALES(38.96,p=0.69) alegem(39.74,p=0.75) lucruri(40.34,p=0.99) care(40.82,p=1.00) fac(41.06,p=1.00) loc.(41.32,p=1.00)
+[42.38-45.90] Alege priza care se ascunde pe www.attentales.ro
+    Alege(42.38,p=0.65) priza(42.76,p=0.99) care(43.14,p=0.99) se(43.36,p=0.99) ascunde(43.56,p=0.94) pe(43.96,p=0.99) www(44.30,p=0.62) .attentales(44.30,p=0.81) .ro(45.14,p=1.00)

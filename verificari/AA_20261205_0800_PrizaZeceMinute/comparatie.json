@@ -1,0 +1,37 @@
+{
+ "id": "AA_20261205_0800_PrizaZeceMinute",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "voce_masculina": true,
+ "potrivire": 0.963,
+ "probleme": [
+  {
+   "scris": "",
+   "auzit": "2",
+   "secunda": 27.72,
+   "p_min": 0.0,
+   "blocheaza": false
+  },
+  {
+   "scris": "prisos",
+   "auzit": "prizos?",
+   "secunda": 29.46,
+   "p_min": 0.74,
+   "blocheaza": true
+  },
+  {
+   "scris": "",
+   "auzit": "3",
+   "secunda": 34.4,
+   "p_min": 0.83,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "3",
+   "secunda": 6.94,
+   "p": 0.42
+  }
+ ],
+ "verdict": "respins"
+}

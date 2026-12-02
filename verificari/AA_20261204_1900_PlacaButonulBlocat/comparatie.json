@@ -2,40 +2,33 @@
  "id": "AA_20261204_1900_PlacaButonulBlocat",
  "voce_id": "gbLy9ep70G3JW53cTzFC",
  "voce_masculina": false,
- "potrivire": 0.954,
+ "potrivire": 0.959,
  "probleme": [
-  {
-   "scris": "al doilea",
-   "auzit": "Aldoilea,",
-   "secunda": 14.36,
-   "p_min": 0.81,
-   "blocheaza": false
-  },
   {
    "scris": "o data",
    "auzit": "odata,",
-   "secunda": 16.3,
-   "p_min": 0.87,
+   "secunda": 16.32,
+   "p_min": 0.85,
    "blocheaza": false
   },
   {
-   "scris": "lucrezi",
-   "auzit": "lucrez",
-   "secunda": 29.48,
-   "p_min": 0.8,
+   "scris": "cadou",
+   "auzit": "ca dou",
+   "secunda": 40.56,
+   "p_min": 0.65,
    "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
-   "cuvant": "Prinzi",
-   "secunda": 27.24,
-   "p": 0.42
+   "cuvant": "Tin",
+   "secunda": 27.58,
+   "p": 0.09
   },
   {
    "cuvant": "l",
-   "secunda": 34.96,
-   "p": 0.32
+   "secunda": 35.94,
+   "p": 0.3
   }
  ],
  "verdict": "de_ascultat"
