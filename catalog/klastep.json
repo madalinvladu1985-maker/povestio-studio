@@ -1,6 +1,6 @@
 {
  "domeniu": "klastep.ro",
- "actualizat": "2026-12-01T04:07:15Z",
+ "actualizat": "2026-12-02T04:11:31Z",
  "colectii": [
   {
    "handle": "drumetii",
@@ -44,7 +44,9 @@
     "drumetii",
     "in-curand"
    ],
-   "colectii": [],
+   "colectii": [
+    "drumetii"
+   ],
    "disponibil": false,
    "descriere": "Crampoanele antiderapante se trag peste bocanci sau ghete și îți dau aderență pe gheață, zăpadă bătătorită și potecă înghețată. Le pui și le scoți în câteva secunde, fără unelte, și le păstrezi în rucsac pentru porțiunile alunecoase.\n Sunt gândite pentru drumeții de iarnă pe trasee marcate, pentru pădure, pentru ieșirile la pescuit la copcă și pentru drumurile înghețate de la țară. Nu înlocuiesc colțarii tehnici de alpinism pentru pante abrupte de gheață.\n  Produsul este în pregătire.  Mărimile disponibile, materialele și prețul le publicăm la lansare. Lasă-ne adresa de e-mail și îți scriem când poate fi comandat.",
    "imagini": [
@@ -62,7 +64,9 @@
     "in-curand",
     "lanterna-frontala"
    ],
-   "colectii": [],
+   "colectii": [
+    "drumetii"
+   ],
    "disponibil": false,
    "descriere": "Lanterna frontală se prinde pe cap cu o bandă reglabilă și îți luminează exact locul în care te uiți. Ai mâinile libere pe potecă, la cort, la pescuit de noapte sau la vânătoare.\n Iarna se întunecă devreme. O drumeție care se lungește sau un traseu de coborâre prin pădure devin mai sigure când vezi unde calci. O folosești și la montatul cortului, la schimbatul momelii pe întuneric sau când verifici camera de vânătoare seara.\n Lanterna se reîncarcă, deci nu mai cumperi baterii de unică folosință.\n  Produsul este în pregătire.  Luminozitatea, autonomia, protecția la apă și prețul le publicăm la lansare. Lasă-ne adresa de e-mail și îți scriem când poate fi comandat.",
    "imagini": [
@@ -80,7 +84,10 @@
     "pescuit",
     "principal"
    ],
-   "colectii": [],
+   "colectii": [
+    "pescuit",
+    "produse-principale"
+   ],
    "disponibil": true,
    "descriere": "Camera subacvatică KLASTEP îți arată în timp real ce se află sub barcă, sub mal sau sub copcă. Lași camera în apă pe cablu, iar pe monitorul de 5″ vezi peștii, fundul, vegetația și obstacolele din jurul momelii.\n O folosești în apă dulce sau sărată, pe lac, pe râu, pe mare sau la pescuitul pe gheață. Sistemul e gata de folosit imediat: conectezi camera la monitor, o pornești și o cobori în apă.\n Pentru că vezi direct reacția peștilor la momeală, poți muta montura acolo unde e activitate și afli ce specii sunt în zonă.",
    "imagini": [
@@ -106,7 +113,11 @@
     "principal",
     "vanatoare"
    ],
-   "colectii": [],
+   "colectii": [
+    "paza-la-tara",
+    "produse-principale",
+    "vanatoare-si-fauna"
+   ],
    "disponibil": true,
    "descriere": "Camera de vânătoare solară 4G KLASTEP îți arată ce se întâmplă pe teren fără să mergi la fața locului. Când senzorul PIR detectează mișcare, camera pornește în 0,2 secunde, face fotografii sau filmează și îți trimite notificare pe telefon prin rețeaua 4G.\n O folosești pentru observarea vânatului și a faunei sălbatice, la locul de hrănire sau la observator, dar și ca să supraveghezi o livadă, o stână, o stupină, o cabană ori un teren agricol.\n Nu ai nevoie de Wi‑Fi sau de priză. Camera funcționează cu o cartelă SIM 4G și se alimentează de la panoul solar de 4 W, care îi reîncarcă bateriile.",
    "imagini": [
@@ -131,7 +142,10 @@
     "principal",
     "sonar"
    ],
-   "colectii": [],
+   "colectii": [
+    "pescuit",
+    "produse-principale"
+   ],
    "disponibil": true,
    "descriere": "Detectorul de pești KLASTEP este un senzor sonar mic, galben, care plutește pe apă și trimite datele pe telefon. În aplicație vezi adâncimea, temperatura apei, conturul fundului și peștii detectați sub senzor.\n Îl arunci de pe mal legat de fir, îl lași lângă barcă sau îl pui în copcă. Te ajută să găsești mai repede gropile, pantele și zonele în care stă peștele, ca să alegi unde lansezi și la ce adâncime pui momeala.\n Are 68 × 68 × 50 mm și încape în orice geantă de pescuit. Culoarea galbenă se vede ușor pe apă.",
    "imagini": [
@@ -156,7 +170,11 @@
     "principal",
     "sonar"
    ],
-   "colectii": [],
+   "colectii": [
+    "pescuit",
+    "produse-principale",
+    "frontpage"
+   ],
    "disponibil": true,
    "descriere": "KLASTEP XF-08 are două părți: un senzor wireless care plutește pe apă și un receptor cu ecran color TFT. Pe ecran vezi adâncimea, temperatura apei, conturul fundului și simbolurile peștilor detectați, ca să alegi mai repede locul în care arunci.\n Îl folosești din barcă sau din caiac, de pe mal, la copcă, ziua sau noaptea, în apă dulce ori sărată. Sensibilitatea senzorului și filtrul de zgomot se reglează din meniu, în funcție de apă.\n Receptorul cântărește aproximativ 270 g. Îl ții în mână, îl porți la gât cu șnurul sau îl prinzi pe barcă ori pe caiac cu suportul de montare inclus.",
    "imagini": [
