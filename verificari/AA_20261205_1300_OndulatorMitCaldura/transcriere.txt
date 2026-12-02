@@ -1,24 +1,24 @@
-[ 0.00- 4.52] Puclele mici nu cer căldură maximă, iar pe cablul e un ineluitat.
-    Puclele(0.00,p=0.74) mici(0.88,p=0.99) nu(1.04,p=0.99) cer(1.22,p=0.93) căldură(1.40,p=0.91) maximă,(1.90,p=0.81) iar(2.50,p=0.97) pe(2.72,p=0.99) cablul(2.98,p=0.66) e(3.50,p=0.90) un(3.64,p=0.96) ineluitat.(3.80,p=0.88)
-[ 5.24- 8.10] Mit. Mai cald, puclă mai bună.
-    Mit.(5.24,p=0.38) Mai(6.02,p=0.99) cald,(6.26,p=0.98) puclă(7.04,p=0.95) mai(7.32,p=0.99) bună.(7.56,p=1.00)
-[ 8.42-10.00] Fals. Ca la cuptor.
-    Fals.(8.42,p=0.89) Ca(9.02,p=0.96) la(9.22,p=1.00) cuptor.(9.34,p=0.99)
-[10.44-11.76] Nu coci totul la maxim.
-    Nu(10.44,p=0.97) coci(10.58,p=0.97) totul(10.88,p=0.99) la(11.20,p=1.00) maxim.(11.42,p=0.95)
-[12.38-16.84] Părfin, 130 de grade. Maximul e doar pentru părul foarte gros.
-    Părfin,(12.38,p=0.97) 130(13.24,p=0.99) de(13.86,p=0.82) grade.(14.32,p=0.97) Maximul(14.64,p=0.97) e(15.14,p=0.87) doar(15.24,p=1.00) pentru(15.48,p=1.00) părul(15.70,p=0.98) foarte(16.02,p=1.00) gros.(16.42,p=0.98)
-[17.54-20.38] Mit. Juvita groasă merge mai repede.
-    Mit.(17.54,p=0.98) Juvita(18.36,p=0.45) groasă(18.82,p=0.97) merge(19.28,p=0.99) mai(19.60,p=1.00) repede.(19.86,p=1.00)
-[20.98-24.98] Fals. Juvite subțiri. Așa e spiralate.
-    Fals.(20.98,p=1.00) Juvite(22.02,p=0.96) subțiri.(22.46,p=0.87) Așa(23.66,p=0.99) e(23.98,p=0.94) spiralate.(24.24,p=0.70)
-[25.56-28.24] Dar inelul e la capătul cablului.
-    Dar(25.56,p=0.99) inelul(25.78,p=0.99) e(26.52,p=0.86) la(26.80,p=1.00) capătul(27.02,p=0.99) cablului.(27.50,p=0.99)
-[28.24-31.50] După ce se răcește, ondulatorul stă agățat.
-    După(28.24,p=0.78) ce(28.88,p=1.00) se(28.98,p=0.98) răcește,(29.14,p=0.99) ondulatorul(29.66,p=0.85) stă(30.34,p=0.81) agățat.(30.50,p=0.93)
-[31.76-35.82] Trimite asta cuiva care crede că buclele cer căldură maximă.
-    Trimite(31.76,p=0.91) asta(32.06,p=0.96) cuiva(32.34,p=0.96) care(32.86,p=0.84) crede(33.14,p=0.98) că(33.48,p=0.99) buclele(33.64,p=0.98) cer(34.46,p=0.87) căldură(34.70,p=0.99) maximă.(35.24,p=0.99)
-[36.22-38.20] Le-am ales atent pentru cadouri.
-    Le(36.22,p=0.99) -am(36.30,p=0.97) ales(36.46,p=0.99) atent(36.70,p=0.73) pentru(37.22,p=0.86) cadouri.(37.66,p=0.67)
-[38.92-42.20] Alege ondulatorul subțire pe atentales.ro
-    Alege(38.92,p=0.61) ondulatorul(39.18,p=0.99) subțire(39.92,p=0.90) pe(40.34,p=0.98) atentales(40.54,p=0.54) .ro(41.22,p=0.96)
+[ 0.00- 4.94] Puclele mici nu cer căldură maximă, iar pe cablul e un ineluitat.
+    Puclele(0.00,p=0.82) mici(0.86,p=0.99) nu(1.04,p=0.99) cer(1.22,p=0.93) căldură(1.40,p=0.90) maximă,(1.90,p=0.81) iar(2.50,p=0.97) pe(2.74,p=0.99) cablul(2.98,p=0.67) e(3.48,p=0.91) un(3.64,p=0.94) ineluitat.(3.78,p=0.85)
+[ 5.32- 8.10] Mit. Mai cald, puclă mai bună.
+    Mit.(5.32,p=0.27) Mai(6.02,p=1.00) cald,(6.28,p=0.98) puclă(7.04,p=0.94) mai(7.32,p=0.99) bună.(7.56,p=1.00)
+[ 8.40- 9.92] Fals. Ca la cuptor.
+    Fals.(8.40,p=0.93) Ca(9.02,p=0.98) la(9.22,p=1.00) cuptor.(9.34,p=1.00)
+[10.42-11.76] Nu coci totul la maxim.
+    Nu(10.42,p=0.99) coci(10.58,p=0.97) totul(10.88,p=1.00) la(11.20,p=1.00) maxim.(11.42,p=0.96)
+[12.74-16.82] Părfin, 130 de grade. Maximul e doar pentru părul foarte gros.
+    Părfin,(12.74,p=0.91) 130(13.30,p=0.99) de(13.86,p=0.80) grade.(14.32,p=0.97) Maximul(14.64,p=0.98) e(15.14,p=0.89) doar(15.24,p=1.00) pentru(15.48,p=1.00) părul(15.70,p=0.98) foarte(16.02,p=1.00) gros.(16.42,p=0.98)
+[17.54-19.90] Mit. Mult păr deodată merge mai repede.
+    Mit.(17.54,p=0.98) Mult(17.90,p=0.87) păr(18.10,p=0.96) deodată(18.38,p=0.91) merge(18.86,p=0.99) mai(19.16,p=1.00) repede.(19.44,p=1.00)
+[20.12-23.50] Fals. Puțin păr pe cilindru. Așa se fac spiralele.
+    Fals.(20.12,p=1.00) Puțin(20.74,p=0.86) păr(21.10,p=0.99) pe(21.30,p=1.00) cilindru.(21.50,p=0.99) Așa(22.18,p=0.99) se(22.42,p=1.00) fac(22.66,p=0.99) spiralele.(22.82,p=0.87)
+[24.12-26.98] Dar inelul e la capătul cablului.
+    Dar(24.12,p=0.99) inelul(24.36,p=0.99) e(25.08,p=0.82) la(25.36,p=1.00) capătul(25.58,p=0.99) cablului.(26.06,p=0.99)
+[27.18-29.62] După ce se răcește, undulatorul sta agățat.
+    După(27.18,p=1.00) ce(27.40,p=0.99) se(27.54,p=0.99) răcește,(27.70,p=0.99) undulatorul(28.20,p=0.84) sta(28.90,p=0.79) agățat.(29.04,p=0.96)
+[30.18-34.46] Trimite asta cuiva care crede că puclele cer căldură maximă.
+    Trimite(30.18,p=0.83) asta(30.62,p=0.98) cuiva(30.90,p=0.96) care(31.40,p=0.87) crede(31.70,p=0.98) că(32.04,p=0.35) puclele(32.18,p=0.71) cer(33.02,p=0.92) căldură(33.26,p=0.98) maximă.(33.82,p=0.99)
+[34.78-36.78] Le-am ales atent pentru cadouri.
+    Le(34.78,p=0.98) -am(34.86,p=0.98) ales(35.02,p=0.99) atent(35.26,p=0.75) pentru(35.78,p=0.90) cadouri.(36.22,p=0.76)
+[37.48-40.76] Alege undulatorul subțire pe atentales.ro
+    Alege(37.48,p=0.61) undulatorul(37.76,p=0.64) subțire(38.48,p=0.90) pe(38.90,p=0.99) atentales(39.10,p=0.54) .ro(39.76,p=0.96)

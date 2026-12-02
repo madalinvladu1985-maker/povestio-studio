@@ -2,71 +2,76 @@
  "id": "AA_20261205_1300_OndulatorMitCaldura",
  "voce_id": "kZXTQfulCLOSFsxuZQHx",
  "voce_masculina": false,
- "potrivire": 0.874,
+ "potrivire": 0.879,
  "probleme": [
   {
    "scris": "buclele",
    "auzit": "Puclele",
    "secunda": 0.0,
-   "p_min": 0.74,
+   "p_min": 0.82,
    "blocheaza": false
   },
   {
    "scris": "cablu",
    "auzit": "cablul",
    "secunda": 2.98,
-   "p_min": 0.66,
+   "p_min": 0.67,
    "blocheaza": false
   },
   {
    "scris": "inel uitat",
    "auzit": "ineluitat",
-   "secunda": 3.8,
-   "p_min": 0.88,
+   "secunda": 3.78,
+   "p_min": 0.85,
    "blocheaza": false
   },
   {
    "scris": "bucla",
    "auzit": "puclă",
    "secunda": 7.04,
-   "p_min": 0.95,
+   "p_min": 0.94,
    "blocheaza": false
   },
   {
    "scris": "par fin o suta treizeci",
    "auzit": "Părfin, 130",
-   "secunda": 12.38,
-   "p_min": 0.97,
+   "secunda": 12.74,
+   "p_min": 0.91,
    "blocheaza": false
   },
   {
-   "scris": "suvita",
-   "auzit": "Juvita",
-   "secunda": 18.36,
-   "p_min": 0.45,
-   "blocheaza": true
-  },
-  {
-   "scris": "suvite",
-   "auzit": "Juvite",
-   "secunda": 22.02,
-   "p_min": 0.96,
+   "scris": "ondulatorul",
+   "auzit": "undulatorul",
+   "secunda": 28.2,
+   "p_min": 0.84,
    "blocheaza": false
   },
   {
-   "scris": "ies",
-   "auzit": "e",
-   "secunda": 23.98,
-   "p_min": 0.94,
+   "scris": "buclele",
+   "auzit": "puclele",
+   "secunda": 32.18,
+   "p_min": 0.71,
+   "blocheaza": false
+  },
+  {
+   "scris": "ondulatorul",
+   "auzit": "undulatorul",
+   "secunda": 37.76,
+   "p_min": 0.64,
    "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "Mit",
-   "secunda": 5.24,
-   "p": 0.38
+   "secunda": 5.32,
+   "p": 0.27
+  },
+  {
+   "cuvant": "că",
+   "secunda": 32.04,
+   "p": 0.35
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
