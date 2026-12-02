@@ -1,34 +1,34 @@
 [ 0.00- 3.96] Masa domnului Radu ascunde un loc pe care nu-l folosește nimeni
-    Masa(0.00,p=0.83) domnului(0.76,p=0.95) Radu(1.18,p=0.96) ascunde(1.42,p=0.96) un(1.80,p=0.99) loc(2.02,p=1.00) pe(2.18,p=0.99) care(2.38,p=1.00) nu(2.54,p=0.99) -l(2.74,p=0.72) folosește(2.92,p=0.73) nimeni(3.40,p=1.00)
-[ 3.96- 7.40] și un cablu pe care-l caută în fiecare dimineață.
-    și(3.96,p=0.43) un(4.32,p=0.99) cablu(4.60,p=0.81) pe(4.84,p=0.98) care(5.02,p=1.00) -l(5.18,p=0.85) caută(5.34,p=0.95) în(5.74,p=0.91) fiecare(5.90,p=0.99) dimineață.(6.30,p=0.98)
-[ 7.60- 8.46] Ora nouă.
-    Ora(7.60,p=0.80) nouă.(7.78,p=0.74)
-[ 8.72-10.72] Radu ridică prelungitorul de pe covor.
-    Radu(8.72,p=0.99) ridică(9.02,p=0.87) prelungitorul(9.36,p=0.93) de(10.02,p=1.00) pe(10.12,p=0.99) covor.(10.26,p=0.97)
-[11.02-14.70] Firele de pe jos se calcă și se încurcă, ca un gem de lână.
-    Firele(11.02,p=0.79) de(11.34,p=0.99) pe(11.46,p=1.00) jos(11.66,p=0.99) se(11.80,p=0.99) calcă(12.06,p=0.99) și(12.36,p=0.99) se(12.50,p=0.99) încurcă,(12.68,p=0.99) ca(13.28,p=0.99) un(13.40,p=1.00) gem(13.64,p=0.58) de(13.78,p=0.99) lână.(14.00,p=0.97)
-[14.84-17.38] Apoi strânge cablurile lungi în bucle largi,
-    Apoi(14.84,p=0.99) strânge(15.22,p=0.95) cablurile(15.50,p=0.97) lungi(16.10,p=0.99) în(16.46,p=0.99) bucle(16.60,p=0.95) largi,(16.84,p=0.92)
-[17.56-19.84] ca furtunul din grădină, nu în noduri.
-    ca(17.56,p=1.00) furtunul(17.70,p=0.95) din(18.22,p=1.00) grădină,(18.42,p=0.94) nu(19.02,p=0.99) în(19.20,p=1.00) noduri.(19.40,p=1.00)
-[20.40-21.98] Dar care e locul uitat?
-    Dar(20.40,p=0.97) care(20.70,p=0.99) e(20.94,p=0.88) locul(21.08,p=1.00) uitat?(21.46,p=0.88)
-[22.36-23.90] Chiar blatul mesei.
-    Chiar(22.36,p=0.99) blatul(22.60,p=0.96) mesei.(23.16,p=0.98)
-[24.16-25.74] Priza stă ascunsă în el.
-    Priza(24.16,p=0.86) stă(24.52,p=0.93) ascunsă(24.72,p=0.79) în(25.22,p=0.99) el.(25.38,p=0.99)
-[26.22-27.92] Iese doar când e nevoie.
-    Iese(26.22,p=0.92) doar(26.42,p=1.00) când(26.70,p=0.98) e(26.86,p=0.96) nevoie.(26.96,p=1.00)
-[27.92-30.12] Iar cablul căutat e cel de la ecran.
-    Iar(27.92,p=0.74) cablul(28.30,p=0.95) căutat(28.64,p=0.95) e(29.08,p=0.89) cel(29.16,p=0.99) de(29.32,p=1.00) la(29.44,p=1.00) ecran.(29.66,p=0.91)
-[30.42-32.90] Priza are mufă pentru ecran și mufă de internet.
-    Priza(30.42,p=0.78) are(30.66,p=0.99) mufă(30.86,p=0.78) pentru(31.12,p=1.00) ecran(31.46,p=0.97) și(31.78,p=0.97) mufă(31.92,p=0.98) de(32.22,p=1.00) internet.(32.46,p=0.81)
-[33.34-35.04] Plus două prize și porturi USB.
-    Plus(33.34,p=0.95) două(33.52,p=0.90) prize(33.80,p=0.99) și(34.06,p=0.99) porturi(34.20,p=0.99) USB.(34.56,p=0.99)
-[35.78-39.00] Trimite asta cuiva care caută cablul în fiecare dimineață.
-    Trimite(35.78,p=0.92) asta(36.08,p=0.99) cuiva(36.36,p=0.96) care(36.70,p=0.99) caută(36.94,p=0.97) cablul(37.34,p=0.99) în(37.72,p=1.00) fiecare(37.90,p=1.00) dimineață.(38.30,p=0.99)
-[39.30-41.60] Am ales-o atent pentru mesele de lucru.
-    Am(39.30,p=0.98) ales(39.44,p=0.99) -o(39.62,p=0.82) atent(39.78,p=0.78) pentru(40.16,p=0.91) mesele(40.50,p=0.99) de(40.94,p=1.00) lucru.(41.08,p=1.00)
-[42.14-45.16] Alege priza care iese din masă pe atentales.ro.
-    Alege(42.14,p=0.78) priza(42.46,p=0.99) care(42.78,p=0.98) iese(42.98,p=0.96) din(43.22,p=1.00) masă(43.46,p=0.99) pe(43.74,p=0.99) atentales(43.96,p=0.70) .ro.(44.46,p=0.97)
+    Masa(0.00,p=0.70) domnului(0.76,p=0.95) Radu(1.18,p=0.97) ascunde(1.42,p=0.96) un(1.80,p=0.99) loc(2.02,p=1.00) pe(2.18,p=0.99) care(2.38,p=1.00) nu(2.54,p=0.99) -l(2.74,p=0.73) folosește(2.92,p=0.73) nimeni(3.40,p=0.99)
+[ 3.96- 7.44] și un cablu pe care-l caută în fiecare dimineață.
+    și(3.96,p=0.41) un(4.32,p=0.98) cablu(4.60,p=0.82) pe(4.84,p=0.98) care(5.02,p=1.00) -l(5.16,p=0.83) caută(5.32,p=0.95) în(5.74,p=0.93) fiecare(5.92,p=0.99) dimineață.(6.30,p=0.98)
+[ 7.62- 8.54] Ora nouă.
+    Ora(7.62,p=0.64) nouă.(7.76,p=0.85)
+[ 8.82-10.74] Radu ridică prelungitorul de pe covor,
+    Radu(8.82,p=0.99) ridică(9.08,p=0.88) prelungitorul(9.44,p=0.90) de(10.14,p=1.00) pe(10.24,p=0.99) covor,(10.38,p=0.97)
+[10.98-14.84] firele de pe jos se calcă și se încurcă, ca lână a încălcită.
+    firele(10.98,p=0.97) de(11.24,p=1.00) pe(11.38,p=0.99) jos(11.56,p=0.99) se(11.68,p=0.99) calcă(11.94,p=0.99) și(12.26,p=0.98) se(12.40,p=0.99) încurcă,(12.58,p=0.99) ca(13.22,p=0.92) lână(13.40,p=0.85) a(13.70,p=0.23) încălcită.(13.90,p=0.87)
+[15.08-17.60] Apoi strânge cablurile lungi în bucle largi,
+    Apoi(15.08,p=0.99) strânge(15.44,p=0.94) cablurile(15.74,p=0.97) lungi(16.34,p=0.99) în(16.70,p=0.99) bucle(16.82,p=0.90) largi,(17.10,p=0.91)
+[17.78-20.12] ca furtunul din grădină, nu în noduri.
+    ca(17.78,p=1.00) furtunul(17.92,p=0.94) din(18.46,p=1.00) grădină,(18.66,p=0.95) nu(19.26,p=0.99) în(19.42,p=1.00) noduri.(19.64,p=1.00)
+[20.64-22.16] Dar care e locul uitat?
+    Dar(20.64,p=0.97) care(20.94,p=0.99) e(21.18,p=0.88) locul(21.32,p=1.00) uitat?(21.66,p=0.92)
+[22.60-24.14] Chiar blatul mesei.
+    Chiar(22.60,p=0.98) blatul(22.84,p=0.96) mesei.(23.40,p=0.97)
+[24.38-25.98] Priza stă ascunsă în el.
+    Priza(24.38,p=0.83) stă(24.78,p=0.96) ascunsă(24.94,p=0.81) în(25.44,p=0.99) el.(25.62,p=0.99)
+[26.46-27.90] Iese doar când e nevoie.
+    Iese(26.46,p=0.96) doar(26.64,p=1.00) când(26.94,p=0.98) e(27.10,p=0.95) nevoie.(27.20,p=1.00)
+[27.90-30.42] Iar cablul căutat e cel de la ecran.
+    Iar(27.90,p=0.72) cablul(28.54,p=0.96) căutat(28.86,p=0.91) e(29.30,p=0.90) cel(29.38,p=0.99) de(29.56,p=1.00) la(29.68,p=1.00) ecran.(29.88,p=0.92)
+[30.64-33.10] Priza are mufă pentru ecran și mufă de internet.
+    Priza(30.64,p=0.67) are(30.88,p=0.98) mufă(31.10,p=0.76) pentru(31.38,p=1.00) ecran(31.68,p=0.96) și(32.00,p=0.97) mufă(32.16,p=0.98) de(32.44,p=1.00) internet.(32.70,p=0.78)
+[33.56-35.26] Plus două prize și porturi USB.
+    Plus(33.56,p=0.95) două(33.74,p=0.92) prize(34.02,p=0.99) și(34.30,p=0.99) porturi(34.44,p=0.98) USB.(34.80,p=0.99)
+[36.00-39.24] Trimite asta cuiva care caută cablul în fiecare dimineață.
+    Trimite(36.00,p=0.93) asta(36.32,p=0.99) cuiva(36.60,p=0.96) care(36.92,p=0.98) caută(37.18,p=0.95) cablul(37.60,p=0.99) în(37.96,p=1.00) fiecare(38.14,p=1.00) dimineață.(38.52,p=1.00)
+[39.54-41.84] Am ales-o atent pentru mesele de lucru.
+    Am(39.54,p=0.98) ales(39.66,p=0.99) -o(39.86,p=0.94) atent(40.00,p=0.86) pentru(40.36,p=0.82) mesele(40.76,p=1.00) de(41.18,p=1.00) lucru.(41.32,p=1.00)
+[42.38-45.38] Alege priza care iese din masă pe atentales.ro.
+    Alege(42.38,p=0.74) priza(42.68,p=0.99) care(43.00,p=0.98) iese(43.20,p=0.98) din(43.46,p=1.00) masă(43.68,p=0.99) pe(43.98,p=0.99) atentales(44.18,p=0.70) .ro.(44.68,p=0.97)

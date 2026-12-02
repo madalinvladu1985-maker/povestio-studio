@@ -2,22 +2,14 @@
  "id": "AA_20261204_0800_PrizaRaduCablul",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.992,
- "probleme": [
-  {
-   "scris": "ghem",
-   "auzit": "gem",
-   "secunda": 13.64,
-   "p_min": 0.58,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 0.996,
+ "probleme": [],
  "de_ascultat": [
   {
    "cuvant": "și",
    "secunda": 3.96,
-   "p": 0.43
+   "p": 0.41
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
