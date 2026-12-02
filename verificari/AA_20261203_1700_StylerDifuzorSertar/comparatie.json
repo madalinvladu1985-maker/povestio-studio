@@ -1,0 +1,63 @@
+{
+ "id": "AA_20261203_1700_StylerDifuzorSertar",
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "voce_masculina": false,
+ "potrivire": 0.944,
+ "probleme": [
+  {
+   "scris": "sertar",
+   "auzit": "ser tari",
+   "secunda": 4.22,
+   "p_min": 0.39,
+   "blocheaza": true
+  },
+  {
+   "scris": "e",
+   "auzit": "i",
+   "secunda": 5.94,
+   "p_min": 0.68,
+   "blocheaza": false
+  },
+  {
+   "scris": "leoarca",
+   "auzit": "leuarcă,",
+   "secunda": 9.84,
+   "p_min": 0.73,
+   "blocheaza": false
+  },
+  {
+   "scris": "esarfa",
+   "auzit": "ieșarfă",
+   "secunda": 13.08,
+   "p_min": 0.78,
+   "blocheaza": false
+  },
+  {
+   "scris": "uzi",
+   "auzit": "usi",
+   "secunda": 18.88,
+   "p_min": 0.45,
+   "blocheaza": true
+  },
+  {
+   "scris": "sertar",
+   "auzit": "ser tari",
+   "secunda": 36.48,
+   "p_min": 0.02,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "și",
+   "secunda": 5.56,
+   "p": 0.41
+  },
+  {
+   "cuvant": "ud",
+   "secunda": 9.64,
+   "p": 0.19
+  }
+ ],
+ "verdict": "respins"
+}
