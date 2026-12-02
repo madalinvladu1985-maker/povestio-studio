@@ -1,0 +1,305 @@
+{
+ "id": "AA_20261205_1300_OndulatorMitCaldura",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mit vs adevăr pe formula câștigătoare: 2 mituri (căldura maximă, șuvița groasă) demontate cu fapte din fișă (temperatura după tipul de păr, cilindrul subțire pentru bucle spiralate) + locul uitat = inelul de agățare al cablului; ondulatorul doar în finalul studio",
+ "stare_emotionala": "curiozitate, apoi liniștea lucrului făcut fără grabă",
+ "produs": {
+  "handle": "ondulator-pentru-bucle-afro-cilindru-subtire",
+  "url": "https://atentales.ro/products/ondulator-pentru-bucle-afro-cilindru-subtire",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-pentru-bucle-afro-vlateo-cilindru-subtir-1.webp?v=1794145873",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-pentru-bucle-afro-vlateo-cilindru-subtir-1.webp?v=1794145873",
+  "fapte_din_fisa": [
+   "ondulator cilindric pentru bucle strânse și definite, de tip afro, și pentru volum",
+   "cilindrul subțire este potrivit pentru bucle spiralate, indiferent de lungimea părului",
+   "5 trepte de temperatură: 130 °C păr fin, 150 °C păr moale, 170 °C păr normal, 190 °C păr aspru, 210 °C păr foarte gros",
+   "cilindru din aluminiu cu înveliș ceramic, încălzire PTC, afișaj LED",
+   "cablu de 1,8 m rotativ la 360°, cu inel de agățare; oprire automată după o oră",
+   "în pachet: husă roz din catifea, 2 clame roz cu detaliu perlat, pieptene lat roz"
+  ]
+ },
+ "cta": {
+  "sus": "Caută ondulatorul subțire",
+  "categorie": "Ondulatoare",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-ondulatoare"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "13:00"
+ },
+ "tinta_caractere_voce": 470,
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 51207
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long dark brown hair in loose natural waves, wearing a mustard-yellow knitted sweater and small gold hoop earrings, sits on a small stool in a wide shot of a bright bathroom with soft pink tiles, looking puzzled at a plain unbranded slim pink curling wand she holds pointing up, away from her face; a round mirror, a folded towel, a small plant. Her whole body is visible and small in the bottom half of the image, seen from a distance; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.4,
+     1.22
+    ],
+    "la": [
+     0.52,
+     0.42,
+     1.1
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Bucle mici =\n*căldură maximă?*",
+   "marime_ecran": 88,
+   "efect": "intrebari",
+   "efect_poz": [
+    690,
+    820
+   ],
+   "voce": "Buclele mici nu cer căldură maximă. Iar pe cablu e un inel uitat.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A cozy warm kitchen corner: a small oven with a tray of cookies, an oven knob turned only halfway, a cream tea towel and a wooden spoon on the counter. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.02
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Mai cald,\n*buclă mai bună?*",
+   "marime_ecran": 96,
+   "etichete": [
+    {
+     "text": "Fals. Nu coci totul la maxim",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Mit. Mai cald, buclă mai bună. Fals. Ca la cuptor. Nu coci totul la maxim.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long dark brown hair in loose natural waves, wearing a mustard-yellow knitted sweater and small gold hoop earrings, is a small figure in a wide shot of a bedroom, sitting at a dresser with a round mirror, calmly holding a plain slim pink curling wand down and away from her, looking at a small glowing dial on it; soft daylight from a window. Her whole body is visible and small in the bottom half of the image, seen from a distance; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.4,
+     1.22
+    ],
+    "la": [
+     0.48,
+     0.42,
+     1.1
+    ]
+   },
+   "eticheta": "ADEVĂR",
+   "culoare_eticheta": "teal",
+   "ecran": "Păr fin:\n*130 de grade*",
+   "marime_ecran": 100,
+   "etichete": [
+    {
+     "text": "Maximul, doar la părul foarte gros",
+     "x": 540,
+     "y": 520,
+     "latime": 780,
+     "accent": true
+    }
+   ],
+   "voce": "Păr fin? O sută treizeci de grade. Maximul e doar pentru părul foarte gros.",
+   "subtitlu": "Păr fin? 130 de grade. Maximul e doar pentru părul foarte gros.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. Close view of several thin neat sections of long dark brown hair separated with plain pink clips on a cream towel, next to a plain slim pink curling wand lying flat and a wide-tooth pink comb. No face. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.6,
+     0.62,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.06
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "albastru",
+   "ecran": "Șuvițe\n*subțiri*",
+   "marime_ecran": 100,
+   "etichete": [
+    {
+     "text": "Așa ies buclele spiralate",
+     "x": 540,
+     "y": 520,
+     "latime": 700,
+     "accent": true
+    }
+   ],
+   "voce": "Mit. Șuvița groasă merge mai repede. Fals. Șuvițe subțiri. Așa ies spiralate.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A plain unbranded slim pink curling wand hanging by a small ring at the end of its cable from a simple wall hook next to a round mirror in a tidy bathroom, a folded cream towel on a shelf below. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.24
+    ]
+   },
+   "eticheta": "LOCUL UITAT",
+   "culoare_eticheta": "coral",
+   "ecran": "Inelul\n*de pe cablu*",
+   "marime_ecran": 96,
+   "etichete": [
+    {
+     "text": "După ce se răcește, stă agățat",
+     "x": 540,
+     "y": 520,
+     "latime": 760,
+     "accent": true
+    }
+   ],
+   "voce": "Dar inelul? E la capătul cablului. După ce se răcește, ondulatorul stă agățat.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A cozy living room corner on a winter afternoon: a small wrapped present with a teal ribbon on a cream sofa, a lit fir tree with warm fairy lights and a mug of hot chocolate on a side table. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui dă la maxim*",
+   "marime_ecran": 84,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Trimite asta cuiva care crede că buclele cer căldură maximă. Le-am ales atent, pentru cadouri.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Căldura potrivită,\n*bucle spiralate*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută ondulatorul subțire",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege ondulatorul subțire pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Ondulatorul din clip",
+    "fapte": [
+     "5 trepte",
+     "cablu de 1,8 m",
+     "husă și 2 clame"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege ondulatorul subțire pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie ~32 de ani, păr lung castaniu-închis ondulat natural, pulover galben-muștar, cercei mici aurii",
+ "varianta": {
+  "hook_tip": "mit_adevar",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-ondulatoare",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "sora sau prietena cu păr ondulat natural",
+  "unghi": "mit vs adevăr pe formula câștigătoare: 2 mituri (căldura maximă, șuvița groasă) demontate cu fapte din fișă (temperatura după tipul de păr, cilindrul subțire pentru bucle spiralate) + locul uitat = inelul de agățare al cablului; ondulatorul doar în finalul studio",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Mit: buclele mici cer căldură maximă. Fals. 🌀 Alege ondulatorul subțire pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#ondulator #buclemici #cadoupentruea #cadouridecraciun #atentales"
+  },
+  "instagram": {
+   "text": "Salvează pentru când îți faci bucle mici. 🌀\nTemperatura se alege după păr: 130 °C pentru păr fin, treapta de 210 °C doar pentru părul foarte gros.\nȘuvițe subțiri, rulate pe cilindrul subțire, pentru bucle spiralate.\nIar după ce se răcește, ondulatorul stă agățat de inelul de la capătul cablului.\nAlege ondulatorul subțire pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#ondulator #buclemici #cadoupentruea #cadouridecraciun #atentales"
+  },
+  "facebook": {
+   "text": "Buclele mici nu cer căldură maximă. 🌀\n1. Mit: mai cald, buclă mai bună. Fals. Temperatura se alege după păr. Ca la cuptor: nu coci totul la maxim.\n2. Păr fin? 130 °C. Treapta de 210 °C e pentru părul foarte gros.\n3. Mit: șuvița groasă merge mai repede. Fals. Șuvițe subțiri, rulate pe cilindrul subțire, pentru bucle spiralate.\nȘi locul uitat: inelul de la capătul cablului. După ce se răcește, ondulatorul stă agățat.\nOndulatorul din clip are 5 trepte de temperatură, cablu rotativ de 1,8 m și vine cu husă din catifea, 2 clame și un pieptene lat. Un cadou pentru sora sau prietena ta.\nAlege ondulatorul subțire pe AtentAles.ro: https://atentales.ro/collections/par-ondulatoare?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1300_OndulatorMitCaldura\nConținut realizat cu ajutorul AI.\n#ondulator #buclemici #cadoupentruea #cadouridecraciun #atentales"
+  },
+  "threads": {
+   "text": "Întrebare sinceră: voi pe ce treaptă vă faceți buclele? 🌀 Pe ondulatorul din clip, 130 °C e pentru păr fin, iar maximul doar pentru părul foarte gros.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Mit sau adevăr: buclele mici cer căldură maximă? (și inelul uitat de pe cablu)",
+   "descriere": "Cum faci bucle mici cu ondulatorul fără căldură maximă: temperatura după tipul de păr (130 °C pentru păr fin, 210 °C pentru păr foarte gros), șuvițe subțiri pe cilindrul subțire pentru bucle spiralate și inelul de agățare de la capătul cablului. Ondulator pentru bucle afro cu cilindru subțire, 5 trepte, afișaj LED, cablu rotativ de 1,8 m, husă din catifea, 2 clame și pieptene lat. Cadou de Crăciun pentru ea. Alege ondulatorul subțire pe AtentAles.ro: https://atentales.ro/collections/par-ondulatoare?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1300_OndulatorMitCaldura\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Bucle mici fără căldură maximă 🌀 Temperatura după păr (130 °C pentru păr fin), șuvițe subțiri pe cilindrul subțire. Ondulator cu 5 trepte, cablu de 1,8 m cu inel de agățare, husă și 2 clame. Alege ondulatorul subțire pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-ondulatoare?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1300_OndulatorMitCaldura"
+  },
+  "first_comment": "Ce alt mit despre bucle ai auzit? 🌀"
+ },
+ "titlu_scurt": "Bucle mici fără căldură maximă"
+}
