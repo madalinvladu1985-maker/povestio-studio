@@ -91,14 +91,14 @@
    "marime_ecran": 96,
    "etichete": [
     {
-     "text": "Ca un ghem de lână",
+     "text": "Ca lâna încâlcită",
      "x": 540,
      "y": 520,
      "latime": 660,
      "accent": true
     }
    ],
-   "voce": "Ora nouă. Radu ridică prelungitorul de pe covor. Firele de pe jos se calcă și se încurcă. Ca un ghem de lână.",
+   "voce": "Ora nouă. Radu ridică prelungitorul de pe covor. Firele de pe jos se calcă și se încurcă. Ca lâna încâlcită.",
    "pauza": 0.25,
    "decor": "hartie"
   },
