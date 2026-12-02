@@ -1,5 +1,5 @@
 # 05.12 08:00 prize (+TikTok) — formula câștigătoare 30.11 (obiectul pe care îl ai deja: prelungitorul + a doua buclă: încărcătorul de prisos), registru `lista_rapida` (3 · 2 · 1).
-STIL = "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. "
+STIL = "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. "
 PERS = "A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, "
 FIN = " The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark."
 JOS = " His whole body is visible and small in the bottom half of the image; his head is well below the empty top third."
@@ -12,15 +12,15 @@ CLIP = {'id': 'AA_20261205_0800_PrizaZeceMinute', 'data': '2026-12-05', 'ora': '
  'stare_txt': 'dimineața de lucru, nevoie de ordine', 'stare': 'ordine',
  'registru': 'lista_rapida', 'hook_tip': 'locul_ocupat', 'tinta': 530, 'voce_id': '0okaJWIq26j9LWMEOE8N',
  'personaj': 'bărbat ~38 de ani, păr scurt creț negru, barbă scurtă, pulover ruginiu',
- 'aspect': {'fundal_ai': {'model': 'fal-ai/flux/schnell', 'seed': 60533}, 'titlu_cutie': True, 'pasi_y': 1120},
+ 'aspect': {'fundal_ai': {'model': 'fal-ai/flux/schnell', 'seed': 81447}, 'titlu_cutie': True, 'pasi_y': 1120},
  'fapte': ['3 prize standard, putere nominală 2500 W', '2 porturi USB cu încărcare rapidă (5 / 9 / 12 V, 18 W)',
            'încărcare wireless de 15 W', 'se retrage complet în blat, pentru o suprafață curată',
            'montaj într-o gaură de 125 mm, în blaturi de 8–60 mm', 'cablu de 1,5 m', 'finisaj negru',
            'montajul conform instrucțiunilor; pentru conectarea la rețea se recomandă un electrician autorizat'],
  'scene': [
   {'tip': 'hook',
-   'ilustratie': STIL + PERS + "sits at a wooden home desk in a wide shot of a bright living room seen from a distance, looking with mild annoyance at a bulky plain unbranded power strip lying in the middle of the desk with several tangled cables; a coffee mug, a plant, morning winter light from a window." + JOS + FIN,
-   'ilustratie_personaj': False, 'camera': {'de': [0.55, 0.66, 1.26], 'la': [0.5, 0.6, 1.0]},
+   'ilustratie': STIL + PERS + "sits at a wooden home desk, drawn small and centered in a wide shot of a bright living room seen from a distance, looking with mild annoyance at a big plain unbranded white power strip lying in the middle of the desk with several tangled cables; a coffee mug, a plant, morning winter light from a window." + JOS + FIN,
+   'ilustratie_personaj': False, 'camera': {'de': [0.5, 0.4, 1.22], 'la': [0.5, 0.42, 1.1]},
    'eticheta': 'LOCUL OCUPAT', 'culoare_eticheta': 'coral',
    'ecran': 'Prelungitorul\n*care stă degeaba*', 'marime_ecran': 88, 'efect': 'intrebari', 'efect_poz': [690, 820],
    'voce': 'Prelungitorul de pe masă lucrează zece minute pe zi. Și ocupă locul toată ziua.',
@@ -44,14 +44,14 @@ CLIP = {'id': 'AA_20261205_0800_PrizaZeceMinute', 'data': '2026-12-05', 'ora': '
    'ilustratie_personaj': False, 'fara_personaj': True, 'camera': {'de': [0.6, 0.62, 1.3], 'la': [0.5, 0.64, 1.08]},
    'eticheta': '1', 'culoare_eticheta': 'coral', 'ecran': 'Priza\n*care coboară în blat*', 'marime_ecran': 92,
    'etichete': [{'text': 'Trei prize, două porturi USB', 'x': 540, 'y': 520, 'latime': 720, 'accent': True}],
-   'voce': 'Unu. Priza care coboară complet în blat. Trei prize și două porturi USB.',
+   'voce': 'Unu. Priza care coboară complet în blat. Are trei prize. Și două porturi USB.',
    'pauza': 0.2},
   {'tip': 'explica',
    'ilustratie': STIL + "Close view of a plain black smartphone lying flat on top of a small round black cylinder set into a wooden desk, a soft teal glow ring under the phone; no cables on the desk. No people." + OBIECT,
    'ilustratie_personaj': False, 'fara_personaj': True, 'camera': {'de': [0.5, 0.62, 1.0], 'la': [0.5, 0.64, 1.24]},
    'eticheta': 'ÎNCĂRCĂTORUL', 'culoare_eticheta': 'albastru', 'ecran': 'Telefonul\n*stă deasupra*', 'marime_ecran': 96,
    'etichete': [{'text': 'Încărcare fără fir, 15 W', 'x': 540, 'y': 520, 'latime': 640, 'accent': True}],
-   'voce': 'Iar încărcătorul de prisos? Pui telefonul compatibil deasupra. Se încarcă fără fir.',
+   'voce': 'Iar încărcătorul de telefon? Nu mai trebuie. Pui telefonul compatibil deasupra. Se încarcă fără fir.',
    'pauza': 0.2},
   {'tip': 'explica',
    'ilustratie': STIL + PERS + "leans back in his chair smiling at a clean wooden desk with only a coffee mug, a notebook and a plant, in a wide shot of a calm living room seen from a distance; a small decorated fir tree in the corner." + JOS + FIN,

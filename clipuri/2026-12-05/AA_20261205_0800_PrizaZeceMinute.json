@@ -35,7 +35,7 @@
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
-   "seed": 60533
+   "seed": 81447
   },
   "pasi_y": 1120,
   "titlu_cutie": true
@@ -43,18 +43,18 @@
  "scene": [
   {
    "tip": "hook",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, sits at a wooden home desk in a wide shot of a bright living room seen from a distance, looking with mild annoyance at a bulky plain unbranded power strip lying in the middle of the desk with several tangled cables; a coffee mug, a plant, morning winter light from a window. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, sits at a wooden home desk, drawn small and centered in a wide shot of a bright living room seen from a distance, looking with mild annoyance at a big plain unbranded white power strip lying in the middle of the desk with several tangled cables; a coffee mug, a plant, morning winter light from a window. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
-     0.55,
-     0.66,
-     1.26
+     0.5,
+     0.4,
+     1.22
     ],
     "la": [
      0.5,
-     0.6,
-     1.0
+     0.42,
+     1.1
     ]
    },
    "eticheta": "LOCUL OCUPAT",
@@ -72,7 +72,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, places a few rarely used cables and an old charger into an open wooden desk drawer, in a wide shot of the home office seen from a distance; the desk top is getting clearer; calm morning. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, places a few rarely used cables and an old charger into an open wooden desk drawer, in a wide shot of the home office seen from a distance; the desk top is getting clearer; calm morning. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -105,7 +105,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, sits at the desk in a wide shot seen from a distance, with a closed plain laptop placed near the edge of the desk, its short charging cable going straight down behind the desk, not across it; tidy and relaxed. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, sits at the desk in a wide shot seen from a distance, with a closed plain laptop placed near the edge of the desk, its short charging cable going straight down behind the desk, not across it; tidy and relaxed. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -138,7 +138,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. Close view of a clean wooden desk top with only a small round flush black cap set into the wood surface, almost invisible, next to a coffee mug and a small plant; no cables anywhere. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. Close view of a clean wooden desk top with only a small round flush black cap set into the wood surface, almost invisible, next to a coffee mug and a small plant; no cables anywhere. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "fara_personaj": true,
    "camera": {
@@ -166,13 +166,13 @@
      "accent": true
     }
    ],
-   "voce": "Unu. Priza care coboară complet în blat. Trei prize și două porturi USB.",
+   "voce": "Unu. Priza care coboară complet în blat. Are trei prize. Și două porturi USB.",
    "pauza": 0.2,
    "decor": "hartie"
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. Close view of a plain black smartphone lying flat on top of a small round black cylinder set into a wooden desk, a soft teal glow ring under the phone; no cables on the desk. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. Close view of a plain black smartphone lying flat on top of a small round black cylinder set into a wooden desk, a soft teal glow ring under the phone; no cables on the desk. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "fara_personaj": true,
    "camera": {
@@ -200,13 +200,13 @@
      "accent": true
     }
    ],
-   "voce": "Iar încărcătorul de prisos? Pui telefonul compatibil deasupra. Se încarcă fără fir.",
+   "voce": "Iar încărcătorul de telefon? Nu mai trebuie. Pui telefonul compatibil deasupra. Se încarcă fără fir.",
    "pauza": 0.2,
    "decor": "hartie"
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers screens with content, no monitors and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, leans back in his chair smiling at a clean wooden desk with only a coffee mug, a notebook and a plant, in a wide shot of a calm living room seen from a distance; a small decorated fir tree in the corner. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 38 with short curly black hair and a trimmed beard, wearing a rust-orange knitted sweater and dark jeans, leans back in his chair smiling at a clean wooden desk with only a coffee mug, a notebook and a plant, in a wide shot of a calm living room seen from a distance; a small decorated fir tree in the corner. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
