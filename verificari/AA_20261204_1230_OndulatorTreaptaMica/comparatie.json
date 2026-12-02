@@ -1,36 +1,69 @@
 {
  "id": "AA_20261204_1230_OndulatorTreaptaMica",
- "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
  "voce_masculina": false,
- "potrivire": 0.969,
+ "potrivire": 0.916,
  "probleme": [
+  {
+   "scris": "par uscat",
+   "auzit": "părul scat",
+   "secunda": 8.64,
+   "p_min": 0.78,
+   "blocheaza": false
+  },
+  {
+   "scris": "prinzi",
+   "auzit": "Prinții",
+   "secunda": 13.86,
+   "p_min": 0.84,
+   "blocheaza": false
+  },
   {
    "scris": "apesi",
    "auzit": "apești",
-   "secunda": 21.34,
-   "p_min": 0.91,
+   "secunda": 16.52,
+   "p_min": 0.96,
    "blocheaza": false
   },
   {
    "scris": "ca pasii",
    "auzit": "capa și",
-   "secunda": 26.88,
+   "secunda": 20.08,
    "p_min": 0.85,
    "blocheaza": false
   },
   {
    "scris": "",
-   "auzit": "3",
-   "secunda": 49.2,
+   "auzit": "2",
+   "secunda": 28.06,
    "p_min": 0.0,
    "blocheaza": true
+  },
+  {
+   "scris": "nefolosit",
+   "auzit": "nefolosită 3",
+   "secunda": 35.98,
+   "p_min": 0.7,
+   "blocheaza": false
+  },
+  {
+   "scris": "noi",
+   "auzit": "nu îi",
+   "secunda": 42.02,
+   "p_min": 0.66,
+   "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "n",
-   "secunda": 4.46,
-   "p": 0.32
+   "secunda": 3.38,
+   "p": 0.29
+  },
+  {
+   "cuvant": "3",
+   "secunda": 7.3,
+   "p": 0.44
   }
  ],
  "verdict": "respins"
