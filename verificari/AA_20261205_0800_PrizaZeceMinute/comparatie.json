@@ -2,35 +2,33 @@
  "id": "AA_20261205_0800_PrizaZeceMinute",
  "voce_id": "0okaJWIq26j9LWMEOE8N",
  "voce_masculina": true,
- "potrivire": 0.963,
+ "potrivire": 0.975,
  "probleme": [
   {
    "scris": "",
    "auzit": "2",
-   "secunda": 27.72,
+   "secunda": 26.88,
    "p_min": 0.0,
    "blocheaza": false
   },
   {
-   "scris": "prisos",
-   "auzit": "prizos?",
-   "secunda": 29.46,
-   "p_min": 0.74,
-   "blocheaza": true
-  },
-  {
    "scris": "",
    "auzit": "3",
-   "secunda": 34.4,
-   "p_min": 0.83,
+   "secunda": 34.34,
+   "p_min": 0.78,
    "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "3",
-   "secunda": 6.94,
-   "p": 0.42
+   "secunda": 6.96,
+   "p": 0.31
+  },
+  {
+   "cuvant": "nu",
+   "secunda": 28.84,
+   "p": 0.46
   }
  ],
  "verdict": "respins"
