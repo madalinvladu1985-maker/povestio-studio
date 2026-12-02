@@ -2,7 +2,7 @@
  "id": "AA_20261203_1700_StylerDifuzorSertar",
  "brand": "atentales",
  "versiune_motor": 4,
- "unghi_marketing": "formula câștigătoare 30.11 pe tonul prietenei: piesa uitată = difuzorul cu degețele din sertar; sfaturi de uscare (prosop, distanță, mișcare); stylerul doar în finalul studio; cadou pentru prietena cu bucle",
+ "unghi_marketing": "formula câștigătoare 30.11 pe tonul prietenei: piesa uitată = difuzorul cu degețele din dulap; sfaturi de uscare (prosop, distanță, mișcare); stylerul doar în finalul studio; cadou pentru prietena cu bucle",
  "stare_emotionala": "confidență între prietene, apoi bucuria cadoului",
  "produs": {
   "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
@@ -57,14 +57,14 @@
    },
    "eticheta": "ascultă-mă",
    "culoare_eticheta": "coral",
-   "ecran": "Piesa cu degețele\n*stă în sertar*",
+   "ecran": "Piesa cu degețele\n*stă în dulap*",
    "marime_ecran": 86,
    "efect": "intrebari",
    "efect_poz": [
     690,
     820
    ],
-   "voce": "Ascultă-mă. Uscătorul tău are o piesă cu degețele. Și stă în sertar de când l-ai luat. Și nu e o piesă de rezervă.",
+   "voce": "Ascultă-mă. Uscătorul tău are o piesă cu degețele. Și stă uitată în dulap de când l-ai luat. Și nu e o piesă de rezervă.",
    "pauza": 0.3,
    "decor": "hartie"
   },
@@ -97,7 +97,7 @@
      "accent": true
     }
    ],
-   "voce": "Primul. Nu usca părul ud leoarcă. Întâi îl storci ușor în prosop. Ca pe o eșarfă de lână.",
+   "voce": "Primul. Nu usca părul când încă picură. Întâi îl storci ușor în prosop. Ca pe o eșarfă de lână.",
    "pauza": 0.25,
    "decor": "hartie"
   },
@@ -123,14 +123,14 @@
    "marime_ecran": 86,
    "etichete": [
     {
-     "text": "ca atunci când uzi florile",
+     "text": "ca la udatul florilor",
      "x": 540,
      "y": 520,
      "latime": 680,
      "accent": true
     }
    ],
-   "voce": "Apoi. Ții uscătorul la o palmă de păr. Și îl miști mereu. Ca atunci când uzi florile.",
+   "voce": "Apoi. Ții uscătorul la o palmă de păr. Și îl miști mereu. Ca la udatul florilor.",
    "pauza": 0.25,
    "decor": "hartie"
   },
@@ -228,14 +228,14 @@
     540,
     860
    ],
-   "voce": "Trimite asta prietenei la care piesa cu degețele stă în sertar. Noi l-am căutat atent. Tu doar îl pui sub brad.",
+   "voce": "Trimite asta prietenei la care piesa cu degețele stă uitată în dulap. Noi l-am căutat atent. Tu doar îl pui sub brad.",
    "pauza": 0.3,
    "decor": "hartie"
   },
   {
    "tip": "cta",
    "decor": "hartie",
-   "ecran": "Buclele tale,\n*fără sertar*",
+   "ecran": "Piesa uitată,\n*scoasă din dulap*",
    "marime_ecran": 80,
    "produs": {
     "x": 540,
@@ -273,31 +273,31 @@
   "stil": "poveste_ilustrata",
   "stare": "confidenta",
   "avatar": "prietena care dă un pont pentru cadoul unei prietene cu bucle",
-  "unghi": "formula câștigătoare 30.11 pe tonul prietenei: piesa uitată = difuzorul cu degețele din sertar; sfaturi de uscare (prosop, distanță, mișcare); stylerul doar în finalul studio; cadou pentru prietena cu bucle",
+  "unghi": "formula câștigătoare 30.11 pe tonul prietenei: piesa uitată = difuzorul cu degețele din dulap; sfaturi de uscare (prosop, distanță, mișcare); stylerul doar în finalul studio; cadou pentru prietena cu bucle",
   "registru": "prietena"
  },
  "platforme": {
   "tiktok": {
-   "text": "Câte dintre voi au difuzorul în sertar de când au luat uscătorul? 🙋‍♀️ Pontul e în clip. Alege stylerul cu difuzor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
+   "text": "Câte dintre voi au difuzorul în dulap de când au luat uscătorul? 🙋‍♀️ Pontul e în clip. Alege stylerul cu difuzor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
   },
   "instagram": {
-   "text": "ascultă-mă 👀 piesa cu degețele de la uscător nu e de decor. e difuzorul. ții buclele în el ca într-o palmă și aerul le usucă fără să le răsfire. a ta tot în sertar stă?\nAlege stylerul cu difuzor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
+   "text": "ascultă-mă 👀 piesa cu degețele de la uscător nu e de decor. e difuzorul. ții buclele în el ca într-o palmă și aerul le usucă fără să le răsfire. a ta tot în dulap stă?\nAlege stylerul cu difuzor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
   },
   "facebook": {
-   "text": "Uscătorul tău are o piesă cu degețele. Și stă în sertar de când l-ai luat. 💇‍♀️\n1. Întâi storci părul în prosop. Ca pe o eșarfă de lână, fără să freci.\n2. Ții uscătorul la o palmă de păr și îl miști mereu.\n3. Piesa uitată: difuzorul. E pentru bucle, le usucă fără să le răsfire.\nStylerul din clip are șapte accesorii, printre ele difuzorul pentru bucle și o duză pentru netezire. Un cadou pentru prietena cu bucle.\nAlege stylerul cu difuzor pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
+   "text": "Uscătorul tău are o piesă cu degețele. Și stă în dulap de când l-ai luat. 💇‍♀️\n1. Întâi storci părul în prosop. Ca pe o eșarfă de lână, fără să freci.\n2. Ții uscătorul la o palmă de păr și îl miști mereu.\n3. Piesa uitată: difuzorul. E pentru bucle, le usucă fără să le răsfire.\nStylerul din clip are șapte accesorii, printre ele difuzorul pentru bucle și o duză pentru netezire. Un cadou pentru prietena cu bucle.\nAlege stylerul cu difuzor pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
   },
   "threads": {
-   "text": "Piesa aia cu degețele care vine la uscător. Tu ai folosit-o vreodată sau stă și la tine în sertar? 👇\nConținut realizat cu ajutorul AI."
+   "text": "Piesa aia cu degețele care vine la uscător. Tu ai folosit-o vreodată sau stă și la tine în dulap? 👇\nConținut realizat cu ajutorul AI."
   },
   "youtube": {
    "titlu": "Piesa de la uscător pe care aproape nimeni nu o folosește: difuzorul pentru bucle",
-   "descriere": "Cum usuci părul creț acasă: storci în prosop, ții uscătorul la o palmă și folosești difuzorul, piesa cu degețele pe care aproape nimeni nu o scoate din sertar. Styler și uscător 7 în 1, 1400 W, șapte accesorii: difuzor pentru bucle, duză pentru netezire, perie rotundă, două capete de ondulare. Cadou de Crăciun pentru prietena cu bucle. Alege stylerul cu difuzor pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar\nConținut realizat cu ajutorul AI."
+   "descriere": "Cum usuci părul creț acasă: storci în prosop, ții uscătorul la o palmă și folosești difuzorul, piesa cu degețele pe care aproape nimeni nu o scoate din dulap. Styler și uscător 7 în 1, 1400 W, șapte accesorii: difuzor pentru bucle, duză pentru netezire, perie rotundă, două capete de ondulare. Cadou de Crăciun pentru prietena cu bucle. Alege stylerul cu difuzor pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar\nConținut realizat cu ajutorul AI."
   },
   "pinterest": {
    "text": "Piesa cu degețele de la uscător: difuzorul pentru bucle 💇‍♀️ Styler și uscător 7 în 1 cu șapte accesorii, cadou pentru prietena cu bucle. Alege stylerul cu difuzor pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
    "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar"
   },
-  "first_comment": "Etichetează prietena cu bucle care are difuzorul în sertar. 👇"
+  "first_comment": "Etichetează prietena cu bucle care are difuzorul în dulap. 👇"
  },
- "titlu_scurt": "Piesa cu degețele din sertar"
+ "titlu_scurt": "Piesa cu degețele din dulap"
 }
