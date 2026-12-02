@@ -1,0 +1,37 @@
+{
+ "id": "AA_20261204_1230_OndulatorTreaptaMica",
+ "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "voce_masculina": false,
+ "potrivire": 0.969,
+ "probleme": [
+  {
+   "scris": "apesi",
+   "auzit": "apești",
+   "secunda": 21.34,
+   "p_min": 0.91,
+   "blocheaza": false
+  },
+  {
+   "scris": "ca pasii",
+   "auzit": "capa și",
+   "secunda": 26.88,
+   "p_min": 0.85,
+   "blocheaza": false
+  },
+  {
+   "scris": "",
+   "auzit": "3",
+   "secunda": 49.2,
+   "p_min": 0.0,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "n",
+   "secunda": 4.46,
+   "p": 0.32
+  }
+ ],
+ "verdict": "respins"
+}
