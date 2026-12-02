@@ -1,0 +1,303 @@
+{
+ "id": "AA_20261204_1900_PlacaButonulBlocat",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "formula câștigătoare 30.11 pe registrul specialist: butonul uitat (blocarea plăcilor, din fișă) + piesa uitată (cele 2 clame pentru secționare, din setul cadou); sfaturi de bun-simț (păr uscat și pieptănat, o singură trecere lentă, lucrezi pe bucăți); placa doar în finalul studio; cadoul pentru soție",
+ "stare_emotionala": "liniștea de seară, apoi mândria lucrului bine făcut",
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "fapte_din_fisa": [
+   "plăci din aluminiu de 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere",
+   "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+   "încălzire PTC în aproximativ 100–130 de secunde; oprire automată după 60 de minute",
+   "cablu de 2,5 m rotativ la 360°",
+   "buton de blocare a plăcilor, pentru depozitare compactă",
+   "set cadou: husă roz din catifea, două clame profesionale pentru secționare, un elastic de păr",
+   "roz pudrat cu accente aurii"
+  ]
+ },
+ "cta": {
+  "sus": "Caută placa cu set cadou",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-04",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 601,
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 52817
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, sits on a small upholstered bench in a wide shot of a calm bathroom with teal tiles seen from a distance, holding a plain unbranded pink flat hair straightener with wide plates and looking with curiosity at a small slider on its side; a round mirror, a towel, a warm evening lamp. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.55,
+     0.66,
+     1.26
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "eticheta": "BUTONUL UITAT",
+   "culoare_eticheta": "coral",
+   "ecran": "Placa și\n*butonul neapăsat*",
+   "marime_ecran": 88,
+   "efect": "intrebari",
+   "efect_poz": [
+    690,
+    820
+   ],
+   "voce": "Placa ta are un buton pe care aproape nimeni nu-l apasă. Și două clame care nu ies niciodată din cutie.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, sits in an armchair in a wide shot of a cozy living room seen from a distance, calmly brushing her completely dry straight hair with a plain wooden paddle brush; a folded cream blanket, a window with a winter evening sky. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.62,
+     1.22
+    ]
+   },
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Uscat\n*și pieptănat*",
+   "marime_ecran": 100,
+   "etichete": [
+    {
+     "text": "Ca fața de masă întinsă",
+     "x": 540,
+     "y": 520,
+     "latime": 680,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Părul complet uscat și pieptănat. Abia apoi placa. Ca o față de masă întinsă înainte de călcat.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, stands in front of a vanity mirror in a wide shot of a bedroom seen from a distance, slowly gliding a plain pink flat hair straightener down one section of her hair, held away from her face; relaxed and focused; soft fairy lights. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.48,
+     0.62,
+     1.25
+    ],
+    "la": [
+     0.52,
+     0.58,
+     1.02
+    ]
+   },
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "O trecere.\n*Lentă.*",
+   "marime_ecran": 100,
+   "etichete": [
+    {
+     "text": "Nu de zece ori pe același loc",
+     "x": 540,
+     "y": 520,
+     "latime": 760,
+     "accent": true
+    }
+   ],
+   "voce": "Al doilea. Placa alunecă lent. O dată. Nu treci de zece ori pe același loc.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. Close view of a hand sliding a small lock switch on the side of a closed plain unbranded pink flat hair straightener, its two wide plates pressed together, lying on a cream towel next to a small soft pink velvet pouch. No face. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.6,
+     0.62,
+     1.3
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.08
+    ]
+   },
+   "eticheta": "BUTONUL",
+   "culoare_eticheta": "coral",
+   "ecran": "Blocarea\n*plăcilor*",
+   "marime_ecran": 96,
+   "etichete": [
+    {
+     "text": "Intră strânsă în husă",
+     "x": 540,
+     "y": 520,
+     "latime": 620,
+     "accent": true
+    }
+   ],
+   "voce": "Dar știi care e butonul? Blocarea plăcilor. Le ține lipite. Placa intră strânsă în husă.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, sits on a stool in a wide shot of a bedroom seen from a distance, her hair divided into sections, two plain pink hair clips holding the upper sections on top of her head, smiling calmly; a pink flat iron rests switched off on a dresser. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.24
+    ]
+   },
+   "eticheta": "PIESA UITATĂ",
+   "culoare_eticheta": "albastru",
+   "ecran": "Cele două\n*clame din cutie*",
+   "marime_ecran": 92,
+   "etichete": [
+    {
+     "text": "Lucrezi pe bucăți, de jos în sus",
+     "x": 540,
+     "y": 520,
+     "latime": 760,
+     "accent": true
+    }
+   ],
+   "voce": "Iar cele două clame? Nu sunt de decor. Prinzi sus părul de deasupra. Lucrezi pe bucăți. De jos în sus.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A cozy living room corner at Christmas evening: a small wrapped present with a coral ribbon on an armchair next to a lit fir tree with warm fairy lights and a mug of tea on a side table. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui caută cadoul*",
+   "marime_ecran": 84,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Trimite asta cuiva care are pe placă un buton pe care nu-l apasă. La Atent Ales am ales-o cu tot setul.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Butonul apăsat,\n*clamele folosite*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută placa cu set cadou",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege placa cu set cadou pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Placa din clip",
+    "fapte": [
+     "plăci late",
+     "7 trepte",
+     "2 clame"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   },
+   "subtitlu": "Alege placa cu set cadou pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie ~45 de ani, păr drept castaniu-închis până la umeri, cardigan verde-salvie, cercei mici cu perle",
+ "varianta": {
+  "hook_tip": "buton_uitat",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "liniste",
+  "avatar": "soțul care nu știe ce să-i ia soției",
+  "unghi": "formula câștigătoare 30.11 pe registrul specialist: butonul uitat (blocarea plăcilor, din fișă) + piesa uitată (cele 2 clame pentru secționare, din setul cadou); sfaturi de bun-simț (păr uscat și pieptănat, o singură trecere lentă, lucrezi pe bucăți); placa doar în finalul studio; cadoul pentru soție",
+  "registru": "specialist"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "2 clame în cutia plăcii. La ce sunt bune? 💁‍♀️ Răspunsul e în clip. Alege placa cu set cadou pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#placadepar #pardrept #cadoupentrusotie #cadouridecraciun #atentales"
+  },
+  "instagram": {
+   "text": "Înainte: placa trecută de zece ori pe aceeași bucată, clamele uitate în cutie. 💁‍♀️\nAcum: păr uscat și pieptănat, o trecere lentă, lucrezi pe bucăți de jos în sus.\nIar la final apeși butonul de blocare și placa intră strânsă în husa de catifea.\nAlege placa cu set cadou pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#placadepar #pardrept #cadoupentrusotie #cadouridecraciun #atentales"
+  },
+  "facebook": {
+   "text": "Placa ta are un buton pe care aproape nimeni nu-l apasă. 💁‍♀️\n1. Părul complet uscat și pieptănat. Abia apoi placa. Ca o față de masă întinsă înainte de călcat.\n2. O singură trecere, lentă. Nu de zece ori pe același loc.\n3. Butonul uitat: blocarea plăcilor. Le ține lipite, iar placa intră strânsă în husă.\nȘi piesa uitată: cele două clame din set. Prinzi sus părul de deasupra și lucrezi pe bucăți, de jos în sus.\nPlaca din clip are plăci late de 100 × 45 mm, 7 trepte pe ecran și vine cu husă de catifea, 2 clame și un elastic. Un cadou pentru soția ta.\nAlege placa cu set cadou pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1900_PlacaButonulBlocat\nConținut realizat cu ajutorul AI.\n#placadepar #pardrept #cadoupentrusotie #cadouridecraciun #atentales"
+  },
+  "threads": {
+   "text": "Părerea mea: clamele din setul plăcii nu sunt un bonus. Sunt jumătate din treabă. Prinzi sus părul și lucrezi pe bucăți, de jos în sus. Voi cum faceți? 🙈\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Butonul de pe placa de păr pe care aproape nimeni nu-l apasă (și cele 2 clame din cutie)",
+   "descriere": "Cum folosești placa de păr fără grabă: păr complet uscat și pieptănat, o singură trecere lentă, lucru pe bucăți de jos în sus, cu clamele din set. Și butonul de blocare a plăcilor, pentru depozitare. Placă de păr cu plăci din aluminiu de 100 × 45 mm, afișaj LCD cu 7 trepte, cablu de 2,5 m rotativ, set cadou cu husă roz din catifea, 2 clame și un elastic. Cadou de Crăciun pentru soție. Alege placa cu set cadou pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1900_PlacaButonulBlocat\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Butonul de pe placa de păr pe care aproape nimeni nu-l apasă 💁‍♀️ Păr uscat și pieptănat, o trecere lentă, lucrezi pe bucăți cu cele 2 clame din set. Placă cu plăci late, 7 trepte, husă de catifea. Alege placa cu set cadou pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1900_PlacaButonulBlocat"
+  },
+  "first_comment": "Tu știai la ce e bun butonul mic de pe lateral? 💁‍♀️"
+ },
+ "titlu_scurt": "Butonul neapăsat de pe placă"
+}

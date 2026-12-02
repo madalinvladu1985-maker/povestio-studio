@@ -18,3 +18,7 @@ Registre (`studio.py registre`): 08:00 `poveste` · 12:30 `lista_rapida` · 17:0
 - IG/FB/YT/Threads/Pinterest: **08:00 · 13:00 · 19:00**; TikTok: **08:00 și 17:00** (TikTok-ul de 17:00 = clipul cadou de 19:00).
 - Mutat în Metricool: 02.12 PerieSetareaZero 17:00 → 19:00 (principala 451011026, Pinterest 451011049; TikTok rămâne 17:00); 03.12 PerieCapulUitat 12:30 → 13:00 (451011066 + 451011094); 03.12 StylerDifuzorSertar 17:00 → 19:00 (451011111 + 451011125; TikTok 450424938 rămâne 17:00); 04.12 OndulatorTreaptaMica 12:30 → 13:00 (451011145 + 451011172).
 - Rămâne pentru 04.12: **19:00 cadou (TikTok la 17:00)** — fișier `AA_20261204_1900_…`, registru `specialist`, voce Stela.
+
+## Rularea de 20:13 (02.12)
+- 19:00 cadou (TikTok 17:00) · `AA_20261204_1900_PlacaButonulBlocat` — placa LCD cu set cadou (ultima dată 01.12); registru `specialist`, hook `buton_uitat` („Placa ta are un buton pe care aproape nimeni nu-l apasă. Și două clame care nu ies niciodată din cutie.”) — butonul = blocarea plăcilor, piesa uitată = cele 2 clame de secționare (din fișă); avatar: soțul care caută cadou pentru soție; voce **Corina Ioana** (nu Stela: „punct RAW” la CTA pe 01.12; ultima Corina Ioana 02.12).
+- Respinse: perie ondulantă LCD 80230 — pozele de pe site arată o perie de ÎNDREPTAT (14 trepte, 1200 W, placă ceramică 65 × 130 mm) iar fișa spune perie ondulantă 80–230 °C, 60 W → nepotrivire, de semnalat lui Mădălin; ondulatorul afro — ar fi fost al doilea ondulator în aceeași zi (13:00 ondulatorul triplu).
