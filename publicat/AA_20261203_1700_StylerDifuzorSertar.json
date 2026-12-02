@@ -1,0 +1,64 @@
+{
+  "id": "AA_20261203_1700_StylerDifuzorSertar",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-03/AA_20261203_1700_StylerDifuzorSertar.json",
+  "programare": {
+    "data": "2026-12-03",
+    "ora": "17:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Câte dintre voi au difuzorul în sertar de când au luat uscătorul? 🙋‍♀️ Pontul e în clip. Alege stylerul cu difuzor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "instagram": {
+      "text": "ascultă-mă 👀 piesa cu degețele de la uscător nu e de decor. e difuzorul. ții buclele în el ca într-o palmă și aerul le usucă fără să le răsfire. a ta tot în sertar stă?\nAlege stylerul cu difuzor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "facebook": {
+      "text": "Uscătorul tău are o piesă cu degețele. Și stă în sertar de când l-ai luat. 💇‍♀️\n1. Întâi storci părul în prosop. Ca pe o eșarfă de lână, fără să freci.\n2. Ții uscătorul la o palmă de păr și îl miști mereu.\n3. Piesa uitată: difuzorul. E pentru bucle, le usucă fără să le răsfire.\nStylerul din clip are șapte accesorii, printre ele difuzorul pentru bucle și o duză pentru netezire. Un cadou pentru prietena cu bucle.\nAlege stylerul cu difuzor pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar\nConținut realizat cu ajutorul AI.\n#parcret #bucle #cadoupentruea #cadouridecraciun #atentales"
+    },
+    "threads": {
+      "text": "Piesa aia cu degețele care vine la uscător. Tu ai folosit-o vreodată sau stă și la tine în sertar? 👇\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Piesa de la uscător pe care aproape nimeni nu o folosește: difuzorul pentru bucle",
+      "descriere": "Cum usuci părul creț acasă: storci în prosop, ții uscătorul la o palmă și folosești difuzorul, piesa cu degețele pe care aproape nimeni nu o scoate din sertar. Styler și uscător 7 în 1, 1400 W, șapte accesorii: difuzor pentru bucle, duză pentru netezire, perie rotundă, două capete de ondulare. Cadou de Crăciun pentru prietena cu bucle. Alege stylerul cu difuzor pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Piesa cu degețele de la uscător: difuzorul pentru bucle 💇‍♀️ Styler și uscător 7 în 1 cu șapte accesorii, cadou pentru prietena cu bucle. Alege stylerul cu difuzor pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261203_1700_StylerDifuzorSertar"
+    },
+    "first_comment": "Etichetează prietena cu bucle care are difuzorul în sertar. 👇"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "fapte_din_fisa": [
+      "styler și uscător de păr 7 în 1, perie cu aer cald, 1400 W",
+      "accesorii interschimbabile: uscare, îndreptare, ondulare, volum",
+      "pachet: aparatul, 2 capete de ondulare (stânga și dreapta, efect Coandă), perie 2 în 1, perie rotundă pentru volum, difuzor pentru bucle, difuzor standard pentru uscare, duză pentru netezire",
+      "3 trepte de viteză, 3 trepte de temperatură",
+      "cablu 2 m",
+      "ambalaj potrivit pentru cadou"
+    ]
+  },
+  "actualizat": "2026-12-02T03:22:33+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 121 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 47.2,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261203_1700_StylerDifuzorSertar.mp4",
+    "jpg": "AA_20261203_1700_StylerDifuzorSertar.jpg",
+    "srt": "AA_20261203_1700_StylerDifuzorSertar.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_1700_StylerDifuzorSertar.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_1700_StylerDifuzorSertar.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-03/AA_20261203_1700_StylerDifuzorSertar.srt"
+}
