@@ -2,13 +2,13 @@
  "id": "AA_20261204_0800_PrizaRaduCablul",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.988,
+ "potrivire": 0.992,
  "probleme": [
   {
-   "scris": "sireturile",
-   "auzit": "și returile",
-   "secunda": 13.3,
-   "p_min": 0.93,
+   "scris": "ghem",
+   "auzit": "gem",
+   "secunda": 13.64,
+   "p_min": 0.58,
    "blocheaza": true
   }
  ],
@@ -16,7 +16,7 @@
   {
    "cuvant": "și",
    "secunda": 3.96,
-   "p": 0.47
+   "p": 0.43
   }
  ],
  "verdict": "respins"
