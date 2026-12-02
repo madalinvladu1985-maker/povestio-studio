@@ -24,13 +24,15 @@ main = {**baza, "text": pl["instagram"]["text"], "firstCommentText": pl.get("fir
         "youtubeData": {"title": pl["youtube"]["titlu"][:100], "type": "short", "privacy": "public", "tags": tags,
                         "category": "HOWTO_STYLE", "madeForKids": False, "isAiGeneratedContent": True},
         "threadsData": {}}
-tik = {**baza, "text": pl["tiktok"]["text"], "firstCommentText": "", "providers": [{"network": "tiktok"}],
+# 02.12 (Mădălin): TikTok are ora lui — clipul cadou de 19:00 iese pe TikTok la 17:00 (brand.json → program.ora_tiktok)
+ora_tik = prog.get("ora_tiktok", {}).get(ora, ora)
+tik = {**baza, "publicationDate": {"dateTime": f"{data}T{ora_tik}:00", "timezone": "Europe/Bucharest"}, "text": pl["tiktok"]["text"], "firstCommentText": "", "providers": [{"network": "tiktok"}],
        "tiktokData": {"title": s["titlu_scurt"][:90], "isAigc": True, "commercialContentOwnBrand": True,
                       "privacyOption": "PUBLIC_TO_EVERYONE"}}
 pin = {**baza, "text": pl["pinterest"]["text"][:500], "firstCommentText": "", "providers": [{"network": "pinterest"}],
        "pinterestData": {"boardId": "267823577779759925", "pinTitle": s["titlu_scurt"][:100], "pinLink": pl["pinterest"]["link"],
                          "pinNewFormat": True, "isAiGenerated": True, "isAiGeneratedPerson": False}}
 assert len(main["text"]) <= 500
-print(dt + "+02:00")
+print(dt + "+02:00" + (f"   (TikTok: {data}T{ora_tik}:00+02:00)" if cu_tiktok else ""))
 for p in [main] + ([tik] if cu_tiktok else []) + [pin]:
     print(json.dumps(p, ensure_ascii=False))

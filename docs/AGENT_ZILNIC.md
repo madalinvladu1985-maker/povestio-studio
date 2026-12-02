@@ -3,9 +3,10 @@
 ## ⭐ FORMULA CÂȘTIGĂTOARE + PROGRAMUL DIN 01.12 (Mădălin, 01.12) — are prioritate față de TOT restul documentului
 **De ce:** `AA_20261130_1200_UscatorButon` („Uscătorul tău are un buton pe care aproape nimeni nu-l apasă”) a trecut de **5.500 de vizualizări pe Facebook Reels** în ~24 h, când toate celelalte clipuri au ~200 pe Facebook, ~5–150 pe Instagram și 2–30 pe TikTok. Același clip a fost și primul pe Instagram (128 viz., 7 aprecieri — cele mai multe). Deci e conținutul, nu norocul.
 
-**PROGRAMUL: 3 clipuri pe zi = 1 priză + 2 cadouri: 08:00 prize · 12:30 cadou · 17:00 cadou** (`brand.json` → `program`; `studio.py buget`).
-- Instagram (REEL), Facebook (REEL), YouTube (short), Threads și Pinterest: toate 3.
-- **TikTok: doar 2 — 08:00 și 17:00**, ca postare Metricool separată, cu textul ei.
+**PROGRAMUL (Mădălin, 02.12): 3 clipuri pe zi = 1 priză + 2 cadouri: 08:00 prize · 13:00 cadou · 19:00 cadou** (`brand.json` → `program`; `studio.py buget`). Înlocuiește 08:00 · 12:30 · 17:00 din 01.12.
+- Instagram (REEL), Facebook (REEL), YouTube (short), Threads și Pinterest: toate 3, la 08:00, 13:00, 19:00.
+- **TikTok: doar 2 — la 08:00 (clipul prizei) și la 17:00 (clipul cadou de 19:00, pus pe TikTok cu 2 ore mai devreme)**, ca postare Metricool separată, cu textul ei. `scripts/metricool_postare.py <id> <v> 19:00` dă singur ora TikTok (17:00) din `program.ora_tiktok`.
+- Numele fișierelor folosesc slotul: `AA_<data>_1300_…`, `AA_<data>_1900_…` (clipurile deja făcute pentru 03.12 și 04.12 au rămas cu 1230/1700 în nume, dar sunt mutate în Metricool la 13:00 / 19:00).
 - Produse: prize = `casa-bucatarie-prize`; cadouri = DOAR cele 9 din `catalog/pool_cadouri.txt`. Nicio altă categorie (uscătorul NU intră — regula lui Mădălin). Nu repeta un produs mai devreme de 2 zile.
 
 **Formula (o urmezi la fiecare clip; modelele: `scripts/clipuri_compacte/AA_20261130_1200_UscatorButon.py` = originalul, `AA_20261201_1700_StylerButonUitat.py`, `AA_20261202_0800_PrizaPiesaUitata.py`, `AA_20261202_1230_PlacaTreaptaUitata.py`, `AA_20261202_1700_PerieSetareaZero.py`):**
