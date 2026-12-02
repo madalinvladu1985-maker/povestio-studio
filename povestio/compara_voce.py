@@ -117,6 +117,11 @@ def compara(id_: str):
         # — o cifră în plus, fără nimic scris în loc și cu încredere aproape zero, e doar transcriere
         if not scris and spus and all(re.fullmatch(r"\d+\.?", x[3]) and x[2] < 0.1 for x in spus):
             grav = False
+        # 02.12 seara: tot la clipurile-listă, Whisper pune „3.” lipit de cuvântul următor (34,34 s → „Trimite” la 34,46 s):
+        # o cifră în plus care „durează” sub 0,25 s n-a fost rostită (ar fi „trei” / „doi”) → doar transcriere
+        if (not scris and spus and j2 < len(auzit) and all(re.fullmatch(r"\d+\.?", x[3]) for x in spus)
+                and auzit[j2][1] - spus[0][1] < 0.25):
+            grav = False
         probleme.append({"scris": " ".join(asteptat[i1:i2]), "auzit": " ".join(x[3] for x in spus),
                          "secunda": spus[0][1] if spus else (auzit[j1 - 1][1] if j1 else 0), "p_min": round(p_min, 2),
                          "blocheaza": grav})

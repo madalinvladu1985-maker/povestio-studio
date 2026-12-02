@@ -66,7 +66,7 @@ CLIP = {'id': 'AA_20261204_1900_PlacaButonulBlocat', 'data': '2026-12-04', 'ora'
  'cta_voce': 'Alege placa cu husă și clame pe AtentAles.ro.', 'subtitlu_cta': 'Alege placa cu husă și clame pe AtentAles.ro.',
  'cta_eticheta': 'Placa din clip',
  'fapte_scurte': ['plăci late', '7 trepte', '2 clame'], 'cta_buton': 'Alege-o pe AtentAles.ro',
- 'text': 'Placa ta are un buton pe care aproape nimeni nu-l apasă. 💁‍♀️\n1. Părul complet uscat și pieptănat, abia apoi placa.\n2. O singură trecere, lentă. Nu de zece ori pe același loc.\n3. Butonul uitat: blocarea plăcilor. Placa intră strânsă în husă.\nȘi cele două clame din cutie: prinzi sus părul de deasupra și lucrezi pe bucăți, de jos în sus.\nUn cadou pentru soția ta. Alege placa cu husă și clame pe AtentAles.ro.',
+ 'text': 'Placa ta are un buton pe care aproape nimeni nu-l apasă. 💁‍♀️\n1. Părul complet uscat și pieptănat, abia apoi placa.\n2. O singură trecere, lentă. Nu de zece ori pe același loc.\n3. Butonul uitat: blocarea plăcilor. Placa intră strânsă în husă.\nȘi cele 2 clame din cutie: țin sus părul, lucrezi pe bucăți.\nUn cadou pentru soția ta. Alege placa cu husă și clame pe AtentAles.ro.',
  'texte': {
   'tiktok': '2 clame în cutia plăcii. La ce sunt bune? 💁‍♀️ Răspunsul e în clip. Alege placa cu husă și clame pe AtentAles.ro.',
   'instagram': 'Înainte: placa trecută de zece ori pe aceeași bucată, clamele uitate în cutie. 💁‍♀️\nAcum: păr uscat și pieptănat, o trecere lentă, lucrezi pe bucăți de jos în sus.\nIar la final apeși butonul de blocare și placa intră strânsă în husa de catifea.\nAlege placa cu husă și clame pe AtentAles.ro.',

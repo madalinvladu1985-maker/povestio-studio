@@ -64,7 +64,7 @@ CLIP = {'id': 'AA_20261205_0800_PrizaZeceMinute', 'data': '2026-12-05', 'ora': '
  'cta_voce': 'Alege priza care se ascunde pe AtentAles.ro.', 'subtitlu_cta': 'Alege priza care se ascunde pe AtentAles.ro.',
  'cta_eticheta': 'Priza din clip',
  'fapte_scurte': ['3 prize', '2 porturi USB', 'wireless 15 W'], 'cta_buton': 'Alege-o pe AtentAles.ro',
- 'text': 'Prelungitorul de pe masă lucrează zece minute pe zi. Și ocupă locul toată ziua. 🔌\n3. Ce nu folosești zilnic pleacă de pe masă.\n2. Laptopul stă aproape de priză, cablul nu traversează masa.\n1. Priza care coboară complet în blat: 3 prize și 2 porturi USB.\nIar încărcătorul de prisos: telefonul compatibil se încarcă pus deasupra, fără fir, la 15 W.\nAlege priza care se ascunde pe AtentAles.ro.',
+ 'text': 'Prelungitorul de pe masă lucrează zece minute pe zi. Și ocupă locul toată ziua. 🔌\n3. Ce nu folosești zilnic pleacă de pe masă.\n2. Laptopul stă aproape de priză, cablul nu traversează masa.\n1. Priza care coboară complet în blat: 3 prize și 2 porturi USB.\nIar telefonul compatibil se încarcă pus deasupra, fără fir.\nAlege priza care se ascunde pe AtentAles.ro.',
  'texte': {
   'tiktok': 'Zece minute pe zi lucrează prelungitorul. 🔌 Restul zilei îți ocupă masa. Alege priza care se ascunde pe AtentAles.ro.',
   'instagram': '🔌 Prelungitorul de pe masă: zece minute de lucru, o zi întreagă de loc ocupat.\n✅ Ce nu folosești zilnic, în sertar.\n✅ Cablul laptopului nu traversează masa.\n✅ Priza coboară în blat când nu-ți trebuie.\nAlege priza care se ascunde pe AtentAles.ro.',

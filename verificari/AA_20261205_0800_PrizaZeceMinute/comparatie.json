@@ -16,7 +16,7 @@
    "auzit": "3",
    "secunda": 34.34,
    "p_min": 0.78,
-   "blocheaza": true
+   "blocheaza": false
   }
  ],
  "de_ascultat": [
@@ -31,5 +31,5 @@
    "p": 0.46
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
