@@ -159,14 +159,14 @@
    "marime_ecran": 100,
    "etichete": [
     {
-     "text": "Așa ies buclele spiralate",
+     "text": "Puțin păr pe cilindru",
      "x": 540,
      "y": 520,
      "latime": 700,
      "accent": true
     }
    ],
-   "voce": "Mit. Șuvița groasă merge mai repede. Fals. Șuvițe subțiri. Așa ies spiralate.",
+   "voce": "Mit. Mult păr deodată merge mai repede. Fals. Puțin păr pe cilindru. Așa se fac spiralele.",
    "pauza": 0.2,
    "decor": "hartie"
   },
