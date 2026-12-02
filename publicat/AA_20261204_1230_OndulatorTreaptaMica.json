@@ -1,0 +1,67 @@
+{
+  "id": "AA_20261204_1230_OndulatorTreaptaMica",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-04/AA_20261204_1230_OndulatorTreaptaMica.json",
+  "programare": {
+    "data": "2026-12-04",
+    "ora": "12:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Ondulatorul tău are o treaptă pe care aproape nimeni n-o folosește. ✨\n3. Doar pe păr uscat și descâlcit.\n2. Apeși scurt, eliberezi, cobori spre vârfuri.\n1. Pornești de la treapta mică.\nAlege ondulatorul cu trei tuburi pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#ondulator #valuriinpar #secretsanta #cadouridecraciun #atentales"
+    },
+    "instagram": {
+      "text": "Salvează pentru prima dată când îți faci valuri mari acasă. ✨\nTreapta uitată: cea mică. Pornești de acolo și urci doar dacă e nevoie.\nȘi înainte de orice: păr uscat și descâlcit.\nPiesa uitată de pe ondulatorul din clip? Suportul metalic care ține tuburile ridicate de pe masă.\nUn cadou pentru colega de la Secret Santa. Alege ondulatorul cu trei tuburi pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#ondulator #valuriinpar #secretsanta #cadouridecraciun #atentales"
+    },
+    "facebook": {
+      "text": "Ondulatorul tău are o treaptă pe care aproape nimeni n-o folosește. ✨\n3. Doar pe păr uscat și descâlcit. Ca peretele înainte de vopsea.\n2. Prinzi șuvița puțin mai jos de rădăcină, apeși scurt, eliberezi și cobori spre vârfuri.\n1. Treapta uitată: cea mică. Pornești de acolo și urci doar dacă e nevoie.\nȘi piesa uitată: suportul metalic care ține tuburile ridicate. Iar ondulatorul din clip se oprește singur după 60 de minute fără folosire.\nUn cadou pentru colega de birou. Alege ondulatorul cu trei tuburi pe AtentAles.ro: https://atentales.ro/collections/par-ondulatoare?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1230_OndulatorTreaptaMica\nConținut realizat cu ajutorul AI.\n#ondulator #valuriinpar #secretsanta #cadouridecraciun #atentales"
+    },
+    "threads": {
+      "text": "Am impresia că toată lumea pornește ondulatorul direct pe treapta cea mai mare. 😄 Voi de la ce treaptă începeți? Sincer.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Treapta de pe ondulator pe care aproape nimeni n-o folosește (3 pași pentru valuri mari)",
+      "descriere": "Cum folosești un ondulator cu trei tuburi pentru valuri mari: păr uscat și descâlcit, șuvițe apăsate scurt și treapta de temperatură de la care pornești. Ondulator triplu cu tuburi de 25 mm, 5 trepte între 130 și 210 °C, suport metalic și oprire automată după 60 de minute. Idee de cadou pentru Secret Santa. Alege ondulatorul cu trei tuburi pe AtentAles.ro: https://atentales.ro/collections/par-ondulatoare?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1230_OndulatorTreaptaMica\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Treapta de pe ondulator pe care aproape nimeni n-o folosește ✨ Păr uscat și descâlcit, apeși scurt, pornești de la treapta mică. Ondulator cu trei tuburi de 25 mm, 5 trepte, suport metalic. Alege ondulatorul cu trei tuburi pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-ondulatoare?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1230_OndulatorTreaptaMica"
+    },
+    "first_comment": "Câte din 3 făceai deja? ✨"
+  },
+  "produs": {
+    "handle": "ondulator-triplu-profesional-bucle-lejere-tip-mermaid",
+    "url": "https://atentales.ro/products/ondulator-triplu-profesional-bucle-lejere-tip-mermaid",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+    "fapte_din_fisa": [
+      "ondulator cu trei tuburi de 25 mm, pentru valuri adânci (beach / mermaid waves)",
+      "5 trepte de temperatură, 130–210 °C, pe ecran LED; începi cu o treaptă mică și crești doar dacă e nevoie",
+      "se folosește pe păr uscat și descâlcit; prinzi șuvița la câțiva centimetri de scalp, apeși scurt, eliberezi, continui spre vârfuri",
+      "suport metalic care ține tuburile ridicate de pe suprafața de lucru",
+      "oprire automată după 60 de minute de neutilizare",
+      "cablu de 1,8 m rotativ la 360°",
+      "husă roz de depozitare, cutie de prezentare",
+      "roz pudrat cu detalii auriu-șampanie"
+    ]
+  },
+  "actualizat": "2026-12-02T13:23:43+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 107 cuvinte (ținta v3: 55–90).",
+    "12 secvențe de 5 cuvinte identice cu AA_20261202_1230_PlacaTreaptaUitata."
+  ],
+  "durata_s": 67.8,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261204_1230_OndulatorTreaptaMica.mp4",
+    "jpg": "AA_20261204_1230_OndulatorTreaptaMica.jpg",
+    "srt": "AA_20261204_1230_OndulatorTreaptaMica.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-04/AA_20261204_1230_OndulatorTreaptaMica.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-04/AA_20261204_1230_OndulatorTreaptaMica.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-04/AA_20261204_1230_OndulatorTreaptaMica.srt"
+}
