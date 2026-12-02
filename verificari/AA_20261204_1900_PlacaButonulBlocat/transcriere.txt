@@ -1,0 +1,20 @@
+[ 0.00- 6.80] Placa ta are un buton pe care aproape nimeni nu-l apasa, si doua clame care nu ies niciodata din cutie.
+    Placa(0.00,p=0.87) ta(0.72,p=0.89) are(1.04,p=0.98) un(1.28,p=0.99) buton(1.48,p=0.94) pe(1.78,p=0.98) care(1.96,p=1.00) aproape(2.14,p=0.99) nimeni(2.50,p=0.99) nu(2.82,p=0.99) -l(2.94,p=0.62) apasa,(3.10,p=0.96) si(3.78,p=0.94) doua(3.98,p=0.81) clame(4.30,p=0.94) care(4.58,p=0.95) nu(4.82,p=0.99) ies(4.96,p=0.97) niciodata(5.14,p=0.98) din(5.68,p=1.00) cutie.(5.90,p=0.98)
+[ 7.02- 9.72] Primul, parul complet uscat si pieptanat.
+    Primul,(7.02,p=0.87) parul(7.58,p=0.97) complet(8.02,p=1.00) uscat(8.38,p=0.99) si(8.80,p=0.98) pieptanat.(8.98,p=0.92)
+[10.00-13.84] Abia apoi placa, ca o fata de masa intinsa inainte de calcat.
+    Abia(10.00,p=0.98) apoi(10.24,p=0.86) placa,(10.56,p=0.87) ca(11.24,p=1.00) o(11.40,p=0.99) fata(11.58,p=0.98) de(11.78,p=1.00) masa(12.02,p=0.99) intinsa(12.28,p=0.92) inainte(12.84,p=0.95) de(13.14,p=0.99) calcat.(13.36,p=0.99)
+[14.36-18.80] Aldoilea, placa aluneca lent, odata, nu treci de 10 ori pe acelasi loc.
+    Aldoilea,(14.36,p=0.81) placa(15.04,p=0.98) aluneca(15.28,p=0.86) lent,(15.82,p=0.96) odata,(16.30,p=0.87) nu(16.80,p=0.99) treci(17.00,p=0.93) de(17.26,p=1.00) 10(17.50,p=0.94) ori(17.68,p=0.99) pe(17.90,p=0.98) acelasi(18.12,p=0.91) loc.(18.58,p=1.00)
+[19.30-24.70] Dar stii care e butonul? Blocarea placilor. Le tine lipite, placa intra stransa in husa.
+    Dar(19.30,p=0.98) stii(19.46,p=0.96) care(19.68,p=1.00) e(19.82,p=0.93) butonul?(19.92,p=0.99) Blocarea(20.68,p=0.78) placilor.(21.16,p=0.99) Le(21.80,p=0.99) tine(21.94,p=0.98) lipite,(22.18,p=0.99) placa(22.84,p=0.98) intra(23.14,p=0.62) stransa(23.44,p=0.85) in(23.82,p=0.98) husa.(24.06,p=0.92)
+[24.88-27.24] Iar cele doua clame nu sunt de decor.
+    Iar(24.88,p=0.99) cele(25.10,p=1.00) doua(25.34,p=0.91) clame(25.66,p=0.99) nu(26.10,p=0.74) sunt(26.46,p=0.99) de(26.66,p=1.00) decor.(26.94,p=1.00)
+[27.24-31.62] Prinzi sus parul de deasupra, lucrez pe bucati, de jos in sus.
+    Prinzi(27.24,p=0.42) sus(27.98,p=0.97) parul(28.22,p=0.92) de(28.56,p=0.99) deasupra,(28.70,p=0.98) lucrez(29.48,p=0.80) pe(29.74,p=1.00) bucati,(29.94,p=0.95) de(30.58,p=0.99) jos(30.70,p=0.98) in(30.88,p=0.64) sus.(31.16,p=0.99)
+[32.06-35.52] Trimite asta cuiva care are pe placa un buton pe care nu l-apasa.
+    Trimite(32.06,p=0.85) asta(32.42,p=0.99) cuiva(32.72,p=0.96) care(33.12,p=0.88) are(33.36,p=0.99) pe(33.54,p=0.99) placa(33.82,p=0.88) un(34.00,p=1.00) buton(34.18,p=0.90) pe(34.52,p=0.99) care(34.70,p=1.00) nu(34.84,p=1.00) l(34.96,p=0.32) -apasa.(35.10,p=0.93)
+[35.82-38.06] La Atent Ales am ales-o cu tot setul.
+    La(35.82,p=0.99) Atent(35.98,p=0.37) Ales(36.34,p=0.81) am(36.60,p=0.90) ales(36.80,p=0.98) -o(37.04,p=0.98) cu(37.12,p=1.00) tot(37.32,p=1.00) setul.(37.48,p=0.90)
+[38.54-41.54] Alege placa cu set cadou pe atentales.ro
+    Alege(38.54,p=0.77) placa(38.88,p=0.74) cu(39.16,p=1.00) set(39.36,p=0.99) cadou(39.60,p=0.73) pe(39.96,p=0.98) atentales(40.18,p=0.65) .ro(40.86,p=0.98)
