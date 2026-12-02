@@ -34,7 +34,7 @@
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
-   "seed": 52817
+   "seed": 73019
   },
   "pasi_y": 1120,
   "titlu_cutie": true
@@ -46,14 +46,14 @@
    "ilustratie_personaj": false,
    "camera": {
     "de": [
-     0.55,
-     0.66,
-     1.26
+     0.5,
+     0.4,
+     1.22
     ],
     "la": [
-     0.5,
-     0.6,
-     1.0
+     0.52,
+     0.42,
+     1.12
     ]
    },
    "eticheta": "BUTONUL UITAT",
@@ -76,13 +76,13 @@
    "camera": {
     "de": [
      0.5,
-     0.6,
-     1.0
+     0.42,
+     1.12
     ],
     "la": [
-     0.45,
-     0.62,
-     1.22
+     0.46,
+     0.4,
+     1.24
     ]
    },
    "eticheta": "1",
@@ -104,18 +104,18 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, stands in front of a vanity mirror in a wide shot of a bedroom seen from a distance, slowly gliding a plain pink flat hair straightener down one section of her hair, held away from her face; relaxed and focused; soft fairy lights. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, is a small figure seen from across a wide bedroom, standing at a dresser with a round mirror, slowly gliding a plain pink flat hair straightener down one section of her hair, held away from her face; relaxed and focused; soft fairy lights. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
      0.48,
-     0.62,
-     1.25
+     0.4,
+     1.22
     ],
     "la": [
      0.52,
-     0.58,
-     1.02
+     0.42,
+     1.08
     ]
    },
    "eticheta": "2",
@@ -171,12 +171,13 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 45 with straight shoulder-length dark brown hair, wearing a soft sage-green knitted cardigan over a cream top and small pearl earrings, sits on a stool in a wide shot of a bedroom seen from a distance, her hair divided into sections, two plain pink hair clips holding the upper sections on top of her head, smiling calmly; a pink flat iron rests switched off on a dresser. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. Close view of two plain soft pink hair sectioning clips and a pink hair elastic lying on a folded cream towel on a wooden dresser, next to a plain wooden paddle brush and a closed pink flat iron. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
+   "fara_personaj": true,
    "camera": {
     "de": [
      0.5,
-     0.6,
+     0.62,
      1.0
     ],
     "la": [
@@ -198,7 +199,7 @@
      "accent": true
     }
    ],
-   "voce": "Iar cele două clame? Nu sunt de decor. Prinzi sus părul de deasupra. Lucrezi pe bucăți. De jos în sus.",
+   "voce": "Iar cele două clame? Nu sunt de decor. Țin sus părul de deasupra. Și placa trece pe bucăți. De jos în sus.",
    "pauza": 0.2,
    "decor": "hartie"
   },
