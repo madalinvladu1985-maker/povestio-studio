@@ -34,7 +34,7 @@
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
-   "seed": 40412
+   "seed": 40977
   },
   "pasi_y": 1120,
   "titlu_cutie": true
@@ -42,7 +42,7 @@
  "scene": [
   {
    "tip": "hook",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A man of about 40 with short dark brown hair and a short neat dark beard, wearing a navy-blue knitted sweater over a light blue shirt and grey trousers, crouches next to a long wooden meeting table in a bright small office in the morning, lifting the edge of the table and looking under it with a puzzled face; on the floor under the table lies a tangle of plain cables and a plain power strip; a few chairs around the table, a coffee cup on the table. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A man of about 40 with short dark brown hair and a short neat dark beard, wearing a navy-blue knitted sweater over a light blue shirt and grey trousers, sits on a low stool next to a long wooden meeting table, in a wide shot of a bright small office seen from a distance, bending down to look under the table with a puzzled face; on the floor under the table lies a tangle of plain cables and a plain power strip; a coffee cup on the table. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -71,7 +71,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A man of about 40 with short dark brown hair and a short neat dark beard, wearing a navy-blue knitted sweater over a light blue shirt and grey trousers, stands in a small office and lifts a plain white power strip with its coiled cable from the carpet, placing it on a low cabinet against the wall; calm morning light, a meeting table nearby. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A man of about 40 with short dark brown hair and a short neat dark beard, wearing a navy-blue knitted sweater over a light blue shirt and grey trousers, sits on a low chair in a wide shot of a small office seen from a distance, holding on his lap a plain white power strip with a coiled cable, about to place it on a low cabinet next to him; calm morning light. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [

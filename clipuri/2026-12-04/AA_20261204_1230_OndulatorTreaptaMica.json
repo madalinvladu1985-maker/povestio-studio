@@ -31,11 +31,11 @@
   "ora": "12:30"
  },
  "tinta_caractere_voce": 580,
- "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
  "aspect": {
   "fundal_ai": {
    "model": "fal-ai/flux/schnell",
-   "seed": 12047
+   "seed": 12391
   },
   "pasi_y": 1120,
   "titlu_cutie": true
@@ -43,7 +43,7 @@
  "scene": [
   {
    "tip": "hook",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long wavy chestnut-brown hair, wearing a mustard-yellow turtleneck sweater and small gold hoop earrings, stands in a cozy bedroom in front of a tall mirror at midday, holding a plain unbranded pink hair waving iron with three barrels and looking with curiosity at the small buttons on its handle; a window with winter light, a small wrapped present on a dresser. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long wavy chestnut-brown hair, wearing a mustard-yellow turtleneck sweater and small gold hoop earrings, sits in a cozy armchair in a wide shot of a bedroom seen from a distance, holding a plain unbranded pink hair waving iron with three parallel barrels and looking with curiosity at the small buttons on its handle; a tall mirror, a window with winter light, a small wrapped present on a dresser. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -72,7 +72,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long wavy chestnut-brown hair, wearing a mustard-yellow turtleneck sweater and small gold hoop earrings, sits on the edge of a bed and gently combs her completely dry long wavy hair with a plain wide-tooth comb, calm and smiling; a plain pink hair tool rests switched off on a side table. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long wavy chestnut-brown hair, wearing a mustard-yellow turtleneck sweater and small gold hoop earrings, sits on the edge of a bed, in a wide shot of the bedroom seen from a distance, and gently combs her completely dry long wavy hair with a plain wide-tooth comb, calm and smiling; a plain pink hair tool rests switched off on a side table. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [
@@ -105,7 +105,7 @@
   },
   {
    "tip": "explica",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long wavy chestnut-brown hair, wearing a mustard-yellow turtleneck sweater and small gold hoop earrings, stands at a mirror holding one section of her hair between two fingers a short distance from the roots, a plain pink three-barrel waving iron in her other hand held away from her face; focused, cheerful; bedroom with fairy lights. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long wavy chestnut-brown hair, wearing a mustard-yellow turtleneck sweater and small gold hoop earrings, sits on a stool in front of a vanity mirror, in a wide shot of the bedroom seen from a distance, holding one section of her hair between two fingers a short distance from the roots, a plain pink three-barrel waving iron in her other hand held away from her face; focused, cheerful; bedroom with fairy lights. Her whole body is visible and small in the bottom half of the image; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "camera": {
     "de": [

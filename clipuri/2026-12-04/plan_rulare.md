@@ -1,6 +1,6 @@
 # Plan 04.12 (3 clipuri: 08:00 prize · 12:30 cadou · 17:00 cadou — programul din 01.12)
 
-Voci (`studio.py voci 2026-12-04 casa-bucatarie-prize par-perii-stylere par-perii-stylere`): Bogdan Gamaleț · Cristina Amza · Stela.
+Voci (`studio.py voci 2026-12-04 casa-bucatarie-prize par-perii-stylere par-perii-stylere`): Bogdan Gamaleț · Cristina Amza → **Gabriela** (Cristina Amza vorbește rar: 626 caractere = 68 s) · Stela.
 Registre (`studio.py registre`): 08:00 `poveste` · 12:30 `lista_rapida` · 17:00 `specialist`.
 
 ## Rularea de 15:13 (02.12)
