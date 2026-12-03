@@ -1,0 +1,139 @@
+{
+ "id": "AA_20261206_1000_PrizaCinciMufe",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "produsul întâi: masa pare goală, dar are 5 mufe sub capacul glisant (2 Schuko, 2 USB-A, 1 USB-C)",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+  "fapte_din_fisa": [
+   "priză încorporabilă în blat: 2 prize Schuko, 2 porturi USB-A și 1 port USB-C (2 A)",
+   "capac glisant anti-praf care acoperă prizele când nu le folosești",
+   "panou din aluminiu, cablu de 1,8 m; pentru birou, bucătărie sau masa de lucru"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "10:00"
+ },
+ "tinta_caractere_voce": 300,
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "inchis",
+   "ecran": "Pe masa asta\nsunt *cinci mufe.*\nLe vezi?",
+   "voce": "Pe masa asta sunt cinci mufe. Le vezi?",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0006-6856127250820030595.jpg?v=1795133468"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Tragi capacul.\n*Apar toate.*",
+   "eticheta": "Capac glisant",
+   "voce": "Tragi capacul. Și apar toate.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0008-6856127250820030595.jpg?v=1795133468"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Trei porturi:\n*2 USB-A și 1 USB-C.*",
+   "voce": "Trei porturi pentru încărcat telefonul.",
+   "subtitlu": "Trei porturi: 2 USB-A și 1 USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0007-6856127250820030595.jpg?v=1795133468"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Plus *2 prize*\npentru laptop.",
+   "voce": "Plus două prize. Pentru laptop sau monitor.",
+   "subtitlu": "Plus 2 prize. Pentru laptop sau monitor.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0005-6856127250820030595.jpg?v=1795133468"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Ai terminat?\n*Capacul la loc.*",
+   "voce": "Ai terminat? Tragi capacul la loc.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0009-6856127250820030595.jpg?v=1795133468"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468"
+   },
+   "ecran": "Masă curată.\n*Prize la îndemână.*",
+   "voce": "Alege priza cu capac glisant pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "2 prize Schuko",
+     "2 USB-A + USB-C",
+     "capac glisant"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ascuns_le_vezi",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "nevoie_de_ordine",
+  "avatar": "patronul de firmă mică sau omul care lucrează de acasă",
+  "unghi": "produsul întâi: masa pare goală, dar are 5 mufe sub capacul glisant (2 Schuko, 2 USB-A, 1 USB-C)",
+  "registru": "intrebari"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "5 mufe pe masa asta. Le vezi? 👀 Răspunsul e sub capac. Alege priza cu capac glisant pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #organizarebirou #birouacasa #birou #atentales"
+  },
+  "instagram": {
+   "text": "5 mufe ascunse sub un capac 🔌\n✅ 2 prize Schuko\n✅ 2 USB-A și 1 USB-C\n✅ Capac glisant anti-praf\nSalvează clipul pentru când îți amenajezi biroul.\nAlege priza cu capac glisant pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #organizarebirou #birouacasa #birou #atentales"
+  },
+  "facebook": {
+   "text": "Pe masa asta sunt cinci mufe. Le vezi? 🔌\n1. Tragi capacul glisant și apar toate.\n2. Două prize Schuko, pentru laptop, monitor sau aparate mici.\n3. Două porturi USB-A și unul USB-C, pentru încărcat telefonul.\nAi terminat? Tragi capacul la loc și masa rămâne curată.\nAlege priza cu capac glisant pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1000_PrizaCinciMufe\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #organizarebirou #birouacasa #birou #atentales"
+  },
+  "threads": {
+   "text": "O masă fără prelungitor arată de două ori mai ordonată. Am găsit o priză care stă sub un capac glisant, cu 2 prize și 3 porturi USB. Voi unde țineți prelungitorul? 🔌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza cu capac glisant: 5 mufe ascunse în masă (2 prize, 3 USB)",
+   "descriere": "Priză încorporabilă în blat cu capac glisant: 2 prize Schuko, 2 porturi USB-A și 1 USB-C. Capacul acoperă prizele când nu le folosești. Pentru birou, bucătărie sau masa de lucru. Alege priza cu capac glisant pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1000_PrizaCinciMufe\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priză încorporabilă cu capac glisant: 2 prize Schuko, 2 USB-A și 1 USB-C, ascunse sub capac 🔌 Pentru birou sau bucătărie. Alege priza cu capac glisant pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1000_PrizaCinciMufe"
+  },
+  "first_comment": "Le-ai văzut înainte să se tragă capacul? 👀"
+ },
+ "titlu_scurt": "Cinci mufe pe masa asta. Le vezi?",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}

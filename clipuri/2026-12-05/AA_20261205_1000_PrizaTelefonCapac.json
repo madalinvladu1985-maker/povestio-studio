@@ -1,0 +1,140 @@
+{
+ "id": "AA_20261205_1000_PrizaTelefonCapac",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "produsul întâi: telefonul se încarcă pe capacul prizei (wireless 15 W), dedesubt 3 prize + 2 USB, se retrage în blat",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "fapte_din_fisa": [
+   "priză retractabilă cu 3 prize, 2 porturi USB (18 W) și încărcare wireless de 15 W",
+   "se retrage complet în blat; montaj într-o gaură de 125 mm, blaturi de 8–60 mm",
+   "clasă de protecție IP65 declarată de producător; cablu 1,5 m"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "10:00"
+ },
+ "tinta_caractere_voce": 300,
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Telefonul stă\npe priză.\n*Și se încarcă.*",
+   "voce": "Telefonul stă pe priză. Și se încarcă.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f726d545179ff024c6a0451c64e819dd.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Pe capac: *fără fir.*\nDedesubt: *3 prize.*",
+   "eticheta": "Wireless 15 W",
+   "voce": "Pe capac se încarcă fără fir. Dedesubt are trei prize.",
+   "subtitlu": "Pe capac, fără fir. Dedesubt, 3 prize.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Plus *2 porturi USB*\npentru încărcat.",
+   "voce": "Plus două porturi USB.",
+   "subtitlu": "Plus 2 porturi USB.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8e9a1c68500c1488e40226ffcfd09ce5.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Când nu-ți trebuie,\n*intră în blat.*",
+   "voce": "Când nu-ți trebuie, intră complet în blat.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c8e635075c0290ed4597a8310bf5f55a.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Montaj într-o gaură\nde *125 mm.*",
+   "voce": "Iar montajul cere doar o gaură rotundă.",
+   "subtitlu": "Montajul cere o gaură de 125 mm.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ef3bbf61c3f15087fc8f69ec8681328d.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   },
+   "ecran": "Încarci pe capac.\n*Se ascunde în blat.*",
+   "voce": "Alege priza cu încărcare fără fir pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize",
+     "2 USB",
+     "wireless 15 W"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "doi_intr_unul",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "omul care lucrează de acasă sau amenajează biroul",
+  "unghi": "produsul întâi: telefonul se încarcă pe capacul prizei (wireless 15 W), dedesubt 3 prize + 2 USB, se retrage în blat",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Telefonul se încarcă pe capacul prizei. Știai că există așa ceva? 🔌 Alege priza cu încărcare fără fir pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #incarcarewireless #organizarebirou #birou #atentales"
+  },
+  "instagram": {
+   "text": "Înainte: încărcătorul pe birou, prelungitorul pe jos.\nAcum: telefonul stă pe capacul prizei și se încarcă. 🔌\nDedesubt: 3 prize și 2 USB. Când nu-ți trebuie, intră în blat.\nAlege priza cu încărcare fără fir pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #incarcarewireless #organizarebirou #birou #atentales"
+  },
+  "facebook": {
+   "text": "Telefonul stă pe priză. Și se încarcă. 🔌\n1. Pe capac: încărcare wireless de 15 W, pentru telefoanele compatibile.\n2. Dedesubt: 3 prize și 2 porturi USB.\n3. Când nu-ți trebuie, se retrage complet în blat.\nMontajul se face într-o gaură de 125 mm, în blaturi de 8–60 mm.\nAlege priza cu încărcare fără fir pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1000_PrizaTelefonCapac\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #incarcarewireless #organizarebirou #birou #atentales"
+  },
+  "threads": {
+   "text": "Cel mai des cablu de pe biroul meu era cel de la telefon. O priză care încarcă telefonul direct pe capac rezolvă exact asta. Voi câte încărcătoare aveți pe birou? 🔌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza care încarcă telefonul pe capac și se ascunde în blat",
+   "descriere": "Priză retractabilă cu încărcare wireless de 15 W pe capac, 3 prize și 2 porturi USB. Se retrage complet în blat, montaj într-o gaură de 125 mm. Pentru birou sau bucătărie. Alege priza cu încărcare fără fir pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1000_PrizaTelefonCapac\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priză retractabilă: telefonul se încarcă wireless pe capac, dedesubt 3 prize și 2 USB 🔌 Se ascunde în blat. Alege priza cu încărcare fără fir pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1000_PrizaTelefonCapac"
+  },
+  "first_comment": "Unde ai pune-o: birou sau bucătărie? 🔌"
+ },
+ "titlu_scurt": "Telefonul se încarcă pe priză",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}

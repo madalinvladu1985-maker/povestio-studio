@@ -1,0 +1,139 @@
+{
+ "id": "AA_20261205_1800_StylerTreaptaUnu",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "produsul întâi: cifra din fișă (treapta 1 = 61–63 °C) ca întrebare, apoi cele 3 trepte și recomandarea din fișă",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783",
+  "fapte_din_fisa": [
+   "styler și uscător 5 în 1, 1000 W, efect Coandă, ioni negativi",
+   "treapta 1 (61–63 °C): păr fin, uscat sau sensibil; treapta 2 (96–98 °C): păr normal, coafare zilnică; treapta 3 (110–120 °C): păr gros, des sau creț",
+   "recomandare: începe cu treapta cea mai mică și crește doar dacă este nevoie",
+   "pachet: accesoriu de uscare, 2 capete de ondulare cu sensuri opuse, perie rotundă, perie de netezire"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "18:00"
+ },
+ "tinta_caractere_voce": 300,
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Prima treaptă are\ndoar *61 de grade.*\nDe ce?",
+   "voce": "Prima treaptă are doar șaizeci și unu de grade. De ce?",
+   "subtitlu": "Prima treaptă are doar 61 de grade. De ce?",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-7.webp?v=1794145783"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "E pentru părul\n*fin sau sensibil.*",
+   "eticheta": "Treapta 1 · 61–63 °C",
+   "voce": "E pentru părul fin sau sensibil.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-8.webp?v=1794145783"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Treapta 2:\n*păr normal,* coafat zilnic.",
+   "voce": "Treapta doi, pentru părul normal, coafat zilnic.",
+   "subtitlu": "Treapta 2, pentru părul normal, coafat zilnic.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-5.webp?v=1794145783"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Treapta 3:\npăr *gros sau creț.*",
+   "voce": "Treapta trei, pentru părul gros sau creț.",
+   "subtitlu": "Treapta 3, pentru părul gros sau creț.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-6.webp?v=1794145783"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Sfatul din fișă:\n*începi cu cea mică.*",
+   "voce": "Sfatul din fișă? Începi cu treapta mică.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-3.webp?v=1794145783"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-5-in-1-vlateo-efect-coand-1.webp?v=1794145783"
+   },
+   "ecran": "Trei trepte.\n*Cinci accesorii.*",
+   "voce": "Alege stylerul cu trei trepte pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "5 accesorii",
+     "3 trepte",
+     "1000 W"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege stylerul cu 3 trepte pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "cifra_intrebare",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "par-perii-stylere",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine caută un cadou pentru o femeie cu păr fin sau creț",
+  "unghi": "produsul întâi: cifra din fișă (treapta 1 = 61–63 °C) ca întrebare, apoi cele 3 trepte și recomandarea din fișă",
+  "registru": "specialist"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "61 de grade. De ce are stylerul o treaptă atât de joasă? 💇‍♀️ Alege stylerul cu trei trepte pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #ingrijireaparului #cadoupentruea #cadouridecraciun #atentales"
+  },
+  "instagram": {
+   "text": "Salvează pentru când îi alegi stylerul potrivit 💇‍♀️\n🌡️ Treapta 1 (61–63 °C): păr fin sau sensibil\n🌡️ Treapta 2 (96–98 °C): păr normal\n🌡️ Treapta 3 (110–120 °C): păr gros sau creț\nÎncepi cu treapta mică.\nAlege stylerul cu trei trepte pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #ingrijireaparului #cadoupentruea #cadouridecraciun #atentales"
+  },
+  "facebook": {
+   "text": "Prima treaptă a stylerului are doar 61 de grade. De ce? 💇‍♀️\n1. Treapta 1 (61–63 °C): pentru părul fin, uscat sau sensibil.\n2. Treapta 2 (96–98 °C): pentru părul normal, coafat zilnic.\n3. Treapta 3 (110–120 °C): pentru părul gros, des sau creț.\nSfatul din fișă: începi cu treapta cea mai mică și crești doar dacă e nevoie.\nStyler și uscător 5 în 1, 1000 W, cu 2 capete de bucle în sensuri opuse. Un cadou de Crăciun pentru ea.\nAlege stylerul cu trei trepte pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1800_StylerTreaptaUnu\nConținut realizat cu ajutorul AI.\n#stylerdepar #ingrijireaparului #cadoupentruea #cadouridecraciun #atentales"
+  },
+  "threads": {
+   "text": "Mereu am crezut că mai cald înseamnă mai bine la styler. Fișa spune altceva: începi cu treapta mică. Voi pe ce treaptă îl țineți? 💇‍♀️\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce are stylerul o treaptă de doar 61 de grade? Cele 3 trepte, explicate",
+   "descriere": "Ce înseamnă cele 3 trepte ale stylerului 5 în 1: treapta 1 (61–63 °C) pentru păr fin sau sensibil, treapta 2 (96–98 °C) pentru păr normal, treapta 3 (110–120 °C) pentru păr gros sau creț. Styler și uscător cu efect Coandă, 1000 W, 5 accesorii. Idee de cadou de Crăciun pentru ea. Alege stylerul cu trei trepte pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1800_StylerTreaptaUnu\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cele 3 trepte ale stylerului 5 în 1: 61–63 °C pentru păr fin, 96–98 °C pentru păr normal, 110–120 °C pentru păr gros sau creț 💇‍♀️ Începi cu treapta mică. Alege stylerul cu trei trepte pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261205_1800_StylerTreaptaUnu"
+  },
+  "first_comment": "Tu pe ce treaptă ai începe? 💇‍♀️"
+ },
+ "titlu_scurt": "De ce are stylerul o treaptă de 61 de grade?"
+}

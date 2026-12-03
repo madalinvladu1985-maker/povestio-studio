@@ -1,0 +1,150 @@
+{
+ "id": "AA_20261206_1800_StylerDouaPiese",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "produsul întâi: două piese din cutie par identice — capetele de bucle stânga / dreapta (fișă), plus treptele",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "fapte_din_fisa": [
+   "styler și uscător 7 în 1, 1400 W, viteza aerului 20 m/s",
+   "2 capete de ondulare automată (stânga și dreapta), cu efect Coandă; perie 2 în 1, perie rotundă, difuzoare, duză",
+   "3 trepte de viteză, 3 trepte de temperatură"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "18:00"
+ },
+ "tinta_caractere_voce": 300,
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Două piese din cutie\npar identice. *Nu sunt.*",
+   "cercuri": [
+    [
+     0.13,
+     0.6,
+     0.11,
+     0.17
+    ],
+    [
+     0.26,
+     0.5,
+     0.11,
+     0.17
+    ]
+   ],
+   "voce": "Două piese din cutie par identice. Nu sunt.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Sunt capetele\n*de bucle.*",
+   "eticheta": "2 capete Coandă",
+   "voce": "Sunt capetele de bucle ale stylerului.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-4.webp?v=1794145782"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Unul face bucla\nspre *stânga.*",
+   "voce": "Unul face bucla spre stânga.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-6.webp?v=1794145782"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Celălalt,\nspre *dreapta.*",
+   "voce": "Celălalt, spre dreapta.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-3.webp?v=1794145782"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Plus *3 trepte* de căldură\nși 3 de viteză.",
+   "voce": "Plus trei trepte de căldură și trei de viteză.",
+   "subtitlu": "Plus 3 trepte de căldură și 3 de viteză.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-8.webp?v=1794145782"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782"
+   },
+   "ecran": "Șapte accesorii.\n*Un singur aparat.*",
+   "voce": "Alege stylerul cu șapte accesorii pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "7 accesorii",
+     "1400 W",
+     "2 capete bucle"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege stylerul cu 7 accesorii pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "detaliul_ascuns",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "par-perii-stylere",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "sora sau prietena care caută un cadou",
+  "unghi": "produsul întâi: două piese din cutie par identice — capetele de bucle stânga / dreapta (fișă), plus treptele",
+  "registru": "intrebari"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Două piese identice în cutie? Nu sunt 👀 Alege stylerul cu șapte accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+  },
+  "instagram": {
+   "text": "7 accesorii într-o cutie. Două par identice 💇‍♀️\n↩️ Un cap de bucle pentru stânga\n↪️ Unul pentru dreapta\n🌡️ 3 trepte de căldură, 3 de viteză\nTrimite clipul cuiva care îi caută cadoul.\nAlege stylerul cu șapte accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+  },
+  "facebook": {
+   "text": "Două piese din cutie par identice. Nu sunt. 💇‍♀️\n1. Sunt cele două capete de bucle ale stylerului.\n2. Unul face bucla spre stânga, celălalt spre dreapta.\n3. Plus 3 trepte de căldură și 3 de viteză.\nStyler și uscător 7 în 1, 1400 W, cu perie rotundă, perie de netezire, difuzoare și duză. Un cadou de Crăciun pentru ea.\nAlege stylerul cu șapte accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1800_StylerDouaPiese\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+  },
+  "threads": {
+   "text": "Prima dată am crezut că al doilea cap de bucle e de rezervă. Nu e: unul e pentru stânga, celălalt pentru dreapta. Voi ce piesă n-ați folosit niciodată? 💇‍♀️\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Stylerul 7 în 1: de ce are două capete de bucle identice? (stânga și dreapta)",
+   "descriere": "De ce are stylerul 7 în 1 două capete de bucle care par identice: unul face bucla spre stânga, celălalt spre dreapta. Plus 3 trepte de căldură și 3 de viteză, 1400 W. Idee de cadou de Crăciun pentru ea. Alege stylerul cu șapte accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1800_StylerDouaPiese\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Două capete de bucle care par identice: unul pentru stânga, celălalt pentru dreapta 💇‍♀️ Styler 7 în 1, 1400 W, 3 trepte de căldură. Alege stylerul cu șapte accesorii pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1800_StylerDouaPiese"
+  },
+  "first_comment": "Ai fi ghicit diferența? 💇‍♀️"
+ },
+ "titlu_scurt": "Două piese par identice. Nu sunt."
+}
