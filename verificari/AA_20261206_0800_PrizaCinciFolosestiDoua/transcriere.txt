@@ -1,0 +1,26 @@
+[ 0.00- 6.06] Prelungitorul tău are cinci prize, folosești două, și o piesă pe care n-ai văzut-o.
+    Prelungitorul(0.00,p=0.87) tău(1.28,p=0.96) are(1.38,p=0.98) cinci(1.62,p=0.64) prize,(2.06,p=0.97) folosești(2.70,p=0.98) două,(3.20,p=0.97) și(3.78,p=0.90) o(3.92,p=0.97) piesă(4.12,p=0.99) pe(4.42,p=1.00) care(4.60,p=1.00) n(4.82,p=0.81) -ai(5.04,p=1.00) văzut(5.10,p=1.00) -o.(5.52,p=0.99)
+[ 6.22- 8.88] Myth. Mai multe prize înseamnă mai multă ordine.
+    Myth.(6.22,p=0.15) Mai(6.64,p=0.98) multe(6.88,p=0.99) prize(7.28,p=1.00) înseamnă(7.52,p=0.99) mai(7.90,p=1.00) multă(8.14,p=0.90) ordine.(8.46,p=0.99)
+[ 9.06-11.62] Fals. Mai multe prize înseamnă mai multe fire.
+    Fals.(9.06,p=0.82) Mai(9.70,p=1.00) multe(9.86,p=0.99) prize(10.22,p=1.00) înseamnă(10.46,p=1.00) mai(10.84,p=1.00) multe(11.08,p=1.00) fire.(11.44,p=0.91)
+[12.16-14.66] Adevărul, la birou îți trebuie trei lucruri.
+    Adevărul,(12.16,p=0.90) la(12.90,p=1.00) birou(13.08,p=0.92) îți(13.40,p=0.72) trebuie(13.52,p=1.00) trei(13.90,p=0.91) lucruri.(14.20,p=0.99)
+[14.84-19.50] Curent pentru laptop, încărcare pentru telefon, și loc pentru cafea.
+    Curent(14.84,p=0.92) pentru(15.16,p=1.00) laptop,(15.48,p=0.99) încărcare(16.34,p=0.99) pentru(16.82,p=1.00) telefon,(17.16,p=1.00) și(18.04,p=0.97) loc(18.20,p=1.00) pentru(18.42,p=1.00) cafea.(18.84,p=0.91)
+[19.90-23.74] Myth 2. Telefonul are nevoie de încărcătorul lui separat.
+    Myth(19.90,p=0.96) 2.(20.20,p=0.65) Telefonul(20.98,p=0.99) are(21.52,p=0.99) nevoie(21.70,p=1.00) de(22.12,p=1.00) încărcătorul(22.22,p=1.00) lui(22.92,p=0.97) separat.(23.10,p=0.99)
+[23.98-26.76] Nu? Ajunge un port USB chiar în priză.
+    Nu?(23.98,p=0.99) Ajunge(24.50,p=0.97) un(24.94,p=0.85) port(25.10,p=0.99) USB(25.36,p=0.99) chiar(25.80,p=0.99) în(26.16,p=0.88) priză.(26.42,p=0.99)
+[26.76-29.64] Dar știi care e piesa uitată? Clapeta.
+    Dar(26.76,p=0.80) știi(27.60,p=0.70) care(27.84,p=1.00) e(28.02,p=0.92) piesa(28.16,p=0.74) uitată?(28.40,p=0.93) Clapeta.(29.08,p=0.73)
+[29.86-33.54] Priza din blată are o priză, un port USB-C și unul USB-A.
+    Priza(29.86,p=0.82) din(30.12,p=1.00) blată(30.32,p=0.80) are(30.62,p=0.98) o(30.68,p=0.99) priză,(30.88,p=0.99) un(31.24,p=0.98) port(31.38,p=0.99) USB(31.64,p=0.92) -C(32.00,p=0.92) și(32.28,p=0.96) unul(32.48,p=0.93) USB(32.76,p=0.91) -A.(33.24,p=0.99)
+[33.76-36.26] Clapeta o acoperă când nu o folosești.
+    Clapeta(33.76,p=0.98) o(34.16,p=1.00) acoperă(34.38,p=0.99) când(34.84,p=0.99) nu(35.20,p=0.99) o(35.36,p=1.00) folosești.(35.56,p=0.99)
+[36.68-40.44] Trimite asta cuiva care are cinci prize pe masă și folosește două.
+    Trimite(36.68,p=0.91) asta(37.02,p=0.98) cuiva(37.30,p=0.96) care(37.62,p=0.99) are(37.80,p=0.99) cinci(38.08,p=0.61) prize(38.54,p=0.99) pe(38.84,p=1.00) masă(39.08,p=1.00) și(39.36,p=0.97) folosește(39.52,p=0.84) două.(40.14,p=0.99)
+[40.66-43.82] La Atent Ales am ales lucruri mici care fac ordine.
+    La(40.66,p=1.00) Atent(40.88,p=0.58) Ales(41.22,p=0.79) am(41.48,p=0.93) ales(41.70,p=1.00) lucruri(41.98,p=1.00) mici(42.44,p=1.00) care(42.72,p=0.98) fac(42.92,p=0.99) ordine.(43.22,p=0.99)
+[44.40-47.48] Alege priza cu clapetă pe atentales.ro
+    Alege(44.40,p=0.85) priza(44.76,p=0.98) cu(45.10,p=0.99) clapetă(45.28,p=0.75) pe(45.74,p=1.00) atentales(45.96,p=0.62) .ro(46.68,p=0.98)
