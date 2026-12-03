@@ -2,16 +2,8 @@
  "id": "AA_20261206_0800_PrizaCinciFolosestiDoua",
  "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
  "voce_masculina": true,
- "potrivire": 0.98,
- "probleme": [
-  {
-   "scris": "iti",
-   "auzit": "ți",
-   "secunda": 13.12,
-   "p_min": 0.64,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 0.988,
+ "probleme": [],
  "de_ascultat": [
   {
    "cuvant": "piesă",
@@ -19,5 +11,5 @@
    "p": 0.39
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
