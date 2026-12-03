@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261206_1800_StylerDouaPiese",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-06/AA_20261206_1800_StylerDouaPiese.json",
+  "programare": {
+    "data": "2026-12-06",
+    "ora": "18:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Două piese identice în cutie? Nu sunt 👀 Alege stylerul cu șapte accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+    },
+    "instagram": {
+      "text": "7 accesorii într-o cutie. Două par identice 💇‍♀️\n↩️ Un cap de bucle pentru stânga\n↪️ Unul pentru dreapta\n🌡️ 3 trepte de căldură, 3 de viteză\nTrimite clipul cuiva care îi caută cadoul.\nAlege stylerul cu șapte accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+    },
+    "facebook": {
+      "text": "Două piese din cutie par identice. Nu sunt. 💇‍♀️\n1. Sunt cele două capete de bucle ale stylerului.\n2. Unul face bucla spre stânga, celălalt spre dreapta.\n3. Plus 3 trepte de căldură și 3 de viteză.\nStyler și uscător 7 în 1, 1400 W, cu perie rotundă, perie de netezire, difuzoare și duză. Un cadou de Crăciun pentru ea.\nAlege stylerul cu șapte accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1800_StylerDouaPiese\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+    },
+    "threads": {
+      "text": "Prima dată am crezut că al doilea cap de bucle e de rezervă. Nu e: unul e pentru stânga, celălalt pentru dreapta. Voi ce piesă n-ați folosit niciodată? 💇‍♀️\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Stylerul 7 în 1: de ce are două capete de bucle identice? (stânga și dreapta)",
+      "descriere": "De ce are stylerul 7 în 1 două capete de bucle care par identice: unul face bucla spre stânga, celălalt spre dreapta. Plus 3 trepte de căldură și 3 de viteză, 1400 W. Idee de cadou de Crăciun pentru ea. Alege stylerul cu șapte accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1800_StylerDouaPiese\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Două capete de bucle care par identice: unul pentru stânga, celălalt pentru dreapta 💇‍♀️ Styler 7 în 1, 1400 W, 3 trepte de căldură. Alege stylerul cu șapte accesorii pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1800_StylerDouaPiese"
+    },
+    "first_comment": "Ai fi ghicit diferența? 💇‍♀️"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "fapte_din_fisa": [
+      "styler și uscător 7 în 1, 1400 W, viteza aerului 20 m/s",
+      "2 capete de ondulare automată (stânga și dreapta), cu efect Coandă; perie 2 în 1, perie rotundă, difuzoare, duză",
+      "3 trepte de viteză, 3 trepte de temperatură"
+    ]
+  },
+  "actualizat": "2026-12-03T21:46:52+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 235 caractere, mult sub ținta slotului (300)."
+  ],
+  "durata_s": 16.8,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261206_1800_StylerDouaPiese.mp4",
+    "jpg": "AA_20261206_1800_StylerDouaPiese.jpg",
+    "srt": "AA_20261206_1800_StylerDouaPiese.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1800_StylerDouaPiese.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1800_StylerDouaPiese.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1800_StylerDouaPiese.srt"
+}
