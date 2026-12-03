@@ -1,0 +1,268 @@
+{
+ "id": "AA_20261206_1900_StylerDouaIdentice",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "ghicitoare pe formula câștigătoare: două piese din cutie care arată identic; sfaturi de bun-simț (uscat întâi, șuvițe subțiri) + răspunsul = cele 2 capete de ondulare, stânga și dreapta (din fișă); stylerul doar în finalul studio",
+ "stare_emotionala": "sâmbătă seara, curiozitate în fața unei cutii desfăcute",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "fapte_din_fisa": [
+   "styler și uscător de păr 7 în 1, perie cu aer cald, motor de 1400 W, viteza aerului 20 m/s",
+   "șapte funcții de coafare cu accesorii interschimbabile: uscare, îndreptare, ondulare și volum",
+   "pachet: aparatul principal, 2 capete de ondulare automată (stânga și dreapta) cu efect Coandă, perie 2 în 1 pentru uscare și îndreptare, perie rotundă pentru volum, difuzor pentru bucle, difuzor standard pentru uscare, duză pentru netezire",
+   "3 trepte de viteză, 3 trepte de temperatură, cablu de 2 m, ioni negativi",
+   "vine într-un ambalaj potrivit pentru cadou"
+  ]
+ },
+ "cta": {
+  "sus": "Caută stylerul cu 7 accesorii",
+  "categorie": "Perii și stylere",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 620,
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 71206
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long dark-brown wavy hair tied loosely with a coral scrunchie, wearing an oversized mustard-yellow knitted cardigan over a white t-shirt, kneels on a soft rug in a cozy living room on a winter evening, looking puzzled at an open cream gift box on the floor in front of her, holding up two identical plain unbranded black cylindrical hair styling attachments, one in each hand; a lit fir tree with warm fairy lights and a window with falling snow behind her. Her whole body is visible and small in the bottom half of the image, seen from a distance in a wide shot; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.4,
+     1.22
+    ],
+    "la": [
+     0.5,
+     0.42,
+     1.08
+    ]
+   },
+   "eticheta": "GHICEȘTE",
+   "culoare_eticheta": "coral",
+   "ecran": "Două piese identice.\n*De ce două?*",
+   "marime_ecran": 86,
+   "efect": "intrebari",
+   "efect_poz": [
+    690,
+    820
+   ],
+   "voce": "În cutia stylerului sunt două piese care arată identic. De ce două? Ghicește până la final. Răspunsul nu e cel pe care îl crezi.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long dark-brown wavy hair tied loosely with a coral scrunchie, wearing an oversized mustard-yellow knitted cardigan over a white t-shirt, stands in a wide shot of a bright bathroom with soft pink tiles, drying her long hair with a plain unbranded black hair dryer; a round mirror, a folded cream towel and a small plant on the shelf. Her whole body is visible and small in the bottom half of the image, seen from a distance in a wide shot; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.4,
+     1.1
+    ],
+    "la": [
+     0.47,
+     0.4,
+     1.24
+    ]
+   },
+   "eticheta": "1",
+   "culoare_eticheta": "albastru",
+   "ecran": "Întâi usuci.\n*Abia apoi bucla.*",
+   "marime_ecran": 92,
+   "etichete": [
+    {
+     "text": "Ca o cămașă zvântată",
+     "x": 540,
+     "y": 520,
+     "latime": 620,
+     "accent": true
+    }
+   ],
+   "voce": "Primul. Usuci întâi părul cu difuzorul obișnuit. Abia apoi schimbi pe bucle. Ca o cămașă: o calci după ce s-a zvântat.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A neatly wrapped small present with a thin coral satin ribbon curled into a spiral, lying on a wooden dresser next to a wide-tooth comb and three plain soft pink hair clips. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.6,
+     0.62,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.06
+    ]
+   },
+   "eticheta": "2",
+   "culoare_eticheta": "teal",
+   "ecran": "Șuvițe\n*subțiri*",
+   "marime_ecran": 100,
+   "etichete": [
+    {
+     "text": "Cât două degete",
+     "x": 540,
+     "y": 520,
+     "latime": 560,
+     "accent": true
+    }
+   ],
+   "voce": "Apoi. Iei șuvițe subțiri, cât două degete. Ca panglica de pe un cadou. Una groasă nu se mai răsucește frumos.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. Close view of two identical plain unbranded black cylindrical hair curling attachments lying side by side on a folded cream towel, one with a soft swirl of warm air curling to the left, the other with a swirl curling to the right, a loose dark-brown wavy curl of hair between them. No face. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.24
+    ]
+   },
+   "eticheta": "RĂSPUNS",
+   "culoare_eticheta": "albastru",
+   "ecran": "Stânga\n*și dreapta*",
+   "marime_ecran": 100,
+   "etichete": [
+    {
+     "text": "Nu e piesă de rezervă",
+     "x": 540,
+     "y": 520,
+     "latime": 640,
+     "accent": true
+    }
+   ],
+   "voce": "Și răspunsul? Sunt capetele de bucle. Unul e pentru stânga. Celălalt, pentru dreapta. Nu e o piesă de rezervă.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no computers, laptops, monitors, screens or brand logos anywhere in the image. A woman of about 32 with long dark-brown wavy hair tied loosely with a coral scrunchie, wearing an oversized mustard-yellow knitted cardigan over a white t-shirt, sits smiling on a cozy sofa in a warm living room on a winter evening, holding her phone and laughing softly; a mug of tea and a wrapped present with a coral ribbon on the side table, fairy lights on a fir tree. Her whole body is visible and small in the bottom half of the image, seen from a distance in a wide shot; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.42,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.4,
+     1.02
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui are una în sertar*",
+   "marime_ecran": 80,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Ai ghicit? Trimite asta cuiva care ține în sertar una din piesele care arată identic. Le-am ales atent, ca darul să fie folosit întreg.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Două identice,\n*amândouă folosite*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută stylerul cu 7 accesorii",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege stylerul cu șapte accesorii pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Stylerul din clip",
+    "fapte": [
+     "7 accesorii",
+     "2 capete bucle",
+     "1400 W"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege stylerul cu 7 accesorii pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie ~32 de ani, păr lung șaten-închis ondulat prins lejer cu un elastic coral, cardigan larg galben-muștar peste tricou alb",
+ "varianta": {
+  "hook_tip": "piesa_uitata",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "sora sau prietena care caută un cadou",
+  "unghi": "ghicitoare pe formula câștigătoare: două piese din cutie care arată identic; sfaturi de bun-simț (uscat întâi, șuvițe subțiri) + răspunsul = cele 2 capete de ondulare, stânga și dreapta (din fișă); stylerul doar în finalul studio",
+  "registru": "intrebari"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "2 piese identice în cutia stylerului. De ce două? 💇‍♀️ Răspunsul e în clip. Alege stylerul cu șapte accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+  },
+  "instagram": {
+   "text": "Două piese identice în cutie. Una e de rezervă? 💇‍♀️\n✅ Usuci întâi părul, abia apoi treci pe bucle.\n✅ Șuvițe subțiri, cât două degete.\n🎁 Răspunsul: capetele de bucle. Unul pentru stânga, celălalt pentru dreapta.\nAlege stylerul cu șapte accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+  },
+  "facebook": {
+   "text": "În cutia stylerului sunt două piese care arată identic. De ce două? 💇‍♀️\n1. Usuci întâi părul cu difuzorul obișnuit. Abia apoi schimbi pe bucle, ca la o cămașă pe care o calci după ce s-a zvântat.\n2. Iei șuvițe subțiri, cât două degete.\n3. Răspunsul: sunt cele două capete de bucle. Unul e pentru stânga, celălalt pentru dreapta. Nu e o piesă de rezervă.\nStylerul din clip are 1400 W, 3 trepte de viteză, 3 de temperatură și șapte accesorii, printre ele o perie rotundă pentru volum și o duză pentru netezire. Vine într-un ambalaj potrivit pentru cadou.\nAlege stylerul cu șapte accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1900_StylerDouaIdentice\nConținut realizat cu ajutorul AI.\n#stylerdepar #bucle #cadoupentrusora #cadouridecraciun #atentales"
+  },
+  "threads": {
+   "text": "Recunosc: am crezut că a doua piesă identică din cutia stylerului e de rezervă. Nu e. Una e pentru stânga, alta pentru dreapta. Voi ce piesă ați ținut în sertar? 😅\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce are stylerul două capete de bucle identice? (stânga și dreapta)",
+   "descriere": "De ce are stylerul cu aer cald două capete de bucle identice: unul pentru stânga, celălalt pentru dreapta. Plus 2 sfaturi: usuci întâi părul, apoi lucrezi pe șuvițe subțiri. Styler și uscător de păr 7 în 1, perie cu aer cald, 1400 W, efect Coandă, 3 trepte de viteză și 3 de temperatură, șapte accesorii. Idee de cadou de Crăciun pentru ea. Alege stylerul cu șapte accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1900_StylerDouaIdentice\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Două capete de bucle identice în cutia stylerului: unul pentru stânga, celălalt pentru dreapta 💇‍♀️ Usuci întâi părul, apoi șuvițe subțiri. Styler 7 în 1 cu aer cald, 1400 W, șapte accesorii. Alege stylerul cu șapte accesorii pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1900_StylerDouaIdentice"
+  },
+  "first_comment": "Ai ghicit înainte de final? Scrie-ne da sau nu. 😄"
+ },
+ "titlu_scurt": "Două piese identice. De ce două?"
+}

@@ -21,3 +21,7 @@ Voci (`studio.py voci 2026-12-06 casa-bucatarie-prize par-placi par-perii-styler
 - Instagram: 08:00 și 12:30 ~110–130; slotul de seară (17:00 / 20:30) ~26–29 → 19:00 de urmărit.
 - Decizie: formula rămâne; registrul `intrebari` (ghicitoarea „0, 1 sau 2?” / „A sau B?”) primește prioritate când `registre` îl dă (06.12 19:00). O singură variabilă schimbată pe zi.
 - Notă: workflow-ul „Povestio catalog” a eșuat azi la 04:28 UTC (catalogul e din 02.12, ieri a mers). Nu blochează; dacă pică iar mâine, de spus în raportul de seară.
+
+## Rularea de 15:13 (03.12)
+- 04.12 și 05.12: toate 3 sloturile programate (verificat în Metricool). 06.12: 08:00 și 13:00 programate.
+- 19:00 cadou (TikTok 17:00) · `AA_20261206_1900_StylerDouaIdentice` — styler 7 în 1 (ultima dată 03.12, difuzorul); registru `intrebari` (ghicitoarea), hook „În cutia stylerului sunt două piese care arată identic. De ce două?”; răspunsul/piesa uitată = cele 2 capete de ondulare, stânga și dreapta (din fișă); avatar: sora / prietena; voce **Corina Ioana** (Stela/Antonia problematice la CTA, Cristina Amza prea rară, Corina Capuccina la 13:00). Texte: TikTok `numar`+întrebare, IG `lista_emoji`, FB numerotat (formula), Threads `conversatie`, YT `cautare`.
