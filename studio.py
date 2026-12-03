@@ -65,7 +65,9 @@ def proceseaza(cale, fara_voce=False):
         print(f"[{spec['id']}] RESPINS: {erori}")
         return False
     try:
-        if spec.get("versiune_motor") == 4:
+        if spec.get("versiune_motor") == 5:
+            from povestio.render5 import randeaza as rnd   # „produsul întâi” (03.12)
+        elif spec.get("versiune_motor") == 4:
             from povestio.render4 import randeaza as rnd
         else:
             rnd = randeaza_v3 if spec.get("versiune_motor") == 3 else randeaza_v2

@@ -1,0 +1,157 @@
+{
+ "id": "AA_20261204_1800_PlacaNumaraCutia",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "produsul întâi: numărăm ce e în cutie (placa, husa, 2 clame, elasticul) + butonul de blocare; doar fapte din fișă",
+ "stare_emotionala": "curiozitate în fața cutiei",
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "fapte_din_fisa": [
+   "placă de păr cu plăci din aluminiu de 100 × 45 mm, afișaj LCD, 7 trepte de temperatură",
+   "set cadou: husă roz din catifea, două clame profesionale pentru secționare, un elastic de păr",
+   "buton de blocare a plăcilor, pentru depozitare compactă; oprire automată după 60 de minute"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-04",
+  "ora": "18:00"
+ },
+ "tinta_caractere_voce": 300,
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce primește ea\nîn cutie? *Numără.*",
+   "voce": "Ce primește ea în cutie? Numără cu mine.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*Unu.* Placa, cu ecran\nși 7 trepte.",
+   "eticheta": "Plăci de 100 × 45 mm",
+   "voce": "Unu. Placa. Cu ecran și șapte trepte de căldură.",
+   "subtitlu": "Unu. Placa. Cu ecran și 7 trepte de căldură.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*Doi.* Husa roz,\ndin catifea.",
+   "cercuri": [
+    [
+     0.14,
+     0.3,
+     0.15,
+     0.24
+    ]
+   ],
+   "voce": "Doi. Husa roz, din catifea.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*Trei, patru.* Clamele.\n*Cinci.* Elasticul.",
+   "cercuri": [
+    [
+     0.67,
+     0.565,
+     0.14,
+     0.09
+    ],
+    [
+     0.87,
+     0.585,
+     0.11,
+     0.09
+    ]
+   ],
+   "voce": "Trei și patru. Cele două clame. Cinci. Elasticul de păr.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Și un buton care\n*blochează plăcile.*",
+   "voce": "Și un buton care blochează plăcile. Așa intră în husă.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961"
+   },
+   "ecran": "Cinci lucruri.\n*O singură cutie.*",
+   "voce": "Alege placa cu husă și clame pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "7 trepte",
+     "plăci 100 × 45 mm",
+     "husă + 2 clame"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "numara_cu_mine",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "par-placi",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "soțul sau prietenul care caută un cadou pentru ea",
+  "unghi": "produsul întâi: numărăm ce e în cutie (placa, husa, 2 clame, elasticul) + butonul de blocare; doar fapte din fișă",
+  "registru": "lista_rapida"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "5 lucruri într-o singură cutie de cadou. Le-ai numărat? 🎁 Alege placa cu husă și clame pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#placadepar #cadoupentruea #cadouridecraciun #unboxing #atentales"
+  },
+  "instagram": {
+   "text": "Ce primește ea în cutie? 🎁\n1️⃣ Placa, cu ecran și 7 trepte\n2️⃣ Husa roz, din catifea\n3️⃣4️⃣ Două clame\n5️⃣ Elasticul de păr\nSalvează clipul pentru lista de cadouri.\nAlege placa cu husă și clame pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#placadepar #cadoupentruea #cadouridecraciun #unboxing #atentales"
+  },
+  "facebook": {
+   "text": "Ce primește ea în cutie? Numără cu mine. 🎁\n1. Placa de păr, cu afișaj LCD și 7 trepte de temperatură. Plăci de 100 × 45 mm.\n2. Husa roz, din catifea.\n3 și 4. Cele două clame pentru secționare.\n5. Elasticul de păr.\nȘi un buton care blochează plăcile, ca placa să intre în husă.\nUn cadou de Crăciun pentru ea. Alege placa cu husă și clame pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1800_PlacaNumaraCutia\nConținut realizat cu ajutorul AI.\n#placadepar #cadoupentruea #cadouridecraciun #unboxing #atentales"
+  },
+  "threads": {
+   "text": "Când iei un cadou, contează și ce e în cutie, nu doar aparatul. La placa asta am numărat 5 lucruri. Voi vă uitați la conținutul pachetului înainte să alegeți? 🎁\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce e în cutia plăcii de păr cu set cadou? Numără cu mine",
+   "descriere": "Ce e în cutia plăcii de păr cu ecran LCD și set cadou: placa cu 7 trepte și plăci de 100 × 45 mm, husă roz din catifea, două clame profesionale și un elastic de păr. Plus butonul de blocare a plăcilor. Idee de cadou de Crăciun pentru ea. Alege placa cu husă și clame pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1800_PlacaNumaraCutia\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce e în cutie: placă de păr cu ecran LCD și 7 trepte, husă roz din catifea, două clame și un elastic 🎁 Idee de cadou de Crăciun pentru ea. Alege placa cu husă și clame pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261204_1800_PlacaNumaraCutia"
+  },
+  "first_comment": "Ce ai mai pune în cutie? 🎁"
+ },
+ "titlu_scurt": "Ce primește ea în cutie? Numără cu mine"
+}

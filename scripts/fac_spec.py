@@ -12,8 +12,11 @@ F = "https://www.figma.com/api/mcp/asset/{}.jpg"
 cid = C["id"]; data = C["data"]; ora = C["ora"]
 url_cat = f"{SITE}/collections/{C['categorie']}"
 def utm(r): return f"{url_cat}?utm_source={r}&utm_medium=short&utm_campaign=povestio&utm_content={cid}"
+V5 = C.get("motor") == 5   # „produsul întâi” (Mădălin, 03.12): poze de pe site, fără ilustrații, 15–25 s
+if V5:
+    C.setdefault("cta_ecran", C["cta"]["ecran"]); C.setdefault("cta_sus", ""); C.setdefault("cta_voce", C["cta"]["voce"])
 scene = []
-for s in C["scene"]:
+for s in (C["scene"] if not V5 else []):
     s = dict(s)
     if "il" in s:
         s["ilustratie_url"] = F.format(s.pop("il")); s["ilustratie_personaj"] = False
@@ -27,6 +30,14 @@ cta_s = {"tip": "cta", "decor": "hartie", "ecran": C["cta_ecran"], "marime_ecran
                     "fapte": C.get("fapte_scurte", []),
                     "buton": C.get("cta_buton", f"Găsește-l pe {DOM}")}}
 if C.get("subtitlu_cta"): cta_s["subtitlu"] = C["subtitlu_cta"]
+if V5:
+    for s in C["scene"]:
+        s = dict(s); s["imagine"] = {"url": p["imagini"][s.pop("poza", 0)]}
+        scene.append(s)
+    k = C["cta"]
+    cta_s = {"tip": "cta", "fond": "deschis", "imagine": {"url": p["imagini"][k.get("poza", 0)]}, "ecran": k["ecran"],
+             "voce": k["voce"], "studio": {"fapte": k.get("fapte", []), "buton": k.get("buton", f"Alege-l pe {DOM}")}}
+    if k.get("subtitlu"): cta_s["subtitlu"] = k["subtitlu"]
 scene.append(cta_s)
 AI = "Conținut realizat cu ajutorul AI."
 corp = C["text"]  # hook + sfaturi + CTA (fără AI, fără hashtaguri)
@@ -37,18 +48,19 @@ for k in ("imagine_zona", "imagine_punct"):
     if k in C: prod[k] = C[k]
 def T(retea): return C.get("texte", {}).get(retea, corp)
 spec = {
- "id": cid, "brand": BRAND, "versiune_motor": 4,
+ "id": cid, "brand": BRAND, "versiune_motor": 5 if V5 else 4,
  "unghi_marketing": C["unghi"], "stare_emotionala": C["stare_txt"],
  "produs": prod,
  "cta": {"sus": C["cta_sus"], "categorie": C["categorie_titlu"], "domeniu": DOM, "url_categorie": url_cat},
  "programare": {"data": data, "ora": ora},
  "tinta_caractere_voce": C["tinta"], "voce_id": C["voce_id"],
- "aspect": {**{"fundal_ai": {"model": "figma"}, "pasi_y": 1120}, **C.get("aspect", {})},
+ "aspect": ({} if V5 else {**{"fundal_ai": {"model": "figma"}, "pasi_y": 1120}}) | C.get("aspect", {}),
  "scene": scene,
- "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
- "personaj_descriere": C["personaj"],
- "varianta": {"hook_tip": C["hook_tip"], "text": C.get("stil_text", "v5_bucla" if C["data"] >= "2026-11-30" else "v4"), "deschidere": "personaj_situatie", "mix_scene": "ilustratii_miscatoare",
-              "categorie": C["categorie"], "stil": "poveste_ilustrata", "stare": C["stare"],
+ "sursa_personaje": "poze de pe site" if V5 else "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": C.get("personaj", ""),
+ "varianta": {"hook_tip": C["hook_tip"], "text": "v6_produs_intai" if V5 else C.get("stil_text", "v5_bucla" if C["data"] >= "2026-11-30" else "v4"),
+              "deschidere": "produs_primul_cadru" if V5 else "personaj_situatie", "mix_scene": "poze_site" if V5 else "ilustratii_miscatoare",
+              "categorie": C["categorie"], "stil": "produs_intai" if V5 else "poveste_ilustrata", "stare": C["stare"],
               "avatar": C.get("avatar", ""), "unghi": C.get("unghi", ""), "registru": C.get("registru", "")},
  "platforme": {
   # 30.11 (Mădălin): text diferit pe fiecare rețea, în stilul care prinde acolo (C["texte"][retea]); altfel textul comun

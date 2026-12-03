@@ -192,7 +192,7 @@ def verifica_unicitate(spec, prag=0.55):
             alt = _json.loads(f.read_text())
         except Exception:
             continue
-        if alt.get("id") == spec.get("id") or alt.get("versiune_motor") != 4:
+        if alt.get("id") == spec.get("id") or alt.get("versiune_motor") not in (4, 5):
             continue
         asc = [s for s in alt.get("scene", []) if s.get("tip") != "cta"]
         el = _cuvinte(" ".join(s.get("voce", "") for s in asc))
@@ -255,7 +255,37 @@ def verifica_cadre_noi(spec):
     return erori, avert
 
 
+def verifica_v5(spec, brand):
+    """Formatul „produsul întâi” (Mădălin, 03.12): 15–25 s, produsul pe poza de pe site din primul cadru,
+    hook scurt, fiecare scenă o poză întreagă, CTA ≤ 8 cuvinte."""
+    erori, avert = verifica_v3(spec, brand)
+    avert = [a for a in avert if not a.startswith("Voiceover de")]
+    sc = spec.get("scene", [])
+    if not 3 <= len(sc) <= 6:
+        erori.append(f"Clipul v5 are {len(sc)} scene (3–6, cu CTA-ul).")
+    if sc and sc[0].get("tip") != "hook":
+        erori.append("Prima scenă trebuie să fie hook-ul (produsul pe ecran din primul cadru).")
+    for i, s in enumerate(sc):
+        if not (s.get("imagine") or {}).get("url"):
+            erori.append(f"Scena {i + 1}: lipsește poza produsului (imagine.url).")
+    hook = (_fraze_voce(sc[0].get("voce", "")) or [""])[0] if sc else ""
+    if len(hook.split()) > 10:
+        erori.append(f"Hook-ul are {len(hook.split())} cuvinte în prima propoziție (maximum 10 în formatul v5).")
+    from povestio.voce import pentru_voce
+    car = sum(len(pentru_voce(s.get("voce", ""), brand)) for s in sc)
+    if car > 420:
+        erori.append(f"Vocea are {car} caractere; formatul v5 (15–25 s) are maximum ~420.")
+    for i, s in enumerate(sc):
+        for f in _fraze_voce(s.get("voce", "")):
+            if len(f.split()) > 14:
+                avert.append(f"Scena {i + 1}: propoziție de {len(f.split())} cuvinte; în v5 ideal sub 10.")
+    e2, a2 = verifica_unicitate(dict(spec, versiune_motor=4))
+    return erori + e2, avert + a2
+
+
 def verifica(spec, brand):
+    if spec.get("versiune_motor") == 5:
+        return verifica_v5(spec, brand)
     if spec.get("versiune_motor") in (3, 4):
         e, a = verifica_v3(spec, brand)
         e2, a2 = verifica_text_voce(spec)
