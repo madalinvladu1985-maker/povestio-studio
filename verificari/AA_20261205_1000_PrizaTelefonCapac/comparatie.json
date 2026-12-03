@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261205_1000_PrizaTelefonCapac",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "voce_masculina": true,
+ "potrivire": 0.967,
+ "probleme": [
+  {
+   "scris": "dedesubt",
+   "auzit": "Dede subt",
+   "secunda": 5.3,
+   "p_min": 0.63,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

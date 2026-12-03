@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261206_1800_StylerDouaPiese",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "voce_masculina": false,
+ "potrivire": 0.925,
+ "probleme": [
+  {
+   "scris": "stylerului",
+   "auzit": "Styler ului",
+   "secunda": 4.76,
+   "p_min": 0.67,
+   "blocheaza": false
+  },
+  {
+   "scris": "stylerul",
+   "auzit": "Styler ul",
+   "secunda": 13.02,
+   "p_min": 0.98,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

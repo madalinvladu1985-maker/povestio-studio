@@ -1,0 +1,12 @@
+[ 0.00- 3.18] Prima treapta are doar 60 și 1 de grade. De ce?
+    Prima(0.00,p=0.92) treapta(0.52,p=0.93) are(0.86,p=0.99) doar(1.04,p=0.99) 60(1.32,p=0.69) și(1.76,p=0.40) 1(1.92,p=0.97) de(2.12,p=0.88) grade.(2.40,p=0.98) De(2.78,p=0.95) ce?(3.00,p=1.00)
+[ 3.66- 5.66] E pentru părul fin sau sensibil.
+    E(3.66,p=0.93) pentru(3.88,p=1.00) părul(4.24,p=0.97) fin(4.52,p=0.98) sau(4.70,p=1.00) sensibil.(4.98,p=0.99)
+[ 6.14- 8.84] Treapta 2 pentru părul normal, coafat, zilnic.
+    Treapta(6.14,p=0.99) 2(6.44,p=0.89) pentru(6.66,p=0.72) părul(6.98,p=0.99) normal,(7.32,p=0.99) coafat,(7.92,p=0.93) zilnic.(8.42,p=0.99)
+[ 9.28-11.42] Treapta 3 pentru părul gros sau creț.
+    Treapta(9.28,p=1.00) 3(9.58,p=1.00) pentru(9.86,p=0.98) părul(10.12,p=0.99) gros(10.44,p=0.97) sau(10.64,p=1.00) creț.(10.92,p=0.89)
+[11.72-14.12] Sfatul din fișă încep cu treapta mică.
+    Sfatul(11.72,p=0.98) din(12.16,p=1.00) fișă(12.36,p=0.95) încep(12.78,p=0.80) cu(13.06,p=0.99) treapta(13.26,p=1.00) mică.(13.60,p=1.00)
+[14.44-17.28] Alege stylerul cu 3 trepte pe atentales.ro.
+    Alege(14.44,p=0.68) stylerul(14.76,p=0.83) cu(15.26,p=0.99) 3(15.48,p=0.72) trepte(15.68,p=0.99) pe(16.08,p=0.92) atentales(16.22,p=0.59) .ro.(16.78,p=0.89)

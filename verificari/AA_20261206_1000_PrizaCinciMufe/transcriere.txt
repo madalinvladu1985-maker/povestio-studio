@@ -1,0 +1,12 @@
+[ 0.00- 2.70] Pe masa asta sunt cinci mufe, le vezi?
+    Pe(0.00,p=0.91) masa(0.34,p=0.87) asta(0.64,p=0.99) sunt(0.94,p=0.99) cinci(1.20,p=0.70) mufe,(1.58,p=0.85) le(2.22,p=0.99) vezi?(2.38,p=1.00)
+[ 3.22- 5.60] Tragi capacul si apar toate.
+    Tragi(3.22,p=0.80) capacul(3.68,p=0.95) si(4.28,p=0.31) apar(4.62,p=0.90) toate.(4.94,p=0.99)
+[ 5.90-10.94] Trei porturi pentru incarcat telefonul plus doua prize pentru laptop sau monitor.
+    Trei(5.90,p=0.73) porturi(6.22,p=0.99) pentru(6.54,p=1.00) incarcat(6.82,p=0.91) telefonul(7.36,p=1.00) plus(8.22,p=0.57) doua(8.66,p=0.96) prize(8.98,p=0.95) pentru(9.42,p=0.88) laptop(9.82,p=0.99) sau(10.22,p=1.00) monitor.(10.46,p=0.99)
+[11.42-12.26] Ai terminat?
+    Ai(11.42,p=0.97) terminat?(11.50,p=0.99)
+[12.60-13.76] Tragi capacul la loc.
+    Tragi(12.60,p=0.98) capacul(12.94,p=1.00) la(13.38,p=0.98) loc.(13.50,p=1.00)
+[14.26-17.74] Alege priza cu capac glisant pe atentales.ro
+    Alege(14.26,p=0.80) priza(14.56,p=0.99) cu(14.86,p=1.00) capac(15.14,p=0.38) glisant(15.64,p=0.95) pe(16.20,p=0.99) atentales(16.48,p=0.73) .ro(17.04,p=0.97)

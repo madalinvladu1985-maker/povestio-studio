@@ -1,0 +1,23 @@
+{
+ "id": "AA_20261205_1800_StylerTreaptaUnu",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.978,
+ "probleme": [
+  {
+   "scris": "incepi",
+   "auzit": "încep",
+   "secunda": 12.78,
+   "p_min": 0.8,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "și",
+   "secunda": 1.76,
+   "p": 0.4
+  }
+ ],
+ "verdict": "de_ascultat"
+}

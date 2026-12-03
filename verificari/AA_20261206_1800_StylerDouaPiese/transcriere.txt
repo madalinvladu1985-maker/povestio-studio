@@ -1,0 +1,10 @@
+[ 0.00- 2.80] Două piese din cutie par identice. Nu sunt.
+    Două(0.00,p=0.66) piese(0.48,p=0.87) din(0.82,p=0.99) cutie(0.98,p=0.95) par(1.36,p=0.98) identice.(1.58,p=0.75) Nu(2.36,p=0.97) sunt.(2.50,p=1.00)
+[ 3.26- 5.54] Sunt capetele de bucle ale Styler-ului.
+    Sunt(3.26,p=0.99) capetele(3.54,p=0.98) de(4.10,p=0.99) bucle(4.30,p=0.97) ale(4.52,p=0.85) Styler(4.76,p=0.67) -ului.(5.24,p=0.92)
+[ 5.92- 9.50] Unul face bucla spre stânga, celălalt spre dreapta.
+    Unul(5.92,p=0.99) face(6.18,p=0.96) bucla(6.48,p=0.98) spre(6.78,p=1.00) stânga,(7.10,p=0.98) celălalt(8.08,p=0.99) spre(8.58,p=0.83) dreapta.(8.86,p=0.99)
+[ 9.72-12.30] Plus 3 trepte de căldură și 3 de viteză.
+    Plus(9.72,p=0.98) 3(9.96,p=0.58) trepte(10.18,p=0.97) de(10.56,p=1.00) căldură(10.74,p=0.99) și(11.14,p=0.99) 3(11.30,p=0.99) de(11.46,p=0.99) viteză.(11.70,p=0.97)
+[12.68-15.96] Alege Styler-ul cu 7 accesorii pe atentales.ro.
+    Alege(12.68,p=0.74) Styler(13.02,p=0.98) -ul(13.42,p=0.99) cu(13.52,p=1.00) 7(13.68,p=0.80) accesorii(14.00,p=0.99) pe(14.64,p=0.95) atentales(14.86,p=0.60) .ro.(15.46,p=0.97)

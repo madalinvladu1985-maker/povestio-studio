@@ -1,0 +1,20 @@
+{
+ "id": "AA_20261206_1000_PrizaCinciMufe",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "voce_masculina": true,
+ "potrivire": 1.0,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "si",
+   "secunda": 4.28,
+   "p": 0.31
+  },
+  {
+   "cuvant": "capac",
+   "secunda": 15.14,
+   "p": 0.38
+  }
+ ],
+ "verdict": "de_ascultat"
+}
