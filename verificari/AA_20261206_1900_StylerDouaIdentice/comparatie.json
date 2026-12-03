@@ -1,0 +1,44 @@
+{
+ "id": "AA_20261206_1900_StylerDouaIdentice",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "voce_masculina": false,
+ "potrivire": 0.958,
+ "probleme": [
+  {
+   "scris": "stylerului",
+   "auzit": "Styler ului",
+   "secunda": 0.96,
+   "p_min": 0.71,
+   "blocheaza": false
+  },
+  {
+   "scris": "ghiceste",
+   "auzit": "Ghecește",
+   "secunda": 4.84,
+   "p_min": 0.89,
+   "blocheaza": false
+  },
+  {
+   "scris": "suvite",
+   "auzit": "șubițe",
+   "secunda": 17.52,
+   "p_min": 0.87,
+   "blocheaza": false
+  },
+  {
+   "scris": "stylerul",
+   "auzit": "Styler ul",
+   "secunda": 40.42,
+   "p_min": 0.71,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "ca",
+   "secunda": 19.86,
+   "p": 0.42
+  }
+ ],
+ "verdict": "de_ascultat"
+}
