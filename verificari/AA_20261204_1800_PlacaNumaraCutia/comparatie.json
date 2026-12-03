@@ -1,0 +1,20 @@
+{
+ "id": "AA_20261204_1800_PlacaNumaraCutia",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "voce_masculina": false,
+ "potrivire": 1.0,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "1",
+   "secunda": 2.52,
+   "p": 0.33
+  },
+  {
+   "cuvant": "și",
+   "secunda": 13.32,
+   "p": 0.42
+  }
+ ],
+ "verdict": "de_ascultat"
+}
