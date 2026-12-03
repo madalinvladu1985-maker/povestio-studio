@@ -25,3 +25,6 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 - Clipurile vechi de la 08:00 și 19:00 au fost înlocuite în Metricool (aceleași postări, actualizate cu clipul nou și ora nouă); spec-urile lor sunt mutate în `anulate/2026-12-03_format_v5/`.
 - 10:00 `AA_20261205_1000_PrizaTelefonCapac` (priza retractabilă wireless, Daniel Mihai, 19,1 s): 453268459 + TikTok 453268474 + Pinterest 453268490 (?v=3). v1: „Dedesubt” → „Dede subt” → „Sub capac”.
 - 18:00 `AA_20261205_1800_StylerTreaptaUnu` (styler 5 în 1, „61 de grade. De ce?”, Andreea, 18,1 s): 453264692 + TikTok 453264713 + Pinterest 453264742 (?v=2).
+
+## Rularea de 00:13 (04.12)
+- Verificat în Metricool: 04.12, 05.12 și 06.12 au câte 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest). Nimic de produs (ziua de mâine, 05.12, e completă).
