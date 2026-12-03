@@ -196,27 +196,32 @@
   },
   "program": {
     "sloturi": [
-      "08:00",
+      "10:00",
       "13:00",
-      "19:00"
+      "18:00"
     ],
     "tipuri": {
-      "08:00": "prize",
+      "10:00": "prize",
       "13:00": "cadou",
-      "19:00": "cadou"
+      "18:00": "cadou"
+    },
+    "format": {
+      "10:00": "v5_produs_intai",
+      "13:00": "v4_formula",
+      "18:00": "v5_produs_intai"
     },
     "tiktok": [
-      "08:00",
-      "19:00"
+      "10:00",
+      "18:00"
     ],
     "ora_tiktok": {
-      "08:00": "08:00",
-      "19:00": "17:00"
+      "10:00": "10:00",
+      "18:00": "18:00"
     },
     "minim": 2,
     "renunta_in_ordine": [
       "13:00"
     ],
-    "nota": "Mădălin 02.12: Instagram, Facebook, YouTube, Threads și Pinterest la 08:00 (priză), 13:00 (cadou), 19:00 (cadou); TikTok doar 2: 08:00 (clipul de 08:00) și 17:00 (clipul cadou de 19:00, postat pe TikTok mai devreme). Înainte (01.12): 08:00 · 12:30 · 17:00."
+    "nota": "Mădălin 03.12: formatul nou „produsul întâi” (v5) dimineața și seara, formatul vechi (v4, formula „butonul uitat”) între ele, ca reper. Orele după statistica Metricool (best time 04.12): Facebook are vârf la 10:00 și 12:00, TikTok la 10:00 și 18:00; Instagram a avut serile slabe. Deci 10:00 priză (v5, + TikTok) · 13:00 cadou (v4) · 18:00 cadou (v5, + TikTok la aceeași oră). Înainte (02.12): 08:00 · 13:00 · 19:00, TikTok 08:00 și 17:00."
   }
 }
