@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261206_1000_PrizaCinciMufe",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-06/AA_20261206_1000_PrizaCinciMufe.json",
+  "programare": {
+    "data": "2026-12-06",
+    "ora": "10:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "5 mufe pe masa asta. Le vezi? 👀 Răspunsul e sub capac. Alege priza cu capac glisant pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #organizarebirou #birouacasa #birou #atentales"
+    },
+    "instagram": {
+      "text": "5 mufe ascunse sub un capac 🔌\n✅ 2 prize Schuko\n✅ 2 USB-A și 1 USB-C\n✅ Capac glisant anti-praf\nSalvează clipul pentru când îți amenajezi biroul.\nAlege priza cu capac glisant pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #organizarebirou #birouacasa #birou #atentales"
+    },
+    "facebook": {
+      "text": "Pe masa asta sunt cinci mufe. Le vezi? 🔌\n1. Tragi capacul glisant și apar toate.\n2. Două prize Schuko, pentru laptop, monitor sau aparate mici.\n3. Două porturi USB-A și unul USB-C, pentru încărcat telefonul.\nAi terminat? Tragi capacul la loc și masa rămâne curată.\nAlege priza cu capac glisant pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1000_PrizaCinciMufe\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #organizarebirou #birouacasa #birou #atentales"
+    },
+    "threads": {
+      "text": "O masă fără prelungitor arată de două ori mai ordonată. Am găsit o priză care stă sub un capac glisant, cu 2 prize și 3 porturi USB. Voi unde țineți prelungitorul? 🔌\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Priza cu capac glisant: 5 mufe ascunse în masă (2 prize, 3 USB)",
+      "descriere": "Priză încorporabilă în blat cu capac glisant: 2 prize Schuko, 2 porturi USB-A și 1 USB-C. Capacul acoperă prizele când nu le folosești. Pentru birou, bucătărie sau masa de lucru. Alege priza cu capac glisant pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1000_PrizaCinciMufe\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Priză încorporabilă cu capac glisant: 2 prize Schuko, 2 USB-A și 1 USB-C, ascunse sub capac 🔌 Pentru birou sau bucătărie. Alege priza cu capac glisant pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1000_PrizaCinciMufe"
+    },
+    "first_comment": "Le-ai văzut înainte să se tragă capacul? 👀"
+  },
+  "produs": {
+    "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+    "fapte_din_fisa": [
+      "priză încorporabilă în blat: 2 prize Schuko, 2 porturi USB-A și 1 port USB-C (2 A)",
+      "capac glisant anti-praf care acoperă prizele când nu le folosești",
+      "panou din aluminiu, cablu de 1,8 m; pentru birou, bucătărie sau masa de lucru"
+    ]
+  },
+  "actualizat": "2026-12-03T21:39:23+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 235 caractere, mult sub ținta slotului (300)."
+  ],
+  "durata_s": 18.4,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261206_1000_PrizaCinciMufe.mp4",
+    "jpg": "AA_20261206_1000_PrizaCinciMufe.jpg",
+    "srt": "AA_20261206_1000_PrizaCinciMufe.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1000_PrizaCinciMufe.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1000_PrizaCinciMufe.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1000_PrizaCinciMufe.srt"
+}
