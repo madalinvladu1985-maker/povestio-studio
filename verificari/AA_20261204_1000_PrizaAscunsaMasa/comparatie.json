@@ -2,23 +2,8 @@
  "id": "AA_20261204_1000_PrizaAscunsaMasa",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.961,
- "probleme": [
-  {
-   "scris": "patruzeci",
-   "auzit": "40",
-   "secunda": 4.06,
-   "p_min": 0.84,
-   "blocheaza": true
-  },
-  {
-   "scris": "lata",
-   "auzit": "alată,",
-   "secunda": 6.96,
-   "p_min": 0.83,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 1.0,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }

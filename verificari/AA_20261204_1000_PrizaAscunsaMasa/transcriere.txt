@@ -1,12 +1,12 @@
-[ 0.00- 2.94] Priza asta sta ascunsă în masă, până apeși.
-    Priza(0.00,p=0.87) asta(0.54,p=0.99) sta(0.76,p=0.95) ascunsă(0.90,p=0.70) în(1.38,p=0.95) masă,(1.54,p=0.99) până(2.00,p=0.94) apeși.(2.22,p=0.78)
-[ 3.08- 5.56] Se ridică lin la 40 și 5 de grade.
-    Se(3.08,p=1.00) ridică(3.18,p=0.85) lin(3.56,p=0.86) la(3.78,p=0.65) 40(4.06,p=0.84) și(4.54,p=0.88) 5(4.82,p=0.95) de(5.16,p=0.72) grade.(5.40,p=0.97)
-[ 6.08- 8.36] Și mufa asta, alată, nu e pentru telefon.
-    Și(6.08,p=0.94) mufa(6.24,p=0.86) asta,(6.58,p=0.97) alată,(6.96,p=0.83) nu(7.36,p=1.00) e(7.46,p=0.90) pentru(7.62,p=1.00) telefon.(7.92,p=1.00)
-[ 8.80-11.80] E mufă pentru ecran, iar lângă ea, mufă de internet.
-    E(8.80,p=0.96) mufă(8.94,p=0.95) pentru(9.22,p=1.00) ecran,(9.50,p=0.90) iar(10.22,p=0.99) lângă(10.34,p=0.95) ea,(10.62,p=0.98) mufă(10.96,p=0.98) de(11.16,p=1.00) internet.(11.38,p=0.81)
-[12.38-14.42] Plus două prize și încărcare prin USB.
-    Plus(12.38,p=0.96) două(12.52,p=0.85) prize(12.80,p=0.99) și(13.08,p=0.99) încărcare(13.22,p=0.99) prin(13.68,p=0.99) USB.(13.88,p=0.98)
-[14.86-17.78] Alege priza care iese din masă pe atentales.ro.
-    Alege(14.86,p=0.73) priza(15.18,p=0.99) care(15.50,p=0.96) iese(15.68,p=0.97) din(15.94,p=0.99) masă(16.16,p=1.00) pe(16.46,p=0.99) atentales(16.66,p=0.69) .ro.(17.18,p=0.96)
+[ 0.00- 2.92] Priza asta sta ascunsă în masă, până apeși.
+    Priza(0.00,p=0.87) asta(0.54,p=0.99) sta(0.78,p=0.95) ascunsă(0.90,p=0.69) în(1.38,p=0.96) masă,(1.54,p=0.99) până(2.00,p=0.94) apeși.(2.22,p=0.82)
+[ 3.08- 5.58] Se ridică lin la 40 și 5 de grade.
+    Se(3.08,p=1.00) ridică(3.18,p=0.84) lin(3.56,p=0.80) la(3.76,p=0.65) 40(4.06,p=0.85) și(4.54,p=0.90) 5(4.82,p=0.95) de(5.16,p=0.70) grade.(5.40,p=0.97)
+[ 6.10- 8.26] Și mufa de jos nu e pentru telefon.
+    Și(6.10,p=0.95) mufa(6.24,p=0.85) de(6.52,p=1.00) jos(6.70,p=0.99) nu(7.00,p=0.69) e(7.42,p=0.88) pentru(7.56,p=1.00) telefon.(7.84,p=1.00)
+[ 8.76-11.78] E mufă pentru ecran, iar lângă ea, mufă de internet.
+    E(8.76,p=0.96) mufă(8.90,p=0.97) pentru(9.16,p=1.00) ecran,(9.46,p=0.87) iar(10.18,p=0.99) lângă(10.30,p=0.97) ea,(10.56,p=0.97) mufă(10.94,p=0.98) de(11.12,p=1.00) internet.(11.36,p=0.84)
+[12.34-14.46] Plus două prize și încărcare prin USB.
+    Plus(12.34,p=0.95) două(12.48,p=0.85) prize(12.76,p=0.99) și(13.04,p=0.99) încărcare(13.18,p=0.99) prin(13.62,p=0.99) USB.(13.84,p=0.99)
+[14.78-17.72] Alege priza care iese din masă pe atentales.ro.
+    Alege(14.78,p=0.75) priza(15.14,p=0.99) care(15.44,p=0.98) iese(15.64,p=0.97) din(15.90,p=0.99) masă(16.10,p=1.00) pe(16.40,p=0.99) atentales(16.62,p=0.73) .ro.(17.12,p=0.98)
