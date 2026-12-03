@@ -1,0 +1,306 @@
+{
+ "id": "AA_20261206_0800_PrizaCinciFolosestiDoua",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mit vs adevăr pe formula câștigătoare: prelungitorul cu cinci prize din care folosești două (recunoaștere) + 2 mituri (mai multe prize = mai multă ordine; încărcător separat pentru telefon) + piesa uitată = clapeta prizei din blat; produsul doar în finalul studio",
+ "stare_emotionala": "dimineața la birou, nevoie de ordine",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+  "fapte_din_fisa": [
+   "1 priză cu împământare",
+   "1 port USB-C Power Delivery de 20 W pentru încărcare rapidă și 1 port USB-A",
+   "inel de etanșare și clapetă de protecție, care limitează pătrunderea prafului și a stropilor accidentali",
+   "panou din aliaj de aluminiu, doză din PC ignifug",
+   "cablu de alimentare preatașat",
+   "montaj încastrat în mobilier, fixare cu șuruburi; finisaj negru; utilizare la interior",
+   "montajul conform instrucțiunilor; pentru conectarea la rețea se recomandă un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Caută priza cu clapetă",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "08:00"
+ },
+ "tinta_caractere_voce": 620,
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 60612
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 52 with short grey hair and thin round glasses, wearing a navy-blue cardigan over a light blue shirt, sits at a wooden desk in a small bright office seen from a distance, frowning at a long plain unbranded white power strip with five sockets lying across the desk, only two plugs in it, cables crossing the desk; a coffee cup and a small plant; winter morning light. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.4,
+     1.22
+    ],
+    "la": [
+     0.5,
+     0.42,
+     1.08
+    ]
+   },
+   "eticheta": "CINCI PRIZE",
+   "culoare_eticheta": "coral",
+   "ecran": "Cinci prize.\n*Folosești două.*",
+   "marime_ecran": 92,
+   "efect": "intrebari",
+   "efect_poz": [
+    690,
+    820
+   ],
+   "voce": "Prelungitorul tău are cinci prize. Folosești două. Și o piesă pe care n-ai văzut-o.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 52 with short grey hair and thin round glasses, wearing a navy-blue cardigan over a light blue shirt, stands next to the office desk in a wide shot seen from a distance, holding up a bundle of tangled cables with a puzzled look; several plain cables hang from the desk edge to the floor. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.46,
+     0.62,
+     1.22
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "coral",
+   "ecran": "Mai multe prize,\n*mai multă ordine?*",
+   "marime_ecran": 88,
+   "etichete": [
+    {
+     "text": "Fals",
+     "x": 540,
+     "y": 520,
+     "latime": 400,
+     "accent": true
+    }
+   ],
+   "voce": "Mit. Mai multe prize înseamnă mai multă ordine. Fals. Mai multe prize înseamnă mai multe fire.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. Close view of a tidy wooden desk top seen from above at an angle, with only three things on it: a closed plain grey laptop, a plain black smartphone and a coffee cup; no cables on the desk. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.48,
+     0.62,
+     1.25
+    ],
+    "la": [
+     0.52,
+     0.6,
+     1.02
+    ]
+   },
+   "eticheta": "ADEVĂR",
+   "culoare_eticheta": "teal",
+   "ecran": "Trei lucruri\n*pe masă*",
+   "marime_ecran": 96,
+   "etichete": [
+    {
+     "text": "Laptop · telefon · cafea",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Adevărul? La birou îți trebuie trei lucruri. Curent pentru laptop. Încărcare pentru telefon. Și loc pentru cafea.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 52 with short grey hair and thin round glasses, wearing a navy-blue cardigan over a light blue shirt, sits at the desk in a wide shot seen from a distance, smiling slightly as he puts a separate plain white phone charger block into a desk drawer; a short cable lies on the desk. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.2
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.02
+    ]
+   },
+   "eticheta": "MIT",
+   "culoare_eticheta": "albastru",
+   "ecran": "Încărcător\n*separat?*",
+   "marime_ecran": 96,
+   "etichete": [
+    {
+     "text": "Ajunge portul USB",
+     "x": 540,
+     "y": 520,
+     "latime": 640,
+     "accent": true
+    }
+   ],
+   "voce": "Mit doi. Telefonul are nevoie de încărcătorul lui separat. Nu. Ajunge un port USB chiar în priză.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. Close view of a clean wooden desk top with a small square black flip-up lid set flush into the wood surface, slightly open, next to a coffee cup and a small plant; no cables anywhere on the desk. No people. The objects are in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.6,
+     0.62,
+     1.3
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.08
+    ]
+   },
+   "eticheta": "PIESA UITATĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Clapeta\n*de pe blat*",
+   "marime_ecran": 96,
+   "etichete": [
+    {
+     "text": "O priză, USB-C și USB-A",
+     "x": 540,
+     "y": 520,
+     "latime": 720,
+     "accent": true
+    }
+   ],
+   "voce": "Dar știi care e piesa uitată? Clapeta. Priza din blat are o priză, un port USB-C și unul USB-A. Clapeta o acoperă când nu o folosești.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a warm palette of cream, teal, coral and soft pink. There are no desktop computers, no monitors, no screens and no brand logos anywhere in the image. A man of about 52 with short grey hair and thin round glasses, wearing a navy-blue cardigan over a light blue shirt, leans back in his chair smiling at a clean wooden desk with only a laptop, a coffee cup and a plant, in a wide shot of a calm small office seen from a distance; a small decorated fir tree in the corner. His whole body is visible and small in the bottom half of the image; his head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "TRIMITE",
+   "culoare_eticheta": "teal",
+   "ecran": "Trimite clipul\n*cui are cinci prize*",
+   "marime_ecran": 84,
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    860
+   ],
+   "voce": "Trimite asta cuiva care are cinci prize pe masă și folosește două. La Atent Ales am ales lucruri mici care fac ordine.",
+   "pauza": 0.3,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Masa liberă,\n*clapeta închisă*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Caută priza cu clapetă",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege priza cu clapetă pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Priza din clip",
+    "fapte": [
+     "1 priză",
+     "USB-C 20 W",
+     "USB-A"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   },
+   "subtitlu": "Alege priza cu clapetă pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "bărbat ~52 de ani, păr scurt grizonat, ochelari rotunzi subțiri, cardigan bleumarin peste cămașă bleu",
+ "varianta": {
+  "hook_tip": "cifra_recunoastere",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "ordine",
+  "avatar": "patronul de firmă mică",
+  "unghi": "mit vs adevăr pe formula câștigătoare: prelungitorul cu cinci prize din care folosești două (recunoaștere) + 2 mituri (mai multe prize = mai multă ordine; încărcător separat pentru telefon) + piesa uitată = clapeta prizei din blat; produsul doar în finalul studio",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Cinci prize pe prelungitor. Câte folosești tu? 🔌 Alege priza cu clapetă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #firmamica #prizaincorporabila #cabluri #atentales"
+  },
+  "instagram": {
+   "text": "Mit: mai multe prize = mai multă ordine.\nAdevăr: mai multe prize = mai multe fire. 🔌\nMit: telefonul cere încărcătorul lui.\nAdevăr: ajunge un port USB în priză.\nSalvează clipul pentru ziua în care faci ordine pe birou.\nAlege priza cu clapetă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#organizarebirou #firmamica #prizaincorporabila #cabluri #atentales"
+  },
+  "facebook": {
+   "text": "Prelungitorul tău are cinci prize. Folosești două. 🔌\n1. Mit: mai multe prize înseamnă mai multă ordine. Fals. Mai multe prize înseamnă mai multe fire.\n2. Adevăr: la birou îți trebuie trei lucruri. Curent pentru laptop, încărcare pentru telefon și loc pentru cafea.\n3. Mit: telefonul are nevoie de încărcătorul lui separat. Ajunge un port USB chiar în priză.\nPiesa uitată: clapeta. Priza din clip se montează în blat, are o priză, un port USB-C de 20 W și unul USB-A, iar clapeta o acoperă când nu o folosești.\nAlege priza cu clapetă pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_0800_PrizaCinciFolosestiDoua\nConținut realizat cu ajutorul AI.\n#organizarebirou #firmamica #prizaincorporabila #cabluri #atentales"
+  },
+  "threads": {
+   "text": "Întrebare sinceră: prelungitorul de pe biroul vostru are cinci prize, dar câte sunt ocupate acum? La mine două. 🔌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Prelungitorul cu 5 prize din care folosești 2: mit sau adevăr despre ordinea pe birou",
+   "descriere": "Mit sau adevăr despre prizele de pe birou: mai multe prize nu înseamnă mai multă ordine, ci mai multe fire. Pe masă îți trebuie curent pentru laptop, încărcare pentru telefon și loc pentru cafea. Priză încastrabilă cu o priză, port USB-C Power Delivery de 20 W, port USB-A și clapetă de protecție. Alege priza cu clapetă pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_0800_PrizaCinciFolosestiDoua\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cinci prize pe prelungitor, două folosite 🔌 Priză încastrabilă în blat, cu o priză, USB-C de 20 W, USB-A și clapetă care o acoperă când nu o folosești. Alege priza cu clapetă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_0800_PrizaCinciFolosestiDoua"
+  },
+  "first_comment": "Ce alt mit despre cabluri și prize ai auzit? 🔌"
+ },
+ "titlu_scurt": "Cinci prize. Folosești două.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
