@@ -1,0 +1,64 @@
+{
+  "id": "AA_20261206_1300_PlacaSearaPatruLucruri",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-06/AA_20261206_1300_PlacaSearaPatruLucruri.json",
+  "programare": {
+    "data": "2026-12-06",
+    "ora": "13:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Placa ei face patru lucruri. Ea folosește unul. ✨ Alege placa cu patru coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#placadepar #valuriretro #cadoupentrusotie #cadouridecraciun #atentales"
+    },
+    "instagram": {
+      "text": "E seară. Casa e liniștită.\nPlaca ei face patru lucruri, iar ea folosește unul. ✨\n\nDrept, bucle, valuri retro, creponat: plăcile se schimbă cu un comutator.\nUn cadou pentru serile ei liniștite. Alege placa cu patru coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#placadepar #valuriretro #cadoupentrusotie #cadouridecraciun #atentales"
+    },
+    "facebook": {
+      "text": "Placa ei face patru lucruri. Ea folosește unul. Și nici nu știe. ✨\n1. Părul uscat de tot. Nu doar deasupra. Ca rufele luate seara de pe uscător.\n2. Păr fin? Căldură mică. Atingi ușor și mergi mai departe, nu ții placa mult pe același loc.\n3. Piesa uitată: plăcile se schimbă. Un comutator, apoi blocarea, și aceeași placă face bucle, valuri retro sau păr creponat.\nUn cadou pentru soția ta. Alege placa cu patru coafuri pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1300_PlacaSearaPatruLucruri\nConținut realizat cu ajutorul AI.\n#placadepar #valuriretro #cadoupentrusotie #cadouridecraciun #atentales"
+    },
+    "threads": {
+      "text": "Știați că unele plăci de păr au plăci care se schimbă? Drept, bucle, valuri retro, creponat. Voi câte folosiți din ce are aparatul vostru? ✨\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Placa ta face 4 lucruri și folosești unul: plăcile care se schimbă (bucle, valuri retro, creponat)",
+      "descriere": "Placa ta face patru lucruri și folosești unul? Părul uscat de tot, căldură mică pentru părul fin, atingeri ușoare. Iar plăcile se schimbă cu un comutator și blocare: îndreptare, ondulare, creponare și valuri retro. Placă și ondulator 4 în 1, tub de 36 mm cu glazură ceramică, afișaj LED, 12 trepte. Alege placa cu patru coafuri pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1300_PlacaSearaPatruLucruri\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Placa ei face patru lucruri ✨ Plăcile se schimbă cu un comutator: îndreptare, ondulare, creponare și valuri retro. Placă și ondulator 4 în 1, tub de 36 mm, afișaj LED. Alege placa cu patru coafuri pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261206_1300_PlacaSearaPatruLucruri"
+    },
+    "first_comment": "Care e momentul tău de liniște din zi? ✨"
+  },
+  "produs": {
+    "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "fapte_din_fisa": [
+      "aparat 4 în 1: îndreptare, ondulare, creponare și valuri retro",
+      "schimbi plăcile cu ajutorul comutatorului și al sistemului de blocare",
+      "tub de 36 mm cu glazură ceramică; plăci din aluminiu cu glazură ceramică",
+      "120–150 °C păr fin, deteriorat sau vopsit; 160–190 °C păr normal; 200–230 °C păr gros sau rebel (12 trepte)",
+      "afișaj LED, cablu rotativ 360° cu inel de agățare, oprire automată după 60 de minute, blocarea plăcilor pentru depozitare",
+      "recomandări din fișă: doar pe păr uscat, protecție termică, nu ții aparatul prea mult pe aceeași șuviță"
+    ]
+  },
+  "actualizat": "2026-12-03T08:32:49+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 101 cuvinte (ținta v3: 55–90)."
+  ],
+  "durata_s": 46.0,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261206_1300_PlacaSearaPatruLucruri.mp4",
+    "jpg": "AA_20261206_1300_PlacaSearaPatruLucruri.jpg",
+    "srt": "AA_20261206_1300_PlacaSearaPatruLucruri.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1300_PlacaSearaPatruLucruri.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1300_PlacaSearaPatruLucruri.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-06/AA_20261206_1300_PlacaSearaPatruLucruri.srt"
+}
