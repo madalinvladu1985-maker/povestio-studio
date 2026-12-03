@@ -1,0 +1,72 @@
+{
+ "id": "AA_20261206_1300_PlacaSearaPatruLucruri",
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "voce_masculina": false,
+ "potrivire": 0.884,
+ "probleme": [
+  {
+   "scris": "ca rufele",
+   "auzit": "carufele",
+   "secunda": 10.62,
+   "p_min": 0.75,
+   "blocheaza": false
+  },
+  {
+   "scris": "al",
+   "auzit": "Alt",
+   "secunda": 13.26,
+   "p_min": 0.32,
+   "blocheaza": true
+  },
+  {
+   "scris": "par fin",
+   "auzit": "părfin,",
+   "secunda": 14.08,
+   "p_min": 0.9,
+   "blocheaza": false
+  },
+  {
+   "scris": "tii",
+   "auzit": "ţi",
+   "secunda": 17.84,
+   "p_min": 0.9,
+   "blocheaza": false
+  },
+  {
+   "scris": "carei",
+   "auzit": "care i",
+   "secunda": 29.92,
+   "p_min": 0.95,
+   "blocheaza": false
+  },
+  {
+   "scris": "atentales",
+   "auzit": "Atenta",
+   "secunda": 33.7,
+   "p_min": 0.47,
+   "blocheaza": true
+  },
+  {
+   "scris": "patru in unu",
+   "auzit": "419",
+   "secunda": 38.18,
+   "p_min": 0.49,
+   "blocheaza": true
+  },
+  {
+   "scris": "atentales",
+   "auzit": "atentaales",
+   "secunda": 39.12,
+   "p_min": 0.9,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "E",
+   "secunda": 0.0,
+   "p": 0.29
+  }
+ ],
+ "verdict": "respins"
+}
