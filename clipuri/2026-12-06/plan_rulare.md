@@ -25,3 +25,6 @@ Voci (`studio.py voci 2026-12-06 casa-bucatarie-prize par-placi par-perii-styler
 ## Rularea de 15:13 (03.12)
 - 04.12 și 05.12: toate 3 sloturile programate (verificat în Metricool). 06.12: 08:00 și 13:00 programate.
 - 19:00 cadou (TikTok 17:00) · `AA_20261206_1900_StylerDouaIdentice` — styler 7 în 1 (ultima dată 03.12, difuzorul); registru `intrebari` (ghicitoarea), hook „În cutia stylerului sunt două piese care arată identic. De ce două?”; răspunsul/piesa uitată = cele 2 capete de ondulare, stânga și dreapta (din fișă); avatar: sora / prietena; voce **Corina Ioana** (Stela/Antonia problematice la CTA, Cristina Amza prea rară, Corina Capuccina la 13:00). Texte: TikTok `numar`+întrebare, IG `lista_emoji`, FB numerotat (formula), Threads `conversatie`, YT `cautare`.
+- Rezultat 19:00: v1, 46,9 s, voce Corina Ioana `de_ascultat` (0,958; doar „ca” p 0,42 și cuvinte despărțite în transcriere). Cadre verificate: zona sigură OK, finalul studio cu poza 0. Ilustrația RĂSPUNS arată un singur cap de bucle (lăsat).
+  - Metricool 452551031 (IG/FB/YT/Threads, text numerotat) + TikTok 452551049 (17:00) + Pinterest 452551060.
+- **06.12: 3/3 programate.** 04.12 și 05.12: 3/3.
