@@ -1,14 +1,14 @@
-[ 0.00- 6.70] E seara, casa e liniştită, placa ei face patru lucruri, ea foloseşte unul, şi nici nu ştie.
-    E(0.00,p=0.29) seara,(0.64,p=0.93) casa(1.22,p=0.98) e(1.48,p=0.93) liniştită,(1.64,p=0.85) placa(2.32,p=0.94) ei(2.50,p=0.68) face(2.68,p=0.99) patru(2.96,p=0.82) lucruri,(3.40,p=1.00) ea(4.04,p=0.87) foloseşte(4.34,p=0.93) unul,(4.80,p=0.99) şi(5.48,p=0.86) nici(5.64,p=0.99) nu(5.84,p=1.00) ştie.(6.06,p=0.97)
-[ 7.46-12.54] Primul, părul uscat de tot, nu doar deasupra, carufele luate seara de pe uscător.
-    Primul,(7.46,p=0.78) părul(8.12,p=0.97) uscat(8.46,p=0.89) de(8.82,p=0.99) tot,(9.06,p=0.98) nu(9.48,p=0.98) doar(9.60,p=1.00) deasupra,(9.78,p=0.99) carufele(10.62,p=0.75) luate(11.08,p=0.75) seara(11.34,p=0.98) de(11.70,p=0.99) pe(11.82,p=1.00) uscător.(11.94,p=0.99)
-[13.26-19.36] Alt doilea, părfin, căldură mică, atingi uşor şi mergi mai departe, nu-ţi placa mult pe acelaşi loc.
-    Alt(13.26,p=0.32) doilea,(13.46,p=0.90) părfin,(14.08,p=0.90) căldură(14.82,p=0.98) mică,(15.26,p=1.00) atingi(16.08,p=0.94) uşor(16.38,p=0.98) şi(16.60,p=0.95) mergi(16.74,p=0.92) mai(16.90,p=1.00) departe,(17.10,p=1.00) nu(17.70,p=0.98) -ţi(17.84,p=0.90) placa(17.96,p=0.78) mult(18.28,p=0.99) pe(18.50,p=0.98) acelaşi(18.72,p=0.99) loc.(19.12,p=1.00)
-[20.02-27.86] Şi ce nu ştie, plăcile se schimbă, un comutator, apoi blocarea, şi aceeaşi placă face bucle, valuri, retro sau păr creponat.
-    Şi(20.02,p=0.92) ce(20.14,p=0.98) nu(20.32,p=0.99) ştie,(20.52,p=0.99) plăcile(20.78,p=0.98) se(21.12,p=0.99) schimbă,(21.38,p=1.00) un(21.94,p=0.97) comutator,(22.12,p=0.96) apoi(23.04,p=0.99) blocarea,(23.28,p=0.90) şi(24.22,p=0.98) aceeaşi(24.46,p=0.90) placă(24.80,p=0.69) face(25.04,p=0.98) bucle,(25.34,p=0.98) valuri,(25.80,p=0.99) retro(26.50,p=0.93) sau(26.62,p=0.81) păr(26.88,p=0.91) creponat.(27.04,p=0.86)
-[27.86-33.18] Trimite asta cuiva, a care-i placă face patru lucruri, şi care foloseşte unul.
-    Trimite(27.86,p=0.90) asta(28.78,p=0.93) cuiva,(29.06,p=0.93) a(29.74,p=0.95) care(29.92,p=0.95) -i(30.06,p=0.95) placă(30.24,p=0.69) face(30.54,p=0.98) patru(30.76,p=0.72) lucruri,(31.18,p=0.99) şi(31.88,p=0.51) care(32.00,p=1.00) foloseşte(32.18,p=0.96) unul.(32.82,p=0.99)
-[33.50-36.94] La Atenta Ales, alegem cadouri pentru serile liniştite.
-    La(33.50,p=0.99) Atenta(33.70,p=0.47) Ales,(34.12,p=0.74) alegem(34.70,p=0.97) cadouri(35.00,p=0.65) pentru(35.40,p=1.00) serile(35.76,p=0.90) liniştite.(36.14,p=0.94)
-[37.64-40.40] Alege placa 419 pe www.atentaales.ro
-    Alege(37.64,p=0.80) placa(37.92,p=0.62) 419(38.18,p=0.49) pe(38.88,p=0.73) www(39.12,p=0.42) .atentaales(39.12,p=0.90) .ro(39.70,p=0.97)
+[ 0.00- 6.52] E seară, casa e liniștită, placa ei face patru lucruri, ea folosește unul, și nici nu știe.
+    E(0.00,p=0.28) seară,(0.64,p=0.69) casa(1.22,p=0.97) e(1.48,p=0.94) liniștită,(1.64,p=0.95) placa(2.32,p=0.93) ei(2.48,p=0.66) face(2.68,p=0.99) patru(2.96,p=0.82) lucruri,(3.40,p=0.99) ea(4.04,p=0.88) folosește(4.36,p=0.99) unul,(4.80,p=0.99) și(5.48,p=0.91) nici(5.64,p=0.99) nu(5.86,p=1.00) știe.(6.10,p=0.99)
+[ 7.48-12.60] Primul, părul uscat de tot, nu doar deasupra, ca rufele luate seara de pe uscător.
+    Primul,(7.48,p=0.82) părul(8.14,p=0.97) uscat(8.48,p=0.96) de(8.82,p=0.99) tot,(9.06,p=0.99) nu(9.48,p=0.98) doar(9.60,p=1.00) deasupra,(9.80,p=1.00) ca(10.62,p=0.62) rufele(10.74,p=0.75) luate(11.08,p=0.81) seara(11.34,p=0.95) de(11.70,p=0.99) pe(11.82,p=1.00) uscător.(11.94,p=0.99)
+[13.32-19.94] Apoi, părfin, căldură mică, atingi ușor și mergi mai departe, nu ți-i placa mult pe același loc.
+    Apoi,(13.32,p=0.99) părfin,(13.96,p=0.82) căldură(14.80,p=0.99) mică,(15.28,p=1.00) atingi(16.04,p=0.98) ușor(16.42,p=0.98) și(16.78,p=0.96) mergi(16.92,p=0.98) mai(17.14,p=1.00) departe,(17.34,p=1.00) nu(18.16,p=0.99) ți(18.32,p=0.82) -i(18.46,p=0.83) placa(18.62,p=0.96) mult(18.84,p=0.99) pe(19.06,p=0.98) același(19.30,p=0.99) loc.(19.70,p=1.00)
+[20.60-28.30] Și ce nu știe, plăcile se schimbă, un comutator, apoi blocarea, și aceeași placă face bucle, valuri, retro sau părc reponat.
+    Și(20.60,p=0.95) ce(20.74,p=0.97) nu(20.94,p=1.00) știe,(21.12,p=1.00) plăcile(21.38,p=0.98) se(21.72,p=0.99) schimbă,(22.00,p=0.99) un(22.54,p=0.98) comutator,(22.74,p=0.96) apoi(23.68,p=0.99) blocarea,(23.90,p=0.85) și(24.82,p=0.98) aceeași(25.06,p=0.95) placă(25.42,p=0.81) face(25.70,p=0.99) bucle,(25.94,p=0.97) valuri,(26.40,p=0.99) retro(27.10,p=0.96) sau(27.22,p=0.89) părc(27.48,p=0.83) reponat.(27.80,p=0.95)
+[28.86-33.82] Trimite asta cuiva, a care-i placă, face patru lucruri, și care folosește unul.
+    Trimite(28.86,p=0.92) asta(29.40,p=0.96) cuiva,(29.74,p=0.90) a(30.22,p=0.71) care(30.28,p=0.95) -i(30.38,p=0.91) placă,(30.58,p=0.75) face(30.98,p=0.99) patru(31.12,p=0.78) lucruri,(31.58,p=0.99) și(32.42,p=0.92) care(32.50,p=0.99) folosește(32.72,p=0.99) unul.(33.34,p=0.99)
+[34.24-38.44] Cadourile de la Atent Ales sunt alese pentru serile liniștite.
+    Cadourile(34.24,p=0.87) de(34.86,p=0.99) la(35.04,p=0.97) Atent(35.18,p=0.42) Ales(35.52,p=0.78) sunt(36.04,p=0.99) alese(36.48,p=0.94) pentru(36.84,p=1.00) serile(37.22,p=0.77) liniștite.(37.62,p=0.92)
+[39.12-41.80] Alege placa cu patru coafuri pe www.atentales.ro.
+    Alege(39.12,p=0.82) placa(39.40,p=0.95) cu(39.64,p=1.00) patru(39.86,p=0.98) coafuri(40.14,p=0.97) pe(40.48,p=0.95) www(40.64,p=0.54) .atentales(40.64,p=0.88) .ro.(41.18,p=0.99)

@@ -2,30 +2,22 @@
  "id": "AA_20261206_0800_PrizaCinciFolosestiDoua",
  "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
  "voce_masculina": true,
- "potrivire": 0.963,
+ "potrivire": 0.98,
  "probleme": [
   {
-   "scris": "mit",
-   "auzit": "Myth",
-   "secunda": 6.22,
-   "p_min": 0.15,
-   "blocheaza": true
-  },
-  {
-   "scris": "mit",
-   "auzit": "Myth",
-   "secunda": 19.9,
-   "p_min": 0.96,
-   "blocheaza": true
-  },
-  {
-   "scris": "blat",
-   "auzit": "blată",
-   "secunda": 30.32,
-   "p_min": 0.8,
+   "scris": "iti",
+   "auzit": "ți",
+   "secunda": 13.12,
+   "p_min": 0.64,
    "blocheaza": true
   }
  ],
- "de_ascultat": [],
+ "de_ascultat": [
+  {
+   "cuvant": "piesă",
+   "secunda": 27.16,
+   "p": 0.39
+  }
+ ],
  "verdict": "respins"
 }
