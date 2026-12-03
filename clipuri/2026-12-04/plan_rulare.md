@@ -29,3 +29,9 @@ Registre (`studio.py registre`): 08:00 `poveste` · 12:30 `lista_rapida` · 17:0
 ## Rularea de 20:13 (03.12)
 - Verificat în Metricool: 04.12 are 3/3 programate (08:00 451006992 + TikTok 451007022 + Pinterest 451007050; 13:00 451011145 + 451011172; 19:00 451463288 + TikTok 17:00 451463320 + Pinterest 451463347). 05.12 și 06.12 sunt deja făcute de rulările anterioare → nimic de produs în această rulare (regula: producție doar pentru ziua de mâine).
 - Raportul de seară trimis lui Mădălin. Sold ElevenLabs estimat (sold_manual): ~56 600 credite; soldul real nu se poate citi (401 la `sold_elevenlabs.py`).
+
+## Formatul nou v5 (Mădălin, 03.12 seara: „începe de dimineață cu noua structură”)
+- Program nou (statistica Metricool): **10:00 priză v5 (+TikTok) · 13:00 cadou v4 (neschimbat) · 18:00 cadou v5 (+TikTok la 18:00)**.
+- Clipurile vechi de la 08:00 și 19:00 au fost înlocuite în Metricool (aceleași postări, actualizate cu clipul nou și ora nouă); spec-urile lor sunt mutate în `anulate/2026-12-03_format_v5/`.
+- 10:00 `AA_20261204_1000_PrizaAscunsaMasa` (priza pop-up, hook „ce nu se vede”, Bogdan Gamaleț, 18,4 s): Metricool 453263503 + TikTok 453263521 + Pinterest 453263542 (media ?v=3). v1 respins: „patruzeci” (doar transcriere → compara_voce) și „mufa asta lată” → „alată” → „mufa de jos”.
+- 18:00 `AA_20261204_1800_PlacaNumaraCutia` (placa LCD, „numără cu mine”, Corina Ioana, 20,7 s): 453256600 + TikTok 453256772 + Pinterest 453256787 (?v=2).

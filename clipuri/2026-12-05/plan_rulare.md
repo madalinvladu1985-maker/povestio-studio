@@ -19,3 +19,9 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
   - Randarea 46983599939 a urcat fișierele în release, dar push-ul manifestului a picat (conflict cu randarea paralelă de la 13:00) → `publicat/AA_20261205_1900_StylerMariaUnulSingur.json` refăcut manual. Lecție: împinge al doilea spec abia după ce randarea primului s-a terminat.
   - Metricool 451722416 (IG/FB/YT/Threads) + TikTok 451722434 (17:00, `intrebare_deschisa`) + Pinterest 451722453. IG `mini_poveste`, Threads `conversatie`, YT `cautare`.
 - Lecție voce: Gabriela — evită „șuvița / șuvițe” (citit „juvița”).
+
+## Formatul nou v5 (Mădălin, 03.12 seara: „începe de dimineață cu noua structură”)
+- Program nou (statistica Metricool): **10:00 priză v5 (+TikTok) · 13:00 cadou v4 (neschimbat) · 18:00 cadou v5 (+TikTok la 18:00)**.
+- Clipurile vechi de la 08:00 și 19:00 au fost înlocuite în Metricool (aceleași postări, actualizate cu clipul nou și ora nouă); spec-urile lor sunt mutate în `anulate/2026-12-03_format_v5/`.
+- 10:00 `AA_20261205_1000_PrizaTelefonCapac` (priza retractabilă wireless, Daniel Mihai, 19,1 s): 453268459 + TikTok 453268474 + Pinterest 453268490 (?v=3). v1: „Dedesubt” → „Dede subt” → „Sub capac”.
+- 18:00 `AA_20261205_1800_StylerTreaptaUnu` (styler 5 în 1, „61 de grade. De ce?”, Andreea, 18,1 s): 453264692 + TikTok 453264713 + Pinterest 453264742 (?v=2).

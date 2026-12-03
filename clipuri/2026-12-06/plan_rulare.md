@@ -28,3 +28,9 @@ Voci (`studio.py voci 2026-12-06 casa-bucatarie-prize par-placi par-perii-styler
 - Rezultat 19:00: v1, 46,9 s, voce Corina Ioana `de_ascultat` (0,958; doar „ca” p 0,42 și cuvinte despărțite în transcriere). Cadre verificate: zona sigură OK, finalul studio cu poza 0. Ilustrația RĂSPUNS arată un singur cap de bucle (lăsat).
   - Metricool 452551031 (IG/FB/YT/Threads, text numerotat) + TikTok 452551049 (17:00) + Pinterest 452551060.
 - **06.12: 3/3 programate.** 04.12 și 05.12: 3/3.
+
+## Formatul nou v5 (Mădălin, 03.12 seara: „începe de dimineață cu noua structură”)
+- Program nou (statistica Metricool): **10:00 priză v5 (+TikTok) · 13:00 cadou v4 (neschimbat) · 18:00 cadou v5 (+TikTok la 18:00)**.
+- Clipurile vechi de la 08:00 și 19:00 au fost înlocuite în Metricool (aceleași postări, actualizate cu clipul nou și ora nouă); spec-urile lor sunt mutate în `anulate/2026-12-03_format_v5/`.
+- 10:00 `AA_20261206_1000_PrizaCinciMufe` (priza cu capac glisant — în locul prizei cu 1 priză, ale cărei poze scriu „2 prize Schuko”; Liviu Mihai, 18,4 s): 453264763 + TikTok 453264789 + Pinterest 453264809 (?v=2).
+- 18:00 `AA_20261206_1800_StylerDouaPiese` (styler 7 în 1, „Două piese par identice. Nu sunt.”, Corina Ioana, 16,8 s): 453264836 + TikTok 453264858 + Pinterest 453264873 (?v=2).
