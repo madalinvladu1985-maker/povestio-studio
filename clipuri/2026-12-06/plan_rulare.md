@@ -20,3 +20,4 @@ Voci (`studio.py voci 2026-12-06 casa-bucatarie-prize par-placi par-perii-styler
 - TikTok a crescut clar de la formula nouă + textul scurt cu întrebare: 93 (peria „0, 1 sau 2?”), 81 (priza „piesa din încărcător”), 78 (stylerul „butonul”), față de 3–35 înainte.
 - Instagram: 08:00 și 12:30 ~110–130; slotul de seară (17:00 / 20:30) ~26–29 → 19:00 de urmărit.
 - Decizie: formula rămâne; registrul `intrebari` (ghicitoarea „0, 1 sau 2?” / „A sau B?”) primește prioritate când `registre` îl dă (06.12 19:00). O singură variabilă schimbată pe zi.
+- Notă: workflow-ul „Povestio catalog” a eșuat azi la 04:28 UTC (catalogul e din 02.12, ieri a mers). Nu blochează; dacă pică iar mâine, de spus în raportul de seară.
