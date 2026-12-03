@@ -1,6 +1,26 @@
 # Agentul zilnic Povestio — Atent Ales
 
-## ⭐ FORMULA CÂȘTIGĂTOARE + PROGRAMUL DIN 01.12 (Mădălin, 01.12) — are prioritate față de TOT restul documentului
+## 🆕 FORMATUL „PRODUSUL ÎNTÂI” (v5) + PROGRAMUL DIN 04.12 (Mădălin, 03.12 seara) — are prioritate față de TOT restul documentului
+**De ce (analiza din 03.12, docul „Atent Ales — analiza clipurilor și structura nouă”):** pe Instagram 63% dau mai departe în primele 3 s; timpul mediu privit e 2 s pe Facebook și ~7 s pe Instagram dintr-un clip de ~45 s. Produsul apărea abia la final, deci aproape nimeni nu-l vedea. Mădălin nu poate filma, a aprobat previzualizarea și a cerut: produsul de la început, hook pe interes, prezentare profesionistă.
+
+**PROGRAMUL (Mădălin, 03.12; orele din statistica Metricool „best time”):** `brand.json` → `program`.
+- **10:00 priză — format NOU v5** · **13:00 cadou — formatul VECHI v4** (formula „butonul uitat”, ca reper pentru test) · **18:00 cadou — format NOU v5**.
+- Instagram (REEL), Facebook (REEL), YouTube (short), Threads și Pinterest: toate 3. **TikTok: 10:00 și 18:00** (cele două clipuri v5), la aceeași oră, postare separată cu textul ei. `scripts/metricool_postare.py` ia singur orele din `program`.
+- Numele fișierelor: `AA_<data>_1000_…`, `AA_<data>_1300_…`, `AA_<data>_1800_…`.
+- Test 7 zile (04–10.12): în fiecare zi la 10:13 compari v5 cu v4 (oprirea în primele 3 s pe Instagram — `IGRE30`, timpul mediu privit — `IGRE24`, `FBRE13`, vizualizările TikTok). Dacă v5 câștigă în cel puțin 5 din 7 zile, treci și 13:00 pe v5 (notezi aici).
+
+**Cum faci un clip v5** (modele: `scripts/clipuri_compacte/AA_20261204_1000_PrizaAscunsaMasa.py`, `AA_20261204_1800_PlacaNumaraCutia.py`, `AA_20261205_1800_StylerTreaptaUnu.py`, `AA_20261206_1800_StylerDouaPiese.py`):
+1. Fișier compact cu `'motor': 5`; `fac_spec.py` face spec-ul `versiune_motor: 5`, randat de `povestio/render5.py`. Fără ilustrații, fără Figma/fal.
+2. **4–6 scene + CTA, 15–25 s, vocea ~220–320 de caractere** (ignoră `caractere_voce` din `buget` pentru v5; `verifica` respinge peste 420). Hook-ul: prima propoziție ≤ 10 cuvinte.
+3. **Fiecare scenă = o poză de pe site, întreagă** (`'poza': <index>`), titlu mare `'ecran'` (2–3 rânduri, cuvintele-cheie între `*…*` ies în culoarea accent), `'voce'`, opțional `'subtitlu'` (cifre în loc de litere), `'eticheta'` (pastilă scurtă cu un fapt din fișă), `'cercuri': [[fx, fy, rx, ry]]` (cerc pe un detaliu, fracții din poză), `'fond': 'deschis' | 'inchis'` (închis = poza estompată ca fundal; folosește-l la 1–2 scene pe clip, pe pozele cu oameni). Ultima: `'cta': {'poza': 0, 'ecran', 'voce' (≤ 8 cuvinte, „Alege …”), 'fapte': [3 fapte scurte], 'buton': 'Alege-l/-o pe AtentAles.ro'}`.
+4. **Hook-ul arată produsul din primul cadru și pune o întrebare de interes**, la care răspunsul vine în clip (în a doua jumătate). Tipuri: detaliul ascuns („Două piese din cutie par identice. Nu sunt.”), ce nu se vede („Priza asta stă ascunsă în masă. Până apeși.”), ghicește („Ghicește ce e mufa asta lată.”), numără cu mine (ce e în cutie), cifra din fișă ca întrebare („Prima treaptă are doar 61 de grade. De ce?”), doi într-unul („Telefonul stă pe priză. Și se încarcă.”). Alt tip la fiecare clip v5; nu repeta un hook.
+5. **Pozele**: verifică planșa (`catalog/poze/<handle>.jpg`) și folosește DOAR pozele al căror text corespunde fișei. Exemple respinse: priza încastrabilă cu 1 priză (pozele scriu „2 prize Schuko”), styler 5 în 1 poza 2 (rotire 90°) și 7 (60.000 rot/min), priza retractabilă poza 4 (touchscreen) și 7 (amperi diferiți), placa LCD pozele 1, 2, 5 (promisiuni). Pozele 0 pe fond alb sunt cele mai bune pentru hook și CTA; pentru `cercuri` uită-te la `catalog/poze/mari/<handle>_0.jpg`.
+6. Texte pe rețele: ca înainte (`'texte'`, alt stil pe fiecare rețea, „Conținut realizat cu ajutorul AI.”, 3–5 hashtaguri). Pe TikTok: o întrebare scurtă care trimite la clip.
+7. Verificarea: aceeași (cadre extrase, zona sigură, `cerere_voce.txt` → `comparatie.json`). Vocile: aceleași reguli (prize = masculină, cadouri = feminină, alta la fiecare clip).
+8. Raportul de la 20:13 spune separat cifrele v5 față de v4.
+
+
+## ⭐ FORMULA CÂȘTIGĂTOARE (v4) — din 04.12 doar pentru slotul de 13:00 (programul și orele de mai jos sunt înlocuite de secțiunea v5 de deasupra)
 **De ce:** `AA_20261130_1200_UscatorButon` („Uscătorul tău are un buton pe care aproape nimeni nu-l apasă”) a trecut de **5.500 de vizualizări pe Facebook Reels** în ~24 h, când toate celelalte clipuri au ~200 pe Facebook, ~5–150 pe Instagram și 2–30 pe TikTok. Același clip a fost și primul pe Instagram (128 viz., 7 aprecieri — cele mai multe). Deci e conținutul, nu norocul.
 
 **PROGRAMUL (Mădălin, 02.12): 3 clipuri pe zi = 1 priză + 2 cadouri: 08:00 prize · 13:00 cadou · 19:00 cadou** (`brand.json` → `program`; `studio.py buget`). Înlocuiește 08:00 · 12:30 · 17:00 din 01.12.
