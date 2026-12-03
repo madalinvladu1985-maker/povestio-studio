@@ -1,12 +1,12 @@
-[ 0.00- 2.90] Telefonul stă pe priză și se încarcă.
-    Telefonul(0.00,p=0.98) stă(0.86,p=0.96) pe(0.98,p=1.00) priză(1.22,p=0.99) și(1.68,p=0.92) se(1.94,p=1.00) încarcă.(2.14,p=0.99)
-[ 3.14- 4.74] Pe capac se încarcă fără fir.
-    Pe(3.14,p=0.99) capac(3.36,p=0.94) se(3.62,p=0.99) încarcă(3.86,p=1.00) fără(4.26,p=0.99) fir.(4.58,p=0.64)
-[ 5.30- 8.94] Dede-subt are trei prize, plus două porturi USB.
-    Dede(5.30,p=0.65) -subt(5.54,p=0.63) are(6.00,p=0.91) trei(6.26,p=0.71) prize,(6.70,p=0.97) plus(7.56,p=0.98) două(7.70,p=0.95) porturi(7.96,p=0.99) USB.(8.38,p=0.99)
-[ 9.34-11.44] Când nu-ți trebuie, intră complet în blat.
-    Când(9.34,p=0.98) nu(9.46,p=1.00) -ți(9.58,p=0.94) trebuie,(9.76,p=1.00) intră(10.40,p=0.72) complet(10.60,p=1.00) în(10.94,p=0.99) blat.(11.20,p=0.94)
-[11.94-14.46] Iar montajul cere doar o gaură rotundă.
-    Iar(11.94,p=0.99) montajul(12.08,p=0.99) cere(12.64,p=0.89) doar(12.86,p=1.00) o(13.20,p=1.00) gaură(13.38,p=0.95) rotundă.(13.68,p=0.99)
-[14.74-18.26] Alege priza cu încărcare fără fir pe atentales.ro
-    Alege(14.74,p=0.75) priza(15.02,p=0.97) cu(15.36,p=1.00) încărcare(15.52,p=0.99) fără(16.02,p=1.00) fir(16.36,p=0.87) pe(16.50,p=0.96) atentales(16.84,p=0.66) .ro(17.54,p=0.97)
+[ 0.00- 2.92] Telefonul stă pe priză și se încarcă.
+    Telefonul(0.00,p=0.98) stă(0.86,p=0.96) pe(0.96,p=1.00) priză(1.22,p=0.98) și(1.64,p=0.89) se(1.92,p=1.00) încarcă.(2.16,p=0.99)
+[ 3.16- 7.20] Pe capac se încarcă fără fir, sub capac are trei prize.
+    Pe(3.16,p=0.99) capac(3.40,p=0.99) se(3.70,p=0.97) încarcă(3.96,p=1.00) fără(4.42,p=0.99) fir,(4.76,p=0.60) sub(5.26,p=0.95) capac(5.44,p=1.00) are(5.84,p=0.77) trei(6.18,p=0.75) prize.(6.66,p=0.98)
+[ 7.60- 9.02] Plus două porturi USB.
+    Plus(7.60,p=0.95) două(7.76,p=0.95) porturi(8.02,p=0.99) USB.(8.42,p=0.99)
+[ 9.36-11.50] Când nu-ți trebuie, intră complet în blat.
+    Când(9.36,p=0.98) nu(9.50,p=1.00) -ți(9.62,p=0.95) trebuie,(9.80,p=1.00) intră(10.44,p=0.75) complet(10.64,p=1.00) în(10.98,p=0.99) blat.(11.24,p=0.94)
+[11.96-14.50] Iar montajul cere doar o gaură rotundă.
+    Iar(11.96,p=0.99) montajul(12.12,p=0.99) cere(12.70,p=0.90) doar(12.90,p=1.00) o(13.24,p=1.00) gaură(13.42,p=0.93) rotundă.(13.72,p=0.99)
+[14.78-18.32] Alege priza cu încărcare fără fir pe atentales.ro
+    Alege(14.78,p=0.73) priza(15.08,p=0.97) cu(15.40,p=1.00) încărcare(15.56,p=0.99) fără(16.06,p=1.00) fir(16.42,p=0.86) pe(16.54,p=0.95) atentales(16.88,p=0.60) .ro(17.58,p=0.97)
