@@ -328,8 +328,9 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
             baza.alpha_composite(vechi.crop((off, 0, W, H)), (0, 0))
             baza.alpha_composite(fr.crop((0, 0, off, H)) if off > 0 else fr.crop((0, 0, 1, H)), (W - max(off, 1), 0))
             fr = baza
-        for (a, b, st, _) in subt:
-            if a <= t < b + 0.1:
+        for k_s, (a, b, st, _) in enumerate(subt):
+            urm = subt[k_s + 1][0] if k_s + 1 < len(subt) else 1e9
+            if a <= t < min(b + 0.1, urm):   # o singură subtitrare odată (fără suprapuneri)
                 pune(fr, st, CX - st.width / 2, SUB_Y, a=min(ease((t - a) / 0.1), 1.0))
         return fr
 
