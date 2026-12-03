@@ -41,10 +41,10 @@
   {
    "tip": "fapt",
    "fond": "deschis",
-   "ecran": "Pe capac: *fără fir.*\nDedesubt: *3 prize.*",
+   "ecran": "Pe capac: *fără fir.*\nSub capac: *3 prize.*",
    "eticheta": "Wireless 15 W",
-   "voce": "Pe capac se încarcă fără fir. Dedesubt are trei prize.",
-   "subtitlu": "Pe capac, fără fir. Dedesubt, 3 prize.",
+   "voce": "Pe capac se încarcă fără fir. Sub capac are trei prize.",
+   "subtitlu": "Pe capac, fără fir. Sub capac, 3 prize.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
    }
@@ -137,5 +137,5 @@
  "voce_setari": {
   "elevenlabs_model": "eleven_multilingual_v2"
  },
- "randare_v": 2
+ "randare_v": 3
 }

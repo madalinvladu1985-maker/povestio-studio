@@ -11,8 +11,8 @@ CLIP = {'motor': 5, 'id': 'AA_20261205_1000_PrizaTelefonCapac', 'data': '2026-12
  'scene': [
   {'tip': 'hook', 'poza': 5, 'fond': 'deschis', 'ecran': 'Telefonul stă\npe priză.\n*Și se încarcă.*',
    'voce': 'Telefonul stă pe priză. Și se încarcă.'},
-  {'tip': 'fapt', 'poza': 0, 'fond': 'deschis', 'ecran': 'Pe capac: *fără fir.*\nDedesubt: *3 prize.*', 'eticheta': 'Wireless 15 W',
-   'voce': 'Pe capac se încarcă fără fir. Dedesubt are trei prize.', 'subtitlu': 'Pe capac, fără fir. Dedesubt, 3 prize.'},
+  {'tip': 'fapt', 'poza': 0, 'fond': 'deschis', 'ecran': 'Pe capac: *fără fir.*\nSub capac: *3 prize.*', 'eticheta': 'Wireless 15 W',
+   'voce': 'Pe capac se încarcă fără fir. Sub capac are trei prize.', 'subtitlu': 'Pe capac, fără fir. Sub capac, 3 prize.'},
   {'tip': 'fapt', 'poza': 1, 'fond': 'deschis', 'ecran': 'Plus *2 porturi USB*\npentru încărcat.',
    'voce': 'Plus două porturi USB.', 'subtitlu': 'Plus 2 porturi USB.'},
   {'tip': 'fapt', 'poza': 3, 'fond': 'inchis', 'ecran': 'Când nu-ți trebuie,\n*intră în blat.*',
