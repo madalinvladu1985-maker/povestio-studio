@@ -303,8 +303,8 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
     subt = []
     from povestio.render4 import fraze
     for i, sc in enumerate(scene):
-        if sc.get("tip") in ("cta", "hook") and not sc.get("subtitlu"):
-            continue   # la hook titlul de pe ecran e chiar fraza spusă; nu o dublăm
+        if sc.get("tip") in ("cta", "hook"):
+            continue   # la hook titlul e chiar fraza spusă; la CTA butonul spune același lucru — nu le dublăm
         fz = fraze(sc.get("subtitlu", sc["voce"]), max_cuv=5)
         tot = sum(len(x) for x in fz); t0 = sc["v_start"]
         for x in fz:

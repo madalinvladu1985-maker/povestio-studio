@@ -135,5 +135,6 @@
  "titlu_scurt": "Cinci mufe pe masa asta. Le vezi?",
  "voce_setari": {
   "elevenlabs_model": "eleven_multilingual_v2"
- }
+ },
+ "randare_v": 2
 }

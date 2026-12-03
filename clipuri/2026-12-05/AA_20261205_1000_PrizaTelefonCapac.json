@@ -136,5 +136,6 @@
  "titlu_scurt": "Telefonul se încarcă pe priză",
  "voce_setari": {
   "elevenlabs_model": "eleven_multilingual_v2"
- }
+ },
+ "randare_v": 2
 }
