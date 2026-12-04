@@ -31,3 +31,8 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 
 ## Rularea de 05:13 (04.12)
 - Verificat în Metricool: 04.12, 05.12 și 06.12 au câte 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest). Nimic de produs; fără analiză (doar la 10:13), fără notificare (doar la 20:13).
+
+## Rularea de 10:13 (04.12)
+- Verificat în Metricool: 04.12, 05.12 și 06.12 au câte 3/3 programate. Nimic de produs.
+- **TikTok 04.12 10:00 (453263521) = EROARE „Tiktok refresh token unknown error (-1)”** — conexiunea TikTok din Metricool a expirat; restul rețelelor de la 10:00 s-au publicat (FB, IG, YT, Threads, Pinterest). Mădălin anunțat să reconecteze TikTok în Metricool; după reconectare, postarea de 10:00 se poate reprograma (o rulare următoare o mută pe un slot liber dacă e încă în eroare).
+- Metrici înregistrate (`performanta/metrici/2026-12-04.json`, 24 de măsurători: 03.12 la 24 h, 02.12 la 48 h, 01.12 la 72 h). FB: 197–250 viz./clip (cel mai bun: PrizaFirulDePrisos 250, timp mediu 4 s); IG: 73–129 viz., skip în primele 3 s 46–64 %, timp mediu 6,5–10,3 s; TikTok 78–95 viz. Comparația v5/v4 începe mâine (primul v5 publicat azi la 10:00).
