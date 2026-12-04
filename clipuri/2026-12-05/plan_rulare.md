@@ -45,3 +45,6 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 - Verificat în Metricool: 05.12 are 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest). Nimic de produs.
 - TikTok funcționează din nou: postarea de azi 18:00 (453256772) s-a publicat. TikTok-ul picat de azi 10:00 (PrizaAscunsaMasa, 453263521) a fost mutat pe 05.12 la 13:00 (id nou 454530664) — slot fără TikTok, deci nu dublează.
 - Notificare de seară trimisă lui Mădălin (sold ElevenLabs ~59 100, reînnoire 29.12; v5 vs v4 din 05.12 la 10:13).
+
+## Rularea de 00:13 (05.12)
+- Verificat în Metricool: 05.12 și 06.12 au câte 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest; 05.12 13:00 are și TikTok-ul mutat 454530664). Toate „Pending”. Nimic de produs (ziua de mâine, 06.12, e completă); fără analiză (doar la 10:13), fără notificare (doar la 20:13).
