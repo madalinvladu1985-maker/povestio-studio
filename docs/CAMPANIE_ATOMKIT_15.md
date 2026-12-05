@@ -1,6 +1,6 @@
-# Campania ATOMKIT — 15 scripturi (propunere pentru aprobare)
+# Campania ATOMKIT — 21 de scripturi (propunere pentru aprobare)
 
-**Perioada propusă:** 07–11.12.2026, 3 clipuri/zi la 09:00, 14:00 și 19:00 (Europe/Bucharest). Programul actual (10:00 / 13:00 / 18:00) se suspendă în aceste 5 zile și revine automat pe 12.12. Clipurile deja programate pentru 06.12 rămân.
+**Perioada propusă:** 07–13.12.2026, 3 clipuri/zi la 09:00, 14:00 și 19:00 (Europe/Bucharest), 21 de clipuri. Scripturile 16–21 (zilele 6–7, cu „Hai să-ți arăt…” și „Hai să vedem…”) au fost adăugate la cererea lui Mădălin pe 05.12. Programul actual (10:00 / 13:00 / 18:00) se suspendă în aceste 7 zile și revine automat pe 14.12. Clipurile deja programate pentru 06.12 rămân.
 **Platforme:** TikTok, Instagram Reels, Facebook Reels, YouTube Shorts (prin Metricool, brandul Atent Ales).
 **Format:** 9:16, 1080×1920, 25–30 s, fără prezentator în cadru (decizia lui Mădălin, 05.12): voce din off + pozele reale ATOMKIT animate (zoom, panoramare) + cadre de decor fără produs. Subtitrări albe cu cuvinte-cheie colorate, eticheta „Realizat cu AI”.
 **Vocea (aceeași în toată campania):** bărbat matur, ușor grav, energic și ferm. Propunere: **Bogdan Gamaleț** (voce românească, cea mai gravă din testele noastre); se testează pronunția „ATOMKIT” și „atentales.ro” înainte de producție.
@@ -110,6 +110,46 @@ Fiecare voce are ~70–80 de cuvinte (25–30 s la 165–180 cuvinte/minut).
 **Voce:** Știai că un blat fără prelungitor arată mult mai aerisit? Înainte: prelungitor, încărcătoare și cabluri. După: o singură priză care urcă din blat când ai nevoie. ATOMKIT One Z are trei prize, USB-A, USB-C și wireless de 15 wați, și coboară complet când termini. Mai mult loc pentru gătit și mai puține cabluri. Descoperă gama ATOMKIT pe atentales.ro.
 **Text pe ecran:** Înainte / după · 3 prize · USB-A + USB-C · wireless 15 W
 **Decor:** bucătărie cu insulă, înainte și după.
+
+## Ziua 6 — 12.12
+
+### 16 · 09:00 · ATOMKIT One (retractabilă, albă)
+**Hook:** Hai să-ți arăt…
+**Voce:** Hai să-ți arăt cum dispare o priză în blat. Pe blatul alb abia o observi. Când ai nevoie, priza se ridică. ATOMKIT One, varianta albă, are trei prize de 2500 de wați, două porturi USB de 18 wați și încărcare wireless de 15 wați. Se montează într-o gaură de 125 de milimetri, în blaturi de 8 până la 60 de milimetri. Când termini, coboară la loc. Descoperă gama ATOMKIT pe atentales.ro.
+**Text pe ecran:** Albă · 3 prize · 2 USB 18 W · wireless 15 W · gaură 125 mm
+**Decor:** bucătărie albă cu insulă, cadre macro.
+
+### 17 · 14:00 · Priza încastrabilă cu wireless Qi, 2 Schuko, 2 USB-A, 1 USB-C (albă)
+**Hook:** Hai să-ți arăt…
+**Voce:** Hai să-ți arăt ce se ascunde sub panoul ăsta alb. Deasupra încarci telefonul wireless, pe standard Qi. Dedesubt ai două prize Schuko, două porturi USB-A și unul USB-C. Priza ATOMKIT se potrivește pe blaturi deschise la culoare și are nevoie de un decupaj de 235 pe 75 de milimetri. În pachet primești și șuruburile de montaj. Descoperă gama ATOMKIT pe atentales.ro.
+**Text pe ecran:** Wireless Qi · 2 Schuko + 3 USB · decupaj 235×75 mm
+**Decor:** bucătărie deschisă la culoare, birou alb.
+
+### 18 · 19:00 · Priza pop-up în mobilier cu HDMI și rețea
+**Hook:** Hai să-ți arăt…
+**Voce:** Hai să-ți arăt cum conectezi laptopul fără niciun prelungitor pe masă. Priza pop-up ATOMKIT iese din blat. Cablul HDMI merge la proiector, cablul de rețea la internet, iar laptopul în una dintre cele două prize Schuko. Telefonul se încarcă pe USB-A sau USB-C. La final, priza se ascunde la loc și masa rămâne liberă. Descoperă gama ATOMKIT pe atentales.ro.
+**Text pe ecran:** HDMI · rețea · 2 Schuko · USB-A + USB-C
+**Decor:** sală de ședințe, birou profesional.
+
+## Ziua 7 — 13.12
+
+### 19 · 09:00 · Educativ: USB-A sau USB-C? (gama)
+**Hook:** Hai să vedem…
+**Voce:** Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. USB-A e portul dreptunghiular, clasic. USB-C e mai mic, ovalizat, și intră în orice sens. Unele prize ATOMKIT au USB-C PD de 20 de wați, ca modelul încastrabil cu o singură priză. Înainte să alegi, verifică în fișă ce porturi și ce putere ai. Descoperă gama ATOMKIT pe atentales.ro.
+**Text pe ecran:** USB-A = clasic · USB-C = intră în orice sens · verifică puterea
+**Decor:** cadre macro pe porturi, comparație între modele.
+
+### 20 · 14:00 · Educativ: ce găsești în cutie (gama)
+**Hook:** Hai să vedem…
+**Voce:** Hai să vedem ce găsești în cutia unei prize ATOMKIT. La priza pop-up cu HDMI primești un șablon pentru decupare și instrucțiunile de montaj. La ATOMKIT One albă primești inelul de prindere. La priza încastrabilă albă cu wireless Qi primești șuruburile de montaj. Verifică în fișă ce conține pachetul înainte să comanzi. Descoperă gama ATOMKIT pe atentales.ro.
+**Text pe ecran:** Șablon · inel de prindere · șuruburi · verifică pachetul
+**Decor:** desfacerea pachetului pe o masă de lucru (poze reale sau cadre fără produs generat).
+
+### 21 · 19:00 · Educativ: din ce sunt făcute (gama)
+**Hook:** Hai să vedem…
+**Voce:** Hai să vedem din ce sunt făcute prizele ATOMKIT. One Z și One ZA au corpul din aluminiu și ABS. Încastrabilele cu USB-C PD au panou din aliaj de aluminiu și doză din policarbonat ignifug. Priza cu HDMI e din aluminiu, cu partea de jos din plastic. Materialul contează la aspect și la cum se potrivește cu blatul tău. Descoperă gama ATOMKIT pe atentales.ro.
+**Text pe ecran:** Aluminiu + ABS · aliaj de aluminiu · PC ignifug
+**Decor:** cadre macro pe materiale, showroom de mobilier.
 
 ---
 
