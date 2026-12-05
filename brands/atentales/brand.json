@@ -223,5 +223,22 @@
       "13:00"
     ],
     "nota": "Mădălin 03.12: formatul nou „produsul întâi” (v5) dimineața și seara, formatul vechi (v4, formula „butonul uitat”) între ele, ca reper. Orele după statistica Metricool (best time 04.12): Facebook are vârf la 10:00 și 12:00, TikTok la 10:00 și 18:00; Instagram a avut serile slabe. Deci 10:00 priză (v5, + TikTok) · 13:00 cadou (v4) · 18:00 cadou (v5, + TikTok la aceeași oră). Înainte (02.12): 08:00 · 13:00 · 19:00, TikTok 08:00 și 17:00."
+  },
+  "campanie_atomkit": {
+    "de": "2026-12-07",
+    "pana": "2026-12-13",
+    "sloturi": [
+      "09:00",
+      "14:00",
+      "19:00"
+    ],
+    "retele": [
+      "tiktok",
+      "instagram",
+      "facebook",
+      "youtube"
+    ],
+    "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+    "nota": "Mădălin 05.12: campania ATOMKIT (21 de clipuri, docs/CAMPANIE_ATOMKIT_15.md) înlocuiește programul obișnuit 07–13.12; programul revine pe 14.12."
   }
 }
