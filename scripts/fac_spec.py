@@ -24,7 +24,7 @@ for s in (C["scene"] if not V5 else []):
     scene.append(s)
 cta_s = {"tip": "cta", "decor": "hartie", "ecran": C["cta_ecran"], "marime_ecran": 80,
          "produs": {"x": 540, "baza": 1170, "latime": 420, "inaltime_max": 640, "start": 0.2},
-         "cta": {"sus": C["cta_sus"], "domeniu": DOM}, "voce": C["cta_voce"], "durata_min": 4.2,
+         "cta": {"sus": C["cta_sus"], "domeniu": DOM}, "voce": C["cta_voce"], "durata_min": C.get("cta_durata_min", 4.2),
          # finalul „studio” (aprobat 29.11): eticheta mică, cele 3 fapte scurte din fișă, butonul acordat cu produsul
          "studio": {"eticheta": C.get("cta_eticheta", "Produsul din clip"),
                     "fapte": C.get("fapte_scurte", []),

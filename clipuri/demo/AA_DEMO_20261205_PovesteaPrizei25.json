@@ -93,7 +93,7 @@
      "accent": true
     }
    ],
-   "voce": "Curentul era doar pentru bec. Deci voiai lumină sau pâine prăjită? Alege una.",
+   "voce": "Curentul era doar pentru bec. Lumină sau pâine prăjită? Alege.",
    "pauza": 0.15,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/c096b4de-a779-4969-a999-d23b36e0582a.jpg",
    "ilustratie_personaj": false,
@@ -117,7 +117,7 @@
      1.22
     ]
    },
-   "voce": "Apoi vin fișa și priza cu împământare. Bunica coboară, în sfârșit, de pe scaun.",
+   "voce": "Apoi vin fișa și împământarea. Bunica coboară, în sfârșit, de pe scaun.",
    "pauza": 0.15,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/5211dd8c-2b16-4f36-ad27-fa8e33eeee88.jpg",
    "ilustratie_personaj": false,
@@ -155,7 +155,7 @@
      "accent": true
     }
    ],
-   "voce": "Azi, priza iese din blat. Trei prize, USB și wireless. Iar bunica întreabă: unde-i lustra?",
+   "voce": "Azi, priza iese din blat. Cu USB și wireless. Bunica: «Unde-i lustra?»",
    "pauza": 0.2,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/c5cba62c-676d-48dc-967a-2ecc1087e3cf.jpg",
    "ilustratie_personaj": false,
@@ -178,7 +178,7 @@
     "domeniu": "AtentAles.ro"
    },
    "voce": "Vezi prizele încorporabile pe AtentAles.ro.",
-   "durata_min": 4.2,
+   "durata_min": 3.2,
    "studio": {
     "eticheta": "Priza din clip",
     "fapte": [
