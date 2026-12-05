@@ -1,0 +1,149 @@
+{
+ "id": "AA_20261209_1400_ATK08_CeInseamnaIP65",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #8: Ce înseamnă IP65 pe o priză",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "fapte_din_fisa": [
+   "IP65 declarat",
+   "3 prize, 2 USB",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-09",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce înseamnă\n*IP65?*",
+   "voce": "Hai să vedem ce înseamnă IP65 pe o priză.",
+   "pauza": 0.12,
+   "subtitlu": "Hai să vedem ce înseamnă IP65 pe o priză.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "6 = praf\n*5 = jeturi de apă*",
+   "voce": "Prima cifră, șase, se referă la praf. A doua, cinci, la jeturile de apă.",
+   "pauza": 0.12,
+   "subtitlu": "Prima cifră, 6, se referă la praf. A doua, 5, la jeturile de apă.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ef3bbf61c3f15087fc8f69ec8681328d.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Nu o scufunzi.\n*Nu e pentru afară.*",
+   "voce": "Nu înseamnă că o poți scufunda sau folosi afară.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c8e635075c0290ed4597a8310bf5f55a.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "IP65 declarat\n*pentru interior*",
+   "voce": "ATOMKIT One are clasa de protecție declarată IP65 și e făcută pentru interior: bucătărie, insulă sau birou.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f726d545179ff024c6a0451c64e819dd.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "3 prize · 2 USB\n*wireless 15 W*",
+   "voce": "Are trei prize, două porturi USB și wireless de cincisprezece wați.",
+   "pauza": 0.12,
+   "subtitlu": "Are 3 prize, 2 porturi USB și wireless de 15 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "IP65 declarat",
+     "3 prize, 2 USB",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #8: Ce înseamnă IP65 pe o priză",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #ip65 #bucatarie #sfaturi #atentales"
+  },
+  "instagram": {
+   "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌\n✅ IP65 declarat\n✅ 3 prize, 2 USB\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #ip65 #bucatarie #sfaturi #atentales"
+  },
+  "facebook": {
+   "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌\n✅ IP65 declarat\n✅ 3 prize, 2 USB\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1400_ATK08_CeInseamnaIP65\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #ip65 #bucatarie #sfaturi #atentales"
+  },
+  "threads": {
+   "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌\n✅ IP65 declarat\n✅ 3 prize, 2 USB\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce înseamnă IP65 pe o priză | ATOMKIT",
+   "descriere": "Ce înseamnă IP65 pe o priză. Hai să vedem ce înseamnă IP65 pe o priză. Prima cifră, șase, se referă la praf. A doua, cinci, la jeturile de apă. Nu înseamnă că o poți scufunda sau folosi afară. ATOMKIT One are clasa de protecție declarată IP65 și e făcută pentru interior: bucătărie, insulă sau birou. Are trei prize, două porturi USB și wireless de cincisprezece wați. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1400_ATK08_CeInseamnaIP65\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce înseamnă IP65 pe o priză. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1400_ATK08_CeInseamnaIP65"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Ce înseamnă IP65 pe o priză",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

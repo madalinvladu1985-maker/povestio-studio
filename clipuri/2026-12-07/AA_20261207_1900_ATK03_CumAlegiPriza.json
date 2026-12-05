@@ -1,0 +1,151 @@
+{
+ "id": "AA_20261207_1900_ATK03_CumAlegiPriza",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #3: Cum alegi o priză încorporabilă",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "fapte_din_fisa": [
+   "putere",
+   "porturi",
+   "decupaj + blat"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-07",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Cum alegi\n*o priză încorporabilă*",
+   "voce": "Hai să vedem cum alegi o priză încorporabilă.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "1. Prize\n*și putere*",
+   "voce": "Unu: câte prize și ce putere. Pentru bucătărie, uită-te la puterea maximă, de exemplu două mii cinci sute de wați la modelele One.",
+   "pauza": 0.12,
+   "subtitlu": "Unu: câte prize și ce putere. Pentru bucătărie, uită-te la puterea maximă, de exemplu 2500 W la modelele One.",
+   "eticheta": "1",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ef3bbf61c3f15087fc8f69ec8681328d.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2. Porturile\n*USB, wireless, HDMI*",
+   "voce": "Doi: porturile. USB-A, USB-C, wireless sau chiar HDMI și rețea.",
+   "pauza": 0.12,
+   "eticheta": "2",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3. Montajul\n*decupaj + grosime*",
+   "voce": "Trei: montajul. Verifică decupajul și grosimea blatului.",
+   "pauza": 0.12,
+   "eticheta": "3",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c8e635075c0290ed4597a8310bf5f55a.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Gaură 125 mm\n*blat 8–60 mm*",
+   "voce": "La ATOMKIT One, gaura are o sută douăzeci și cinci de milimetri, pentru blaturi între opt și șaizeci de milimetri.",
+   "pauza": 0.12,
+   "subtitlu": "La ATOMKIT One, gaura are 125 mm, pentru blaturi între 8 și 60 mm.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f726d545179ff024c6a0451c64e819dd.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "putere",
+     "porturi",
+     "decupaj + blat"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #3: Cum alegi o priză încorporabilă",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem cum alegi o priză încorporabilă. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #amenajare #bucatarie #sfaturi #atentales"
+  },
+  "instagram": {
+   "text": "Hai să vedem cum alegi o priză încorporabilă. 🔌\n✅ putere\n✅ porturi\n✅ decupaj + blat\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #amenajare #bucatarie #sfaturi #atentales"
+  },
+  "facebook": {
+   "text": "Hai să vedem cum alegi o priză încorporabilă. 🔌\n✅ putere\n✅ porturi\n✅ decupaj + blat\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_1900_ATK03_CumAlegiPriza\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #amenajare #bucatarie #sfaturi #atentales"
+  },
+  "threads": {
+   "text": "Hai să vedem cum alegi o priză încorporabilă. 🔌\n✅ putere\n✅ porturi\n✅ decupaj + blat\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cum alegi o priză încorporabilă | ATOMKIT",
+   "descriere": "Cum alegi o priză încorporabilă. Hai să vedem cum alegi o priză încorporabilă. Unu: câte prize și ce putere. Pentru bucătărie, uită-te la puterea maximă, de exemplu două mii cinci sute de wați la modelele One. Doi: porturile. USB-A, USB-C, wireless sau chiar HDMI și rețea. Trei: montajul. Verifică decupajul și grosimea blatului. La ATOMKIT One, gaura are o sută douăzeci și cinci de milimetri, pentru blaturi între opt și șaizeci de milimetri. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_1900_ATK03_CumAlegiPriza\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cum alegi o priză încorporabilă. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_1900_ATK03_CumAlegiPriza"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Cum alegi o priză încorporabilă",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "AA_20261212_0900_ATK16_OneDisparelnBlat",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #16: Cum dispare o priză în blat",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-alba",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+  "fapte_din_fisa": [
+   "3 prize, 2500 W",
+   "2 USB, 18 W",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Cum dispare\n*o priză în blat*",
+   "voce": "Hai să-ți arăt cum dispare o priză în blat.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Când ai nevoie,\n*se ridică*",
+   "voce": "Când ai nevoie, priza se ridică.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e14010e533228c55c7160fd264f5ed78.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "3 prize · 2500 W\n*2 USB · 18 W*",
+   "voce": "ATOMKIT One are trei prize de două mii cinci sute de wați, două porturi USB de optsprezece wați",
+   "pauza": 0.12,
+   "subtitlu": "ATOMKIT One are 3 prize de 2500 W, 2 porturi USB de 18 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8e7e2c665c22735e01803199ad72e684.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Wireless\n*15 W*",
+   "voce": "și încărcare wireless de cincisprezece wați.",
+   "pauza": 0.12,
+   "subtitlu": "și încărcare wireless de 15 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0e3f3a300adc16d5578defdd2535bc8d.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Gaură 125 mm\n*blat 8–60 mm*",
+   "voce": "Se montează într-o gaură de o sută douăzeci și cinci de milimetri, în blaturi de opt până la șaizeci de milimetri. După ce termini, coboară la loc.",
+   "pauza": 0.12,
+   "subtitlu": "Se montează într-o gaură de 125 mm, în blaturi de 8 până la 60 mm. Când termini, coboară la loc.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize, 2500 W",
+     "2 USB, 18 W",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #16: Cum dispare o priză în blat",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt cum dispare o priză în blat. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #prizaretractabila #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt cum dispare o priză în blat. 🔌\n✅ 3 prize, 2500 W\n✅ 2 USB, 18 W\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #prizaretractabila #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt cum dispare o priză în blat. 🔌\n✅ 3 prize, 2500 W\n✅ 2 USB, 18 W\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_0900_ATK16_OneDisparelnBlat\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #prizaretractabila #amenajare #atentales"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt cum dispare o priză în blat. 🔌\n✅ 3 prize, 2500 W\n✅ 2 USB, 18 W\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cum dispare o priză în blat | ATOMKIT",
+   "descriere": "Cum dispare o priză în blat. Hai să-ți arăt cum dispare o priză în blat. Când ai nevoie, priza se ridică. ATOMKIT One are trei prize de două mii cinci sute de wați, două porturi USB de optsprezece wați și încărcare wireless de cincisprezece wați. Se montează într-o gaură de o sută douăzeci și cinci de milimetri, în blaturi de opt până la șaizeci de milimetri. După ce termini, coboară la loc. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_0900_ATK16_OneDisparelnBlat\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cum dispare o priză în blat. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_0900_ATK16_OneDisparelnBlat"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Cum dispare o priză în blat",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

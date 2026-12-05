@@ -1,0 +1,159 @@
+{
+ "id": "AA_20261207_1400_ATK02_OnOffFaraPrelungitor",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #2: Fără prelungitor pe birou",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "fapte_din_fisa": [
+   "2 Schuko",
+   "2 USB-A + 1 USB-C",
+   "ON/OFF, 2400 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-07",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "inchis",
+   "ecran": "Scapi de\n*prelungitorul de pe birou?*",
+   "voce": "Vrei să scapi de prelungitorul de pe birou?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e3b929e6c0e58de9e2fcd4cd0ded5a6a.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Cabluri care atârnă,\n*prize ocupate*",
+   "voce": "Problema e simplă: prelungitorul stă pe masă, cablurile atârnă, iar încărcătoarele ocupă prizele.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4d179addbcb988a71af350847d087204.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Direct\n*în blat*",
+   "voce": "Priza ATOMKIT se montează direct în blat.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "2 Schuko\n*+ 2 USB-A + 1 USB-C*",
+   "voce": "Ai două prize Schuko, două porturi USB-A și un USB-C,",
+   "pauza": 0.12,
+   "subtitlu": "Ai 2 prize Schuko, 2 porturi USB-A și un USB-C,",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cea2d513089b9c2172f327130993157e.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Buton\n*ON/OFF*",
+   "voce": "plus buton ON OFF, ca să oprești totul dintr-o apăsare. Putere maximă: două mii patru sute de wați.",
+   "pauza": 0.12,
+   "subtitlu": "plus buton ON/OFF, ca să oprești totul dintr-o apăsare. Putere maximă: 2400 W.",
+   "eticheta": "2400 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cf15b6bf71ebae7ccf575d89f4fdf38b.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Birou curat,\n*totul la îndemână*",
+   "voce": "Biroul rămâne curat și totul e la îndemână.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a35548e56d1cfaf4f14683ae8c0ad867.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "2 Schuko",
+     "2 USB-A + 1 USB-C",
+     "ON/OFF, 2400 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei_sa",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #2: Fără prelungitor pe birou",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei să scapi de prelungitorul de pe birou? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #organizarebirou #cabluri #atentales"
+  },
+  "instagram": {
+   "text": "Vrei să scapi de prelungitorul de pe birou? 🔌\n✅ 2 Schuko\n✅ 2 USB-A + 1 USB-C\n✅ ON/OFF, 2400 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #organizarebirou #cabluri #atentales"
+  },
+  "facebook": {
+   "text": "Vrei să scapi de prelungitorul de pe birou? 🔌\n✅ 2 Schuko\n✅ 2 USB-A + 1 USB-C\n✅ ON/OFF, 2400 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_1400_ATK02_OnOffFaraPrelungitor\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #organizarebirou #cabluri #atentales"
+  },
+  "threads": {
+   "text": "Vrei să scapi de prelungitorul de pe birou? 🔌\n✅ 2 Schuko\n✅ 2 USB-A + 1 USB-C\n✅ ON/OFF, 2400 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Fără prelungitor pe birou | ATOMKIT",
+   "descriere": "Fără prelungitor pe birou. Vrei să scapi de prelungitorul de pe birou? Problema e simplă: prelungitorul stă pe masă, cablurile atârnă, iar încărcătoarele ocupă prizele. Priza ATOMKIT se montează direct în blat. Ai două prize Schuko, două porturi USB-A și un USB-C, plus buton ON OFF, ca să oprești totul dintr-o apăsare. Putere maximă: două mii patru sute de wați. Biroul rămâne curat și totul e la îndemână. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_1400_ATK02_OnOffFaraPrelungitor\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Fără prelungitor pe birou. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_1400_ATK02_OnOffFaraPrelungitor"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Fără prelungitor pe birou",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

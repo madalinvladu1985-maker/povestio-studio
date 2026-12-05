@@ -1,0 +1,147 @@
+{
+ "id": "AA_20261208_1900_ATK06_CapacTreiPrize",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #6: Priza din blat cu capac",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+  "fapte_din_fisa": [
+   "cu capac",
+   "3 prize",
+   "USB-A + USB-C, 18 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-08",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Priza din blat\n*poate avea capac?*",
+   "voce": "Știai că priza din blat poate avea capac?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Firimituri\n*și praf, peste tot*",
+   "voce": "Când gătești, firimiturile și praful ajung peste tot.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_11651d08e8171688ca01596c060494ab.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Capac de protecție\n*+ protecție copii*",
+   "voce": "Priza ATOMKIT cu trei prize are capac de protecție și protecție pentru copii.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3 prize\n*+ USB-A + USB-C*",
+   "voce": "Ridici capacul și ai trei prize standard, plus un port USB-A și unul USB-C, de optsprezece wați.",
+   "pauza": 0.12,
+   "subtitlu": "Ridici capacul și ai 3 prize standard, plus un port USB-A și unul USB-C, de 18 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4101cb7059248adfbd9befcb4fa49a6a.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Închizi capacul.\n*Blat curat.*",
+   "voce": "Închizi capacul și suprafața rămâne curată.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "cu capac",
+     "3 prize",
+     "USB-A + USB-C, 18 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #6: Priza din blat cu capac",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că priza din blat poate avea capac? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #curatenie #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "Știai că priza din blat poate avea capac? 🔌\n✅ cu capac\n✅ 3 prize\n✅ USB-A + USB-C, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #curatenie #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "Știai că priza din blat poate avea capac? 🔌\n✅ cu capac\n✅ 3 prize\n✅ USB-A + USB-C, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1900_ATK06_CapacTreiPrize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #curatenie #amenajare #atentales"
+  },
+  "threads": {
+   "text": "Știai că priza din blat poate avea capac? 🔌\n✅ cu capac\n✅ 3 prize\n✅ USB-A + USB-C, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza din blat cu capac | ATOMKIT",
+   "descriere": "Priza din blat cu capac. Știai că priza din blat poate avea capac? Când gătești, firimiturile și praful ajung peste tot. Priza ATOMKIT cu trei prize are capac de protecție și protecție pentru copii. Ridici capacul și ai trei prize standard, plus un port USB-A și unul USB-C, de optsprezece wați. Închizi capacul și suprafața rămâne curată. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1900_ATK06_CapacTreiPrize\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza din blat cu capac. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1900_ATK06_CapacTreiPrize"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Priza din blat cu capac",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

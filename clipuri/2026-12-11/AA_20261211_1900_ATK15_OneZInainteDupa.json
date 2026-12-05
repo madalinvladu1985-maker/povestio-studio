@@ -1,0 +1,149 @@
+{
+ "id": "AA_20261211_1900_ATK15_OneZInainteDupa",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #15: Blatul fără prelungitor",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize",
+   "USB-A + USB-C",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-11",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Blat fără prelungitor,\n*mult mai aerisit*",
+   "voce": "Știai că un blat fără prelungitor arată mult mai aerisit?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Înainte:\n*cabluri peste tot*",
+   "voce": "Înainte: prelungitor, încărcătoare și cabluri.",
+   "pauza": 0.12,
+   "eticheta": "ÎNAINTE",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4d179addbcb988a71af350847d087204.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "După:\n*o singură priză*",
+   "voce": "După: o singură priză care urcă din blat când ai nevoie.",
+   "pauza": 0.12,
+   "eticheta": "DUPĂ",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3 prize · USB-A + USB-C\n*wireless 15 W*",
+   "voce": "ATOMKIT One Z are trei prize, USB-A, USB-C și wireless de cincisprezece wați, și coboară complet după ce termini.",
+   "pauza": 0.12,
+   "subtitlu": "ATOMKIT One Z are 3 prize, USB-A, USB-C și wireless de 15 W, și coboară complet când termini.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Mai mult loc\n*pentru gătit*",
+   "voce": "Mai mult loc pentru gătit și mai puține cabluri.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #15: Blatul fără prelungitor",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că un blat fără prelungitor arată mult mai aerisit? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #inaintesidupa #organizare #atentales"
+  },
+  "instagram": {
+   "text": "Știai că un blat fără prelungitor arată mult mai aerisit? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #inaintesidupa #organizare #atentales"
+  },
+  "facebook": {
+   "text": "Știai că un blat fără prelungitor arată mult mai aerisit? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_1900_ATK15_OneZInainteDupa\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #inaintesidupa #organizare #atentales"
+  },
+  "threads": {
+   "text": "Știai că un blat fără prelungitor arată mult mai aerisit? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Blatul fără prelungitor | ATOMKIT",
+   "descriere": "Blatul fără prelungitor. Știai că un blat fără prelungitor arată mult mai aerisit? Înainte: prelungitor, încărcătoare și cabluri. După: o singură priză care urcă din blat când ai nevoie. ATOMKIT One Z are trei prize, USB-A, USB-C și wireless de cincisprezece wați, și coboară complet după ce termini. Mai mult loc pentru gătit și mai puține cabluri. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_1900_ATK15_OneZInainteDupa\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Blatul fără prelungitor. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_1900_ATK15_OneZInainteDupa"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Blatul fără prelungitor",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

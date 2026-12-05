@@ -1,0 +1,160 @@
+{
+ "id": "AA_20261209_1900_ATK09_OneZAAlba",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #9: Priza pentru blatul alb",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "fapte_din_fisa": [
+   "albă",
+   "3 prize, 2500 W",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-09",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Pentru\n*blatul alb*",
+   "voce": "Avem o priză care se potrivește cu blatul alb.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "One ZA:\n*pop-up 5 în 1*",
+   "voce": "ATOMKIT One ZA e varianta albă a prizei pop-up cinci în unu:",
+   "pauza": 0.12,
+   "subtitlu": "ATOMKIT One ZA e varianta albă a prizei pop-up 5 în 1:",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_36ff1bd3476b64aa89344e5d0ec194d3.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3 prize · 2500 W\n*USB-A + USB-C*",
+   "voce": "trei prize de până la două mii cinci sute de wați, USB-A, USB-C",
+   "pauza": 0.12,
+   "subtitlu": "3 prize de până la 2500 W, USB-A, USB-C",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Wireless 15 W\n*+ termosiguranță*",
+   "voce": "și încărcare wireless de cincisprezece wați. Are protecție la suprasarcină și termosiguranță.",
+   "pauza": 0.12,
+   "subtitlu": "și încărcare wireless de 15 W. Are protecție la suprasarcină și termosiguranță.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7e215094eb9a5a2b063d96d14f0f29e6.jpg?v=1795130131"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Gaură\n*de 120 mm*",
+   "voce": "Se montează într-o gaură de o sută douăzeci de milimetri.",
+   "pauza": 0.12,
+   "subtitlu": "Se montează într-o gaură de 120 mm.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b910e057333a5b5d7f0bef898189a1e.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Blat închis?\n*One Z, negru mat*",
+   "voce": "Pentru un blat închis la culoare, există One Z, în negru mat.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "albă",
+     "3 prize, 2500 W",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #9: Priza pentru blatul alb",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem o priză care se potrivește cu blatul alb. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatariealba #prizapopup #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "Avem o priză care se potrivește cu blatul alb. 🔌\n✅ albă\n✅ 3 prize, 2500 W\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatariealba #prizapopup #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "Avem o priză care se potrivește cu blatul alb. 🔌\n✅ albă\n✅ 3 prize, 2500 W\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1900_ATK09_OneZAAlba\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatariealba #prizapopup #amenajare #atentales"
+  },
+  "threads": {
+   "text": "Avem o priză care se potrivește cu blatul alb. 🔌\n✅ albă\n✅ 3 prize, 2500 W\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza pentru blatul alb | ATOMKIT",
+   "descriere": "Priza pentru blatul alb. Avem o priză care se potrivește cu blatul alb. ATOMKIT One ZA e varianta albă a prizei pop-up cinci în unu: trei prize de până la două mii cinci sute de wați, USB-A, USB-C și încărcare wireless de cincisprezece wați. Are protecție la suprasarcină și termosiguranță. Se montează într-o gaură de o sută douăzeci de milimetri. Pentru un blat închis la culoare, există One Z, în negru mat. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1900_ATK09_OneZAAlba\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza pentru blatul alb. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1900_ATK09_OneZAAlba"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Priza pentru blatul alb",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

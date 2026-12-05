@@ -1,0 +1,146 @@
+{
+ "id": "AA_20261213_1900_ATK21_DinCeSuntFacute",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #21: Din ce sunt făcute prizele ATOMKIT",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "aluminiu + ABS",
+   "aliaj de aluminiu",
+   "PC ignifug"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Din ce\n*sunt făcute?*",
+   "voce": "Hai să vedem din ce sunt făcute prizele ATOMKIT.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "One Z și One ZA:\n*aluminiu + ABS*",
+   "voce": "One Z și One ZA au corpul din aluminiu și ABS.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Aliaj de aluminiu\n*+ PC ignifug*",
+   "voce": "Încastrabilele cu USB-C PD au panou din aliaj de aluminiu și doză din policarbonat ignifug.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Priza cu HDMI:\n*aluminiu + plastic*",
+   "voce": "Priza cu HDMI e din aluminiu, cu partea de jos din plastic.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Contează\n*și la aspect*",
+   "voce": "Materialul contează la aspect și la cum se potrivește cu blatul tău.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "aluminiu + ABS",
+     "aliaj de aluminiu",
+     "PC ignifug"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #21: Din ce sunt făcute prizele ATOMKIT",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem din ce sunt făcute prizele ATOMKIT. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #materiale #designinterior #amenajare #atentales"
+  },
+  "instagram": {
+   "text": "Hai să vedem din ce sunt făcute prizele ATOMKIT. 🔌\n✅ aluminiu + ABS\n✅ aliaj de aluminiu\n✅ PC ignifug\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #materiale #designinterior #amenajare #atentales"
+  },
+  "facebook": {
+   "text": "Hai să vedem din ce sunt făcute prizele ATOMKIT. 🔌\n✅ aluminiu + ABS\n✅ aliaj de aluminiu\n✅ PC ignifug\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1900_ATK21_DinCeSuntFacute\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #materiale #designinterior #amenajare #atentales"
+  },
+  "threads": {
+   "text": "Hai să vedem din ce sunt făcute prizele ATOMKIT. 🔌\n✅ aluminiu + ABS\n✅ aliaj de aluminiu\n✅ PC ignifug\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Din ce sunt făcute prizele ATOMKIT | ATOMKIT",
+   "descriere": "Din ce sunt făcute prizele ATOMKIT. Hai să vedem din ce sunt făcute prizele ATOMKIT. One Z și One ZA au corpul din aluminiu și ABS. Încastrabilele cu USB-C PD au panou din aliaj de aluminiu și doză din policarbonat ignifug. Priza cu HDMI e din aluminiu, cu partea de jos din plastic. Materialul contează la aspect și la cum se potrivește cu blatul tău. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1900_ATK21_DinCeSuntFacute\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Din ce sunt făcute prizele ATOMKIT. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1900_ATK21_DinCeSuntFacute"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Din ce sunt făcute prizele ATOMKIT",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

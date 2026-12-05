@@ -1,0 +1,146 @@
+{
+ "id": "AA_20261213_1400_ATK20_CeGasestiInCutie",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #20: Ce găsești în cutia unei prize ATOMKIT",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "fapte_din_fisa": [
+   "șablon",
+   "inel de prindere",
+   "șuruburi"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce găsești\n*în cutie?*",
+   "voce": "Hai să vedem ce găsești în cutia unei prize ATOMKIT.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Priza cu HDMI:\n*șablon + instrucțiuni*",
+   "voce": "La priza pop-up cu HDMI primești un șablon pentru decupare și instrucțiunile de montaj.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_224c376e56724544b73db222938e33f0.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "ATOMKIT One albă:\n*inel de prindere*",
+   "voce": "La ATOMKIT One albă primești inelul de prindere.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Priza albă cu Qi:\n*șuruburi de montaj*",
+   "voce": "La priza încastrabilă albă cu wireless Qi primești șuruburile de montaj.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Verifică\n*ce conține pachetul*",
+   "voce": "Verifică în fișă ce conține pachetul înainte să comanzi.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c7e89d453046c5adca2545c009b45c91.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "șablon",
+     "inel de prindere",
+     "șuruburi"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #20: Ce găsești în cutia unei prize ATOMKIT",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #unboxing #sfaturi #atentales"
+  },
+  "instagram": {
+   "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌\n✅ șablon\n✅ inel de prindere\n✅ șuruburi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #unboxing #sfaturi #atentales"
+  },
+  "facebook": {
+   "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌\n✅ șablon\n✅ inel de prindere\n✅ șuruburi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1400_ATK20_CeGasestiInCutie\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #unboxing #sfaturi #atentales"
+  },
+  "threads": {
+   "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌\n✅ șablon\n✅ inel de prindere\n✅ șuruburi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce găsești în cutia unei prize ATOMKIT | ATOMKIT",
+   "descriere": "Ce găsești în cutia unei prize ATOMKIT. Hai să vedem ce găsești în cutia unei prize ATOMKIT. La priza pop-up cu HDMI primești un șablon pentru decupare și instrucțiunile de montaj. La ATOMKIT One albă primești inelul de prindere. La priza încastrabilă albă cu wireless Qi primești șuruburile de montaj. Verifică în fișă ce conține pachetul înainte să comanzi. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1400_ATK20_CeGasestiInCutie\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce găsești în cutia unei prize ATOMKIT. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1400_ATK20_CeGasestiInCutie"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Ce găsești în cutia unei prize ATOMKIT",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

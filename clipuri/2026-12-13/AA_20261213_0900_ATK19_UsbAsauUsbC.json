@@ -1,0 +1,147 @@
+{
+ "id": "AA_20261213_0900_ATK19_UsbAsauUsbC",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #19: USB-A sau USB-C pe o priză?",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+  "fapte_din_fisa": [
+   "USB-A",
+   "USB-C",
+   "USB-C PD 20 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "USB-A\n*sau USB-C?*",
+   "voce": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5384c00934429894476917106c0138ea.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "USB-A:\n*portul clasic*",
+   "voce": "USB-A e portul dreptunghiular, clasic.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cea2d513089b9c2172f327130993157e.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-C:\n*intră în orice sens*",
+   "voce": "USB-C e mai mic, ovalizat, și intră în orice sens.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "USB-C PD\n*20 W*",
+   "voce": "Unele prize ATOMKIT au USB-C PD de douăzeci de wați, ca modelul încastrabil cu o singură priză.",
+   "pauza": 0.12,
+   "subtitlu": "Unele prize ATOMKIT au USB-C PD de 20 W, ca modelul încastrabil cu o singură priză.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f3ba29d9f8d7567a1defc47061f6bd23.jpg?v=1795130328"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Verifică\n*porturile și puterea*",
+   "voce": "Înainte să alegi, verifică în fișă ce porturi și ce putere ai.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_df3897d7b68c0a19bb281bccee7369de.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "USB-A",
+     "USB-C",
+     "USB-C PD 20 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #19: USB-A sau USB-C pe o priză?",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou #atentales"
+  },
+  "instagram": {
+   "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌\n✅ USB-A\n✅ USB-C\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou #atentales"
+  },
+  "facebook": {
+   "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌\n✅ USB-A\n✅ USB-C\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_0900_ATK19_UsbAsauUsbC\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou #atentales"
+  },
+  "threads": {
+   "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌\n✅ USB-A\n✅ USB-C\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "USB-A sau USB-C pe o priză? | ATOMKIT",
+   "descriere": "USB-A sau USB-C pe o priză?. Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. USB-A e portul dreptunghiular, clasic. USB-C e mai mic, ovalizat, și intră în orice sens. Unele prize ATOMKIT au USB-C PD de douăzeci de wați, ca modelul încastrabil cu o singură priză. Înainte să alegi, verifică în fișă ce porturi și ce putere ai. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_0900_ATK19_UsbAsauUsbC\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "USB-A sau USB-C pe o priză?. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_0900_ATK19_UsbAsauUsbC"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "USB-A sau USB-C pe o priză?",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

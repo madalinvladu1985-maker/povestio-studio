@@ -1,0 +1,149 @@
+{
+ "id": "AA_20261210_1400_ATK11_ArgintieMobilier",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #11: Priza la nivelul mesei",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
+  "fapte_din_fisa": [
+   "wireless 15 W",
+   "USB-C PD 20 W",
+   "aluminiu"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "La nivelul mesei,\n*aproape invizibilă*",
+   "voce": "Știai că o priză poate sta la nivelul mesei, aproape invizibilă?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Panou argintiu\n*din aluminiu*",
+   "voce": "Priza retractabilă ATOMKIT pentru mobilier are panou argintiu din aliaj de aluminiu.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_617655eea0fef85446cf9a658393f1a1.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Wireless\n*15 W*",
+   "voce": "Pe el încarci wireless, cu cincisprezece wați.",
+   "pauza": 0.12,
+   "subtitlu": "Pe el încarci wireless, cu 15 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c0da2051af4060fb6bd5c7e7e98855f3.jpg?v=1795130132"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "1 Schuko\n*+ USB-A + USB-C PD 20 W*",
+   "voce": "Dedesubt ai o priză Schuko, un port USB-A și unul USB-C PD de douăzeci de wați.",
+   "pauza": 0.12,
+   "subtitlu": "Dedesubt ai o priză Schuko, un port USB-A și unul USB-C PD de 20 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a5e07d38f6d9a74be66b0722b7a65d43.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Decupaj\n*225 × 106 mm*",
+   "voce": "Pentru montaj ai nevoie de un decupaj de două sute douăzeci și cinci pe o sută șase milimetri.",
+   "pauza": 0.12,
+   "subtitlu": "Pentru montaj ai nevoie de un decupaj de 225 × 106 mm.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_66378cc7546f6147b09e545d35ff7399.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless 15 W",
+     "USB-C PD 20 W",
+     "aluminiu"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #11: Priza la nivelul mesei",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că o priză poate sta la nivelul mesei, aproape invizibilă? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #mobilier #birou #incarcarewireless #atentales"
+  },
+  "instagram": {
+   "text": "Știai că o priză poate sta la nivelul mesei, aproape invizibilă? 🔌\n✅ wireless 15 W\n✅ USB-C PD 20 W\n✅ aluminiu\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #mobilier #birou #incarcarewireless #atentales"
+  },
+  "facebook": {
+   "text": "Știai că o priză poate sta la nivelul mesei, aproape invizibilă? 🔌\n✅ wireless 15 W\n✅ USB-C PD 20 W\n✅ aluminiu\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1400_ATK11_ArgintieMobilier\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #mobilier #birou #incarcarewireless #atentales"
+  },
+  "threads": {
+   "text": "Știai că o priză poate sta la nivelul mesei, aproape invizibilă? 🔌\n✅ wireless 15 W\n✅ USB-C PD 20 W\n✅ aluminiu\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza la nivelul mesei | ATOMKIT",
+   "descriere": "Priza la nivelul mesei. Știai că o priză poate sta la nivelul mesei, aproape invizibilă? Priza retractabilă ATOMKIT pentru mobilier are panou argintiu din aliaj de aluminiu. Pe el încarci wireless, cu cincisprezece wați. Dedesubt ai o priză Schuko, un port USB-A și unul USB-C PD de douăzeci de wați. Pentru montaj ai nevoie de un decupaj de două sute douăzeci și cinci pe o sută șase milimetri. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1400_ATK11_ArgintieMobilier\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza la nivelul mesei. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1400_ATK11_ArgintieMobilier"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Priza la nivelul mesei",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

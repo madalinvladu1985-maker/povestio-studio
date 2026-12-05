@@ -1,0 +1,148 @@
+{
+ "id": "AA_20261208_1400_ATK05_HdmiSalaSedinte",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #5: Sala de ședințe fără cabluri",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "fapte_din_fisa": [
+   "HDMI + rețea",
+   "2 Schuko",
+   "USB-A + USB-C"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-08",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "inchis",
+   "ecran": "Ședință fără\n*cabluri pe masă*",
+   "voce": "Uite cum arată o sală de ședințe fără cabluri pe masă.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ascunsă\n*în blat*",
+   "voce": "Priza pop-up ATOMKIT se montează în blat și ascunde tot ce îți trebuie la o prezentare:",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2 Schuko · USB-A · USB-C\n*HDMI · rețea*",
+   "voce": "două prize Schuko, USB-A, USB-C, port HDMI și port de rețea.",
+   "pauza": 0.12,
+   "subtitlu": "2 prize Schuko, USB-A, USB-C, port HDMI și port de rețea.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Proiector și internet\n*direct din masă*",
+   "voce": "Conectezi laptopul la proiector și la internet direct din masă.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7a36076ce91ebb21d42853db1ce2deba.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Protecție la supratensiune\n*și capac*",
+   "voce": "Are protecție la supratensiune și capac. Se montează în lemn, MDF sau granit.",
+   "pauza": 0.12,
+   "eticheta": "lemn · MDF · granit",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_224c376e56724544b73db222938e33f0.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "HDMI + rețea",
+     "2 Schuko",
+     "USB-A + USB-C"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite_cum",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #5: Sala de ședințe fără cabluri",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uite cum arată o sală de ședințe fără cabluri pe masă. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #salasedinte #hdmi #atentales"
+  },
+  "instagram": {
+   "text": "Uite cum arată o sală de ședințe fără cabluri pe masă. 🔌\n✅ HDMI + rețea\n✅ 2 Schuko\n✅ USB-A + USB-C\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #salasedinte #hdmi #atentales"
+  },
+  "facebook": {
+   "text": "Uite cum arată o sală de ședințe fără cabluri pe masă. 🔌\n✅ HDMI + rețea\n✅ 2 Schuko\n✅ USB-A + USB-C\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1400_ATK05_HdmiSalaSedinte\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #salasedinte #hdmi #atentales"
+  },
+  "threads": {
+   "text": "Uite cum arată o sală de ședințe fără cabluri pe masă. 🔌\n✅ HDMI + rețea\n✅ 2 Schuko\n✅ USB-A + USB-C\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Sala de ședințe fără cabluri | ATOMKIT",
+   "descriere": "Sala de ședințe fără cabluri. Uite cum arată o sală de ședințe fără cabluri pe masă. Priza pop-up ATOMKIT se montează în blat și ascunde tot ce îți trebuie la o prezentare: două prize Schuko, USB-A, USB-C, port HDMI și port de rețea. Conectezi laptopul la proiector și la internet direct din masă. Are protecție la supratensiune și capac. Se montează în lemn, MDF sau granit. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1400_ATK05_HdmiSalaSedinte\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Sala de ședințe fără cabluri. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1400_ATK05_HdmiSalaSedinte"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Sala de ședințe fără cabluri",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

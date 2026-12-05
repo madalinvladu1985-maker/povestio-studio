@@ -1,0 +1,140 @@
+{
+ "id": "AA_20261210_1900_ATK12_GreseliMontaj",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #12: 3 greșeli la montajul prizei în blat",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "fapte_din_fisa": [
+   "decupaj corect",
+   "blat 8–60 mm",
+   "electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "3 greșeli\n*la montaj*",
+   "voce": "Hai să vedem trei greșeli la montajul unei prize în blat.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "1. Gaura\n*tăiată după ochi*",
+   "voce": "Unu: tai gaura după ochi. Verifică decupajul din fișa produsului; unele modele vin cu șablon.",
+   "pauza": 0.12,
+   "eticheta": "1",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2. Grosimea\n*blatului*",
+   "voce": "Doi: uiți grosimea blatului. La ATOMKIT One, blatul trebuie să aibă între opt și șaizeci de milimetri.",
+   "pauza": 0.12,
+   "subtitlu": "Doi: uiți grosimea blatului. La ATOMKIT One, blatul trebuie să aibă între 8 și 60 mm.",
+   "eticheta": "2",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c8e635075c0290ed4597a8310bf5f55a.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3. Conexiunea\n*o face electricianul*",
+   "voce": "Trei: conectezi singur la rețea. Pentru asta, cheamă un electrician autorizat.",
+   "pauza": 0.12,
+   "eticheta": "3",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ef3bbf61c3f15087fc8f69ec8681328d.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "decupaj corect",
+     "blat 8–60 mm",
+     "electrician autorizat"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #12: 3 greșeli la montajul prizei în blat",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem trei greșeli la montajul unei prize în blat. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #amenajare #sfaturi #atentales"
+  },
+  "instagram": {
+   "text": "Hai să vedem trei greșeli la montajul unei prize în blat. 🔌\n✅ decupaj corect\n✅ blat 8–60 mm\n✅ electrician autorizat\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #amenajare #sfaturi #atentales"
+  },
+  "facebook": {
+   "text": "Hai să vedem trei greșeli la montajul unei prize în blat. 🔌\n✅ decupaj corect\n✅ blat 8–60 mm\n✅ electrician autorizat\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1900_ATK12_GreseliMontaj\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #amenajare #sfaturi #atentales"
+  },
+  "threads": {
+   "text": "Hai să vedem trei greșeli la montajul unei prize în blat. 🔌\n✅ decupaj corect\n✅ blat 8–60 mm\n✅ electrician autorizat\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "3 greșeli la montajul prizei în blat | ATOMKIT",
+   "descriere": "3 greșeli la montajul prizei în blat. Hai să vedem trei greșeli la montajul unei prize în blat. Unu: tai gaura după ochi. Verifică decupajul din fișa produsului; unele modele vin cu șablon. Doi: uiți grosimea blatului. La ATOMKIT One, blatul trebuie să aibă între opt și șaizeci de milimetri. Trei: conectezi singur la rețea. Pentru asta, cheamă un electrician autorizat. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1900_ATK12_GreseliMontaj\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "3 greșeli la montajul prizei în blat. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1900_ATK12_GreseliMontaj"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "3 greșeli la montajul prizei în blat",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

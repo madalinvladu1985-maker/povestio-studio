@@ -1,0 +1,147 @@
+{
+ "id": "AA_20261209_0900_ATK07_PdNoptieraBirou",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #7: O priză discretă pentru noptieră",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+  "fapte_din_fisa": [
+   "1 priză",
+   "USB-C PD 20 W + USB-A",
+   "gri / negru"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-09",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "O priză discretă\n*pentru noptieră?*",
+   "voce": "Vrei o priză discretă pentru noptieră sau birou?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Nu-ți trebuie\n*mereu trei prize*",
+   "voce": "Nu ai nevoie mereu de trei prize.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_d0ffc1292bfb4c8d20572e147affbc41.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-C PD 20 W\n*+ USB-A*",
+   "voce": "Priza încastrabilă ATOMKIT are o priză cu împământare, un port USB-C PD de douăzeci de wați și un port USB-A.",
+   "pauza": 0.12,
+   "subtitlu": "Priza încastrabilă ATOMKIT are o priză cu împământare, un port USB-C PD de 20 W și un port USB-A.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5384c00934429894476917106c0138ea.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Clapetă\n*+ inel de etanșare*",
+   "voce": "Clapeta și inelul de etanșare protejează contactele, iar panoul e din aliaj de aluminiu.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Gri\n*sau negru*",
+   "voce": "Se montează direct în mobilier, cu șuruburi. O găsești în gri sau în negru.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_df3897d7b68c0a19bb281bccee7369de.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "1 priză",
+     "USB-C PD 20 W + USB-A",
+     "gri / negru"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #7: O priză discretă pentru noptieră",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei o priză discretă pentru noptieră sau birou? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #dormitor #birouacasa #usbc #atentales"
+  },
+  "instagram": {
+   "text": "Vrei o priză discretă pentru noptieră sau birou? 🔌\n✅ 1 priză\n✅ USB-C PD 20 W + USB-A\n✅ gri / negru\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #dormitor #birouacasa #usbc #atentales"
+  },
+  "facebook": {
+   "text": "Vrei o priză discretă pentru noptieră sau birou? 🔌\n✅ 1 priză\n✅ USB-C PD 20 W + USB-A\n✅ gri / negru\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_0900_ATK07_PdNoptieraBirou\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #dormitor #birouacasa #usbc #atentales"
+  },
+  "threads": {
+   "text": "Vrei o priză discretă pentru noptieră sau birou? 🔌\n✅ 1 priză\n✅ USB-C PD 20 W + USB-A\n✅ gri / negru\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O priză discretă pentru noptieră | ATOMKIT",
+   "descriere": "O priză discretă pentru noptieră. Vrei o priză discretă pentru noptieră sau birou? Nu ai nevoie mereu de trei prize. Priza încastrabilă ATOMKIT are o priză cu împământare, un port USB-C PD de douăzeci de wați și un port USB-A. Clapeta și inelul de etanșare protejează contactele, iar panoul e din aliaj de aluminiu. Se montează direct în mobilier, cu șuruburi. O găsești în gri sau în negru. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_0900_ATK07_PdNoptieraBirou\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O priză discretă pentru noptieră. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_0900_ATK07_PdNoptieraBirou"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "O priză discretă pentru noptieră",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

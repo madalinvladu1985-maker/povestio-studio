@@ -1,0 +1,149 @@
+{
+ "id": "AA_20261208_0900_ATK04_OneWirelessFaraCablu",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #4: Priza care încarcă fără cablu",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "fapte_din_fisa": [
+   "wireless 15 W",
+   "3 prize, 2500 W",
+   "2 USB, 18 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-08",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Încarcă telefonul\n*fără cablu*",
+   "voce": "Avem o priză care încarcă telefonul fără cablu.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Wireless\n*15 W*",
+   "voce": "ATOMKIT One se ridică din blat și are, sus, încărcare wireless de cincisprezece wați pentru telefoanele compatibile.",
+   "pauza": 0.12,
+   "subtitlu": "ATOMKIT One se ridică din blat și are, sus, încărcare wireless de 15 W pentru telefoanele compatibile.",
+   "eticheta": "telefoane compatibile",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f726d545179ff024c6a0451c64e819dd.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Pui telefonul.\n*Se încarcă.*",
+   "voce": "Pui telefonul și se încarcă.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ef3bbf61c3f15087fc8f69ec8681328d.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3 prize · 2500 W\n*2 USB · 18 W*",
+   "voce": "Pe laterale ai trei prize de două mii cinci sute de wați și două porturi USB de optsprezece wați.",
+   "pauza": 0.12,
+   "subtitlu": "Pe laterale ai 3 prize de 2500 W și 2 porturi USB de 18 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c8e635075c0290ed4597a8310bf5f55a.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Protecție la suprasarcină\n*și pentru copii*",
+   "voce": "Are protecție la suprasarcină și protecție pentru copii. Când nu-ți trebuie, coboară în blat.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless 15 W",
+     "3 prize, 2500 W",
+     "2 USB, 18 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #4: Priza care încarcă fără cablu",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem o priză care încarcă telefonul fără cablu. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #bucatarie #atentales"
+  },
+  "instagram": {
+   "text": "Avem o priză care încarcă telefonul fără cablu. 🔌\n✅ wireless 15 W\n✅ 3 prize, 2500 W\n✅ 2 USB, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #bucatarie #atentales"
+  },
+  "facebook": {
+   "text": "Avem o priză care încarcă telefonul fără cablu. 🔌\n✅ wireless 15 W\n✅ 3 prize, 2500 W\n✅ 2 USB, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_0900_ATK04_OneWirelessFaraCablu\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #bucatarie #atentales"
+  },
+  "threads": {
+   "text": "Avem o priză care încarcă telefonul fără cablu. 🔌\n✅ wireless 15 W\n✅ 3 prize, 2500 W\n✅ 2 USB, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza care încarcă fără cablu | ATOMKIT",
+   "descriere": "Priza care încarcă fără cablu. Avem o priză care încarcă telefonul fără cablu. ATOMKIT One se ridică din blat și are, sus, încărcare wireless de cincisprezece wați pentru telefoanele compatibile. Pui telefonul și se încarcă. Pe laterale ai trei prize de două mii cinci sute de wați și două porturi USB de optsprezece wați. Are protecție la suprasarcină și protecție pentru copii. Când nu-ți trebuie, coboară în blat. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_0900_ATK04_OneWirelessFaraCablu\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza care încarcă fără cablu. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_0900_ATK04_OneWirelessFaraCablu"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Priza care încarcă fără cablu",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "id": "AA_20261211_0900_ATK13_WirelessCompacta",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #13: Wireless pe blat, într-o priză compactă",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218",
+  "fapte_din_fisa": [
+   "wireless",
+   "1 Schuko",
+   "2 USB-A"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-11",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Wireless pe blat,\n*într-o priză compactă*",
+   "voce": "Vrei încărcare wireless pe blat, într-o priză compactă?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "1 Schuko\n*+ 2 USB-A + wireless*",
+   "voce": "Priza încorporabilă ATOMKIT are o priză Schuko, două porturi USB-A și încărcare wireless pentru telefoanele compatibile.",
+   "pauza": 0.12,
+   "subtitlu": "Priza încorporabilă ATOMKIT are o priză Schuko, 2 porturi USB-A și încărcare wireless pentru telefoanele compatibile.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e4927ac8e05875436a48affcf82f663.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Protecție\n*pentru copii*",
+   "voce": "Are protecție pentru copii și se montează în mobilier, cu șuruburi.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f29b6bc1562e30ebd0f7fc8fa9f8db0c.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Lângă cafetieră\n*sau pe noptieră*",
+   "voce": "E potrivită lângă cafetieră sau pe noptieră, acolo unde îți lași mereu telefonul.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_01e42b5e8d5c765398522df157980582.jpg?v=1795130218"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless",
+     "1 Schuko",
+     "2 USB-A"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #13: Wireless pe blat, într-o priză compactă",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei încărcare wireless pe blat, într-o priză compactă? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #noptiera #bucatarie #atentales"
+  },
+  "instagram": {
+   "text": "Vrei încărcare wireless pe blat, într-o priză compactă? 🔌\n✅ wireless\n✅ 1 Schuko\n✅ 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #noptiera #bucatarie #atentales"
+  },
+  "facebook": {
+   "text": "Vrei încărcare wireless pe blat, într-o priză compactă? 🔌\n✅ wireless\n✅ 1 Schuko\n✅ 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_0900_ATK13_WirelessCompacta\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #noptiera #bucatarie #atentales"
+  },
+  "threads": {
+   "text": "Vrei încărcare wireless pe blat, într-o priză compactă? 🔌\n✅ wireless\n✅ 1 Schuko\n✅ 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Wireless pe blat, într-o priză compactă | ATOMKIT",
+   "descriere": "Wireless pe blat, într-o priză compactă. Vrei încărcare wireless pe blat, într-o priză compactă? Priza încorporabilă ATOMKIT are o priză Schuko, două porturi USB-A și încărcare wireless pentru telefoanele compatibile. Are protecție pentru copii și se montează în mobilier, cu șuruburi. E potrivită lângă cafetieră sau pe noptieră, acolo unde îți lași mereu telefonul. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_0900_ATK13_WirelessCompacta\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Wireless pe blat, într-o priză compactă. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_0900_ATK13_WirelessCompacta"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Wireless pe blat, într-o priză compactă",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

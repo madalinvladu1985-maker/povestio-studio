@@ -1,0 +1,149 @@
+{
+ "id": "AA_20261212_1400_ATK17_QiAlbaPanou",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #17: Ce se ascunde sub panoul alb",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "fapte_din_fisa": [
+   "wireless Qi",
+   "2 Schuko + 3 USB",
+   "albă"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce se ascunde\n*sub panoul alb?*",
+   "voce": "Hai să-ți arăt ce se ascunde sub panoul ăsta alb.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f887b75821175fd0b13a0facfe1d5ba0.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Deasupra:\n*wireless Qi*",
+   "voce": "Deasupra încarci telefonul wireless, pe standard Qi.",
+   "pauza": 0.12,
+   "eticheta": "telefoane compatibile",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ecfa6f90276b7d16d34dc50d804fe11a.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Dedesubt:\n*2 Schuko + 3 USB*",
+   "voce": "Dedesubt ai două prize Schuko, două porturi USB-A și unul USB-C.",
+   "pauza": 0.12,
+   "subtitlu": "Dedesubt ai 2 prize Schuko, 2 porturi USB-A și unul USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_56f238837153367918720babd6efca66.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Pentru blaturi\n*deschise la culoare*",
+   "voce": "Priza ATOMKIT se potrivește pe blaturi deschise la culoare",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_65e40fb40a6cc589c2f166ffceaaeab2.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Decupaj\n*235 × 75 mm*",
+   "voce": "și are nevoie de un decupaj de două sute treizeci și cinci pe șaptezeci și cinci de milimetri. În pachet primești și șuruburile de montaj.",
+   "pauza": 0.12,
+   "subtitlu": "și are nevoie de un decupaj de 235 × 75 mm. În pachet primești și șuruburile de montaj.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c7e89d453046c5adca2545c009b45c91.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless Qi",
+     "2 Schuko + 3 USB",
+     "albă"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #17: Ce se ascunde sub panoul alb",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt ce se ascunde sub panoul ăsta alb. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #birou #bucatarie #atentales"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt ce se ascunde sub panoul ăsta alb. 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ albă\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #birou #bucatarie #atentales"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt ce se ascunde sub panoul ăsta alb. 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ albă\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_1400_ATK17_QiAlbaPanou\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #birou #bucatarie #atentales"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt ce se ascunde sub panoul ăsta alb. 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ albă\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce se ascunde sub panoul alb | ATOMKIT",
+   "descriere": "Ce se ascunde sub panoul alb. Hai să-ți arăt ce se ascunde sub panoul ăsta alb. Deasupra încarci telefonul wireless, pe standard Qi. Dedesubt ai două prize Schuko, două porturi USB-A și unul USB-C. Priza ATOMKIT se potrivește pe blaturi deschise la culoare și are nevoie de un decupaj de două sute treizeci și cinci pe șaptezeci și cinci de milimetri. În pachet primești și șuruburile de montaj. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_1400_ATK17_QiAlbaPanou\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce se ascunde sub panoul alb. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_1400_ATK17_QiAlbaPanou"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "Ce se ascunde sub panoul alb",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
