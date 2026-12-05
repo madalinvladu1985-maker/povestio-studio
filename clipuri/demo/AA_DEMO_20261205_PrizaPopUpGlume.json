@@ -55,8 +55,8 @@
    "tip": "fapt",
    "fond": "deschis",
    "ecran": "3 prize\n*+ USB-A + USB-C*",
-   "voce": "Trei prize, USB-A și USB-C. Prelungitorul își poate căuta alt job.",
-   "subtitlu": "3 prize, USB-A și USB-C. Prelungitorul își poate căuta alt job.",
+   "voce": "Trei prize, USB-A și USB-C. Prelungitorul își caută alt job.",
+   "subtitlu": "3 prize, USB-A și USB-C. Prelungitorul își caută alt job.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
    }
@@ -66,8 +66,8 @@
    "fond": "inchis",
    "ecran": "Sfat:\n*verifică puterea.*",
    "eticheta": "max. 2500 W",
-   "voce": "Sfat: verifică mereu puterea maximă. Aici ai două mii și cinci sute de wați.",
-   "subtitlu": "Sfat: verifică mereu puterea maximă. Aici ai 2500 W.",
+   "voce": "Sfat: verifică puterea maximă. Aici, două mii și cinci sute de wați.",
+   "subtitlu": "Sfat: verifică puterea maximă. Aici, 2500 W.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a2274bb73ba1a2bc4b4fa6dafdaa273c.jpg?v=1795130129"
    }
@@ -75,8 +75,8 @@
   {
    "tip": "fapt",
    "fond": "deschis",
-   "ecran": "Ai terminat?\n*Dispare în blat.*",
-   "voce": "Ai terminat? O apeși la loc și dispare.",
+   "ecran": "Gata?\n*Dispare în blat.*",
+   "voce": "Gata? O apeși și dispare.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
    }
