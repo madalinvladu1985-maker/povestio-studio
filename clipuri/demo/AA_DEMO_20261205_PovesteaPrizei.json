@@ -1,0 +1,279 @@
+{
+ "id": "AA_DEMO_20261205_PovesteaPrizei",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "istoria lucrurilor obișnuite: de la fierul de călcat băgat în dulia becului la priza care iese din blat",
+ "stare_emotionala": "curiozitate și amuzament, apoi ordinea de azi",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize, până la 2500 W",
+   "USB-A și USB-C",
+   "încărcare wireless 15 W pentru dispozitivele compatibile",
+   "sistem pop-up: rămâne ascunsă în blat când nu e folosită",
+   "protecție la suprasarcină"
+  ]
+ },
+ "cta": {
+  "sus": "Povestea prizei, episodul 1",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "10:00"
+ },
+ "tinta_caractere_voce": 520,
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "ȘTIAI CĂ…?",
+   "culoare_eticheta": "coral",
+   "ecran": "Fierul de călcat\n*se băga în lustră*",
+   "marime_ecran": 86,
+   "camera": {
+    "de": [
+     0.5,
+     0.45,
+     1.25
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    820
+   ],
+   "voce": "Știai că primele aparate electrice se băgau în lustră?",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/28518282-2f3e-4e24-8a10-a915ef2cc2a0.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "PE LA 1900",
+   "culoare_eticheta": "albastru",
+   "ecran": "Curent doar\n*pentru lumină*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.5,
+     1.25
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Priza? Nu exista.",
+     "x": 540,
+     "y": 520,
+     "latime": 560,
+     "accent": true
+    }
+   ],
+   "voce": "La început, curentul intra în case doar pentru lumină. Așa că fierul de călcat sau ventilatorul se înșurubau în locul becului.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/c096b4de-a779-4969-a999-d23b36e0582a.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "1904",
+   "culoare_eticheta": "teal",
+   "ecran": "Prima fișă\n*care se scoate*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.45,
+     0.62,
+     1.22
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Harvey Hubbell, America",
+     "x": 540,
+     "y": 520,
+     "latime": 660,
+     "accent": true
+    }
+   ],
+   "voce": "Abia în o mie nouă sute patru apare fișa. Americanul Harvi Habăl brevetează una care se scoate simplu din priză.",
+   "subtitlu": "Abia în 1904 apare fișa. Americanul Harvey Hubbell brevetează una care se scoate simplu din priză.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/ed2a5fdf-644b-435b-958c-3abb83520874.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "1926",
+   "culoare_eticheta": "albastru",
+   "ecran": "Strămoșul\n*prizei tale*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.6,
+     1.24
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Schuko, cu împământare",
+     "x": 540,
+     "y": 520,
+     "latime": 640,
+     "accent": true
+    }
+   ],
+   "voce": "Dar priza ta de unde vine? Din Germania. Albert Biutner creează sistemul Șuco, cu împământare.",
+   "subtitlu": "Dar priza ta de unde vine? Din Germania. Albert Büttner creează sistemul Schuko, cu împământare.",
+   "pauza": 0.25,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/5211dd8c-2b16-4f36-ad27-fa8e33eeee88.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "AZI",
+   "culoare_eticheta": "coral",
+   "ecran": "Iese din blat\n*când ai nevoie*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.24
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    900
+   ],
+   "etichete": [
+    {
+     "text": "3 prize · USB-A · USB-C · wireless",
+     "x": 540,
+     "y": 520,
+     "latime": 860,
+     "accent": true
+    }
+   ],
+   "voce": "Azi, aparate electrice nu se mai bagă în lustră. Priza iese din blat, cu trei prize, porturi USB și încărcare wireless.",
+   "subtitlu": "Azi, aparate electrice nu se mai bagă în lustră. Priza iese din blat: 3 prize, porturi USB și încărcare wireless.",
+   "pauza": 0.3,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/c5cba62c-676d-48dc-967a-2ecc1087e3cf.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "De la lustră\n*la blat*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Povestea prizei, episodul 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Vezi prizele încorporabile pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Priza din clip",
+    "fapte": [
+     "3 prize",
+     "USB-A și USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "Vezi-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "istorie_stiai_ca",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "oricine are o priză în casă",
+  "unghi": "istoria lucrurilor obișnuite: de la fierul de călcat băgat în dulia becului la priza care iese din blat",
+  "registru": "poveste_istorie"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că primele aparate electrice se băgau în lustră? 💡\nPe la 1900, curentul intra în case doar pentru lumină.\n1904: prima fișă care se scotea simplu din priză.\n1926: Schuko, strămoșul prizei de azi.\nAzi, priza iese din blat când ai nevoie.\nVezi prizele încorporabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#povestealucrurilor #istorie #stiaica #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Știai că primele aparate electrice se băgau în lustră? 💡\nPe la 1900, curentul intra în case doar pentru lumină.\n1904: prima fișă care se scotea simplu din priză.\n1926: Schuko, strămoșul prizei de azi.\nAzi, priza iese din blat când ai nevoie.\nVezi prizele încorporabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#povestealucrurilor #istorie #stiaica #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Știai că primele aparate electrice se băgau în lustră? 💡\nPe la 1900, curentul intra în case doar pentru lumină.\n1904: prima fișă care se scotea simplu din priză.\n1926: Schuko, strămoșul prizei de azi.\nAzi, priza iese din blat când ai nevoie.\nVezi prizele încorporabile pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PovesteaPrizei\nConținut realizat cu ajutorul AI.\n#povestealucrurilor #istorie #stiaica #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Știai că primele aparate electrice se băgau în lustră? 💡\nPe la 1900, curentul intra în case doar pentru lumină.\n1904: prima fișă care se scotea simplu din priză.\n1926: Schuko, strămoșul prizei de azi.\nAzi, priza iese din blat când ai nevoie.\nVezi prizele încorporabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Știai că primele aparate electrice se băgau în lustră? Povestea prizei, ep. 1",
+   "descriere": "Știai că primele aparate electrice se băgau în lustră? 💡\nPe la 1900, curentul intra în case doar pentru lumină.\n1904: prima fișă care se scotea simplu din priză.\n1926: Schuko, strămoșul prizei de azi.\nAzi, priza iese din blat când ai nevoie.\nVezi prizele încorporabile pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PovesteaPrizei\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Povestea prizei: de la fierul de călcat băgat în lustră la priza care iese din blat 💡 Vezi prizele încorporabile pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PovesteaPrizei"
+  },
+  "first_comment": "Tu ce aparat ai fi băgat primul în lustră? 😄"
+ },
+ "titlu_scurt": "Fierul de călcat se băga în lustră",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
