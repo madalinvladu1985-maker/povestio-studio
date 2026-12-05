@@ -38,7 +38,7 @@ C[2] = dict(p="PDG", slug="GriFaraPrizeSubBirou", hook="vrei", titlu="Fără să
  tags="#prizaincorporabila #atomkit #birou #designinterior #usbc")
 C[3] = dict(p="ONE", slug="RetractabilaSauPopUp", hook="hai_sa_vedem", titlu="Retractabilă sau pop-up 5 în 1?",
  sc=[("ONE", 0, "deschis", "Retractabilă\n*sau pop-up 5 în 1?*", "Hai să vedem: ATOMKIT One sau ATOMKIT One Z?", None, None),
-     ("ONE", 2, "inchis", "One:\n*2 USB de 18 W*", "Amândouă au trei prize de două mii cinci sute de wați și wireless de cincisprezece wați. One are două porturi USB de optsprezece wați.", "Amândouă au 3 prize de 2500 W și wireless de 15 W. One are 2 porturi USB de 18 W.", None),
+     ("ONE", 2, "inchis", "One:\n*2 USB de 18 W*", "Amândouă au trei prize de două mii cinci sute de wați și wireless de cincisprezece wați. La One ai două porturi USB de optsprezece wați.", "Amândouă au 3 prize de 2500 W și wireless de 15 W. La One ai 2 porturi USB de 18 W.", None),
      ("Z", 4, "inchis", "One Z:\n*USB-A + USB-C*", "One Z are un port USB-A și un port USB-C.", None, None),
      ("ONE", 5, "deschis", "One:\n*gaură 125 mm*", "Montajul diferă. One intră într-o gaură de o sută douăzeci și cinci de milimetri.", "Montajul diferă. One intră într-o gaură de 125 mm.", None),
      ("Z", 0, "deschis", "One Z:\n*gaură 120 mm*", "One Z, într-un orificiu de o sută douăzeci de milimetri. Verifică fișa înainte să tai blatul.", "One Z, într-un orificiu de 120 mm. Verifică fișa înainte să tai blatul.", None)],

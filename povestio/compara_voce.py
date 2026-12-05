@@ -33,6 +33,13 @@ NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "
           "48": "patruzecisiopt", "70": "saptezeci", "100": "suta"}
 
 
+# numere rostite în mai multe cuvinte (textul e scris în litere; Whisper pune cifre)
+MULTI = {"2500": ["doi", "mii", "cinci", "sute"], "2400": ["doi", "mii", "patru", "sute"], "125": ["o", "suta", "douazeci", "si", "cinci"],
+         "120": ["o", "suta", "douazeci"], "225": ["doi", "sute", "douazeci", "si", "cinci"], "106": ["o", "suta", "sase"],
+         "235": ["doi", "sute", "treizeci", "si", "cinci"], "75": ["saptezeci", "si", "cinci"], "1500": ["o", "mie", "cinci", "sute"]}
+UNIT = {"w": ["de", "wati"], "mm": ["de", "milimetri"], "v": ["de", "volti"]}
+
+
 # forme scrise diferit pentru același număr (Whisper scrie „2” pentru „două”)
 ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "l": "il",   # „nu-l” transcris „nu l-…”
@@ -71,10 +78,18 @@ def _transcriere(cale: Path):
                 if n in ("niciun", "nicio"):   # textul e normalizat la „nici un” / „nici o”
                     out.extend([("nici", float(m.group(2)), float(m.group(3)), bucata), (n[4:], float(m.group(2)), float(m.group(3)), bucata)])
                     continue
-                mw = re.fullmatch(r"(\d+)w", n)
-                if mw and mw.group(1) in NUMERE:   # Whisper scrie „20W” pentru „douăzeci de wați”
+                mw = re.fullmatch(r"(\d+)(w|mm|v)?", n)
+                if mw and (mw.group(1) in MULTI or (mw.group(2) and mw.group(1) in NUMERE)):
+                    # Whisper scrie cifre + unitate („2500W”, „120 mm”) pentru numere rostite în cuvinte — transcriere, nu pronunție
                     t, p_ = float(m.group(2)), float(m.group(3))
-                    out.extend([(NUMERE[mw.group(1)], t, p_, bucata), ("de", t, p_, bucata), ("wati", t, p_, bucata)])
+                    nr = MULTI.get(mw.group(1)) or [NUMERE[mw.group(1)]]
+                    u = UNIT.get(mw.group(2) or "", [])
+                    if u and 1 <= int(mw.group(1)) % 100 <= 19:   # în română: „cincisprezece wați”, dar „douăzeci DE wați”
+                        u = u[1:]
+                    out.extend((w_, t, p_, bucata) for w_ in nr + u)
+                    continue
+                if n in UNIT:   # unitatea scrisă separat („120 mm”)
+                    out.extend((w_, float(m.group(2)), float(m.group(3)), bucata) for w_ in UNIT[n])
                     continue
                 if n:
                     cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))
