@@ -36,6 +36,7 @@
    "fond": "deschis",
    "ecran": "Asta e o priză.\n*Da, și telefonul.*",
    "eticheta": "Wireless 15 W",
+   "pauza": 0.04,
    "voce": "Asta este o priză. Și telefonul se încarcă pe ea.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
@@ -46,6 +47,7 @@
    "fond": "inchis",
    "ecran": "Apeși.\n*Urcă din blat.*",
    "eticheta": "Pop-up",
+   "pauza": 0.04,
    "voce": "Apeși și urcă din blat. Ca un lift, fără muzică.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
@@ -55,6 +57,7 @@
    "tip": "fapt",
    "fond": "deschis",
    "ecran": "3 prize\n*+ USB-A + USB-C*",
+   "pauza": 0.04,
    "voce": "Trei prize, USB-A și USB-C. Prelungitorul își caută alt job.",
    "subtitlu": "3 prize, USB-A și USB-C. Prelungitorul își caută alt job.",
    "imagine": {
@@ -66,6 +69,7 @@
    "fond": "inchis",
    "ecran": "Sfat:\n*verifică puterea.*",
    "eticheta": "max. 2500 W",
+   "pauza": 0.04,
    "voce": "Sfat: verifică puterea maximă. Aici, două mii și cinci sute de wați.",
    "subtitlu": "Sfat: verifică puterea maximă. Aici, 2500 W.",
    "imagine": {
@@ -76,6 +80,7 @@
    "tip": "fapt",
    "fond": "deschis",
    "ecran": "Gata?\n*Dispare în blat.*",
+   "pauza": 0.04,
    "voce": "Gata? O apeși și dispare.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
