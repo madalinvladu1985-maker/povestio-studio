@@ -1,0 +1,38 @@
+{
+ "id": "AA_DEMO_20261205_PrizaPopUpGlume",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "voce_masculina": true,
+ "potrivire": 0.85,
+ "probleme": [
+  {
+   "scris": "e",
+   "auzit": "i",
+   "secunda": 0.4,
+   "p_min": 0.76,
+   "blocheaza": true
+  },
+  {
+   "scris": "o data",
+   "auzit": "odată",
+   "secunda": 3.74,
+   "p_min": 0.9,
+   "blocheaza": true
+  },
+  {
+   "scris": "doi mii cinci sute de wati",
+   "auzit": "2500 W",
+   "secunda": 17.7,
+   "p_min": 0.23,
+   "blocheaza": true
+  },
+  {
+   "scris": "pop up",
+   "auzit": "popa",
+   "secunda": 22.98,
+   "p_min": 0.65,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

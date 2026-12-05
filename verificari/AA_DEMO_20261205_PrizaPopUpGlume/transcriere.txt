@@ -1,0 +1,18 @@
+[ 0.00- 3.22] Asta-i o priză, și telefonul se încarcă pe ea.
+    Asta(0.00,p=0.92) -i(0.40,p=0.76) o(0.52,p=1.00) priză,(0.72,p=0.83) și(1.24,p=0.92) telefonul(1.40,p=1.00) se(1.94,p=0.99) încarcă(2.12,p=0.99) pe(2.56,p=1.00) ea.(2.72,p=1.00)
+[ 3.46- 7.36] Apeși odată și urcă din blat, ca un lift, dar fără muzică.
+    Apeși(3.46,p=0.93) odată(3.74,p=0.90) și(4.12,p=0.98) urcă(4.32,p=0.99) din(4.64,p=1.00) blat,(4.84,p=0.96) ca(5.42,p=0.99) un(5.52,p=1.00) lift,(5.76,p=0.90) dar(6.18,p=1.00) fără(6.34,p=1.00) muzică.(6.68,p=0.99)
+[ 7.60-10.10] Trei prize, USB-A și USB-C.
+    Trei(7.60,p=0.82) prize,(7.96,p=0.99) USB(8.72,p=0.54) -A(8.94,p=0.92) și(9.16,p=0.96) USB(9.30,p=1.00) -C.(9.76,p=1.00)
+[10.38-12.70] Prelungitorul își poate căuta alt job.
+    Prelungitorul(10.38,p=0.98) își(11.06,p=0.97) poate(11.28,p=0.98) căuta(11.60,p=0.99) alt(12.00,p=1.00) job.(12.36,p=0.97)
+[13.14-13.56] Sfat.
+    Sfat.(13.14,p=0.66)
+[14.06-16.14] Verifică mereu puterea maximă.
+    Verifică(14.06,p=0.99) mereu(14.58,p=0.99) puterea(14.88,p=0.98) maximă.(15.40,p=0.99)
+[16.46-18.84] Aici, 2500 W.
+    Aici,(16.46,p=0.99) 2500(17.70,p=0.89) W.(17.98,p=0.23)
+[19.20-21.96] Ai terminat, o apeși la loc și dispare.
+    Ai(19.20,p=0.97) terminat,(19.56,p=1.00) o(20.36,p=1.00) apeși(20.56,p=0.98) la(20.94,p=1.00) loc(21.04,p=1.00) și(21.18,p=0.97) dispare.(21.40,p=0.94)
+[22.32-24.78] Alege priza popa pe attentales.ro
+    Alege(22.32,p=0.69) priza(22.64,p=0.87) popa(22.98,p=0.65) pe(23.38,p=0.99) attentales(23.58,p=0.57) .ro(24.18,p=0.99)
