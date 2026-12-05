@@ -65,3 +65,8 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 
 ## Rularea de 15:13 (05.12)
 - Verificat în Metricool: 05.12 13:00 publicat (nu mai apare în programate), 18:00 (453264692 + TikTok 453264713 + Pinterest 453264742) „Pending”. 06.12: 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest). 07.12 (campania ATOMKIT): ATK01 09:00, ATK02 14:00, ATK03 19:00 programate, fiecare cu postarea principală (FB/IG/YT) + TikTok. Nimic de produs; fără analiză (doar la 10:13), fără notificare (doar la 20:13).
+
+## Brandul ATOMKIT (Mădălin, în chat, 05.12 seara)
+- Metricool brand ATOMKIT (8595258), doar TikTok. 3 clipuri noi/zi la 08:30 · 14:30 · 20:30; rețelele se citesc la fiecare rulare și se postează pe toate cele conectate (docs/AGENT_ZILNIC.md, `scripts/brand_atomkit.py`). Sarcina programată actualizată (punctul 11).
+- AKB01 „Wireless și capac” publicat la 18:02 (v2); AKB02 „Fără să mai cauți prize sub birou” azi 20:30. 06.12: AKB03 08:30, AKB04 14:30, AKB05 20:30 — toate programate.
+- `compara_voce.py`: „gamma”, cifre + unitate („2500W”, „120 mm”, „15 W”) tratate ca transcriere.
