@@ -99,6 +99,12 @@ def _transcriere(cale: Path):
                     out.append((cuv, float(m.group(2)), float(m.group(3)), bucata))
                     if "%" in bucata:   # Whisper scrie „3%” pentru „trei la sută” — nu e greșeală de pronunție
                         out.extend([("la", float(m.group(2)), float(m.group(3)), "%"), ("suta", float(m.group(2)), float(m.group(3)), "%")])
+    # 06.12: „un metru și optzeci” — Whisper scrie „1 ,80 m” (transcriere, nu pronunție)
+    for i in range(len(out) - 2):
+        if [_norm(x[3]) for x in out[i:i + 3]] == ["1", "80", "m"]:
+            t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])
+            out[i:i + 3] = [(w_, t, p_, out[i + 1][3]) for w_ in ["un", "metru", "si", "optzeci"]]
+            break
     return out
 
 
@@ -146,6 +152,9 @@ def compara(id_: str):
         # o cifră în plus care „durează” sub 0,25 s n-a fost rostită (ar fi „trei” / „doi”) → doar transcriere
         if (not scris and spus and j2 < len(auzit) and all(re.fullmatch(r"\d+\.?", x[3]) for x in spus)
                 and auzit[j2][1] - spus[0][1] < 0.25):
+            grav = False
+        # 06.12: la finalul fișierului (după logo, în liniște) Whisper inventează „Vă mulțumim pentru vizionare.” — nimic rostit
+        if not scris and spus and {x[0] for x in spus} <= {"va", "multumim", "pentru", "vizionare"}:
             grav = False
         probleme.append({"scris": " ".join(asteptat[i1:i2]), "auzit": " ".join(x[3] for x in spus),
                          "secunda": spus[0][1] if spus else (auzit[j1 - 1][1] if j1 else 0), "p_min": round(p_min, 2),

@@ -72,9 +72,9 @@ C[6] = dict(p="ONOFF", slug="ButonCareOpresteTot", hook="hai_sa_iti_arat", titlu
  fapte=["buton ON/OFF", "doză inclusă", "cablu 1,8 m"],
  tags="#prizaincorporabila #atomkit #atelier #bucatarie #amenajare")
 C[7] = dict(p="CAPAC3", slug="TreiPrizeSubCapac", hook="stiai_ca", titlu="Trei prize sub un singur capac",
- sc=[("CAPAC3", 0, "deschis", "Trei prize\n*sub un capac?*", "Știai că trei prize pot sta sub un singur capac?", None, None),
+ sc=[("CAPAC3", 0, "deschis", "Trei prize\n*sub un capac?*", "Știai că trei prize încap sub un singur capac?", None, None),
      ("CAPAC3", 3, "inchis", "Laptop, lampă,\n*încărcător*", "Laptopul, lampa și încărcătorul au fiecare locul lor, direct în blatul biroului.", None, "3 prize"),
-     ("CAPAC3", 5, "deschis", "Capacul jos.\n*Biroul liber.*", "Când nu le folosești, cobori capacul și priza arată discret.", None, None),
+     ("CAPAC3", 5, "deschis", "Capacul jos.\n*Biroul liber.*", "Când nu le folosești, lași capacul jos și priza arată discret.", None, None),
      ("CAPAC3", 4, "deschis", "USB-C + USB-A\n*18 W*", "Pentru telefon ai un port USB-C și unul USB-A, cu încărcare rapidă de optsprezece wați.", "Pentru telefon ai un port USB-C și unul USB-A, cu încărcare rapidă de 18 W.", "18 W"),
      ("CAPAC3", 0, "inchis", "Protecție\n*pentru copii*", "Are protecție pentru copii și se fixează în blat cu șuruburi.", None, None),
      ("CAPAC3", 2, "deschis", "Birou, bucătărie,\n*masă de ședință*", "Merge pe birou, în bucătărie sau pe masa de ședință.", None, None)],

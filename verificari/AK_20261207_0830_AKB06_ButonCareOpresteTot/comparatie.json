@@ -2,21 +2,14 @@
  "id": "AK_20261207_0830_AKB06_ButonCareOpresteTot",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.929,
+ "potrivire": 0.97,
  "probleme": [
-  {
-   "scris": "un metru si optzeci",
-   "auzit": "1 ,80 m",
-   "secunda": 19.92,
-   "p_min": 0.49,
-   "blocheaza": true
-  },
   {
    "scris": "",
    "auzit": "Vă mulțumim pentru vizionare",
    "secunda": 30.0,
    "p_min": 0.16,
-   "blocheaza": true
+   "blocheaza": false
   }
  ],
  "de_ascultat": [
@@ -34,7 +27,27 @@
    "cuvant": "W",
    "secunda": 11.02,
    "p": 0.34
+  },
+  {
+   "cuvant": ",80",
+   "secunda": 19.92,
+   "p": 0.49
+  },
+  {
+   "cuvant": ",80",
+   "secunda": 19.92,
+   "p": 0.49
+  },
+  {
+   "cuvant": ",80",
+   "secunda": 19.92,
+   "p": 0.49
+  },
+  {
+   "cuvant": ",80",
+   "secunda": 19.92,
+   "p": 0.49
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
