@@ -62,3 +62,6 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
   - TikTok: doar v5 18:00 (97; cel mai bun TikTok de până acum, la egalitate cu peria „0, 1 sau 2?”); v5 10:00 a picat (token TikTok).
   - Verdict ziua 1: **v4 2 – 1 v5** (după cele 3 criterii măsurabile). Scor test: v5 0/1.
 - **Atenție Instagram 04.12:** toate cele 3 reels au vizualizări foarte mici la 24 h (12 / 30 / 4), față de ~105–130 în zilele precedente, la ambele formate. Fie Metricool n-a actualizat încă IG pentru 04.12, fie o scădere de distribuție pe cont. Reverific la 48 h (rularea de 10:13 din 06.12); dacă rămâne așa, de spus în raportul de seară.
+
+## Rularea de 15:13 (05.12)
+- Verificat în Metricool: 05.12 13:00 publicat (nu mai apare în programate), 18:00 (453264692 + TikTok 453264713 + Pinterest 453264742) „Pending”. 06.12: 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest). 07.12 (campania ATOMKIT): ATK01 09:00, ATK02 14:00, ATK03 19:00 programate, fiecare cu postarea principală (FB/IG/YT) + TikTok. Nimic de produs; fără analiză (doar la 10:13), fără notificare (doar la 20:13).
