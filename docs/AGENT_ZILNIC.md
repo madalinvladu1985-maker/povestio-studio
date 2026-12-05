@@ -2,7 +2,7 @@
 
 ## ⛔ 07–13.12: CAMPANIA ATOMKIT ÎNLOCUIEȘTE PROGRAMUL (Mădălin, 05.12) — are prioritate față de tot restul
 - În zilele 07, 08, 09, 10, 11, 12 și 13.12 **nu produce și nu programa clipuri obișnuite** (nici prize v5, nici cadouri). Nu programa nimic la 10:00, 13:00 sau 18:00 în aceste zile.
-- Clipurile campaniei (21, `docs/CAMPANIE_ATOMKIT_15.md`, fișierele `AA_ATK_*`) sunt produse și programate separat, la 09:00, 14:00 și 19:00, pe TikTok, Instagram, Facebook și YouTube. Rularea zilnică doar **verifică** în Metricool că postările campaniei din ziua respectivă și din ziua următoare există; dacă lipsește una și clipul e randat (`publicat/AA_ATK_*.json`), o programează cu `python scripts/metricool_postare.py <id> 1` și raportează.
+- Clipurile campaniei (21, `docs/CAMPANIE_ATOMKIT_15.md`, fișierele `AA_<data>_<ora>_ATK<nr>_*`, cu `"campanie": "atomkit"` în spec) sunt produse și programate separat, la 09:00, 14:00 și 19:00, pe TikTok, Instagram, Facebook și YouTube. Rularea zilnică doar **verifică** în Metricool că postările campaniei din ziua respectivă și din ziua următoare există; dacă lipsește una și clipul e randat (`publicat/<id>.json`), o programează cu `python scripts/metricool_postare.py <id> 1` și raportează.
 - Analiza zilnică continuă (metricile campaniei separat: hook-ul fiecărui clip). Nu modifica scripturile campaniei din motive de performanță.
 - **Din 14.12** revii la programul din `brand.json → program` (prima producție, pentru 14.12, la rularea din 13.12).
 

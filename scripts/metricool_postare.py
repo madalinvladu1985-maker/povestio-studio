@@ -32,6 +32,15 @@ tik = {**baza, "publicationDate": {"dateTime": f"{data}T{ora_tik}:00", "timezone
 pin = {**baza, "text": pl["pinterest"]["text"][:500], "firstCommentText": "", "providers": [{"network": "pinterest"}],
        "pinterestData": {"boardId": "267823577779759925", "pinTitle": s["titlu_scurt"][:100], "pinLink": pl["pinterest"]["link"],
                          "pinNewFormat": True, "isAiGenerated": True, "isAiGeneratedPerson": False}}
+if s.get("campanie") == "atomkit":
+    # Campania ATOMKIT (05.12): TikTok, Instagram, Facebook, YouTube la fiecare slot; fără Threads și Pinterest
+    main["providers"] = [{"network": n} for n in ("instagram", "facebook", "youtube")]
+    main.pop("threadsData", None); cu_tiktok = True; tik["publicationDate"] = baza["publicationDate"]
+assert len(main["text"]) <= 2200
+print(dt + "+02:00" + (f"   (TikTok: {data}T{ora_tik}:00+02:00)" if cu_tiktok else ""))
+for p in [main] + ([tik] if cu_tiktok else []) + ([] if s.get("campanie") == "atomkit" else [pin]):
+    print(json.dumps(p, ensure_ascii=False))
+raise SystemExit
 assert len(main["text"]) <= 500
 print(dt + "+02:00" + (f"   (TikTok: {data}T{ora_tik}:00+02:00)" if cu_tiktok else ""))
 for p in [main] + ([tik] if cu_tiktok else []) + [pin]:

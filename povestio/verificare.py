@@ -261,8 +261,8 @@ def verifica_v5(spec, brand):
     erori, avert = verifica_v3(spec, brand)
     avert = [a for a in avert if not a.startswith("Voiceover de")]
     sc = spec.get("scene", [])
-    if not 3 <= len(sc) <= 6:
-        erori.append(f"Clipul v5 are {len(sc)} scene (3–6, cu CTA-ul).")
+    if not 3 <= len(sc) <= (8 if spec.get('campanie') == 'atomkit' else 6):
+        erori.append(f"Clipul v5 are {len(sc)} scene (3–{8 if spec.get('campanie') == 'atomkit' else 6}, cu CTA-ul).")
     if sc and sc[0].get("tip") != "hook":
         erori.append("Prima scenă trebuie să fie hook-ul (produsul pe ecran din primul cadru).")
     for i, s in enumerate(sc):
@@ -273,8 +273,9 @@ def verifica_v5(spec, brand):
         erori.append(f"Hook-ul are {len(hook.split())} cuvinte în prima propoziție (maximum 10 în formatul v5).")
     from povestio.voce import pentru_voce
     car = sum(len(pentru_voce(s.get("voce", ""), brand)) for s in sc)
-    if car > 420:
-        erori.append(f"Vocea are {car} caractere; formatul v5 (15–25 s) are maximum ~420.")
+    limita = 600 if spec.get("campanie") == "atomkit" else 420   # campania ATOMKIT: 25–30 s (Mădălin, 05.12)
+    if car > limita:
+        erori.append(f"Vocea are {car} caractere; maximum {limita} pentru acest format.")
     for i, s in enumerate(sc):
         for f in _fraze_voce(s.get("voce", "")):
             if len(f.split()) > 14:

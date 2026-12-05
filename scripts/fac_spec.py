@@ -73,6 +73,7 @@ spec = {
   "first_comment": C["comentariu"]},
  "titlu_scurt": C["titlu"],
 }
+if C.get("campanie"): spec["campanie"] = C["campanie"]
 if C.get("cadre_refolosite_motiv"): spec["cadre_refolosite_motiv"] = C["cadre_refolosite_motiv"]
 # 30.11 (Mădălin): vocile masculine pe modelul Multilingual — pronunță româna corect (Flash: „Shedința”, „Attent ALS”)
 _v = B.get("voce", {})
