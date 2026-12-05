@@ -51,3 +51,14 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 
 ## Rularea de 05:13 (05.12)
 - Verificat în Metricool: 05.12 și 06.12 au câte 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest; 05.12 13:00 are și TikTok-ul mutat 454530664). Toate „Pending”. Nimic de produs (ziua de mâine, 06.12, e completă); fără analiză (doar la 10:13), fără notificare (doar la 20:13).
+
+## Rularea de 10:13 (05.12)
+- Verificat în Metricool: 05.12 10:00 publicat pe toate rețelele (FB, IG, YT, Threads, TikTok 7715727317967899926, Pinterest); 13:00 și 18:00 „Pending”. 06.12: 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest). Nimic de produs.
+- Metrici înregistrate: `performanta/metrici/2026-12-05.json` (23 de măsurători: 04.12 la 24 h, 03.12 la 48 h, 02.12 la 72 h); `studio.py analiza`: țintă 5 000, 0/6, toate dimensiunile încă neconcludente.
+- **Test v5 vs v4, ziua 1 (04.12):**
+  - IG skip în primele 3 s (`IGRE30`, mai mic = mai bine): v5 58,3 % (10:00) și 50,0 % (18:00), media 54,2 % · v4 57,1 % → **v5**.
+  - IG timp mediu (`IGRE24`): v5 4,2 s și 2,4 s (clipuri de ~18 s) · v4 5,2 s (clip de ~45 s) → **v4** în secunde (v5 câștigă ca procent din durată: ~23 % / ~13 % vs ~12 %).
+  - FB timp mediu (`FBRE13`): v5 2 s / 1 s · v4 2 s → **v4**. FB vizualizări: v5 228 / 201 · v4 190.
+  - TikTok: doar v5 18:00 (97; cel mai bun TikTok de până acum, la egalitate cu peria „0, 1 sau 2?”); v5 10:00 a picat (token TikTok).
+  - Verdict ziua 1: **v4 2 – 1 v5** (după cele 3 criterii măsurabile). Scor test: v5 0/1.
+- **Atenție Instagram 04.12:** toate cele 3 reels au vizualizări foarte mici la 24 h (12 / 30 / 4), față de ~105–130 în zilele precedente, la ambele formate. Fie Metricool n-a actualizat încă IG pentru 04.12, fie o scădere de distribuție pe cont. Reverific la 48 h (rularea de 10:13 din 06.12); dacă rămâne așa, de spus în raportul de seară.
