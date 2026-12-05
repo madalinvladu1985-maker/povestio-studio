@@ -1,0 +1,12 @@
+[ 0.00- 3.56] Avem o priză care se deschide la 40 și 5 de grade.
+    Avem(0.00,p=0.93) o(0.40,p=1.00) priză(0.58,p=0.73) care(0.80,p=1.00) se(0.98,p=0.99) deschide(1.20,p=0.99) la(1.48,p=1.00) 40(1.68,p=0.87) și(2.18,p=0.75) 5(2.40,p=0.97) de(2.78,p=0.80) grade.(3.04,p=0.98)
+[ 4.20- 8.64] Priza Pop-Up AtomKit pentru mobilier apare cu o mișcare lină și silențioasă.
+    Priza(4.20,p=0.84) Pop(4.44,p=0.47) -Up(4.66,p=0.60) AtomKit(4.84,p=0.80) pentru(5.24,p=0.98) mobilier(5.56,p=0.91) apare(6.04,p=0.89) cu(6.28,p=1.00) o(6.48,p=1.00) mișcare(6.60,p=0.99) lină(6.96,p=0.96) și(7.40,p=0.99) silențioasă.(7.60,p=0.99)
+[ 9.16-14.34] Înăuntru ai două prize Shuko, USB-A, USB-C, un port HDMI și un port derețea.
+    Înăuntru(9.16,p=1.00) ai(9.58,p=0.99) două(9.72,p=0.84) prize(10.00,p=0.99) Shuko,(10.30,p=0.61) USB(10.94,p=0.65) -A,(11.18,p=0.94) USB(11.40,p=1.00) -C,(11.80,p=1.00) un(12.28,p=0.99) port(12.42,p=0.99) HDMI(12.66,p=0.98) și(13.16,p=0.97) un(13.40,p=0.98) port(13.56,p=1.00) derețea.(13.78,p=0.82)
+[14.98-19.56] O poți monta pe orizontală sau pe verticală, în lemn, MDF sau granit.
+    O(14.98,p=1.00) poți(15.14,p=1.00) monta(15.34,p=0.98) pe(15.64,p=1.00) orizontală(15.90,p=0.87) sau(16.46,p=0.98) pe(16.62,p=0.92) verticală,(16.88,p=1.00) în(17.56,p=0.99) lemn,(17.74,p=0.99) MDF(18.36,p=0.80) sau(18.86,p=0.95) granit.(19.06,p=0.91)
+[20.30-24.16] Șablonul de decupare e inclus, iar când termini priza dispare în blat.
+    Șablonul(20.30,p=0.73) de(20.78,p=1.00) decupare(20.90,p=0.99) e(21.38,p=0.87) inclus,(21.54,p=0.99) iar(22.14,p=0.99) când(22.32,p=0.93) termini(22.64,p=0.81) priza(23.02,p=0.91) dispare(23.36,p=0.97) în(23.76,p=0.99) blat.(23.98,p=0.93)
+[25.02-27.58] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(25.02,p=0.93) gamma(25.50,p=0.53) AtomKit(25.70,p=0.98) pe(26.28,p=0.99) www(26.54,p=0.62) .atentales(26.76,p=0.77) .ro(27.00,p=0.94)

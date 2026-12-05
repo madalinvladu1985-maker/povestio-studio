@@ -1,0 +1,23 @@
+{
+ "id": "AK_20261206_2030_AKB05_Deschidere45Grade",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.973,
+ "probleme": [
+  {
+   "scris": "de retea",
+   "auzit": "derețea",
+   "secunda": 13.78,
+   "p_min": 0.82,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Pop",
+   "secunda": 4.44,
+   "p": 0.47
+  }
+ ],
+ "verdict": "respins"
+}
