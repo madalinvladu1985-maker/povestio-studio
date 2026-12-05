@@ -136,7 +136,7 @@ C[15] = dict(p="Z", slug="OneZInainteDupa", hook="stiai_ca", titlu="Blatul făr�
  sc=[("Z", 6, "deschis", "Blat fără prelungitor,\n*mult mai aerisit*", "Știai că un blat fără prelungitor arată mult mai aerisit?", None, None),
      ("ONOFF", 4, "inchis", "Înainte:\n*cabluri peste tot*", "Înainte: prelungitor, încărcătoare și cabluri.", None, "ÎNAINTE"),
      ("Z", 7, "deschis", "După:\n*o singură priză*", "După: o singură priză care urcă din blat când ai nevoie.", None, "DUPĂ"),
-     ("Z", 4, "inchis", "3 prize · USB-A + USB-C\n*wireless 15 W*", "ATOMKIT One Z are trei prize, USB-A, USB-C și wireless de cincisprezece wați, și coboară complet după ce termini.", "ATOMKIT One Z are 3 prize, USB-A, USB-C și wireless de 15 W, și coboară complet când termini.", None),
+     ("Z", 4, "inchis", "3 prize · USB-A + USB-C\n*wireless 15 W*", "ATOMKIT One Z are trei prize, USB-A, USB-C și wireless de cincisprezece wați, și coboară complet după ce termini.", "ATOMKIT One Z are 3 prize, USB-A, USB-C și wireless de 15 W, și coboară complet după ce termini.", None),
      ("Z", 0, "deschis", "Mai mult loc\n*pentru gătit*", "Mai mult loc pentru gătit și mai puține cabluri.", None, None)],
  fapte=["3 prize", "USB-A + USB-C", "wireless 15 W"], tags="#prizaincorporabila #atomkit #bucatarie #inaintesidupa #organizare #atentales")
 C[16] = dict(p="ONEA", slug="OneDisparelnBlat", hook="hai_sa_iti_arat", titlu="Cum dispare o priză în blat",
@@ -144,7 +144,7 @@ C[16] = dict(p="ONEA", slug="OneDisparelnBlat", hook="hai_sa_iti_arat", titlu="C
      ("ONEA", 3, "inchis", "Când ai nevoie,\n*se ridică*", "Când ai nevoie, priza se ridică.", None, None),
      ("ONEA", 2, "deschis", "3 prize · 2500 W\n*2 USB · 18 W*", "ATOMKIT One are trei prize de două mii cinci sute de wați, două porturi USB de optsprezece wați", "ATOMKIT One are 3 prize de 2500 W, 2 porturi USB de 18 W", None),
      ("ONEA", 5, "inchis", "Wireless\n*15 W*", "și încărcare wireless de cincisprezece wați.", "și încărcare wireless de 15 W.", None),
-     ("ONEA", 0, "deschis", "Gaură 125 mm\n*blat 8–60 mm*", "Se montează într-o gaură de o sută douăzeci și cinci de milimetri, în blaturi de opt până la șaizeci de milimetri. După ce termini, coboară la loc.", "Se montează într-o gaură de 125 mm, în blaturi de 8 până la 60 mm. Când termini, coboară la loc.", None)],
+     ("ONEA", 0, "deschis", "Gaură 125 mm\n*blat 8–60 mm*", "Se montează într-o gaură de o sută douăzeci și cinci de milimetri, în blaturi de opt până la șaizeci de milimetri. După ce termini, coboară la loc.", "Se montează într-o gaură de 125 mm, în blaturi de 8 până la 60 mm. După ce termini, coboară la loc.", None)],
  fapte=["3 prize, 2500 W", "2 USB, 18 W", "wireless 15 W"], tags="#prizaincorporabila #atomkit #bucatarie #prizaretractabila #amenajare #atentales")
 C[17] = dict(p="QIA", slug="QiAlbaPanou", hook="hai_sa_iti_arat", titlu="Ce se ascunde sub panoul alb",
  sc=[("QIA", 4, "deschis", "Ce se ascunde\n*sub panoul alb?*", "Hai să-ți arăt ce se ascunde sub panoul ăsta alb.", None, None),
