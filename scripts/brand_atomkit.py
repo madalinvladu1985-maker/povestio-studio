@@ -1,0 +1,99 @@
+"""Brandul ATOMKIT din Metricool (blogId 8595258, doar TikTok) — Mădălin, 05.12.
+Aceeași structură ca în campania ATOMKIT (scripts/campanie_atomkit.py: hook „Știai că / Vrei să / Hai să vedem /
+Uite cum / Avem / Hai să-ți arăt”, voce Bogdan Gamaleț, 25–30 s, CTA „Descoperă gama ATOMKIT pe atentales.ro.”),
+dar cu scripturi NOI: alt hook, alt unghi și alte fapte decât ATK01–21 și decât clipurile de prize de pe Atent Ales.
+Programul (Mădălin, 05.12): 3 clipuri/zi, la 5 ore distanță, la alte ore decât Atent Ales: 11:00 · 16:00 · 21:00. Doar TikTok, brandul ATOMKIT.
+Uz: python scripts/brand_atomkit.py [nr ...]   (fără argumente: toate)
+Fișierele: clipuri/<data>/AK_<data>_<ora>_AKB<nr>_<slug>.json; programare: python scripts/metricool_postare.py <id> <v>
+"""
+import os, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from campanie_atomkit import H as _H, OK as _OK, VOCE, SET, CTA_VOCE, REPO
+
+H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c")
+OK = dict(_OK, QR=[0, 1, 2, 3, 4, 5, 6, 7])  # planșa verificată 05.12: textele corespund fișei
+PAUZA = 0.45
+# nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
+SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "21:45"),
+        3: ("2026-12-06", "11:00"), 4: ("2026-12-06", "16:00"), 5: ("2026-12-06", "21:00")}
+
+C = {}
+C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
+ sc=[("QR", 0, "deschis", "Wireless\n*și capac?*", "Știai că o priză de blat poate avea și încărcare wireless, și capac?", None, None),
+     ("QR", 1, "inchis", "Pui telefonul.\n*Se încarcă.*", "Pui telefonul compatibil pe zona dedicată și se încarcă, pe standard Qi.", None, "Qi"),
+     ("QR", 7, "deschis", "Capac\n*rabatabil*", "Ridici capacul rabatabil", None, None),
+     ("QR", 6, "deschis", "2 Schuko\n*+ 2 USB-A + 1 USB-C*", "și ai două prize Schuko, două porturi USB-A și un port USB-C.", "și ai 2 prize Schuko, 2 porturi USB-A și un port USB-C.", None),
+     ("QR", 4, "inchis", "Închizi capacul.\n*Blat ordonat.*", "Închizi capacul, iar blatul arată ordonat.", None, None),
+     ("QR", 3, "inchis", "Birou, bucătărie,\n*noptieră*", "Se montează în blat sau în mobilier, iar șuruburile și capacele de montaj sunt în pachet.", None, None)],
+ fapte=["wireless Qi", "2 Schuko + 3 USB", "capac rabatabil"],
+ tags="#prizaincorporabila #atomkit #incarcarewireless #organizare #amenajare")
+C[2] = dict(p="PDG", slug="GriFaraPrizeSubBirou", hook="vrei", titlu="Fără să mai cauți prize sub birou",
+ sc=[("PDG", 1, "inchis", "Cauți prize\n*sub birou?*", "Vrei să nu mai cauți prize sub birou?", None, None),
+     ("PDG", 0, "deschis", "Un modul rotund,\n*gri*", "Uite un modul rotund, gri, care stă direct în mobilier.", None, None),
+     ("PDG", 3, "deschis", "USB-C\n*Power Delivery 20 W*", "Telefonul îl încarci rapid pe USB-C, cu Power Delivery de douăzeci de wați.", "Telefonul îl încarci rapid pe USB-C, cu Power Delivery de 20 W.", "20 W"),
+     ("PDG", 3, "inchis", "+ USB-A\n*+ priză cu împământare*", "Pentru al doilea cablu ai un port USB-A. Lângă el, o priză cu împământare.", None, None),
+     ("PDG", 0, "inchis", "Nu-l folosești?\n*Închizi clapeta.*", "Nu-l folosești? Închizi clapeta. Cablul de alimentare vine deja atașat.", None, None)],
+ fapte=["USB-C PD 20 W", "USB-A", "finisaj gri"],
+ tags="#prizaincorporabila #atomkit #birou #designinterior #usbc")
+C[3] = dict(p="ONE", slug="RetractabilaSauPopUp", hook="hai_sa_vedem", titlu="Retractabilă sau pop-up 5 în 1?",
+ sc=[("ONE", 0, "deschis", "Retractabilă\n*sau pop-up 5 în 1?*", "Hai să vedem: ATOMKIT One sau ATOMKIT One Z?", None, None),
+     ("ONE", 2, "inchis", "One:\n*2 USB de 18 W*", "Amândouă au trei prize de două mii cinci sute de wați și wireless de cincisprezece wați. One are două porturi USB de optsprezece wați.", "Amândouă au 3 prize de 2500 W și wireless de 15 W. One are 2 porturi USB de 18 W.", None),
+     ("Z", 4, "inchis", "One Z:\n*USB-A + USB-C*", "One Z are un port USB-A și un port USB-C.", None, None),
+     ("ONE", 5, "deschis", "One:\n*gaură 125 mm*", "Montajul diferă. One intră într-o gaură de o sută douăzeci și cinci de milimetri.", "Montajul diferă. One intră într-o gaură de 125 mm.", None),
+     ("Z", 0, "deschis", "One Z:\n*gaură 120 mm*", "One Z, într-un orificiu de o sută douăzeci de milimetri. Verifică fișa înainte să tai blatul.", "One Z, într-un orificiu de 120 mm. Verifică fișa înainte să tai blatul.", None)],
+ fapte=["3 prize, 2500 W", "wireless 15 W", "125 mm / 120 mm"],
+ tags="#prizaincorporabila #atomkit #bucatarie #sfaturi #prizapopup")
+C[4] = dict(p="ARG", slug="CoboaraIncet", hook="uite_cum", titlu="Priza care coboară încet în masă",
+ sc=[("ARG", 0, "deschis", "Coboară încet\n*în masă*", "Uite cum coboară încet o priză în masă.", None, None),
+     ("ARG", 2, "inchis", "Revenire\n*lentă*", "Priza retractabilă ATOMKIT are un mecanism cu revenire lentă și se ascunde complet în blat.", None, None),
+     ("ARG", 5, "deschis", "Wireless\n*15 W*", "Pe panoul argintiu încarci wireless, cu cincisprezece wați.", "Pe panoul argintiu încarci wireless, cu 15 W.", None),
+     ("ARG", 7, "inchis", "1 Schuko\n*+ USB-A + USB-C PD 20 W*", "Când se ridică, ai o priză Schuko, un port USB-A și un USB-C Power Delivery de douăzeci de wați.", "Când se ridică, ai o priză Schuko, un port USB-A și un USB-C Power Delivery de 20 W.", None),
+     ("ARG", 1, "deschis", "Birou, masă\n*de conferință*", "Merge pe biroul de acasă, pe masa de conferință sau pe insula din bucătărie.", None, None)],
+ fapte=["revenire lentă", "wireless 15 W", "USB-C PD 20 W"],
+ tags="#prizaincorporabila #atomkit #prizaretractabila #birou #incarcarewireless")
+C[5] = dict(p="HDMI", slug="Deschidere45Grade", hook="avem", titlu="Priza care se deschide la 45 de grade",
+ sc=[("HDMI", 2, "deschis", "Se deschide\n*la 45 de grade*", "Avem o priză care se deschide la patruzeci și cinci de grade.", "Avem o priză care se deschide la 45 de grade.", None),
+     ("HDMI", 0, "deschis", "Lin\n*și silențios*", "Priza pop-up ATOMKIT pentru mobilier apare cu o mișcare lină și silențioasă.", None, None),
+     ("HDMI", 4, "inchis", "HDMI + rețea\n*+ 2 Schuko*", "Înăuntru ai două prize Schuko, USB-A, USB-C, un port HDMI și un port de rețea.", "Înăuntru ai 2 prize Schuko, USB-A, USB-C, un port HDMI și un port de rețea.", None),
+     ("HDMI", 3, "inchis", "Orizontal\n*sau vertical*", "O poți monta pe orizontală sau pe verticală, în lemn, MDF sau granit.", None, None),
+     ("HDMI", 5, "inchis", "Șablon de decupare\n*în pachet*", "Șablonul de decupare e inclus, iar când termini, priza dispare în blat.", None, "Șablon")],
+ fapte=["deschidere la 45°", "HDMI + rețea", "șablon inclus"],
+ tags="#prizaincorporabila #atomkit #salasedinte #hdmi #birou")
+
+
+def compact(nr):
+    c = C[nr]; data, ora = SLOT[nr]
+    cid = f"AK_{data.replace('-', '')}_{ora.replace(':', '')}_AKB{nr:02d}_{c['slug']}"
+    scene = []
+    for i, (k, poza, fond, ecran, voce, sub, et) in enumerate(c["sc"]):
+        assert poza in OK[k], (nr, k, poza)
+        s = {"tip": "hook" if i == 0 else "fapt", "poza": poza, "fond": fond, "ecran": ecran, "voce": voce, "pauza": PAUZA}
+        if k != c["p"]: s["handle"] = H[k]
+        if sub: s["subtitlu"] = sub
+        if et: s["eticheta"] = et
+        scene.append(s)
+    hook = c["sc"][0][4] if not c["sc"][0][5] else c["sc"][0][5]
+    cta = CTA_VOCE.replace("AtentAles.ro", "atentales.ro")
+    text = f"{hook} 🔌\n" + "\n".join(f"✅ {f}" for f in c["fapte"]) + f"\n{cta}"
+    return cid, {
+     'motor': 5, 'campanie': 'atomkit_brand', 'id': cid, 'data': data, 'ora': ora, 'handle': H[c['p']], 'poza': 0,
+     'categorie': 'casa-bucatarie-prize', 'categorie_titlu': 'Prize încorporabile',
+     'unghi': f"brandul ATOMKIT #{nr}: {c['titlu']}", 'avatar': 'cine își amenajează bucătăria, biroul sau livingul',
+     'stare_txt': 'curiozitate, apoi încredere', 'stare': 'curiozitate', 'registru': 'brand_atomkit', 'hook_tip': c['hook'],
+     'tinta': 560, 'voce_id': VOCE, 'voce_setari': SET, 'fapte': c['fapte'], 'scene': scene,
+     'cta': {'poza': 0, 'ecran': 'Descoperă gama ATOMKIT\npe *atentales.ro*', 'voce': CTA_VOCE,
+             'fapte': c['fapte'], 'buton': 'atentales.ro'},
+     'text': text,
+     'texte': {'tiktok': f"{hook} 🔌\n" + " · ".join(c["fapte"]) + f"\n{cta}"},
+     'hashtaguri': c['tags'], 'text_pin': f"{c['titlu']}. {CTA_VOCE}",
+     'titlu': c['titlu'], 'titlu_yt': f"{c['titlu']} | ATOMKIT"[:100],
+     'comentariu': ''}
+
+
+if __name__ == "__main__":
+    nrs = [int(x) for x in sys.argv[1:]] or sorted(C)
+    for nr in nrs:
+        cid, d = compact(nr)
+        f = f"{REPO}/scripts/clipuri_compacte/{cid}.py"
+        open(f, "w").write(f"# Brandul ATOMKIT #{nr} (generat de scripts/brand_atomkit.py)\nCLIP = {d!r}\n")
+        subprocess.run([sys.executable, f"{REPO}/scripts/fac_spec.py", f], check=True)

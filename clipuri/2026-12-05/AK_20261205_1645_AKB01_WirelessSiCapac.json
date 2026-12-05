@@ -1,0 +1,158 @@
+{
+ "id": "AK_20261205_1645_AKB01_WirelessSiCapac",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #1: Wireless și capac, în aceeași priză",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
+  "fapte_din_fisa": [
+   "wireless Qi",
+   "2 Schuko + 3 USB",
+   "capac rabatabil"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "16:45"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Wireless\n*și capac?*",
+   "voce": "Știai că o priză de blat poate avea și încărcare wireless, și capac?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Pui telefonul.\n*Se încarcă.*",
+   "voce": "Pui telefonul compatibil pe zona dedicată și se încarcă, pe standard Qi.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b9b555472a61fe20c4d591f888690b8.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Capac\n*rabatabil*",
+   "voce": "Ridici capacul rabatabil",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7988f4bc9dc4e8f58c504c2a0f65f4da.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2 Schuko\n*+ 2 USB-A + 1 USB-C*",
+   "voce": "și ai două prize Schuko, două porturi USB-A și un port USB-C.",
+   "pauza": 0.45,
+   "subtitlu": "și ai 2 prize Schuko, 2 porturi USB-A și un port USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2727f1547329abe29684c13bb933b01c.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Închizi capacul.\n*Blat ordonat.*",
+   "voce": "Închizi capacul, iar blatul arată ordonat.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_73fc6917ef3dbb6b17de23572bab8a07.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Birou, bucătărie,\n*noptieră*",
+   "voce": "Se montează în blat sau în mobilier, iar șuruburile și capacele de montaj sunt în pachet.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_643c8ce48da9fe0762e3050b74cd6d45.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless Qi",
+     "2 Schuko + 3 USB",
+     "capac rabatabil"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #1: Wireless și capac, în aceeași priză",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că o priză de blat poate avea și încărcare wireless, și capac? 🔌\nwireless Qi · 2 Schuko + 3 USB · capac rabatabil\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #organizare #amenajare"
+  },
+  "instagram": {
+   "text": "Știai că o priză de blat poate avea și încărcare wireless, și capac? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ capac rabatabil\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #organizare #amenajare"
+  },
+  "facebook": {
+   "text": "Știai că o priză de blat poate avea și încărcare wireless, și capac? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ capac rabatabil\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261205_1645_AKB01_WirelessSiCapac\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #organizare #amenajare"
+  },
+  "threads": {
+   "text": "Știai că o priză de blat poate avea și încărcare wireless, și capac? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ capac rabatabil\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Wireless și capac, în aceeași priză | ATOMKIT",
+   "descriere": "Știai că o priză de blat poate avea și încărcare wireless, și capac? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ capac rabatabil\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261205_1645_AKB01_WirelessSiCapac\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Wireless și capac, în aceeași priză. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261205_1645_AKB01_WirelessSiCapac"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Wireless și capac, în aceeași priză",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

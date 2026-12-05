@@ -36,6 +36,11 @@ if s.get("campanie") == "atomkit":
     # Campania ATOMKIT (05.12): TikTok, Instagram, Facebook, YouTube la fiecare slot; fără Threads și Pinterest
     main["providers"] = [{"network": n} for n in ("instagram", "facebook", "youtube")]
     main.pop("threadsData", None); cu_tiktok = True; tik["publicationDate"] = baza["publicationDate"]
+if s.get("campanie") == "atomkit_brand":
+    # Brandul ATOMKIT din Metricool (blogId 8595258, Mădălin 05.12): DOAR TikTok, o singură postare
+    tik["publicationDate"] = baza["publicationDate"]
+    print(dt + "+02:00   (brand ATOMKIT, blogId 8595258, doar TikTok)")
+    print(json.dumps(tik, ensure_ascii=False)); raise SystemExit
 assert len(main["text"]) <= 2200
 print(dt + "+02:00" + (f"   (TikTok: {data}T{ora_tik}:00+02:00)" if cu_tiktok else ""))
 for p in [main] + ([tik] if cu_tiktok else []) + ([] if s.get("campanie") == "atomkit" else [pin]):

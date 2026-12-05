@@ -51,7 +51,7 @@ def verifica_hashtaguri(spec):
                 erori.append(f"{retea}: hashtagul #{t} are diacritice sau caractere speciale; folosește doar a-z și cifre.")
             elif curat in HASHTAGURI_INTERZISE:
                 erori.append(f"{retea}: hashtagul #{curat} e pe lista neagră (eliminat/restricționat de platforme). Înlocuiește-l.")
-        mx = 7 if spec.get("campanie") == "atomkit" else MAX_HASHTAGURI   # brief-ul ATOMKIT: 4–7 hashtaguri
+        mx = 7 if spec.get("campanie") in ("atomkit", "atomkit_brand") else MAX_HASHTAGURI   # brief-ul ATOMKIT: 4–7 hashtaguri
         if len(tags) > mx:
             erori.append(f"{retea}: {len(tags)} hashtaguri; maximum {mx}.")
         for t in d.get("tags", []):
@@ -262,19 +262,19 @@ def verifica_v5(spec, brand):
     erori, avert = verifica_v3(spec, brand)
     avert = [a for a in avert if not a.startswith("Voiceover de")]
     sc = spec.get("scene", [])
-    if not 3 <= len(sc) <= (8 if spec.get('campanie') == 'atomkit' else 6):
-        erori.append(f"Clipul v5 are {len(sc)} scene (3–{8 if spec.get('campanie') == 'atomkit' else 6}, cu CTA-ul).")
+    if not 3 <= len(sc) <= (8 if spec.get('campanie') in ('atomkit', 'atomkit_brand') else 6):
+        erori.append(f"Clipul v5 are {len(sc)} scene (3–{8 if spec.get('campanie') in ('atomkit', 'atomkit_brand') else 6}, cu CTA-ul).")
     if sc and sc[0].get("tip") != "hook":
         erori.append("Prima scenă trebuie să fie hook-ul (produsul pe ecran din primul cadru).")
     for i, s in enumerate(sc):
         if not (s.get("imagine") or {}).get("url"):
             erori.append(f"Scena {i + 1}: lipsește poza produsului (imagine.url).")
     hook = (_fraze_voce(sc[0].get("voce", "")) or [""])[0] if sc else ""
-    if len(hook.split()) > (14 if spec.get("campanie") == "atomkit" else 10):
+    if len(hook.split()) > (14 if spec.get("campanie") in ("atomkit", "atomkit_brand") else 10):
         erori.append(f"Hook-ul are {len(hook.split())} cuvinte în prima propoziție (maximum 10 în formatul v5).")
     from povestio.voce import pentru_voce
     car = sum(len(pentru_voce(s.get("voce", ""), brand)) for s in sc)
-    limita = 600 if spec.get("campanie") == "atomkit" else 420   # campania ATOMKIT: 25–30 s (Mădălin, 05.12)
+    limita = 600 if spec.get("campanie") in ("atomkit", "atomkit_brand") else 420   # campania ATOMKIT: 25–30 s (Mădălin, 05.12)
     if car > limita:
         erori.append(f"Vocea are {car} caractere; maximum {limita} pentru acest format.")
     for i, s in enumerate(sc):
