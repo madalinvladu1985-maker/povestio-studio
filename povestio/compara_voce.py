@@ -38,6 +38,7 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "l": "il",   # „nu-l” transcris „nu l-…”
          "shuko": "schuko", "suko": "schuko", "schucko": "schuko",   # Whisper scrie „shuko” pentru „Schuko”
          "meet": "mit",
+         "gamma": "gama",   # „gama ATOMKIT” — Whisper scrie „gamma” (ortografie, nu pronunție)
          "ti": "iti"}   # „îți” rostit legat („birou-ți”), aceeași formă
 
 
@@ -69,6 +70,11 @@ def _transcriere(cale: Path):
                     continue
                 if n in ("niciun", "nicio"):   # textul e normalizat la „nici un” / „nici o”
                     out.extend([("nici", float(m.group(2)), float(m.group(3)), bucata), (n[4:], float(m.group(2)), float(m.group(3)), bucata)])
+                    continue
+                mw = re.fullmatch(r"(\d+)w", n)
+                if mw and mw.group(1) in NUMERE:   # Whisper scrie „20W” pentru „douăzeci de wați”
+                    t, p_ = float(m.group(2)), float(m.group(3))
+                    out.extend([(NUMERE[mw.group(1)], t, p_, bucata), ("de", t, p_, bucata), ("wati", t, p_, bucata)])
                     continue
                 if n:
                     cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))

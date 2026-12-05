@@ -32,7 +32,7 @@ C[2] = dict(p="PDG", slug="GriFaraPrizeSubBirou", hook="vrei", titlu="Fără să
  sc=[("PDG", 1, "inchis", "Cauți prize\n*sub birou?*", "Vrei să nu mai cauți prize sub birou?", None, None),
      ("PDG", 0, "deschis", "Un modul rotund,\n*gri*", "Uite un modul rotund, gri, care stă direct în mobilier.", None, None),
      ("PDG", 3, "deschis", "USB-C\n*Power Delivery 20 W*", "Telefonul îl încarci rapid pe USB-C, cu Power Delivery de douăzeci de wați.", "Telefonul îl încarci rapid pe USB-C, cu Power Delivery de 20 W.", "20 W"),
-     ("PDG", 3, "inchis", "+ USB-A\n*+ priză cu împământare*", "Pentru al doilea cablu ai un port USB-A. Lângă el, o priză cu împământare.", None, None),
+     ("PDG", 3, "inchis", "+ USB-A\n*+ priză cu împământare*", "Pentru al doilea cablu ai un port USB-A. Și ai o priză cu împământare.", None, None),
      ("PDG", 0, "inchis", "Nu-l folosești?\n*Închizi clapeta.*", "Nu-l folosești? Închizi clapeta. Cablul de alimentare vine deja atașat.", None, None)],
  fapte=["USB-C PD 20 W", "USB-A", "finisaj gri"],
  tags="#prizaincorporabila #atomkit #birou #designinterior #usbc")
