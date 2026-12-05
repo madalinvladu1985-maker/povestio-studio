@@ -1,0 +1,12 @@
+[ 0.00- 2.60] Uite cum coboară încet o priză în masă.
+    Uite(0.00,p=0.96) cum(0.48,p=0.99) coboară(0.62,p=0.99) încet(1.06,p=0.90) o(1.26,p=1.00) priză(1.48,p=0.87) în(1.68,p=0.96) masă.(1.86,p=0.99)
+[ 3.04- 8.00] Priza retractabilă AtomKit are un mecanism cu revenire lentă și se ascunde complet în blat.
+    Priza(3.04,p=0.86) retractabilă(3.32,p=0.97) AtomKit(4.04,p=0.75) are(4.46,p=0.98) un(4.68,p=1.00) mecanism(4.94,p=0.98) cu(5.34,p=1.00) revenire(5.58,p=0.99) lentă(6.02,p=0.78) și(6.38,p=0.97) se(6.54,p=1.00) ascunde(6.72,p=0.95) complet(7.02,p=1.00) în(7.48,p=0.97) blat.(7.74,p=0.92)
+[ 8.84-11.84] Pe panoul argintiu încarci wireless, cu 15 W.
+    Pe(8.84,p=0.99) panoul(9.00,p=0.92) argintiu(9.28,p=0.83) încarci(9.76,p=0.96) wireless,(10.12,p=0.58) cu(10.68,p=1.00) 15(10.86,p=0.99) W.(11.48,p=0.68)
+[12.54-18.82] Când se ridică, ai o priză Shuko, un port USB-A și un USB-C Power Delivery de 20 W.
+    Când(12.54,p=0.97) se(12.80,p=1.00) ridică,(13.00,p=0.81) ai(13.64,p=1.00) o(13.76,p=1.00) priză(13.90,p=1.00) Shuko,(14.14,p=0.77) un(14.92,p=0.99) port(15.02,p=0.96) USB(15.26,p=0.96) -A(15.66,p=0.93) și(16.04,p=0.91) un(16.22,p=0.99) USB(16.40,p=0.99) -C(16.68,p=0.97) Power(16.94,p=0.53) Delivery(17.32,p=0.97) de(17.72,p=0.98) 20(17.96,p=1.00) W.(18.42,p=0.82)
+[19.72-23.76] Merge pe biroul de acasă, pe masa de conferință sau pe insula din bucătărie.
+    Merge(19.72,p=0.98) pe(19.98,p=1.00) biroul(20.14,p=0.84) de(20.42,p=1.00) acasă,(20.64,p=0.95) pe(21.10,p=1.00) masa(21.18,p=0.88) de(21.40,p=1.00) conferință(21.66,p=0.99) sau(22.18,p=0.82) pe(22.36,p=1.00) insula(22.58,p=0.99) din(22.92,p=1.00) bucătărie.(23.12,p=1.00)
+[24.52-27.20] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(24.52,p=0.94) gama(25.00,p=0.77) AtomKit(25.18,p=0.99) pe(25.74,p=0.99) www(25.98,p=0.44) .atentales(25.98,p=0.75) .ro(26.50,p=0.98)

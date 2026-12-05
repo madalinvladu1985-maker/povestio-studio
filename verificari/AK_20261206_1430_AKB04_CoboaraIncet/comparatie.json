@@ -1,0 +1,24 @@
+{
+ "id": "AK_20261206_1430_AKB04_CoboaraIncet",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.958,
+ "probleme": [
+  {
+   "scris": "wati",
+   "auzit": "W",
+   "secunda": 11.48,
+   "p_min": 0.68,
+   "blocheaza": true
+  },
+  {
+   "scris": "de wati",
+   "auzit": "W",
+   "secunda": 18.42,
+   "p_min": 0.82,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
