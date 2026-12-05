@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261207_0830_AKB06_ButonCareOpresteTot",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #6: De ce are priza asta un buton",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "fapte_din_fisa": [
+   "buton ON/OFF",
+   "doză inclusă",
+   "cablu 1,8 m"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-07",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "De ce are\n*un buton?*",
+   "voce": "Hai să-ți arăt de ce are priza asta un buton.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "O apăsare.\n*Alimentarea oprită.*",
+   "voce": "Cu butonul ON OFF întrerupi rapid alimentarea. Fără să scoți ștecherele din priză.",
+   "pauza": 0.45,
+   "eticheta": "ON/OFF",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cf15b6bf71ebae7ccf575d89f4fdf38b.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2 Schuko\n*până la 2400 W*",
+   "voce": "Ai două prize Schuko, până la două mii patru sute de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Ai 2 prize Schuko, până la 2400 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cea2d513089b9c2172f327130993157e.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "2 USB-A\n*+ 1 USB-C*",
+   "voce": "Pentru telefon și tabletă ai două porturi USB-A și un port USB-C.",
+   "pauza": 0.45,
+   "subtitlu": "Pentru telefon și tabletă ai 2 porturi USB-A și un port USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e3b929e6c0e58de9e2fcd4cd0ded5a6a.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Doză inclusă,\n*cablu de 1,8 m*",
+   "voce": "În cutie primești și doza de încastrare. Cablul are un metru și optzeci.",
+   "pauza": 0.45,
+   "subtitlu": "În cutie primești și doza de încastrare. Cablul are 1,8 m.",
+   "eticheta": "Doză inclusă",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Insulă, birou,\n*atelier*",
+   "voce": "Se potrivește pe insula din bucătărie, pe birou sau pe masa din atelier.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a35548e56d1cfaf4f14683ae8c0ad867.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "buton ON/OFF",
+     "doză inclusă",
+     "cablu 1,8 m"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #6: De ce are priza asta un buton",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt de ce are priza asta un buton. 🔌\nbuton ON/OFF · doză inclusă · cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #atelier #bucatarie #amenajare"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt de ce are priza asta un buton. 🔌\n✅ buton ON/OFF\n✅ doză inclusă\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #atelier #bucatarie #amenajare"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt de ce are priza asta un buton. 🔌\n✅ buton ON/OFF\n✅ doză inclusă\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_0830_AKB06_ButonCareOpresteTot\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #atelier #bucatarie #amenajare"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt de ce are priza asta un buton. 🔌\n✅ buton ON/OFF\n✅ doză inclusă\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce are priza asta un buton | ATOMKIT",
+   "descriere": "Hai să-ți arăt de ce are priza asta un buton. 🔌\n✅ buton ON/OFF\n✅ doză inclusă\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_0830_AKB06_ButonCareOpresteTot\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De ce are priza asta un buton. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_0830_AKB06_ButonCareOpresteTot"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "De ce are priza asta un buton",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

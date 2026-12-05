@@ -16,7 +16,8 @@ OK = dict(_OK, QR=[0, 1, 2, 3, 4, 5, 6, 7])  # planșa verificată 05.12: textel
 PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
 SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
-        3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30")}
+        3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30"),
+        6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -60,6 +61,25 @@ C[5] = dict(p="HDMI", slug="Deschidere45Grade", hook="avem", titlu="Priza care s
      ("HDMI", 5, "inchis", "Șablon de decupare\n*în pachet*", "Șablonul de decupare e inclus, iar când termini, priza dispare în blat.", None, "Șablon")],
  fapte=["deschidere la 45°", "HDMI + rețea", "șablon inclus"],
  tags="#prizaincorporabila #atomkit #salasedinte #hdmi #birou")
+
+C[6] = dict(p="ONOFF", slug="ButonCareOpresteTot", hook="hai_sa_iti_arat", titlu="De ce are priza asta un buton",
+ sc=[("ONOFF", 0, "deschis", "De ce are\n*un buton?*", "Hai să-ți arăt de ce are priza asta un buton.", None, None),
+     ("ONOFF", 3, "inchis", "O apăsare.\n*Alimentarea oprită.*", "Cu butonul ON OFF întrerupi rapid alimentarea. Fără să scoți ștecherele din priză.", None, "ON/OFF"),
+     ("ONOFF", 1, "deschis", "2 Schuko\n*până la 2400 W*", "Ai două prize Schuko, până la două mii patru sute de wați.", "Ai 2 prize Schuko, până la 2400 W.", None),
+     ("ONOFF", 2, "inchis", "2 USB-A\n*+ 1 USB-C*", "Pentru telefon și tabletă ai două porturi USB-A și un port USB-C.", "Pentru telefon și tabletă ai 2 porturi USB-A și un port USB-C.", None),
+     ("ONOFF", 0, "deschis", "Doză inclusă,\n*cablu de 1,8 m*", "În cutie primești și doza de încastrare. Cablul are un metru și optzeci.", "În cutie primești și doza de încastrare. Cablul are 1,8 m.", "Doză inclusă"),
+     ("ONOFF", 5, "inchis", "Insulă, birou,\n*atelier*", "Se potrivește pe insula din bucătărie, pe birou sau pe masa din atelier.", None, None)],
+ fapte=["buton ON/OFF", "doză inclusă", "cablu 1,8 m"],
+ tags="#prizaincorporabila #atomkit #atelier #bucatarie #amenajare")
+C[7] = dict(p="CAPAC3", slug="TreiPrizeSubCapac", hook="stiai_ca", titlu="Trei prize sub un singur capac",
+ sc=[("CAPAC3", 0, "deschis", "Trei prize\n*sub un capac?*", "Știai că trei prize pot sta sub un singur capac?", None, None),
+     ("CAPAC3", 3, "inchis", "Laptop, lampă,\n*încărcător*", "Laptopul, lampa și încărcătorul au fiecare locul lor, direct în blatul biroului.", None, "3 prize"),
+     ("CAPAC3", 5, "deschis", "Capacul jos.\n*Biroul liber.*", "Când nu le folosești, cobori capacul și priza arată discret.", None, None),
+     ("CAPAC3", 4, "deschis", "USB-C + USB-A\n*18 W*", "Pentru telefon ai un port USB-C și unul USB-A, cu încărcare rapidă de optsprezece wați.", "Pentru telefon ai un port USB-C și unul USB-A, cu încărcare rapidă de 18 W.", "18 W"),
+     ("CAPAC3", 0, "inchis", "Protecție\n*pentru copii*", "Are protecție pentru copii și se fixează în blat cu șuruburi.", None, None),
+     ("CAPAC3", 2, "deschis", "Birou, bucătărie,\n*masă de ședință*", "Merge pe birou, în bucătărie sau pe masa de ședință.", None, None)],
+ fapte=["3 prize", "USB-C + USB-A, 18 W", "capac de protecție"],
+ tags="#prizaincorporabila #atomkit #birouacasa #organizarebirou #amenajare")
 
 
 def compact(nr):

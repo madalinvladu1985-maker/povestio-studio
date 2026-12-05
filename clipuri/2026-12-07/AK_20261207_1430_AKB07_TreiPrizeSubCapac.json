@@ -1,0 +1,159 @@
+{
+ "id": "AK_20261207_1430_AKB07_TreiPrizeSubCapac",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #7: Trei prize sub un singur capac",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+  "fapte_din_fisa": [
+   "3 prize",
+   "USB-C + USB-A, 18 W",
+   "capac de protecție"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-07",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Trei prize\n*sub un capac?*",
+   "voce": "Știai că trei prize pot sta sub un singur capac?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Laptop, lampă,\n*încărcător*",
+   "voce": "Laptopul, lampa și încărcătorul au fiecare locul lor, direct în blatul biroului.",
+   "pauza": 0.45,
+   "eticheta": "3 prize",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_11651d08e8171688ca01596c060494ab.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Capacul jos.\n*Biroul liber.*",
+   "voce": "Când nu le folosești, cobori capacul și priza arată discret.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-C + USB-A\n*18 W*",
+   "voce": "Pentru telefon ai un port USB-C și unul USB-A, cu încărcare rapidă de optsprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Pentru telefon ai un port USB-C și unul USB-A, cu încărcare rapidă de 18 W.",
+   "eticheta": "18 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4ddfc16eb13591e2472fe1ff2c14606d.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Protecție\n*pentru copii*",
+   "voce": "Are protecție pentru copii și se fixează în blat cu șuruburi.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Birou, bucătărie,\n*masă de ședință*",
+   "voce": "Merge pe birou, în bucătărie sau pe masa de ședință.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4101cb7059248adfbd9befcb4fa49a6a.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize",
+     "USB-C + USB-A, 18 W",
+     "capac de protecție"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #7: Trei prize sub un singur capac",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că trei prize pot sta sub un singur capac? 🔌\n3 prize · USB-C + USB-A, 18 W · capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #organizarebirou #amenajare"
+  },
+  "instagram": {
+   "text": "Știai că trei prize pot sta sub un singur capac? 🔌\n✅ 3 prize\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #organizarebirou #amenajare"
+  },
+  "facebook": {
+   "text": "Știai că trei prize pot sta sub un singur capac? 🔌\n✅ 3 prize\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_1430_AKB07_TreiPrizeSubCapac\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #organizarebirou #amenajare"
+  },
+  "threads": {
+   "text": "Știai că trei prize pot sta sub un singur capac? 🔌\n✅ 3 prize\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Trei prize sub un singur capac | ATOMKIT",
+   "descriere": "Știai că trei prize pot sta sub un singur capac? 🔌\n✅ 3 prize\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_1430_AKB07_TreiPrizeSubCapac\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Trei prize sub un singur capac. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_1430_AKB07_TreiPrizeSubCapac"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Trei prize sub un singur capac",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
