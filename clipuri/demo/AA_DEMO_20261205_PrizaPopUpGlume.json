@@ -36,7 +36,7 @@
    "fond": "deschis",
    "ecran": "Asta e o priză.\n*Da, și telefonul.*",
    "eticheta": "Wireless 15 W",
-   "voce": "Asta e o priză. Și telefonul se încarcă pe ea.",
+   "voce": "Asta este o priză. Și telefonul se încarcă pe ea.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
    }
@@ -46,7 +46,7 @@
    "fond": "inchis",
    "ecran": "Apeși.\n*Urcă din blat.*",
    "eticheta": "Pop-up",
-   "voce": "Apeși o dată și urcă din blat. Ca un lift, dar fără muzică.",
+   "voce": "Apeși și urcă din blat. Ca un lift, fără muzică.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
    }
@@ -66,8 +66,8 @@
    "fond": "inchis",
    "ecran": "Sfat:\n*verifică puterea.*",
    "eticheta": "max. 2500 W",
-   "voce": "Sfat: verifică mereu puterea maximă. Aici, două mii cinci sute de wați.",
-   "subtitlu": "Sfat: verifică mereu puterea maximă. Aici, 2500 W.",
+   "voce": "Sfat: verifică mereu puterea maximă. Aici ai două mii și cinci sute de wați.",
+   "subtitlu": "Sfat: verifică mereu puterea maximă. Aici ai 2500 W.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a2274bb73ba1a2bc4b4fa6dafdaa273c.jpg?v=1795130129"
    }
@@ -88,7 +88,7 @@
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
    },
    "ecran": "Priza care\n*știe să se ascundă.*",
-   "voce": "Alege priza pop-up pe AtentAles.ro.",
+   "voce": "Alege priza pop ap pe AtentAles.ro.",
    "studio": {
     "fapte": [
      "3 prize",
@@ -96,7 +96,8 @@
      "wireless 15 W"
     ],
     "buton": "Alege-o pe AtentAles.ro"
-   }
+   },
+   "subtitlu": "Alege priza pop-up pe AtentAles.ro."
   }
  ],
  "sursa_personaje": "poze de pe site",
