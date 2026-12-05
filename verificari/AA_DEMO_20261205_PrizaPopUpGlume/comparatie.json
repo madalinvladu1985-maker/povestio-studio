@@ -2,37 +2,36 @@
  "id": "AA_DEMO_20261205_PrizaPopUpGlume",
  "voce_id": "0okaJWIq26j9LWMEOE8N",
  "voce_masculina": true,
- "potrivire": 0.85,
+ "potrivire": 0.917,
  "probleme": [
   {
-   "scris": "e",
-   "auzit": "i",
-   "secunda": 0.4,
-   "p_min": 0.76,
+   "scris": "doi mii si cinci sute",
+   "auzit": "2500",
+   "secunda": 17.12,
+   "p_min": 0.88,
    "blocheaza": true
   },
   {
-   "scris": "o data",
-   "auzit": "odată",
-   "secunda": 3.74,
-   "p_min": 0.9,
+   "scris": "ap",
+   "auzit": "Up",
+   "secunda": 23.6,
+   "p_min": 0.5,
    "blocheaza": true
   },
   {
-   "scris": "doi mii cinci sute de wati",
-   "auzit": "2500 W",
-   "secunda": 17.7,
-   "p_min": 0.23,
-   "blocheaza": true
-  },
-  {
-   "scris": "pop up",
-   "auzit": "popa",
-   "secunda": 22.98,
-   "p_min": 0.65,
+   "scris": "atentales",
+   "auzit": "atentalez",
+   "secunda": 24.12,
+   "p_min": 0.47,
    "blocheaza": true
   }
  ],
- "de_ascultat": [],
+ "de_ascultat": [
+  {
+   "cuvant": "wati",
+   "secunda": 18.84,
+   "p": 0.39
+  }
+ ],
  "verdict": "respins"
 }
