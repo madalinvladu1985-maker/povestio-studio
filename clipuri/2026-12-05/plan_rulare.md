@@ -70,3 +70,8 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 - Metricool brand ATOMKIT (8595258), doar TikTok. 3 clipuri noi/zi la 08:30 · 14:30 · 20:30; rețelele se citesc la fiecare rulare și se postează pe toate cele conectate (docs/AGENT_ZILNIC.md, `scripts/brand_atomkit.py`). Sarcina programată actualizată (punctul 11).
 - AKB01 „Wireless și capac” publicat la 18:02 (v2); AKB02 „Fără să mai cauți prize sub birou” azi 20:30. 06.12: AKB03 08:30, AKB04 14:30, AKB05 20:30 — toate programate.
 - `compara_voce.py`: „gamma”, cifre + unitate („2500W”, „120 mm”, „15 W”) tratate ca transcriere.
+
+## Rularea de 20:13 (05.12)
+- Fără STOP.txt. Verificat în Metricool: Atent Ales 06.12 are 3/3 programate (10:00 PrizaCinciMufe v5 + TikTok · 13:00 PlacaSeraPatruLucruri v4 · 18:00 StylerDouaPiese v5 + TikTok, plus Pinterest la toate). 07.12 și 08.12 (campania ATOMKIT pe Atent Ales): 09:00 / 14:00 / 19:00 programate, fiecare principală (FB/IG/YT) + TikTok.
+- ATOMKIT (8595258): rețele conectate tot doar TikTok (getBrandSettings) → nicio rețea nouă. 05.12 20:30 AKB02 „Pending”; 06.12 AKB03 08:30 · AKB04 14:30 · AKB05 20:30 programate (3/3).
+- Nimic de produs (ziua de mâine e completă pe ambele branduri). Sold ElevenLabs estimat ~49 600 credite, reînnoire 29.12. Notificare de seară trimisă.
