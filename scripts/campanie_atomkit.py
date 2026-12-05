@@ -31,6 +31,7 @@ CTA_VOCE = "Descoperă gama ATOMKIT pe AtentAles.ro."
 VOCE = "NKQBjfoAhInP7Bjx6P7l"  # Bogdan Gamaleț
 SET = {"elevenlabs_model": "eleven_multilingual_v2", "stabilitate": 0.45, "stil": 0.35, "viteza": 1.0, "similaritate": 0.8}
 
+PAUZE = {13: 0.503, 18: 0.62, 15: 0.403, 20: 0.653, 19: 0.437, 14: 0.703, 10: 0.487, 21: 0.537, 6: 0.603}  # pauze mai lungi ca să ajungă la 25–30 s fără să accelerăm vocea
 # scenă: (cheie_produs, poza, fond, ecran, voce, subtitlu|None, eticheta|None)
 C = {}
 C[1] = dict(p="Z", slug="OneZAscunsaInBlat", hook="stiai_ca", titlu="O priză ascunsă în blat",
@@ -51,8 +52,8 @@ C[2] = dict(p="ONOFF", slug="OnOffFaraPrelungitor", hook="vrei_sa", titlu="Făr�
  fapte=["2 Schuko", "2 USB-A + 1 USB-C", "ON/OFF, 2400 W"], tags="#prizaincorporabila #atomkit #birouacasa #organizarebirou #cabluri #atentales")
 C[3] = dict(p="ONE", slug="CumAlegiPriza", hook="hai_sa_vedem", titlu="Cum alegi o priză încorporabilă",
  sc=[("ONE", 0, "deschis", "Cum alegi\n*o priză încorporabilă*", "Hai să vedem cum alegi o priză încorporabilă.", None, None),
-     ("ONE", 2, "inchis", "1. Prize\n*și putere*", "Unu: câte prize și ce putere. Pentru bucătărie, uită-te la puterea maximă, de exemplu două mii cinci sute de wați la modelele One.", "Unu: câte prize și ce putere. Pentru bucătărie, uită-te la puterea maximă, de exemplu 2500 W la modelele One.", "1"),
-     ("HDMI", 0, "deschis", "2. Porturile\n*USB, wireless, HDMI*", "Doi: porturile. USB-A, USB-C, wireless sau chiar HDMI și rețea.", None, "2"),
+     ("ONE", 2, "inchis", "1. Prize\n*și putere*", "Unu: câte prize și ce putere. La modelele One ai două mii cinci sute de wați.", "Unu: câte prize și ce putere. La modelele One ai 2500 W.", "1"),
+     ("HDMI", 0, "deschis", "2. Porturile\n*USB, wireless, HDMI*", "Doi: porturile. USB-A, USB-C, wireless sau HDMI și rețea.", None, "2"),
      ("ONE", 3, "inchis", "3. Montajul\n*decupaj + grosime*", "Trei: montajul. Verifică decupajul și grosimea blatului.", None, "3"),
      ("ONE", 5, "deschis", "Gaură 125 mm\n*blat 8–60 mm*", "La ATOMKIT One, gaura are o sută douăzeci și cinci de milimetri, pentru blaturi între opt și șaizeci de milimetri.", "La ATOMKIT One, gaura are 125 mm, pentru blaturi între 8 și 60 mm.", None)],
  fapte=["putere", "porturi", "decupaj + blat"], tags="#prizaincorporabila #atomkit #amenajare #bucatarie #sfaturi #atentales")
@@ -191,7 +192,7 @@ def compact(nr):
         assert poza in OK[k], (nr, k, poza)
     scene = []
     for i, (k, poza, fond, ecran, voce, sub, et) in enumerate(c["sc"]):
-        s = {"tip": "hook" if i == 0 else "fapt", "poza": poza, "fond": fond, "ecran": ecran, "voce": voce, "pauza": 0.12}
+        s = {"tip": "hook" if i == 0 else "fapt", "poza": poza, "fond": fond, "ecran": ecran, "voce": voce, "pauza": PAUZE.get(nr, 0.12)}
         if k != c["p"]: s["handle"] = H[k]
         if sub: s["subtitlu"] = sub
         if et: s["eticheta"] = et

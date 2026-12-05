@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "Laptopul conectat,\n*fără prelungitor*",
    "voce": "Hai să-ți arăt cum conectezi laptopul fără niciun prelungitor pe masă.",
-   "pauza": 0.12,
+   "pauza": 0.62,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7a36076ce91ebb21d42853db1ce2deba.jpg?v=1795130221"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "Priza iese\n*din blat*",
    "voce": "Priza pop-up ATOMKIT iese din blat.",
-   "pauza": 0.12,
+   "pauza": 0.62,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222"
    }
@@ -54,7 +54,7 @@
    "fond": "deschis",
    "ecran": "HDMI → proiector\n*rețea → internet*",
    "voce": "Cablul HDMI merge la proiector, cablul de rețea la internet, iar laptopul în una dintre cele două prize Schuko.",
-   "pauza": 0.12,
+   "pauza": 0.62,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221"
    }
@@ -64,7 +64,7 @@
    "fond": "inchis",
    "ecran": "Telefonul\n*pe USB-A sau USB-C*",
    "voce": "Telefonul se încarcă pe USB-A sau USB-C.",
-   "pauza": 0.12,
+   "pauza": 0.62,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
    }
@@ -74,7 +74,7 @@
    "fond": "deschis",
    "ecran": "Gata?\n*Masa rămâne liberă.*",
    "voce": "La final, priza se ascunde la loc și masa rămâne liberă.",
-   "pauza": 0.12,
+   "pauza": 0.62,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222"
    }

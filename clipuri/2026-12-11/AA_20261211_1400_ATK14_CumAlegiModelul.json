@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "Cum alegi\n*modelul ATOMKIT*",
    "voce": "Uite cum alegi între modelele ATOMKIT.",
-   "pauza": 0.12,
+   "pauza": 0.703,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "Să dispară?\n*Retractabilă.*",
    "voce": "Vrei să dispară complet? Alegi o priză retractabilă, care urcă din blat.",
-   "pauza": 0.12,
+   "pauza": 0.703,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
    }
@@ -54,7 +54,7 @@
    "fond": "deschis",
    "ecran": "La nivelul blatului?\n*Cu capac.*",
    "voce": "Vrei să rămână la nivelul blatului? Alegi una cu capac.",
-   "pauza": 0.12,
+   "pauza": 0.703,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_56f238837153367918720babd6efca66.jpg?v=1795130130"
    }
@@ -64,7 +64,7 @@
    "fond": "inchis",
    "ecran": "Sală de ședințe?\n*HDMI + rețea.*",
    "voce": "Ai o sală de ședințe? Alegi modelul cu HDMI și rețea.",
-   "pauza": 0.12,
+   "pauza": 0.703,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221"
    }
@@ -74,7 +74,7 @@
    "fond": "deschis",
    "ecran": "Pe noptieră?\n*Încastrabila mică.*",
    "voce": "Ai nevoie de puțin, pe o noptieră? O priză încastrabilă cu USB-C e suficientă.",
-   "pauza": 0.12,
+   "pauza": 0.703,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327"
    }

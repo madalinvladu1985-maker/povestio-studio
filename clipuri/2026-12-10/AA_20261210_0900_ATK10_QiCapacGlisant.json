@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "Încarci telefonul\n*direct pe blat*",
    "voce": "Uite cum încarci telefonul direct pe blat.",
-   "pauza": 0.12,
+   "pauza": 0.487,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "Wireless\n*standard Qi*",
    "voce": "Priza ATOMKIT are încărcare wireless standard Qi: pui telefonul compatibil pe ea și se încarcă.",
-   "pauza": 0.12,
+   "pauza": 0.487,
    "eticheta": "telefoane compatibile",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_21f6fd65f789340176cbe1d03956ea8f.jpg?v=1795130220"
@@ -55,7 +55,7 @@
    "fond": "deschis",
    "ecran": "Tragi\n*capacul glisant*",
    "voce": "Tragi capacul glisant și apar două prize Schuko, două porturi USB-A și unul USB-C.",
-   "pauza": 0.12,
+   "pauza": 0.487,
    "subtitlu": "Tragi capacul glisant și apar 2 prize Schuko, 2 porturi USB-A și unul USB-C.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_20ffbca4dbb80a000fa3849620715d16.jpg?v=1795130220"
@@ -66,7 +66,7 @@
    "fond": "inchis",
    "ecran": "Putere totală\n*2400 W*",
    "voce": "Putere totală: două mii patru sute de wați.",
-   "pauza": 0.12,
+   "pauza": 0.487,
    "subtitlu": "Putere totală: 2400 W.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6976d07832c23e907a685f0eb48d8945.jpg?v=1795130221"
@@ -77,7 +77,7 @@
    "fond": "deschis",
    "ecran": "Capacul închis.\n*Blat ordonat.*",
    "voce": "Închizi capacul și blatul arată ordonat.",
-   "pauza": 0.12,
+   "pauza": 0.487,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_13fd9eac68da6dad605cae674317f184.jpg?v=1795130220"
    }

@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "Blat fără prelungitor,\n*mult mai aerisit*",
    "voce": "Știai că un blat fără prelungitor arată mult mai aerisit?",
-   "pauza": 0.12,
+   "pauza": 0.403,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "Înainte:\n*cabluri peste tot*",
    "voce": "Înainte: prelungitor, încărcătoare și cabluri.",
-   "pauza": 0.12,
+   "pauza": 0.403,
    "eticheta": "ÎNAINTE",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4d179addbcb988a71af350847d087204.jpg?v=1795130326"
@@ -55,7 +55,7 @@
    "fond": "deschis",
    "ecran": "După:\n*o singură priză*",
    "voce": "După: o singură priză care urcă din blat când ai nevoie.",
-   "pauza": 0.12,
+   "pauza": 0.403,
    "eticheta": "DUPĂ",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
@@ -66,7 +66,7 @@
    "fond": "inchis",
    "ecran": "3 prize · USB-A + USB-C\n*wireless 15 W*",
    "voce": "ATOMKIT One Z are trei prize, USB-A, USB-C și wireless de cincisprezece wați, și coboară complet după ce termini.",
-   "pauza": 0.12,
+   "pauza": 0.403,
    "subtitlu": "ATOMKIT One Z are 3 prize, USB-A, USB-C și wireless de 15 W, și coboară complet după ce termini.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
@@ -77,7 +77,7 @@
    "fond": "deschis",
    "ecran": "Mai mult loc\n*pentru gătit*",
    "voce": "Mai mult loc pentru gătit și mai puține cabluri.",
-   "pauza": 0.12,
+   "pauza": 0.403,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
    }

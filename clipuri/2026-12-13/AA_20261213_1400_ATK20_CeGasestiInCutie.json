@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "Ce găsești\n*în cutie?*",
    "voce": "Hai să vedem ce găsești în cutia unei prize ATOMKIT.",
-   "pauza": 0.12,
+   "pauza": 0.653,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "Priza cu HDMI:\n*șablon + instrucțiuni*",
    "voce": "La priza pop-up cu HDMI primești un șablon pentru decupare și instrucțiunile de montaj.",
-   "pauza": 0.12,
+   "pauza": 0.653,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_224c376e56724544b73db222938e33f0.jpg?v=1795130221"
    }
@@ -54,7 +54,7 @@
    "fond": "deschis",
    "ecran": "ATOMKIT One albă:\n*inel de prindere*",
    "voce": "La ATOMKIT One albă primești inelul de prindere.",
-   "pauza": 0.12,
+   "pauza": 0.653,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219"
    }
@@ -64,7 +64,7 @@
    "fond": "inchis",
    "ecran": "Priza albă cu Qi:\n*șuruburi de montaj*",
    "voce": "La priza încastrabilă albă cu wireless Qi primești șuruburile de montaj.",
-   "pauza": 0.12,
+   "pauza": 0.653,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
    }
@@ -74,7 +74,7 @@
    "fond": "deschis",
    "ecran": "Verifică\n*ce conține pachetul*",
    "voce": "Verifică în fișă ce conține pachetul înainte să comanzi.",
-   "pauza": 0.12,
+   "pauza": 0.653,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c7e89d453046c5adca2545c009b45c91.jpg?v=1795130128"
    }

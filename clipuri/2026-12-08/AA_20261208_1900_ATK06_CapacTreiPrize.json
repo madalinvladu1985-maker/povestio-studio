@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "Priza din blat\n*poate avea capac?*",
    "voce": "Știai că priza din blat poate avea capac?",
-   "pauza": 0.12,
+   "pauza": 0.603,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "Firimituri\n*și praf, peste tot*",
    "voce": "Când gătești, firimiturile și praful ajung peste tot.",
-   "pauza": 0.12,
+   "pauza": 0.603,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_11651d08e8171688ca01596c060494ab.jpg?v=1795130326"
    }
@@ -54,7 +54,7 @@
    "fond": "deschis",
    "ecran": "Capac de protecție\n*+ protecție copii*",
    "voce": "Priza ATOMKIT cu trei prize are capac de protecție și protecție pentru copii.",
-   "pauza": 0.12,
+   "pauza": 0.603,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
    }
@@ -64,7 +64,7 @@
    "fond": "inchis",
    "ecran": "3 prize\n*+ USB-A + USB-C*",
    "voce": "Ridici capacul și ai trei prize standard, plus un port USB-A și unul USB-C, de optsprezece wați.",
-   "pauza": 0.12,
+   "pauza": 0.603,
    "subtitlu": "Ridici capacul și ai 3 prize standard, plus un port USB-A și unul USB-C, de 18 W.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4101cb7059248adfbd9befcb4fa49a6a.jpg?v=1795130325"
@@ -75,7 +75,7 @@
    "fond": "deschis",
    "ecran": "Închizi capacul.\n*Blat curat.*",
    "voce": "Închizi capacul și suprafața rămâne curată.",
-   "pauza": 0.12,
+   "pauza": 0.603,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
    }

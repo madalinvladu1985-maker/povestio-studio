@@ -34,7 +34,7 @@
    "fond": "deschis",
    "ecran": "USB-A\n*sau USB-C?*",
    "voce": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză.",
-   "pauza": 0.12,
+   "pauza": 0.437,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5384c00934429894476917106c0138ea.jpg?v=1795130326"
    }
@@ -44,7 +44,7 @@
    "fond": "inchis",
    "ecran": "USB-A:\n*portul clasic*",
    "voce": "USB-A e portul dreptunghiular, clasic.",
-   "pauza": 0.12,
+   "pauza": 0.437,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cea2d513089b9c2172f327130993157e.jpg?v=1795130326"
    }
@@ -54,7 +54,7 @@
    "fond": "deschis",
    "ecran": "USB-C:\n*intră în orice sens*",
    "voce": "USB-C e mai mic, ovalizat, și intră în orice sens.",
-   "pauza": 0.12,
+   "pauza": 0.437,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327"
    }
@@ -64,7 +64,7 @@
    "fond": "inchis",
    "ecran": "USB-C PD\n*20 W*",
    "voce": "Unele prize ATOMKIT au USB-C PD de douăzeci de wați, ca modelul încastrabil cu o singură priză.",
-   "pauza": 0.12,
+   "pauza": 0.437,
    "subtitlu": "Unele prize ATOMKIT au USB-C PD de 20 W, ca modelul încastrabil cu o singură priză.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f3ba29d9f8d7567a1defc47061f6bd23.jpg?v=1795130328"
@@ -75,7 +75,7 @@
    "fond": "deschis",
    "ecran": "Verifică\n*porturile și puterea*",
    "voce": "Înainte să alegi, verifică în fișă ce porturi și ce putere ai.",
-   "pauza": 0.12,
+   "pauza": 0.437,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_df3897d7b68c0a19bb281bccee7369de.jpg?v=1795130327"
    }
