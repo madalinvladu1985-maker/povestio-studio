@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261213_1400_ATK20_CeGasestiInCutie",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-13/AA_20261213_1400_ATK20_CeGasestiInCutie.json",
+  "programare": {
+    "data": "2026-12-13",
+    "ora": "14:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #unboxing #sfaturi #atentales"
+    },
+    "instagram": {
+      "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌\n✅ șablon\n✅ inel de prindere\n✅ șuruburi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #unboxing #sfaturi #atentales"
+    },
+    "facebook": {
+      "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌\n✅ șablon\n✅ inel de prindere\n✅ șuruburi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1400_ATK20_CeGasestiInCutie\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #unboxing #sfaturi #atentales"
+    },
+    "threads": {
+      "text": "Hai să vedem ce găsești în cutia unei prize ATOMKIT. 🔌\n✅ șablon\n✅ inel de prindere\n✅ șuruburi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ce găsești în cutia unei prize ATOMKIT | ATOMKIT",
+      "descriere": "Ce găsești în cutia unei prize ATOMKIT. Hai să vedem ce găsești în cutia unei prize ATOMKIT. La priza pop-up cu HDMI primești un șablon pentru decupare și instrucțiunile de montaj. La ATOMKIT One albă primești inelul de prindere. La priza încastrabilă albă cu wireless Qi primești șuruburile de montaj. Verifică în fișă ce conține pachetul înainte să comanzi. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1400_ATK20_CeGasestiInCutie\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Ce găsești în cutia unei prize ATOMKIT. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_1400_ATK20_CeGasestiInCutie"
+    },
+    "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+  },
+  "produs": {
+    "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+    "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+    "fapte_din_fisa": [
+      "șablon",
+      "inel de prindere",
+      "șuruburi"
+    ]
+  },
+  "actualizat": "2026-12-05T09:46:07+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 364 caractere, mult sub ținta slotului (560)."
+  ],
+  "durata_s": 25.5,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261213_1400_ATK20_CeGasestiInCutie.mp4",
+    "jpg": "AA_20261213_1400_ATK20_CeGasestiInCutie.jpg",
+    "srt": "AA_20261213_1400_ATK20_CeGasestiInCutie.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_1400_ATK20_CeGasestiInCutie.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_1400_ATK20_CeGasestiInCutie.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_1400_ATK20_CeGasestiInCutie.srt"
+}

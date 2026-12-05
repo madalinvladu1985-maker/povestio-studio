@@ -1,0 +1,62 @@
+{
+  "id": "AA_20261213_0900_ATK19_UsbAsauUsbC",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-13/AA_20261213_0900_ATK19_UsbAsauUsbC.json",
+  "programare": {
+    "data": "2026-12-13",
+    "ora": "09:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou #atentales"
+    },
+    "instagram": {
+      "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌\n✅ USB-A\n✅ USB-C\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou #atentales"
+    },
+    "facebook": {
+      "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌\n✅ USB-A\n✅ USB-C\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_0900_ATK19_UsbAsauUsbC\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou #atentales"
+    },
+    "threads": {
+      "text": "Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. 🔌\n✅ USB-A\n✅ USB-C\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "USB-A sau USB-C pe o priză? | ATOMKIT",
+      "descriere": "USB-A sau USB-C pe o priză?. Hai să vedem care e diferența dintre USB-A și USB-C pe o priză. USB-A e portul dreptunghiular, clasic. USB-C e mai mic, ovalizat, și intră în orice sens. Unele prize ATOMKIT au USB-C PD de douăzeci de wați, ca modelul încastrabil cu o singură priză. Înainte să alegi, verifică în fișă ce porturi și ce putere ai. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_0900_ATK19_UsbAsauUsbC\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "USB-A sau USB-C pe o priză?. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261213_0900_ATK19_UsbAsauUsbC"
+    },
+    "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+  },
+  "produs": {
+    "handle": "priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+    "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
+    "fapte_din_fisa": [
+      "USB-A",
+      "USB-C",
+      "USB-C PD 20 W"
+    ]
+  },
+  "actualizat": "2026-12-05T09:46:05+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 379 caractere, mult sub ținta slotului (560).",
+    "Scena 4: propoziție de 17 cuvinte; în v5 ideal sub 10."
+  ],
+  "durata_s": 25.7,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261213_0900_ATK19_UsbAsauUsbC.mp4",
+    "jpg": "AA_20261213_0900_ATK19_UsbAsauUsbC.jpg",
+    "srt": "AA_20261213_0900_ATK19_UsbAsauUsbC.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_0900_ATK19_UsbAsauUsbC.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_0900_ATK19_UsbAsauUsbC.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_0900_ATK19_UsbAsauUsbC.srt"
+}

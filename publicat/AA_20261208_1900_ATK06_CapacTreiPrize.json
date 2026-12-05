@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261208_1900_ATK06_CapacTreiPrize",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-08/AA_20261208_1900_ATK06_CapacTreiPrize.json",
+  "programare": {
+    "data": "2026-12-08",
+    "ora": "19:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Știai că priza din blat poate avea capac? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #curatenie #amenajare #atentales"
+    },
+    "instagram": {
+      "text": "Știai că priza din blat poate avea capac? 🔌\n✅ cu capac\n✅ 3 prize\n✅ USB-A + USB-C, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #curatenie #amenajare #atentales"
+    },
+    "facebook": {
+      "text": "Știai că priza din blat poate avea capac? 🔌\n✅ cu capac\n✅ 3 prize\n✅ USB-A + USB-C, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1900_ATK06_CapacTreiPrize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #curatenie #amenajare #atentales"
+    },
+    "threads": {
+      "text": "Știai că priza din blat poate avea capac? 🔌\n✅ cu capac\n✅ 3 prize\n✅ USB-A + USB-C, 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Priza din blat cu capac | ATOMKIT",
+      "descriere": "Priza din blat cu capac. Știai că priza din blat poate avea capac? Când gătești, firimiturile și praful ajung peste tot. Priza ATOMKIT cu trei prize are capac de protecție și protecție pentru copii. Ridici capacul și ai trei prize standard, plus un port USB-A și unul USB-C, de optsprezece wați. Închizi capacul și suprafața rămâne curată. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1900_ATK06_CapacTreiPrize\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Priza din blat cu capac. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261208_1900_ATK06_CapacTreiPrize"
+    },
+    "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+  },
+  "produs": {
+    "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+    "fapte_din_fisa": [
+      "cu capac",
+      "3 prize",
+      "USB-A + USB-C, 18 W"
+    ]
+  },
+  "actualizat": "2026-12-05T09:45:54+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 367 caractere, mult sub ținta slotului (560).",
+    "Scena 4: propoziție de 17 cuvinte; în v5 ideal sub 10.",
+    "3 secvențe de 5 cuvinte identice cu AA_20261129_1845_PrizaBirou."
+  ],
+  "durata_s": 25.5,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261208_1900_ATK06_CapacTreiPrize.mp4",
+    "jpg": "AA_20261208_1900_ATK06_CapacTreiPrize.jpg",
+    "srt": "AA_20261208_1900_ATK06_CapacTreiPrize.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-08/AA_20261208_1900_ATK06_CapacTreiPrize.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-08/AA_20261208_1900_ATK06_CapacTreiPrize.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-08/AA_20261208_1900_ATK06_CapacTreiPrize.srt"
+}
