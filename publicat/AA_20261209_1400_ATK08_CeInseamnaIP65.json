@@ -1,0 +1,62 @@
+{
+  "id": "AA_20261209_1400_ATK08_CeInseamnaIP65",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-09/AA_20261209_1400_ATK08_CeInseamnaIP65.json",
+  "programare": {
+    "data": "2026-12-09",
+    "ora": "14:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #ip65 #bucatarie #sfaturi #atentales"
+    },
+    "instagram": {
+      "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌\n✅ IP65 declarat\n✅ 3 prize, 2 USB\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #ip65 #bucatarie #sfaturi #atentales"
+    },
+    "facebook": {
+      "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌\n✅ IP65 declarat\n✅ 3 prize, 2 USB\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1400_ATK08_CeInseamnaIP65\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #ip65 #bucatarie #sfaturi #atentales"
+    },
+    "threads": {
+      "text": "Hai să vedem ce înseamnă IP65 pe o priză. 🔌\n✅ IP65 declarat\n✅ 3 prize, 2 USB\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ce înseamnă IP65 pe o priză | ATOMKIT",
+      "descriere": "Ce înseamnă IP65 pe o priză. Hai să vedem ce înseamnă IP65 pe o priză. Prima cifră, șase, se referă la praf. A doua, cinci, la jeturile de apă. Nu înseamnă că o poți scufunda sau folosi afară. ATOMKIT One are clasa de protecție declarată IP65 și e făcută pentru interior: bucătărie, insulă sau birou. Are trei prize, două porturi USB și wireless de cincisprezece wați. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1400_ATK08_CeInseamnaIP65\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Ce înseamnă IP65 pe o priză. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261209_1400_ATK08_CeInseamnaIP65"
+    },
+    "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+  },
+  "produs": {
+    "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+    "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+    "fapte_din_fisa": [
+      "IP65 declarat",
+      "3 prize, 2 USB",
+      "wireless 15 W"
+    ]
+  },
+  "actualizat": "2026-12-05T09:35:07+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 383 caractere, mult sub ținta slotului (560).",
+    "Scena 4: propoziție de 17 cuvinte; în v5 ideal sub 10."
+  ],
+  "durata_s": 26.9,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261209_1400_ATK08_CeInseamnaIP65.mp4",
+    "jpg": "AA_20261209_1400_ATK08_CeInseamnaIP65.jpg",
+    "srt": "AA_20261209_1400_ATK08_CeInseamnaIP65.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-09/AA_20261209_1400_ATK08_CeInseamnaIP65.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-09/AA_20261209_1400_ATK08_CeInseamnaIP65.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-09/AA_20261209_1400_ATK08_CeInseamnaIP65.srt"
+}

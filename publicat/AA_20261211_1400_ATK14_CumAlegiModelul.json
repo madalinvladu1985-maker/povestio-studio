@@ -1,0 +1,61 @@
+{
+  "id": "AA_20261211_1400_ATK14_CumAlegiModelul",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-11/AA_20261211_1400_ATK14_CumAlegiModelul.json",
+  "programare": {
+    "data": "2026-12-11",
+    "ora": "14:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Uite cum alegi între modelele ATOMKIT. 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #amenajare #birou #bucatarie #atentales"
+    },
+    "instagram": {
+      "text": "Uite cum alegi între modelele ATOMKIT. 🔌\n✅ retractabilă\n✅ cu capac\n✅ HDMI + rețea\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #amenajare #birou #bucatarie #atentales"
+    },
+    "facebook": {
+      "text": "Uite cum alegi între modelele ATOMKIT. 🔌\n✅ retractabilă\n✅ cu capac\n✅ HDMI + rețea\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_1400_ATK14_CumAlegiModelul\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #amenajare #birou #bucatarie #atentales"
+    },
+    "threads": {
+      "text": "Uite cum alegi între modelele ATOMKIT. 🔌\n✅ retractabilă\n✅ cu capac\n✅ HDMI + rețea\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cum alegi între modelele ATOMKIT | ATOMKIT",
+      "descriere": "Cum alegi între modelele ATOMKIT. Uite cum alegi între modelele ATOMKIT. Vrei să dispară complet? Alegi o priză retractabilă, care urcă din blat. Vrei să rămână la nivelul blatului? Alegi una cu capac. Ai o sală de ședințe? Alegi modelul cu HDMI și rețea. Ai nevoie de puțin, pe o noptieră? O priză încastrabilă cu USB-C e suficientă. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_1400_ATK14_CumAlegiModelul\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cum alegi între modelele ATOMKIT. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261211_1400_ATK14_CumAlegiModelul"
+    },
+    "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+  },
+  "produs": {
+    "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+    "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+    "fapte_din_fisa": [
+      "retractabilă",
+      "cu capac",
+      "HDMI + rețea"
+    ]
+  },
+  "actualizat": "2026-12-05T09:35:17+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 349 caractere, mult sub ținta slotului (560)."
+  ],
+  "durata_s": 22.5,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AA_20261211_1400_ATK14_CumAlegiModelul.mp4",
+    "jpg": "AA_20261211_1400_ATK14_CumAlegiModelul.jpg",
+    "srt": "AA_20261211_1400_ATK14_CumAlegiModelul.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-11/AA_20261211_1400_ATK14_CumAlegiModelul.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-11/AA_20261211_1400_ATK14_CumAlegiModelul.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-11/AA_20261211_1400_ATK14_CumAlegiModelul.srt"
+}
