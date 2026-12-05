@@ -1,0 +1,149 @@
+{
+ "id": "AK_20261206_0830_AKB03_RetractabilaSauPopUp",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #3: Retractabilă sau pop-up 5 în 1?",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326",
+  "fapte_din_fisa": [
+   "3 prize, 2500 W",
+   "wireless 15 W",
+   "125 mm / 120 mm"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Retractabilă\n*sau pop-up 5 în 1?*",
+   "voce": "Hai să vedem: ATOMKIT One sau ATOMKIT One Z?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "One:\n*2 USB de 18 W*",
+   "voce": "Amândouă au trei prize de două mii cinci sute de wați și wireless de cincisprezece wați. One are două porturi USB de optsprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Amândouă au 3 prize de 2500 W și wireless de 15 W. One are 2 porturi USB de 18 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ef3bbf61c3f15087fc8f69ec8681328d.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "One Z:\n*USB-A + USB-C*",
+   "voce": "One Z are un port USB-A și un port USB-C.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "One:\n*gaură 125 mm*",
+   "voce": "Montajul diferă. One intră într-o gaură de o sută douăzeci și cinci de milimetri.",
+   "pauza": 0.45,
+   "subtitlu": "Montajul diferă. One intră într-o gaură de 125 mm.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f726d545179ff024c6a0451c64e819dd.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "One Z:\n*gaură 120 mm*",
+   "voce": "One Z, într-un orificiu de o sută douăzeci de milimetri. Verifică fișa înainte să tai blatul.",
+   "pauza": 0.45,
+   "subtitlu": "One Z, într-un orificiu de 120 mm. Verifică fișa înainte să tai blatul.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_89214214a3afaeab4ed4c0cbcaea376f.jpg?v=1795130326"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize, 2500 W",
+     "wireless 15 W",
+     "125 mm / 120 mm"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #3: Retractabilă sau pop-up 5 în 1?",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem: ATOMKIT One sau ATOMKIT One Z? 🔌\n3 prize, 2500 W · wireless 15 W · 125 mm / 120 mm\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #sfaturi #prizapopup"
+  },
+  "instagram": {
+   "text": "Hai să vedem: ATOMKIT One sau ATOMKIT One Z? 🔌\n✅ 3 prize, 2500 W\n✅ wireless 15 W\n✅ 125 mm / 120 mm\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #sfaturi #prizapopup"
+  },
+  "facebook": {
+   "text": "Hai să vedem: ATOMKIT One sau ATOMKIT One Z? 🔌\n✅ 3 prize, 2500 W\n✅ wireless 15 W\n✅ 125 mm / 120 mm\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_0830_AKB03_RetractabilaSauPopUp\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #sfaturi #prizapopup"
+  },
+  "threads": {
+   "text": "Hai să vedem: ATOMKIT One sau ATOMKIT One Z? 🔌\n✅ 3 prize, 2500 W\n✅ wireless 15 W\n✅ 125 mm / 120 mm\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Retractabilă sau pop-up 5 în 1? | ATOMKIT",
+   "descriere": "Hai să vedem: ATOMKIT One sau ATOMKIT One Z? 🔌\n✅ 3 prize, 2500 W\n✅ wireless 15 W\n✅ 125 mm / 120 mm\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_0830_AKB03_RetractabilaSauPopUp\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Retractabilă sau pop-up 5 în 1?. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_0830_AKB03_RetractabilaSauPopUp"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Retractabilă sau pop-up 5 în 1?",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

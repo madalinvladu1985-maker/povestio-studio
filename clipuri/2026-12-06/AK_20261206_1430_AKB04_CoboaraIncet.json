@@ -1,0 +1,148 @@
+{
+ "id": "AK_20261206_1430_AKB04_CoboaraIncet",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #4: Priza care coboară încet în masă",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
+  "fapte_din_fisa": [
+   "revenire lentă",
+   "wireless 15 W",
+   "USB-C PD 20 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Coboară încet\n*în masă*",
+   "voce": "Uite cum coboară încet o priză în masă.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Revenire\n*lentă*",
+   "voce": "Priza retractabilă ATOMKIT are un mecanism cu revenire lentă și se ascunde complet în blat.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_617655eea0fef85446cf9a658393f1a1.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Wireless\n*15 W*",
+   "voce": "Pe panoul argintiu încarci wireless, cu cincisprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Pe panoul argintiu încarci wireless, cu 15 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c0da2051af4060fb6bd5c7e7e98855f3.jpg?v=1795130132"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "1 Schuko\n*+ USB-A + USB-C PD 20 W*",
+   "voce": "Când se ridică, ai o priză Schuko, un port USB-A și un USB-C Power Delivery de douăzeci de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Când se ridică, ai o priză Schuko, un port USB-A și un USB-C Power Delivery de 20 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a5e07d38f6d9a74be66b0722b7a65d43.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Birou, masă\n*de conferință*",
+   "voce": "Merge pe biroul de acasă, pe masa de conferință sau pe insula din bucătărie.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_339d23e27f1f70656668b12162de82ff.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "revenire lentă",
+     "wireless 15 W",
+     "USB-C PD 20 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite_cum",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #4: Priza care coboară încet în masă",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uite cum coboară încet o priză în masă. 🔌\nrevenire lentă · wireless 15 W · USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birou #incarcarewireless"
+  },
+  "instagram": {
+   "text": "Uite cum coboară încet o priză în masă. 🔌\n✅ revenire lentă\n✅ wireless 15 W\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birou #incarcarewireless"
+  },
+  "facebook": {
+   "text": "Uite cum coboară încet o priză în masă. 🔌\n✅ revenire lentă\n✅ wireless 15 W\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_1430_AKB04_CoboaraIncet\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birou #incarcarewireless"
+  },
+  "threads": {
+   "text": "Uite cum coboară încet o priză în masă. 🔌\n✅ revenire lentă\n✅ wireless 15 W\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza care coboară încet în masă | ATOMKIT",
+   "descriere": "Uite cum coboară încet o priză în masă. 🔌\n✅ revenire lentă\n✅ wireless 15 W\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_1430_AKB04_CoboaraIncet\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza care coboară încet în masă. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_1430_AKB04_CoboaraIncet"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Priza care coboară încet în masă",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

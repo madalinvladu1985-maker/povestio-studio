@@ -1,0 +1,149 @@
+{
+ "id": "AK_20261206_2030_AKB05_Deschidere45Grade",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #5: Priza care se deschide la 45 de grade",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "fapte_din_fisa": [
+   "deschidere la 45°",
+   "HDMI + rețea",
+   "șablon inclus"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-06",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Se deschide\n*la 45 de grade*",
+   "voce": "Avem o priză care se deschide la patruzeci și cinci de grade.",
+   "pauza": 0.45,
+   "subtitlu": "Avem o priză care se deschide la 45 de grade.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Lin\n*și silențios*",
+   "voce": "Priza pop-up ATOMKIT pentru mobilier apare cu o mișcare lină și silențioasă.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "HDMI + rețea\n*+ 2 Schuko*",
+   "voce": "Înăuntru ai două prize Schuko, USB-A, USB-C, un port HDMI și un port de rețea.",
+   "pauza": 0.45,
+   "subtitlu": "Înăuntru ai 2 prize Schuko, USB-A, USB-C, un port HDMI și un port de rețea.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Orizontal\n*sau vertical*",
+   "voce": "O poți monta pe orizontală sau pe verticală, în lemn, MDF sau granit.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7a36076ce91ebb21d42853db1ce2deba.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Șablon de decupare\n*în pachet*",
+   "voce": "Șablonul de decupare e inclus, iar când termini, priza dispare în blat.",
+   "pauza": 0.45,
+   "eticheta": "Șablon",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_224c376e56724544b73db222938e33f0.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "deschidere la 45°",
+     "HDMI + rețea",
+     "șablon inclus"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #5: Priza care se deschide la 45 de grade",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem o priză care se deschide la 45 de grade. 🔌\ndeschidere la 45° · HDMI + rețea · șablon inclus\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #salasedinte #hdmi #birou"
+  },
+  "instagram": {
+   "text": "Avem o priză care se deschide la 45 de grade. 🔌\n✅ deschidere la 45°\n✅ HDMI + rețea\n✅ șablon inclus\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #salasedinte #hdmi #birou"
+  },
+  "facebook": {
+   "text": "Avem o priză care se deschide la 45 de grade. 🔌\n✅ deschidere la 45°\n✅ HDMI + rețea\n✅ șablon inclus\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_2030_AKB05_Deschidere45Grade\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #salasedinte #hdmi #birou"
+  },
+  "threads": {
+   "text": "Avem o priză care se deschide la 45 de grade. 🔌\n✅ deschidere la 45°\n✅ HDMI + rețea\n✅ șablon inclus\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza care se deschide la 45 de grade | ATOMKIT",
+   "descriere": "Avem o priză care se deschide la 45 de grade. 🔌\n✅ deschidere la 45°\n✅ HDMI + rețea\n✅ șablon inclus\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_2030_AKB05_Deschidere45Grade\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza care se deschide la 45 de grade. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261206_2030_AKB05_Deschidere45Grade"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Priza care se deschide la 45 de grade",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
