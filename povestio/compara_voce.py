@@ -88,8 +88,11 @@ def _transcriere(cale: Path):
                         u = u[1:]
                     out.extend((w_, t, p_, bucata) for w_ in nr + u)
                     continue
-                if n in UNIT:   # unitatea scrisă separat („120 mm”)
-                    out.extend((w_, float(m.group(2)), float(m.group(3)), bucata) for w_ in UNIT[n])
+                if n in UNIT:   # unitatea scrisă separat („120 mm”, „15 W”)
+                    u = UNIT[n]
+                    if out and re.fullmatch(r"\d+", _norm(out[-1][3])) and 1 <= int(_norm(out[-1][3])) % 100 <= 19:
+                        u = u[1:]   # „cincisprezece wați”, fără „de”
+                    out.extend((w_, float(m.group(2)), float(m.group(3)), bucata) for w_ in u)
                     continue
                 if n:
                     cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))
