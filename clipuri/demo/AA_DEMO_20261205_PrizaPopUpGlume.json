@@ -1,0 +1,148 @@
+{
+ "id": "AA_DEMO_20261205_PrizaPopUpGlume",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "produsul întâi + glume + sfatul util (puterea maximă); priza pop-up One Z",
+ "stare_emotionala": "amuzament și curiozitate",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize, până la 2500 W, 250 V, 16 A",
+   "USB-A (2,4 A / 12 W) și USB-C",
+   "încărcare wireless 15 W pentru dispozitivele compatibile",
+   "sistem pop-up: coboară complet în blat când nu e folosită",
+   "protecție la suprasarcină"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "10:00"
+ },
+ "tinta_caractere_voce": 300,
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Asta e o priză.\n*Da, și telefonul.*",
+   "eticheta": "Wireless 15 W",
+   "voce": "Asta e o priză. Da, și telefonul se încarcă pe ea.",
+   "subtitlu": "Asta e o priză. Da, și telefonul se încarcă pe ea.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Apeși.\n*Urcă din blat.*",
+   "eticheta": "Pop-up",
+   "voce": "Apeși o dată și urcă din blat. Ca un lift, dar fără muzică.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "3 prize\n*+ USB-A + USB-C*",
+   "voce": "Trei prize, USB-A și USB-C. Prelungitorul își poate căuta alt job.",
+   "subtitlu": "3 prize, USB-A și USB-C. Prelungitorul își poate căuta alt job.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Sfat:\n*verifică puterea.*",
+   "eticheta": "max. 2500 W",
+   "voce": "Sfat util: la orice priză, verifică puterea maximă. Aici ai două mii cinci sute de wați.",
+   "subtitlu": "Sfat util: la orice priză, verifică puterea maximă. Aici ai 2500 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a2274bb73ba1a2bc4b4fa6dafdaa273c.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ai terminat?\n*Dispare în blat.*",
+   "voce": "Ai terminat? O apeși la loc și dispare.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   },
+   "ecran": "Priza care\n*știe să se ascundă.*",
+   "voce": "Alege priza pop-up pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "doi_intr_unul_glumă",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își face bucătăria sau biroul",
+  "unghi": "produsul întâi + glume + sfatul util (puterea maximă); priza pop-up One Z",
+  "registru": "glume_sfat"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Asta e o priză. Da, și telefonul se încarcă pe ea. 🔌\nApeși o dată și urcă din blat.\n3 prize, USB-A și USB-C, plus încărcare wireless 15 W pentru telefoanele compatibile.\nSfat util: la orice priză, verifică puterea maximă. Aici: 2500 W.\nAlege priza pop-up pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #bucatarie #amenajare #organizarebirou #atentales"
+  },
+  "instagram": {
+   "text": "Asta e o priză. Da, și telefonul se încarcă pe ea. 🔌\nApeși o dată și urcă din blat.\n3 prize, USB-A și USB-C, plus încărcare wireless 15 W pentru telefoanele compatibile.\nSfat util: la orice priză, verifică puterea maximă. Aici: 2500 W.\nAlege priza pop-up pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #bucatarie #amenajare #organizarebirou #atentales"
+  },
+  "facebook": {
+   "text": "Asta e o priză. Da, și telefonul se încarcă pe ea. 🔌\nApeși o dată și urcă din blat.\n3 prize, USB-A și USB-C, plus încărcare wireless 15 W pentru telefoanele compatibile.\nSfat util: la orice priză, verifică puterea maximă. Aici: 2500 W.\nAlege priza pop-up pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PrizaPopUpGlume\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #bucatarie #amenajare #organizarebirou #atentales"
+  },
+  "threads": {
+   "text": "Asta e o priză. Da, și telefonul se încarcă pe ea. 🔌\nApeși o dată și urcă din blat.\n3 prize, USB-A și USB-C, plus încărcare wireless 15 W pentru telefoanele compatibile.\nSfat util: la orice priză, verifică puterea maximă. Aici: 2500 W.\nAlege priza pop-up pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza pop-up care urcă din blat (și pe care se încarcă telefonul)",
+   "descriere": "Asta e o priză. Da, și telefonul se încarcă pe ea. 🔌\nApeși o dată și urcă din blat.\n3 prize, USB-A și USB-C, plus încărcare wireless 15 W pentru telefoanele compatibile.\nSfat util: la orice priză, verifică puterea maximă. Aici: 2500 W.\nAlege priza pop-up pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PrizaPopUpGlume\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza pop-up care urcă din blat: 3 prize, USB-A, USB-C și încărcare wireless 15 W 🔌 Alege priza pop-up pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PrizaPopUpGlume"
+  },
+  "first_comment": "Câte prelungitoare ar rămâne fără job la tine în bucătărie? 😄"
+ },
+ "titlu_scurt": "Asta e o priză. Da, și telefonul.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.5,
+  "stil": 0.3,
+  "viteza": 1.05,
+  "similaritate": 0.8
+ }
+}
