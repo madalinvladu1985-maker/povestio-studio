@@ -1,0 +1,70 @@
+{
+ "id": "AK_20261206_0830_AKB03_RetractabilaSauPopUp",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.783,
+ "probleme": [
+  {
+   "scris": "doi mii cinci sute de wati",
+   "auzit": "2500W",
+   "secunda": 5.02,
+   "p_min": 0.63,
+   "blocheaza": true
+  },
+  {
+   "scris": "",
+   "auzit": "15W",
+   "secunda": 7.24,
+   "p_min": 0.93,
+   "blocheaza": true
+  },
+  {
+   "scris": "are",
+   "auzit": "ar",
+   "secunda": 9.08,
+   "p_min": 0.59,
+   "blocheaza": true
+  },
+  {
+   "scris": "",
+   "auzit": "18W",
+   "secunda": 10.58,
+   "p_min": 0.98,
+   "blocheaza": true
+  },
+  {
+   "scris": "o suta douazeci",
+   "auzit": "120",
+   "secunda": 18.68,
+   "p_min": 0.91,
+   "blocheaza": true
+  },
+  {
+   "scris": "de milimetri",
+   "auzit": "mm",
+   "secunda": 20.02,
+   "p_min": 0.63,
+   "blocheaza": true
+  },
+  {
+   "scris": "o suta douazeci de milimetri",
+   "auzit": "120 mm",
+   "secunda": 23.16,
+   "p_min": 0.78,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Hai",
+   "secunda": 0.0,
+   "p": 0.25
+  },
+  {
+   "cuvant": "și",
+   "secunda": 19.4,
+   "p": 0.44
+  }
+ ],
+ "verdict": "respins"
+}

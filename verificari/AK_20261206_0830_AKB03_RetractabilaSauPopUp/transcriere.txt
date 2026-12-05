@@ -1,0 +1,14 @@
+[ 0.00- 2.74] Hai să vedem. Atom Kit One sau Atom Kit One Z?
+    Hai(0.00,p=0.25) să(0.36,p=0.84) vedem.(0.52,p=1.00) Atom(0.90,p=0.93) Kit(1.16,p=0.30) One(1.34,p=0.72) sau(1.52,p=0.99) Atom(1.74,p=1.00) Kit(2.08,p=0.97) One(2.24,p=0.96) Z?(2.46,p=0.97)
+[ 3.62- 8.34] Amândouă au trei prize de 2500W și wireless de 15W.
+    Amândouă(3.62,p=0.84) au(4.02,p=0.96) trei(4.18,p=0.83) prize(4.44,p=0.99) de(4.72,p=1.00) 2500W(5.02,p=0.63) și(6.26,p=0.95) wireless(6.56,p=0.81) de(7.00,p=0.98) 15W.(7.24,p=0.93)
+[ 8.88-11.82] One ar două porturi USB de 18W.
+    One(8.88,p=0.97) ar(9.08,p=0.59) două(9.32,p=0.93) porturi(9.56,p=0.99) USB(9.98,p=0.99) de(10.38,p=0.99) 18W.(10.58,p=0.98)
+[12.50-15.86] One Z are un port USB-A și un port USB-C.
+    One(12.50,p=0.96) Z(12.70,p=0.99) are(12.88,p=0.98) un(13.08,p=0.99) port(13.26,p=0.99) USB(13.52,p=1.00) -A(13.86,p=0.88) și(14.10,p=0.98) un(14.26,p=0.97) port(14.46,p=1.00) USB(14.66,p=0.99) -C.(14.98,p=1.00)
+[16.12-20.60] Montajul diferă. One intră într-o gaură de 120 și 5 mm.
+    Montajul(16.12,p=0.99) diferă.(16.62,p=0.94) One(17.30,p=0.99) intră(17.58,p=0.94) într(17.82,p=0.98) -o(18.04,p=0.98) gaură(18.14,p=0.93) de(18.48,p=0.99) 120(18.68,p=0.91) și(19.40,p=0.44) 5(19.62,p=0.99) mm.(20.02,p=0.63)
+[21.42-26.92] One Z intr-un orificiu de 120 mm. Verifică fișa înainte să tai blatul.
+    One(21.42,p=0.99) Z(21.66,p=1.00) intr(22.00,p=0.60) -un(22.28,p=0.87) orificiu(22.42,p=0.99) de(22.92,p=0.99) 120(23.16,p=1.00) mm.(23.92,p=0.78) Verifică(25.00,p=0.99) fișa(25.50,p=0.84) înainte(25.76,p=0.99) să(26.16,p=1.00) tai(26.34,p=0.84) blatul.(26.46,p=0.97)
+[26.92-30.26] Descoperă gama Atom Kit pe www.atentales.ro
+    Descoperă(26.92,p=0.95) gama(28.16,p=0.75) Atom(28.40,p=0.90) Kit(28.74,p=0.11) pe(28.92,p=0.99) www(29.12,p=0.60) .atentales(29.12,p=0.79) .ro(29.66,p=0.98)
