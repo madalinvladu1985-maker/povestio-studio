@@ -1,0 +1,47 @@
+{
+ "id": "AK_20261205_2030_AKB02_GriFaraPrizeSubBirou",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.938,
+ "probleme": [
+  {
+   "scris": "douazeci de wati",
+   "auzit": "20W",
+   "secunda": 10.42,
+   "p_min": 0.73,
+   "blocheaza": true
+  },
+  {
+   "scris": "",
+   "auzit": "l",
+   "secunda": 15.3,
+   "p_min": 0.51,
+   "blocheaza": true
+  },
+  {
+   "scris": "gama",
+   "auzit": "gamma",
+   "secunda": 23.08,
+   "p_min": 0.5,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "gri",
+   "secunda": 4.14,
+   "p": 0.4
+  },
+  {
+   "cuvant": "Power",
+   "secunda": 9.3,
+   "p": 0.44
+  },
+  {
+   "cuvant": "o",
+   "secunda": 15.42,
+   "p": 0.43
+  }
+ ],
+ "verdict": "respins"
+}

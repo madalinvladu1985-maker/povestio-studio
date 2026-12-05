@@ -1,0 +1,14 @@
+[ 0.00- 2.10] Vrei să nu mai cauți prize sub birou?
+    Vrei(0.00,p=0.97) să(0.36,p=0.97) nu(0.56,p=0.99) mai(0.66,p=1.00) cauți(0.84,p=0.87) prize(1.18,p=0.96) sub(1.46,p=0.98) birou?(1.68,p=0.90)
+[ 2.86- 6.40] Uite un modul rotund gri care stă direct în mobilier.
+    Uite(2.86,p=0.98) un(3.10,p=0.98) modul(3.30,p=0.97) rotund(3.62,p=0.98) gri(4.14,p=0.40) care(4.44,p=0.77) stă(4.80,p=0.98) direct(4.96,p=0.99) în(5.28,p=1.00) mobilier.(5.48,p=0.93)
+[ 6.84-11.22] Telefonul îl încarci rapid pe USB-C, cu Power Delivery de 20W.
+    Telefonul(6.84,p=0.99) îl(7.32,p=0.99) încarci(7.44,p=0.98) rapid(7.82,p=0.99) pe(8.14,p=1.00) USB(8.36,p=0.95) -C,(8.72,p=0.93) cu(9.22,p=1.00) Power(9.30,p=0.44) Delivery(9.72,p=0.97) de(10.14,p=0.99) 20W.(10.42,p=0.73)
+[12.16-16.62] Pentru al doilea cablu ai un port USB-A, lângă el l-o priză cu împământare.
+    Pentru(12.16,p=0.99) al(12.32,p=0.92) doilea(12.44,p=0.98) cablu(12.76,p=0.81) ai(12.98,p=0.85) un(13.12,p=0.98) port(13.34,p=0.96) USB(13.60,p=1.00) -A,(14.02,p=0.90) lângă(14.90,p=0.99) el(15.14,p=0.99) l(15.30,p=0.51) -o(15.42,p=0.43) priză(15.52,p=0.94) cu(15.80,p=0.99) împământare.(15.90,p=0.95)
+[17.34-19.34] Nu-l folosești? Închizi clapeta.
+    Nu(17.34,p=0.99) -l(17.46,p=0.86) folosești?(17.60,p=0.98) Închizi(18.46,p=0.84) clapeta.(18.84,p=0.90)
+[19.74-21.92] Cablul de alimentare vine deja atașat.
+    Cablul(19.74,p=0.76) de(20.08,p=1.00) alimentare(20.22,p=0.99) vine(20.72,p=0.97) deja(20.90,p=0.99) atașat.(21.28,p=0.95)
+[22.62-25.24] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(22.62,p=0.92) gamma(23.08,p=0.50) AtomKit(23.32,p=0.76) pe(23.84,p=0.99) www(24.08,p=0.46) .atentales(24.08,p=0.74) .ro(24.60,p=0.99)
