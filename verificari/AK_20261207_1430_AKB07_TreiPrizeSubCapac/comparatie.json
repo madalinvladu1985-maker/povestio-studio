@@ -2,20 +2,20 @@
  "id": "AK_20261207_1430_AKB07_TreiPrizeSubCapac",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.967,
+ "potrivire": 0.961,
  "probleme": [
   {
-   "scris": "pot",
-   "auzit": "poți",
-   "secunda": 1.26,
-   "p_min": 0.74,
+   "scris": "incap",
+   "auzit": "în cap",
+   "secunda": 1.08,
+   "p_min": 0.97,
    "blocheaza": true
   },
   {
-   "scris": "cobori",
-   "auzit": "cobor",
-   "secunda": 9.92,
-   "p_min": 0.99,
+   "scris": "biroului",
+   "auzit": "birouului",
+   "secunda": 7.24,
+   "p_min": 0.72,
    "blocheaza": true
   }
  ],
