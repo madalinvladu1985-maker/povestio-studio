@@ -27,7 +27,7 @@
   "data": "2026-12-05",
   "ora": "10:00"
  },
- "tinta_caractere_voce": 300,
+ "tinta_caractere_voce": 320,
  "voce_id": "0okaJWIq26j9LWMEOE8N",
  "aspect": {},
  "scene": [
@@ -36,8 +36,7 @@
    "fond": "deschis",
    "ecran": "Asta e o priză.\n*Da, și telefonul.*",
    "eticheta": "Wireless 15 W",
-   "voce": "Asta e o priză. Da, și telefonul se încarcă pe ea.",
-   "subtitlu": "Asta e o priză. Da, și telefonul se încarcă pe ea.",
+   "voce": "Asta e o priză. Și telefonul se încarcă pe ea.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
    }
@@ -67,8 +66,8 @@
    "fond": "inchis",
    "ecran": "Sfat:\n*verifică puterea.*",
    "eticheta": "max. 2500 W",
-   "voce": "Sfat util: la orice priză, verifică puterea maximă. Aici ai două mii cinci sute de wați.",
-   "subtitlu": "Sfat util: la orice priză, verifică puterea maximă. Aici ai 2500 W.",
+   "voce": "Sfat: verifică mereu puterea maximă. Aici, două mii cinci sute de wați.",
+   "subtitlu": "Sfat: verifică mereu puterea maximă. Aici, 2500 W.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a2274bb73ba1a2bc4b4fa6dafdaa273c.jpg?v=1795130129"
    }
