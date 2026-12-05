@@ -2,7 +2,8 @@
 Aceeași structură ca în campania ATOMKIT (scripts/campanie_atomkit.py: hook „Știai că / Vrei să / Hai să vedem /
 Uite cum / Avem / Hai să-ți arăt”, voce Bogdan Gamaleț, 25–30 s, CTA „Descoperă gama ATOMKIT pe atentales.ro.”),
 dar cu scripturi NOI: alt hook, alt unghi și alte fapte decât ATK01–21 și decât clipurile de prize de pe Atent Ales.
-Programul (Mădălin, 05.12): 3 clipuri/zi, la 5 ore distanță, la alte ore decât Atent Ales: 11:00 · 16:00 · 21:00. Doar TikTok, brandul ATOMKIT.
+Programul (Mădălin, 05.12 seara): 3 clipuri/zi — primul între 08 și 10, al doilea între 13 și 15, al treilea între 20 și 21 → 08:30 · 14:30 · 20:30
+(alte ore decât Atent Ales: 10:00/13:00/18:00 și campania 09/14/19). AKB01 a ieșit pe 05.12 la ~18:00 (ID-ul păstrează 1645). Doar TikTok, brandul ATOMKIT.
 Uz: python scripts/brand_atomkit.py [nr ...]   (fără argumente: toate)
 Fișierele: clipuri/<data>/AK_<data>_<ora>_AKB<nr>_<slug>.json; programare: python scripts/metricool_postare.py <id> <v>
 """
@@ -14,8 +15,8 @@ H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-pri
 OK = dict(_OK, QR=[0, 1, 2, 3, 4, 5, 6, 7])  # planșa verificată 05.12: textele corespund fișei
 PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
-SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "21:45"),
-        3: ("2026-12-06", "11:00"), 4: ("2026-12-06", "16:00"), 5: ("2026-12-06", "21:00")}
+SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
+        3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",

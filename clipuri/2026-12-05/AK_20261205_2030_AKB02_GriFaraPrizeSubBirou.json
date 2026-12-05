@@ -1,0 +1,148 @@
+{
+ "id": "AK_20261205_2030_AKB02_GriFaraPrizeSubBirou",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #2: Fără să mai cauți prize sub birou",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-gri",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-gri",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327",
+  "fapte_din_fisa": [
+   "USB-C PD 20 W",
+   "USB-A",
+   "finisaj gri"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "inchis",
+   "ecran": "Cauți prize\n*sub birou?*",
+   "voce": "Vrei să nu mai cauți prize sub birou?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b040ebe32bb6fd898427ab1f6167cf0.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Un modul rotund,\n*gri*",
+   "voce": "Uite un modul rotund, gri, care stă direct în mobilier.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-C\n*Power Delivery 20 W*",
+   "voce": "Telefonul îl încarci rapid pe USB-C, cu Power Delivery de douăzeci de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Telefonul îl încarci rapid pe USB-C, cu Power Delivery de 20 W.",
+   "eticheta": "20 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f3ba29d9f8d7567a1defc47061f6bd23.jpg?v=1795130328"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "+ USB-A\n*+ priză cu împământare*",
+   "voce": "Pentru al doilea cablu ai un port USB-A. Lângă el, o priză cu împământare.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f3ba29d9f8d7567a1defc47061f6bd23.jpg?v=1795130328"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Nu-l folosești?\n*Închizi clapeta.*",
+   "voce": "Nu-l folosești? Închizi clapeta. Cablul de alimentare vine deja atașat.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "USB-C PD 20 W",
+     "USB-A",
+     "finisaj gri"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #2: Fără să mai cauți prize sub birou",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei să nu mai cauți prize sub birou? 🔌\nUSB-C PD 20 W · USB-A · finisaj gri\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #designinterior #usbc"
+  },
+  "instagram": {
+   "text": "Vrei să nu mai cauți prize sub birou? 🔌\n✅ USB-C PD 20 W\n✅ USB-A\n✅ finisaj gri\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #designinterior #usbc"
+  },
+  "facebook": {
+   "text": "Vrei să nu mai cauți prize sub birou? 🔌\n✅ USB-C PD 20 W\n✅ USB-A\n✅ finisaj gri\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261205_2030_AKB02_GriFaraPrizeSubBirou\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #designinterior #usbc"
+  },
+  "threads": {
+   "text": "Vrei să nu mai cauți prize sub birou? 🔌\n✅ USB-C PD 20 W\n✅ USB-A\n✅ finisaj gri\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Fără să mai cauți prize sub birou | ATOMKIT",
+   "descriere": "Vrei să nu mai cauți prize sub birou? 🔌\n✅ USB-C PD 20 W\n✅ USB-A\n✅ finisaj gri\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261205_2030_AKB02_GriFaraPrizeSubBirou\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Fără să mai cauți prize sub birou. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261205_2030_AKB02_GriFaraPrizeSubBirou"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Fără să mai cauți prize sub birou",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
