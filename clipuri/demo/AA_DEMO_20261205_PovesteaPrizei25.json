@@ -60,8 +60,8 @@
     760,
     820
    ],
-   "voce": "Pe vremuri, bunica își băga fierul de călcat... în lustră. Serios.",
-   "pauza": 0.15,
+   "voce": "Pe vremuri, bunica băga fierul de călcat în lustră. Serios.",
+   "pauza": 0.08,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/28518282-2f3e-4e24-8a10-a915ef2cc2a0.jpg",
    "ilustratie_personaj": false,
    "decor": "hartie"
@@ -94,7 +94,7 @@
     }
    ],
    "voce": "Curentul era doar pentru bec. Lumină sau pâine prăjită? Alege.",
-   "pauza": 0.15,
+   "pauza": 0.08,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/c096b4de-a779-4969-a999-d23b36e0582a.jpg",
    "ilustratie_personaj": false,
    "decor": "hartie"
@@ -117,8 +117,8 @@
      1.22
     ]
    },
-   "voce": "Apoi vin fișa și împământarea. Bunica coboară, în sfârșit, de pe scaun.",
-   "pauza": 0.15,
+   "voce": "Apoi vin fișa și împământarea. Bunica coboară de pe scaun.",
+   "pauza": 0.08,
    "ilustratie_url": "https://www.figma.com/api/mcp/asset/5211dd8c-2b16-4f36-ad27-fa8e33eeee88.jpg",
    "ilustratie_personaj": false,
    "decor": "hartie"
