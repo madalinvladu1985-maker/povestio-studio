@@ -46,7 +46,8 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "shuko": "schuko", "suko": "schuko", "schucko": "schuko",   # Whisper scrie „shuko” pentru „Schuko”
          "meet": "mit",
          "gamma": "gama",   # „gama ATOMKIT” — Whisper scrie „gamma” (ortografie, nu pronunție)
-         "ti": "iti"}   # „îți” rostit legat („birou-ți”), aceeași formă
+         "ti": "iti",   # „îți” rostit legat („birou-ți”), aceeași formă
+         "birouului": "biroului"}   # 06.12: Whisper dublează „u” (ortografie)
 
 
 def _cuvinte(text: str):
@@ -152,6 +153,9 @@ def compara(id_: str):
         # o cifră în plus care „durează” sub 0,25 s n-a fost rostită (ar fi „trei” / „doi”) → doar transcriere
         if (not scris and spus and j2 < len(auzit) and all(re.fullmatch(r"\d+\.?", x[3]) for x in spus)
                 and auzit[j2][1] - spus[0][1] < 0.25):
+            grav = False
+        # 06.12: „încap” transcris „în cap” — aceleași sunete, alt fel de scriere
+        if scris and spus and "".join(scris) == "".join(x[0] for x in spus):
             grav = False
         # 06.12: la finalul fișierului (după logo, în liniște) Whisper inventează „Vă mulțumim pentru vizionare.” — nimic rostit
         if not scris and spus and {x[0] for x in spus} <= {"va", "multumim", "pentru", "vizionare"}:
