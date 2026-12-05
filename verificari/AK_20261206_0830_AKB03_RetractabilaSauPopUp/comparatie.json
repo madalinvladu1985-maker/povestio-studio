@@ -2,13 +2,20 @@
  "id": "AK_20261206_0830_AKB03_RetractabilaSauPopUp",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.929,
+ "potrivire": 0.913,
  "probleme": [
   {
-   "scris": "are",
-   "auzit": "ar",
-   "secunda": 9.08,
-   "p_min": 0.59,
+   "scris": "amandoua",
+   "auzit": "Am în două,",
+   "secunda": 3.6,
+   "p_min": 0.77,
+   "blocheaza": true
+  },
+  {
+   "scris": "de",
+   "auzit": "",
+   "secunda": 20.14,
+   "p_min": 0.0,
    "blocheaza": true
   }
  ],
@@ -16,12 +23,17 @@
   {
    "cuvant": "Hai",
    "secunda": 0.0,
-   "p": 0.25
+   "p": 0.33
+  },
+  {
+   "cuvant": "ONE",
+   "secunda": 1.36,
+   "p": 0.28
   },
   {
    "cuvant": "și",
-   "secunda": 19.4,
-   "p": 0.44
+   "secunda": 19.86,
+   "p": 0.38
   }
  ],
  "verdict": "respins"
