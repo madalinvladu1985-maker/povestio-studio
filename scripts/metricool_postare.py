@@ -37,10 +37,28 @@ if s.get("campanie") == "atomkit":
     main["providers"] = [{"network": n} for n in ("instagram", "facebook", "youtube")]
     main.pop("threadsData", None); cu_tiktok = True; tik["publicationDate"] = baza["publicationDate"]
 if s.get("campanie") == "atomkit_brand":
-    # Brandul ATOMKIT din Metricool (blogId 8595258, Mădălin 05.12): DOAR TikTok, o singură postare
-    tik["publicationDate"] = baza["publicationDate"]
-    print(dt + "+02:00   (brand ATOMKIT, blogId 8595258, doar TikTok)")
-    print(json.dumps(tik, ensure_ascii=False)); raise SystemExit
+    # Brandul ATOMKIT din Metricool (blogId 8595258, Mădălin 05.12). Rețelele = cele conectate ACUM pe brand
+    # (getBrandSettings → networksData), date ca argument: --retele=tiktok,instagram,facebook,youtube,threads[,pinterest]
+    # Pinterest cere și --pin-board=<id> (boardul ATOMKIT). Toate la aceeași oră. TikTok = postare separată cu textul lui.
+    ret = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--retele=")), "tiktok").split(",")
+    board = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--pin-board=")), "")
+    tik["publicationDate"] = baza["publicationDate"]; pin["publicationDate"] = baza["publicationDate"]
+    print(dt + "+02:00   (brand ATOMKIT, blogId 8595258, rețele: " + ",".join(ret) + ")")
+    if "tiktok" in ret: print(json.dumps(tik, ensure_ascii=False))
+    princ = [n for n in ("instagram", "facebook", "youtube", "threads") if n in ret]
+    if princ:
+        main["providers"] = [{"network": n} for n in princ]
+        for n, k in (("instagram", "instagramData"), ("facebook", "facebookData"), ("youtube", "youtubeData"), ("threads", "threadsData")):
+            if n not in princ: main.pop(k, None)
+        main["firstCommentText"] = ""
+        print(json.dumps(main, ensure_ascii=False))
+    if "pinterest" in ret:
+        if not board: print("# Pinterest conectat, dar fără --pin-board=<id>: află boardul ATOMKIT și reia", file=sys.stderr)
+        else:
+            pin["pinterestData"]["boardId"] = board; print(json.dumps(pin, ensure_ascii=False))
+    necunoscute = [n for n in ret if n not in ("tiktok", "instagram", "facebook", "youtube", "threads", "pinterest")]
+    if necunoscute: print("# Rețele conectate fără șablon (fă postarea după schema createScheduledPost): " + ",".join(necunoscute), file=sys.stderr)
+    raise SystemExit
 assert len(main["text"]) <= 2200
 print(dt + "+02:00" + (f"   (TikTok: {data}T{ora_tik}:00+02:00)" if cu_tiktok else ""))
 for p in [main] + ([tik] if cu_tiktok else []) + ([] if s.get("campanie") == "atomkit" else [pin]):
