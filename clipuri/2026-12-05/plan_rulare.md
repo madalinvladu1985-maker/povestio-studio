@@ -48,3 +48,6 @@ Voci (`studio.py voci 2026-12-05 casa-bucatarie-prize par-perii-stylere`): Danie
 
 ## Rularea de 00:13 (05.12)
 - Verificat în Metricool: 05.12 și 06.12 au câte 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest; 05.12 13:00 are și TikTok-ul mutat 454530664). Toate „Pending”. Nimic de produs (ziua de mâine, 06.12, e completă); fără analiză (doar la 10:13), fără notificare (doar la 20:13).
+
+## Rularea de 05:13 (05.12)
+- Verificat în Metricool: 05.12 și 06.12 au câte 3/3 programate (10:00 v5 + TikTok · 13:00 v4 · 18:00 v5 + TikTok, plus Pinterest; 05.12 13:00 are și TikTok-ul mutat 454530664). Toate „Pending”. Nimic de produs (ziua de mâine, 06.12, e completă); fără analiză (doar la 10:13), fără notificare (doar la 20:13).
