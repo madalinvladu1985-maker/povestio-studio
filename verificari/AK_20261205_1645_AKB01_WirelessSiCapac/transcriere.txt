@@ -1,18 +1,18 @@
 [ 0.00- 3.58] Știai că o priză de blat poate avea și încărcare wireless și capac?
-    Știai(0.00,p=0.92) că(0.52,p=0.99) o(0.60,p=0.98) priză(0.76,p=0.97) de(0.96,p=1.00) blat(1.16,p=0.97) poate(1.26,p=0.99) avea(1.54,p=1.00) și(1.72,p=0.99) încărcare(1.88,p=0.99) wireless(2.34,p=0.83) și(2.88,p=0.91) capac?(3.18,p=0.96)
-[ 4.50- 7.66] Pui telefonul compatibil pe zona dedicată și se încarcă.
-    Pui(4.50,p=0.99) telefonul(4.70,p=1.00) compatibil(5.28,p=0.98) pe(5.74,p=1.00) zona(5.94,p=0.95) dedicată(6.14,p=0.99) și(6.74,p=0.97) se(6.90,p=0.98) încarcă.(7.10,p=0.99)
-[ 7.76- 8.80] Pe standard Qi.
-    Pe(7.76,p=0.98) standard(7.98,p=0.72) Qi.(8.40,p=0.28)
-[ 9.50-10.84] Ridici capacul răbătabil.
-    Ridici(9.50,p=0.90) capacul(9.72,p=1.00) răbătabil.(10.18,p=0.99)
+    Știai(0.00,p=0.93) că(0.52,p=0.99) o(0.60,p=0.97) priză(0.76,p=0.97) de(0.96,p=1.00) blat(1.16,p=0.97) poate(1.26,p=0.99) avea(1.54,p=1.00) și(1.74,p=0.99) încărcare(1.88,p=0.99) wireless(2.34,p=0.83) și(2.88,p=0.92) capac?(3.18,p=0.97)
+[ 4.50- 7.68] Pui telefonul compatibil pe zona dedicată și se încarcă.
+    Pui(4.50,p=0.98) telefonul(4.70,p=1.00) compatibil(5.28,p=0.98) pe(5.74,p=1.00) zona(5.94,p=0.95) dedicată(6.14,p=0.99) și(6.74,p=0.98) se(6.90,p=0.98) încarcă.(7.10,p=0.98)
+[ 7.76- 8.82] Pe standard Qi.
+    Pe(7.76,p=0.98) standard(7.98,p=0.80) Qi.(8.40,p=0.54)
+[ 9.50-10.82] Ridici capacul răbătabil.
+    Ridici(9.50,p=0.92) capacul(9.72,p=1.00) răbătabil.(10.18,p=0.98)
 [11.52-16.22] Și ai două prize Shuko, două porturi USB-A și un port USB-C.
-    Și(11.52,p=0.95) ai(11.66,p=0.79) două(11.80,p=0.87) prize(12.12,p=0.99) Shuko,(12.44,p=0.75) două(13.06,p=0.99) porturi(13.30,p=0.99) USB(13.72,p=0.98) -A(14.10,p=0.91) și(14.50,p=0.96) un(14.78,p=0.99) port(15.00,p=1.00) USB(15.18,p=1.00) -C.(15.56,p=1.00)
-[16.66-18.86] Închis capacul iar blatul arată ordonat.
-    Închis(16.66,p=0.79) capacul(16.90,p=1.00) iar(17.44,p=0.80) blatul(17.66,p=0.98) arată(18.02,p=1.00) ordonat.(18.30,p=0.94)
-[19.54-21.44] Se montează în blat sau în mobilier,
-    Se(19.54,p=1.00) montează(19.70,p=0.85) în(20.16,p=1.00) blat(20.36,p=0.97) sau(20.52,p=0.99) în(20.74,p=0.99) mobilier,(20.94,p=0.94)
-[21.56-24.76] iar șuruburile și capacere de montaj sunt în pachet.
-    iar(21.56,p=0.99) șuruburile(21.74,p=0.99) și(22.30,p=1.00) capacere(22.46,p=0.68) de(22.90,p=0.95) montaj(23.10,p=0.99) sunt(23.50,p=1.00) în(23.74,p=0.99) pachet.(24.00,p=0.94)
-[25.12-27.74] Descoperă gamma AtomKit pe www.atentales.ro
-    Descoperă(25.12,p=0.93) gamma(25.62,p=0.55) AtomKit(25.86,p=0.75) pe(26.40,p=0.99) www(26.68,p=0.51) .atentales(26.90,p=0.77) .ro(27.14,p=0.99)
+    Și(11.52,p=0.95) ai(11.66,p=0.81) două(11.80,p=0.85) prize(12.12,p=0.99) Shuko,(12.44,p=0.74) două(13.06,p=0.99) porturi(13.30,p=0.98) USB(13.72,p=0.98) -A(14.10,p=0.90) și(14.50,p=0.96) un(14.78,p=0.99) port(15.00,p=1.00) USB(15.18,p=0.99) -C.(15.56,p=1.00)
+[16.62-19.12] Cu capacul pus la loc, blatul arată ordonat.
+    Cu(16.62,p=0.98) capacul(16.78,p=1.00) pus(17.24,p=0.99) la(17.38,p=1.00) loc,(17.58,p=1.00) blatul(17.98,p=0.98) arată(18.24,p=1.00) ordonat.(18.54,p=0.94)
+[19.78-21.74] Se montează în blat sau în mobilier.
+    Se(19.78,p=1.00) montează(19.94,p=0.86) în(20.40,p=0.99) blat(20.58,p=0.89) sau(20.72,p=0.98) în(21.00,p=1.00) mobilier.(21.20,p=0.94)
+[22.40-24.76] Șuruburile de montaj sunt în pachet.
+    Șuruburile(22.40,p=0.90) de(22.88,p=1.00) montaj(23.08,p=0.99) sunt(23.42,p=0.99) în(23.62,p=0.99) pachet.(23.86,p=0.95)
+[25.00-27.60] Descoperă gamma AtomKit pe www.atentales.ro.
+    Descoperă(25.00,p=0.93) gamma(25.48,p=0.60) AtomKit(25.72,p=0.77) pe(26.24,p=0.99) www(26.52,p=0.50) .atentales(26.76,p=0.78) .ro.(27.00,p=0.99)

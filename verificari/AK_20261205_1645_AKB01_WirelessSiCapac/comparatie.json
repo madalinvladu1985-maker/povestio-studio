@@ -2,36 +2,8 @@
  "id": "AK_20261205_1645_AKB01_WirelessSiCapac",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.95,
- "probleme": [
-  {
-   "scris": "inchizi",
-   "auzit": "Închis",
-   "secunda": 16.66,
-   "p_min": 0.79,
-   "blocheaza": true
-  },
-  {
-   "scris": "capacele",
-   "auzit": "capacere",
-   "secunda": 22.46,
-   "p_min": 0.68,
-   "blocheaza": true
-  },
-  {
-   "scris": "gama",
-   "auzit": "gamma",
-   "secunda": 25.62,
-   "p_min": 0.55,
-   "blocheaza": true
-  }
- ],
- "de_ascultat": [
-  {
-   "cuvant": "Qi",
-   "secunda": 8.4,
-   "p": 0.28
-  }
- ],
- "verdict": "respins"
+ "potrivire": 0.993,
+ "probleme": [],
+ "de_ascultat": [],
+ "verdict": "ok"
 }
