@@ -1,0 +1,37 @@
+{
+ "id": "AA_20261207_0900_ATK01_OneZAscunsaInBlat",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.932,
+ "probleme": [
+  {
+   "scris": "complet",
+   "auzit": "completă",
+   "secunda": 1.4,
+   "p_min": 0.58,
+   "blocheaza": true
+  },
+  {
+   "scris": "doi mii cinci sute",
+   "auzit": "2500",
+   "secunda": 7.46,
+   "p_min": 0.92,
+   "blocheaza": true
+  },
+  {
+   "scris": "cand",
+   "auzit": "În",
+   "secunda": 16.14,
+   "p_min": 1.0,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "wati,",
+   "secunda": 8.58,
+   "p": 0.47
+  }
+ ],
+ "verdict": "respins"
+}

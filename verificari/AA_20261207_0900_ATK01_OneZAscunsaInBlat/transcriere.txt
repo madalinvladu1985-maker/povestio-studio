@@ -1,0 +1,14 @@
+[ 0.00- 2.78] Știai că o priză poate sta completă ascunsă în blat?
+    Știai(0.00,p=0.90) că(0.54,p=0.98) o(0.62,p=0.99) priză(0.78,p=0.98) poate(1.00,p=0.95) sta(1.28,p=0.99) completă(1.40,p=0.58) ascunsă(2.02,p=0.70) în(2.38,p=0.98) blat?(2.58,p=0.94)
+[ 3.34- 4.68] Uite, apeși și urcă!
+    Uite,(3.34,p=0.98) apeși(3.74,p=0.93) și(4.00,p=0.91) urcă!(4.14,p=0.99)
+[ 5.04- 8.94] AtomKit One Z are 3 prize de până la 2500 de wati,
+    AtomKit(5.04,p=0.80) One(5.48,p=0.78) Z(5.82,p=0.89) are(6.00,p=0.98) 3(6.22,p=0.54) prize(6.50,p=0.98) de(6.82,p=0.98) până(6.96,p=0.98) la(7.10,p=1.00) 2500(7.46,p=0.92) de(8.10,p=0.51) wati,(8.58,p=0.47)
+[ 9.26-15.72] un port USB-A, un port USB-C și încărcare wireless de 15 wati pentru telefoanele compatibile.
+    un(9.26,p=0.96) port(9.40,p=0.98) USB(9.64,p=0.95) -A,(10.14,p=0.88) un(10.52,p=0.98) port(10.66,p=1.00) USB(10.86,p=1.00) -C(11.34,p=1.00) și(11.56,p=0.96) încărcare(11.76,p=0.99) wireless(12.22,p=0.96) de(12.70,p=0.99) 15(12.96,p=0.98) wati(13.54,p=0.65) pentru(14.14,p=0.94) telefoanele(14.44,p=0.94) compatibile.(15.12,p=0.94)
+[16.14-19.08] În termini, o apeși la loc și coboară complet în blat.
+    În(16.14,p=1.00) termini,(16.48,p=0.81) o(16.92,p=1.00) apeși(17.08,p=0.99) la(17.42,p=1.00) loc(17.54,p=1.00) și(17.66,p=0.99) coboară(17.86,p=0.99) complet(18.34,p=1.00) în(18.62,p=0.99) blat.(18.88,p=0.99)
+[19.58-23.84] Blatul rămâne liber, fără prelungitoare și fără cabluri pe suprafața de lucru.
+    Blatul(19.58,p=0.98) rămâne(19.92,p=0.99) liber,(20.24,p=0.99) fără(20.80,p=1.00) prelungitoare(21.08,p=0.94) și(21.70,p=0.98) fără(21.88,p=1.00) cabluri(22.22,p=0.96) pe(22.56,p=0.99) suprafața(22.78,p=0.99) de(23.30,p=0.99) lucru.(23.46,p=0.99)
+[24.22-26.82] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(24.22,p=0.92) gama(24.70,p=0.76) AtomKit(24.92,p=0.99) pe(25.46,p=0.99) www(25.70,p=0.54) .atentales(25.70,p=0.80) .ro(26.22,p=0.97)
