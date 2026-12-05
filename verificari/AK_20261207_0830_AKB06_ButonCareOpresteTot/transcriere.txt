@@ -1,0 +1,22 @@
+[ 0.00- 2.74] Hai să-ți arăt de ce are priza asta un buton.
+    Hai(0.00,p=0.91) să(0.34,p=0.97) -ți(0.46,p=0.81) arăt(0.56,p=0.99) de(0.78,p=0.99) ce(1.02,p=1.00) are(1.06,p=0.98) priza(1.32,p=0.98) asta(1.58,p=0.99) un(1.78,p=1.00) buton.(2.00,p=0.93)
+[ 3.22- 5.80] Cu butonul ON-OFF întrerupi rapid alimentarea,
+    Cu(3.22,p=0.98) butonul(3.36,p=0.99) ON(3.84,p=0.47) -OFF(4.00,p=0.53) întrerupi(4.26,p=0.88) rapid(4.86,p=0.94) alimentarea,(5.10,p=0.96)
+[ 6.10- 8.34] fără să scoți ștecherele din priză.
+    fără(6.10,p=1.00) să(6.30,p=1.00) scoți(6.54,p=0.98) ștecherele(6.78,p=0.86) din(7.36,p=0.99) priză.(7.58,p=0.99)
+[ 8.60-11.36] Ai două prize Shuko până la 2400 W.
+    Ai(8.60,p=0.96) două(8.78,p=0.85) prize(9.02,p=0.99) Shuko(9.32,p=0.69) până(9.58,p=0.94) la(9.82,p=1.00) 2400(10.16,p=0.92) W.(11.02,p=0.34)
+[12.12-16.46] Pentru telefon și tabletă ai două porturi USB-A și un port USB-C.
+    Pentru(12.12,p=1.00) telefon(12.58,p=1.00) și(12.92,p=0.99) tabletă(13.12,p=0.97) ai(13.52,p=0.86) două(13.66,p=0.95) porturi(13.90,p=0.99) USB(14.38,p=0.78) -A(14.80,p=0.88) și(15.00,p=0.98) un(15.08,p=0.97) port(15.28,p=0.99) USB(15.48,p=0.99) -C.(15.92,p=1.00)
+[16.92-19.16] În cutie primești și doza de încastrare.
+    În(16.92,p=1.00) cutie(17.14,p=0.96) primești(17.48,p=0.94) și(17.94,p=0.99) doza(18.18,p=0.98) de(18.44,p=0.99) încastrare.(18.58,p=0.88)
+[19.44-20.94] Cablul are 1,80 m.
+    Cablul(19.44,p=0.91) are(19.80,p=0.99) 1(19.92,p=0.59) ,80(20.16,p=0.49) m.(20.94,p=0.66)
+[21.60-23.84] Se potrivește pe insula din bucătărie,
+    Se(21.60,p=1.00) potrivește(21.98,p=0.97) pe(22.46,p=1.00) insula(22.66,p=0.99) din(23.00,p=0.99) bucătărie,(23.18,p=1.00)
+[24.00-26.06] pe birou sau pe masa din atelier.
+    pe(24.00,p=1.00) birou(24.20,p=0.84) sau(24.62,p=0.75) pe(24.94,p=1.00) masa(25.20,p=0.90) din(25.40,p=1.00) atelier.(25.64,p=0.95)
+[26.96-29.52] Descoperă gama AtomKit pe www.atentales.ro.
+    Descoperă(26.96,p=0.89) gama(27.42,p=0.72) AtomKit(27.70,p=0.78) pe(28.20,p=0.99) www(28.46,p=0.51) .atentales(28.72,p=0.71) .ro.(28.92,p=0.97)
+[30.00-30.20] Vă mulțumim pentru vizionare.
+    Vă(30.00,p=0.16) mulțumim(30.00,p=0.79) pentru(30.10,p=0.36) vizionare.(30.10,p=0.78)

@@ -1,0 +1,24 @@
+{
+ "id": "AK_20261207_1430_AKB07_TreiPrizeSubCapac",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.967,
+ "probleme": [
+  {
+   "scris": "pot",
+   "auzit": "poți",
+   "secunda": 1.26,
+   "p_min": 0.74,
+   "blocheaza": true
+  },
+  {
+   "scris": "cobori",
+   "auzit": "cobor",
+   "secunda": 9.92,
+   "p_min": 0.99,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

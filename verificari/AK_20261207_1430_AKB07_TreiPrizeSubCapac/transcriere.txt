@@ -1,0 +1,18 @@
+[ 0.00- 2.78] Știai că trei prize poți sta sub un singur capac?
+    Știai(0.00,p=0.95) că(0.52,p=0.99) trei(0.68,p=0.95) prize(1.00,p=0.96) poți(1.26,p=0.74) sta(1.50,p=0.98) sub(1.64,p=0.98) un(1.86,p=0.99) singur(2.06,p=0.99) capac?(2.40,p=0.98)
+[ 3.72- 6.76] Laptopul, lampa și încărcătorul au fiecare locul lor,
+    Laptopul,(3.72,p=0.98) lampa(4.32,p=0.98) și(4.64,p=0.98) încărcătorul(4.78,p=1.00) au(5.50,p=0.98) fiecare(5.68,p=0.99) locul(6.16,p=0.87) lor,(6.56,p=1.00)
+[ 6.94- 8.22] direct în blatul biroului.
+    direct(6.94,p=0.99) în(7.10,p=1.00) blatul(7.28,p=0.97) biroului.(7.66,p=0.80)
+[ 8.86-11.86] Când nu le folosești, cobor capacul și priza arată discret.
+    Când(8.86,p=0.98) nu(9.02,p=1.00) le(9.16,p=1.00) folosești,(9.34,p=0.99) cobor(9.92,p=0.99) capacul(10.18,p=0.76) și(10.70,p=0.99) priza(10.84,p=0.98) arată(11.10,p=1.00) discret.(11.48,p=0.92)
+[12.68-16.04] Pentru telefon ai un port USB-C și unul USB-A,
+    Pentru(12.68,p=1.00) telefon(12.98,p=1.00) ai(13.32,p=0.91) un(13.46,p=0.99) port(13.70,p=0.99) USB(13.88,p=0.96) -C(14.28,p=0.92) și(14.58,p=0.99) unul(14.82,p=0.91) USB(15.10,p=0.98) -A,(15.58,p=0.98)
+[16.26-18.44] cu încărcare rapidă de 18 W.
+    cu(16.26,p=1.00) încărcare(16.40,p=1.00) rapidă(16.86,p=1.00) de(17.28,p=0.99) 18(17.42,p=0.99) W.(18.04,p=0.60)
+[19.08-22.34] Are protecție pentru copii și se fixează în blat cu șuruburi.
+    Are(19.08,p=0.98) protecție(19.42,p=0.98) pentru(19.88,p=1.00) copii(20.18,p=1.00) și(20.52,p=0.98) se(20.66,p=0.99) fixează(20.88,p=0.99) în(21.26,p=0.98) blat(21.44,p=0.99) cu(21.58,p=0.95) șuruburi.(21.78,p=0.99)
+[23.10-26.22] Merge pe birou, în bucătărie sau pe masa de ședință.
+    Merge(23.10,p=0.99) pe(23.34,p=1.00) birou,(23.56,p=0.74) în(23.98,p=1.00) bucătărie(24.10,p=1.00) sau(24.64,p=0.94) pe(24.84,p=1.00) masa(25.00,p=0.81) de(25.20,p=1.00) ședință.(25.42,p=0.99)
+[26.68-29.32] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(26.68,p=0.92) gamma(27.14,p=0.54) AtomKit(27.40,p=0.77) pe(27.92,p=0.98) www(28.18,p=0.53) .atentales(28.44,p=0.72) .ro(28.66,p=0.98)
