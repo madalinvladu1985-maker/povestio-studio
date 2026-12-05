@@ -1,0 +1,238 @@
+{
+ "id": "AA_DEMO_20261205_PovesteaPrizei25",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "istoria lucrurilor obișnuite: de la fierul de călcat băgat în dulia becului la priza care iese din blat",
+ "stare_emotionala": "curiozitate și amuzament, apoi ordinea de azi",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize, până la 2500 W",
+   "USB-A și USB-C",
+   "încărcare wireless 15 W pentru dispozitivele compatibile",
+   "sistem pop-up: rămâne ascunsă în blat când nu e folosită",
+   "protecție la suprasarcină"
+  ]
+ },
+ "cta": {
+  "sus": "Povestea prizei, ep. 1",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-05",
+  "ora": "10:00"
+ },
+ "tinta_caractere_voce": 360,
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "eticheta": "SERIOS?!",
+   "culoare_eticheta": "coral",
+   "ecran": "Fierul de călcat\n*în lustră?!*",
+   "marime_ecran": 92,
+   "camera": {
+    "de": [
+     0.5,
+     0.42,
+     1.35
+    ],
+    "la": [
+     0.5,
+     0.58,
+     1.0
+    ]
+   },
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    820
+   ],
+   "voce": "Pe vremuri, bunica își băga fierul de călcat... în lustră. Serios.",
+   "pauza": 0.15,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/28518282-2f3e-4e24-8a10-a915ef2cc2a0.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "PE LA 1900",
+   "culoare_eticheta": "albastru",
+   "ecran": "Lumină\n*sau pâine prăjită?*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.0
+    ],
+    "la": [
+     0.55,
+     0.5,
+     1.25
+    ]
+   },
+   "etichete": [
+    {
+     "text": "Priza? Nu exista.",
+     "x": 540,
+     "y": 520,
+     "latime": 560,
+     "accent": true
+    }
+   ],
+   "voce": "Curentul era doar pentru bec. Deci voiai lumină sau pâine prăjită? Alege una.",
+   "pauza": 0.15,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/c096b4de-a779-4969-a999-d23b36e0582a.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "1904 · 1926",
+   "culoare_eticheta": "teal",
+   "ecran": "Apare fișa.\n*Apoi împământarea.*",
+   "marime_ecran": 88,
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.45,
+     0.6,
+     1.22
+    ]
+   },
+   "voce": "Apoi vin fișa și priza cu împământare. Bunica coboară, în sfârșit, de pe scaun.",
+   "pauza": 0.15,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/5211dd8c-2b16-4f36-ad27-fa8e33eeee88.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "eticheta": "AZI",
+   "culoare_eticheta": "coral",
+   "ecran": "Iese din blat\n*când ai nevoie*",
+   "marime_ecran": 90,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.24
+    ],
+    "la": [
+     0.5,
+     0.6,
+     1.0
+    ]
+   },
+   "efect": "sclipiri",
+   "efect_poz": [
+    540,
+    900
+   ],
+   "etichete": [
+    {
+     "text": "3 prize · USB · wireless",
+     "x": 540,
+     "y": 520,
+     "latime": 700,
+     "accent": true
+    }
+   ],
+   "voce": "Azi, priza iese din blat. Trei prize, USB și wireless. Iar bunica întreabă: unde-i lustra?",
+   "pauza": 0.2,
+   "ilustratie_url": "https://www.figma.com/api/mcp/asset/c5cba62c-676d-48dc-967a-2ecc1087e3cf.jpg",
+   "ilustratie_personaj": false,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "De la lustră\n*la blat*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Povestea prizei, ep. 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Vezi prizele încorporabile pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Priza din clip",
+    "fapte": [
+     "3 prize",
+     "USB-A și USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "Vezi-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "istorie_stiai_ca",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "oricine are o priză în casă",
+  "unghi": "istoria lucrurilor obișnuite: de la fierul de călcat băgat în dulia becului la priza care iese din blat",
+  "registru": "poveste_istorie_glume"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Pe vremuri, fierul de călcat se băga în lustră. Serios. 💡\nCurentul era doar pentru bec: lumină sau pâine prăjită, alegeai una.\nApoi au venit fișa (1904) și priza cu împământare (1926).\nAzi, priza iese din blat.\nVezi prizele încorporabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#povestealucrurilor #istorie #stiaica #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Pe vremuri, fierul de călcat se băga în lustră. Serios. 💡\nCurentul era doar pentru bec: lumină sau pâine prăjită, alegeai una.\nApoi au venit fișa (1904) și priza cu împământare (1926).\nAzi, priza iese din blat.\nVezi prizele încorporabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#povestealucrurilor #istorie #stiaica #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Pe vremuri, fierul de călcat se băga în lustră. Serios. 💡\nCurentul era doar pentru bec: lumină sau pâine prăjită, alegeai una.\nApoi au venit fișa (1904) și priza cu împământare (1926).\nAzi, priza iese din blat.\nVezi prizele încorporabile pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PovesteaPrizei25\nConținut realizat cu ajutorul AI.\n#povestealucrurilor #istorie #stiaica #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Pe vremuri, fierul de călcat se băga în lustră. Serios. 💡\nCurentul era doar pentru bec: lumină sau pâine prăjită, alegeai una.\nApoi au venit fișa (1904) și priza cu împământare (1926).\nAzi, priza iese din blat.\nVezi prizele încorporabile pe AtentAles.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Fierul de călcat se băga în lustră?! Povestea prizei în 25 de secunde",
+   "descriere": "Pe vremuri, fierul de călcat se băga în lustră. Serios. 💡\nCurentul era doar pentru bec: lumină sau pâine prăjită, alegeai una.\nApoi au venit fișa (1904) și priza cu împământare (1926).\nAzi, priza iese din blat.\nVezi prizele încorporabile pe AtentAles.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PovesteaPrizei25\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Povestea prizei: de la fierul de călcat băgat în lustră la priza care iese din blat 💡 Vezi prizele încorporabile pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261205_PovesteaPrizei25"
+  },
+  "first_comment": "Tu ce aparat ai fi băgat primul în lustră? 😄"
+ },
+ "titlu_scurt": "Fierul de călcat, în lustră?!",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.32,
+  "stil": 0.6,
+  "viteza": 1.1,
+  "similaritate": 0.8
+ }
+}
