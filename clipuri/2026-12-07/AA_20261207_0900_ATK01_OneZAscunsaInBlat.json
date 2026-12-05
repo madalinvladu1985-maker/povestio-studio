@@ -1,0 +1,159 @@
+{
+ "id": "AA_20261207_0900_ATK01_OneZAscunsaInBlat",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "campania ATOMKIT #1: O priză ascunsă în blat",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize, 2500 W",
+   "USB-A + USB-C",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-07",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "O priză\n*ascunsă în blat?*",
+   "voce": "Știai că o priză poate sta complet ascunsă în blat?",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Apeși.\n*Și urcă.*",
+   "voce": "Uite: apeși, și urcă.",
+   "pauza": 0.12,
+   "eticheta": "Pop-up",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "3 prize\n*până la 2500 W*",
+   "voce": "ATOMKIT One Z are trei prize de până la două mii cinci sute de wați,",
+   "pauza": 0.12,
+   "subtitlu": "ATOMKIT One Z are trei prize de până la 2500 W,",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "USB-A + USB-C\n*+ wireless 15 W*",
+   "voce": "un port USB-A, un port USB-C și încărcare wireless de cincisprezece wați pentru telefoanele compatibile.",
+   "pauza": 0.12,
+   "subtitlu": "un port USB-A, un port USB-C și încărcare wireless de 15 W pentru telefoanele compatibile.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Termini?\n*Coboară în blat.*",
+   "voce": "Când termini, o apeși la loc și coboară complet în blat.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Blat liber,\n*fără prelungitor*",
+   "voce": "Blatul rămâne liber, fără prelungitoare și fără cabluri pe suprafața de lucru.",
+   "pauza": 0.12,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize, 2500 W",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "campania ATOMKIT #1: O priză ascunsă în blat",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că o priză poate sta complet ascunsă în blat? 🔌 Descoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #amenajarebucatarie #prizapopup #atentales"
+  },
+  "instagram": {
+   "text": "Știai că o priză poate sta complet ascunsă în blat? 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #amenajarebucatarie #prizapopup #atentales"
+  },
+  "facebook": {
+   "text": "Știai că o priză poate sta complet ascunsă în blat? 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_0900_ATK01_OneZAscunsaInBlat\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #amenajarebucatarie #prizapopup #atentales"
+  },
+  "threads": {
+   "text": "Știai că o priză poate sta complet ascunsă în blat? 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O priză ascunsă în blat | ATOMKIT",
+   "descriere": "O priză ascunsă în blat. Știai că o priză poate sta complet ascunsă în blat? Uite: apeși, și urcă. ATOMKIT One Z are trei prize de până la două mii cinci sute de wați, un port USB-A, un port USB-C și încărcare wireless de cincisprezece wați pentru telefoanele compatibile. Când termini, o apeși la loc și coboară complet în blat. Blatul rămâne liber, fără prelungitoare și fără cabluri pe suprafața de lucru. Descoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_0900_ATK01_OneZAscunsaInBlat\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O priză ascunsă în blat. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261207_0900_ATK01_OneZAscunsaInBlat"
+  },
+  "first_comment": "Ai întrebări despre montaj sau despre model? Scrie-ne aici. 🔌"
+ },
+ "titlu_scurt": "O priză ascunsă în blat",
+ "campanie": "atomkit",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

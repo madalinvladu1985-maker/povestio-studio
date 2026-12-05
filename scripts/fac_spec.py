@@ -32,7 +32,10 @@ cta_s = {"tip": "cta", "decor": "hartie", "ecran": C["cta_ecran"], "marime_ecran
 if C.get("subtitlu_cta"): cta_s["subtitlu"] = C["subtitlu_cta"]
 if V5:
     for s in C["scene"]:
-        s = dict(s); s["imagine"] = {"url": p["imagini"][s.pop("poza", 0)]}
+        s = dict(s); pp = p
+        if s.get("handle"):  # campania ATOMKIT: clipurile despre gamă arată mai multe modele
+            hh = s.pop("handle"); pp = [x for x in cat["produse"] if x["handle"] == hh][0]
+        s["imagine"] = {"url": pp["imagini"][s.pop("poza", 0)]}
         scene.append(s)
     k = C["cta"]
     cta_s = {"tip": "cta", "fond": "deschis", "imagine": {"url": p["imagini"][k.get("poza", 0)]}, "ecran": k["ecran"],

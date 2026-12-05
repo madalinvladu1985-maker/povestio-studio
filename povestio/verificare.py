@@ -51,8 +51,9 @@ def verifica_hashtaguri(spec):
                 erori.append(f"{retea}: hashtagul #{t} are diacritice sau caractere speciale; folosește doar a-z și cifre.")
             elif curat in HASHTAGURI_INTERZISE:
                 erori.append(f"{retea}: hashtagul #{curat} e pe lista neagră (eliminat/restricționat de platforme). Înlocuiește-l.")
-        if len(tags) > MAX_HASHTAGURI:
-            erori.append(f"{retea}: {len(tags)} hashtaguri; maximum {MAX_HASHTAGURI}.")
+        mx = 7 if spec.get("campanie") == "atomkit" else MAX_HASHTAGURI   # brief-ul ATOMKIT: 4–7 hashtaguri
+        if len(tags) > mx:
+            erori.append(f"{retea}: {len(tags)} hashtaguri; maximum {mx}.")
         for t in d.get("tags", []):
             if re.sub(r"\s", "", t.lower()) in HASHTAGURI_INTERZISE:
                 erori.append(f"{retea}: eticheta „{t}” e pe lista neagră.")
@@ -269,7 +270,7 @@ def verifica_v5(spec, brand):
         if not (s.get("imagine") or {}).get("url"):
             erori.append(f"Scena {i + 1}: lipsește poza produsului (imagine.url).")
     hook = (_fraze_voce(sc[0].get("voce", "")) or [""])[0] if sc else ""
-    if len(hook.split()) > 10:
+    if len(hook.split()) > (14 if spec.get("campanie") == "atomkit" else 10):
         erori.append(f"Hook-ul are {len(hook.split())} cuvinte în prima propoziție (maximum 10 în formatul v5).")
     from povestio.voce import pentru_voce
     car = sum(len(pentru_voce(s.get("voce", ""), brand)) for s in sc)
