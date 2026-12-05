@@ -1,6 +1,6 @@
 {
  "domeniu": "atentales.ro",
- "actualizat": "2026-12-04T03:37:14Z",
+ "actualizat": "2026-12-05T02:53:36Z",
  "colectii": [
   {
    "handle": "auto-moto-interior",
@@ -216,6 +216,7 @@
    ],
    "colectii": [
     "aparate-coafat",
+    "toate-produsele",
     "par-uscatoare",
     "vlateo",
     "vandute-de-atent-ales",
@@ -242,6 +243,7 @@
    "colectii": [
     "aparate-coafat",
     "par-seturi",
+    "toate-produsele",
     "par-uscatoare",
     "vlateo",
     "vandute-de-atent-ales",
@@ -274,6 +276,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -305,6 +308,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -336,6 +340,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -366,6 +371,7 @@
    "colectii": [
     "aparate-coafat",
     "par-seturi",
+    "toate-produsele",
     "par-uscatoare",
     "vlateo",
     "vandute-de-atent-ales",
@@ -398,6 +404,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -430,6 +437,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "par-uscatoare",
     "vlateo",
     "vandute-de-atent-ales",
@@ -460,6 +468,7 @@
    "colectii": [
     "beauty-epilare",
     "beauty",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -488,6 +497,7 @@
    "colectii": [
     "beauty-epilare",
     "beauty",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales"
    ],
@@ -516,6 +526,7 @@
     "outdoor",
     "sport-outdoor-camping",
     "sport-outdoor",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -542,6 +553,7 @@
    "colectii": [
     "electronice-audio",
     "electronice",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -570,6 +582,7 @@
     "outdoor",
     "bricolaj-gradina",
     "bricolaj-gradina-gradinarit",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -596,6 +609,7 @@
    "colectii": [
     "electronice",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -622,6 +636,7 @@
    "colectii": [
     "casa-bucatarie-bucatarie",
     "casa-bucatarie",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -651,6 +666,7 @@
     "aparate-coafat",
     "par-placi",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -684,6 +700,7 @@
     "par-ondulatoare",
     "par-placi",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -713,6 +730,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -744,6 +762,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -772,6 +791,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -803,6 +823,7 @@
     "aparate-coafat",
     "par-perii-stylere",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -830,6 +851,7 @@
    ],
    "colectii": [
     "beauty",
+    "toate-produsele",
     "vandute-de-atent-ales",
     "beauty-ingrijire-ten"
    ],
@@ -856,6 +878,7 @@
    ],
    "colectii": [
     "casa-bucatarie",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -882,6 +905,7 @@
    "colectii": [
     "beauty",
     "beauty-manichiura",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -908,6 +932,7 @@
    "colectii": [
     "beauty",
     "beauty-manichiura",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -932,6 +957,7 @@
    ],
    "colectii": [
     "casa-bucatarie",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -956,6 +982,7 @@
    ],
    "colectii": [
     "casa-bucatarie",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -982,6 +1009,7 @@
    "colectii": [
     "beauty",
     "beauty-manichiura",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1008,6 +1036,7 @@
    "colectii": [
     "auto-moto-interior",
     "auto-moto",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1028,6 +1057,7 @@
    ],
    "colectii": [
     "beauty",
+    "toate-produsele",
     "vandute-de-atent-ales",
     "beauty-ingrijire-ten"
    ],
@@ -1057,6 +1087,7 @@
     "casa-bucatarie-bucatarie",
     "casa-bucatarie",
     "casa-electrocasnice",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1083,6 +1114,7 @@
    "colectii": [
     "confort-masaj",
     "sanatate-confort",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1109,6 +1141,7 @@
    "colectii": [
     "auto-moto-interior",
     "auto-moto",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1137,6 +1170,7 @@
     "casa-bucatarie-bucatarie",
     "casa-bucatarie",
     "casa-electrocasnice",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1167,6 +1201,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1197,6 +1232,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1227,6 +1263,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1257,6 +1294,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1287,6 +1325,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1317,6 +1356,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1347,6 +1387,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1377,6 +1418,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1407,6 +1449,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1437,6 +1480,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1467,6 +1511,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1497,6 +1542,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1527,6 +1573,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1557,6 +1604,7 @@
     "electronice",
     "casa-bucatarie-prize",
     "electronice-prize",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1584,6 +1632,7 @@
    "colectii": [
     "confort-suporturi",
     "sanatate-confort",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1611,6 +1660,7 @@
    "colectii": [
     "confort-suporturi",
     "sanatate-confort",
+    "toate-produsele",
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
@@ -1640,6 +1690,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1671,6 +1722,7 @@
    "colectii": [
     "aparate-coafat",
     "par-ondulatoare",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1701,6 +1753,7 @@
    ],
    "colectii": [
     "aparate-coafat",
+    "toate-produsele",
     "par-uscatoare",
     "vlateo",
     "vandute-de-atent-ales",
@@ -1729,6 +1782,7 @@
    ],
    "colectii": [
     "aparate-coafat",
+    "toate-produsele",
     "par-uscatoare",
     "vlateo",
     "vandute-de-atent-ales",
@@ -1759,6 +1813,7 @@
    "colectii": [
     "aparate-coafat",
     "par-seturi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1790,6 +1845,7 @@
    "colectii": [
     "aparate-coafat",
     "par-placi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1821,6 +1877,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1852,6 +1909,7 @@
    "colectii": [
     "aparate-coafat",
     "par-ondulatoare",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1883,6 +1941,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1914,6 +1973,7 @@
    "colectii": [
     "aparate-coafat",
     "par-ondulatoare",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -1945,6 +2005,7 @@
    "colectii": [
     "beauty-epilare",
     "beauty",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales"
    ],
@@ -1975,6 +2036,7 @@
    "colectii": [
     "aparate-coafat",
     "par-ondulatoare",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -2008,6 +2070,7 @@
     "aparate-coafat",
     "par-ondulatoare",
     "par-placi",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -2039,6 +2102,7 @@
    "colectii": [
     "aparate-coafat",
     "par-ondulatoare",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -2068,6 +2132,7 @@
    ],
    "colectii": [
     "par-cosmetice",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -2099,6 +2164,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -2130,6 +2196,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"
@@ -2161,6 +2228,7 @@
    "colectii": [
     "aparate-coafat",
     "par-perii-stylere",
+    "toate-produsele",
     "vlateo",
     "vandute-de-atent-ales",
     "ingrijire-par"

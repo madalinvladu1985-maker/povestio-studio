@@ -1,11 +1,16 @@
 {
  "domeniu": "klastep.ro",
- "actualizat": "2026-12-04T03:37:22Z",
+ "actualizat": "2026-12-05T02:53:44Z",
  "colectii": [
   {
    "handle": "drumetii",
    "titlu": "Drumeții",
    "produse": 2
+  },
+  {
+   "handle": "oferte-de-craciun",
+   "titlu": "Oferte de Crăciun",
+   "produse": 4
   },
   {
    "handle": "paza-la-tara",
@@ -85,6 +90,7 @@
     "principal"
    ],
    "colectii": [
+    "oferte-de-craciun",
     "pescuit",
     "produse-principale"
    ],
@@ -114,6 +120,7 @@
     "vanatoare"
    ],
    "colectii": [
+    "oferte-de-craciun",
     "paza-la-tara",
     "produse-principale",
     "vanatoare-si-fauna"
@@ -143,6 +150,7 @@
     "sonar"
    ],
    "colectii": [
+    "oferte-de-craciun",
     "pescuit",
     "produse-principale"
    ],
@@ -171,6 +179,7 @@
     "sonar"
    ],
    "colectii": [
+    "oferte-de-craciun",
     "pescuit",
     "produse-principale",
     "frontpage"
