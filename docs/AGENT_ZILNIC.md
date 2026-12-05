@@ -1,5 +1,15 @@
 # Agentul zilnic Povestio — Atent Ales
 
+## 🆕 BRANDUL ATOMKIT DIN METRICOOL (Mădălin, 05.12 seara) — rulează în paralel cu Atent Ales, în fiecare zi, până spune el altfel
+- Metricool: brandul **ATOMKIT, blogId 8595258** — are conectat DOAR **TikTok**. Postezi doar acolo, o postare per clip. (Atent Ales rămâne 8391098; Vlateo 6257903 NICIODATĂ.)
+- **Program: 3 clipuri/zi — 08:30 · 14:30 · 20:30** (Mădălin: primul între 08–10, al doilea 13–15, al treilea 20–21; alte ore decât Atent Ales). Producția cu o zi înainte, ca la Atent Ales; fiecare rulare face cel mult 2 clipuri ATOMKIT, după ce a terminat sloturile Atent Ales (sau în timpul campaniei 07–13.12, când Atent Ales doar verifică).
+- **Aceeași structură ca în campania ATOMKIT** (`docs/CAMPANIE_ATOMKIT_15.md`): hook „Știai că… / Vrei să… / Hai să vedem… / Uite cum… / Avem… / Hai să-ți arăt…” (rotit), 5–6 scene cu pozele reale ale produsului + CTA, voce Bogdan Gamaleț, 25–30 s, CTA identic voce + ecran „Descoperă gama ATOMKIT pe atentales.ro.”.
+- **Scripturi NOI de fiecare dată**: alt hook, alt unghi și alte fapte decât ATK01–21, decât clipurile de prize de pe Atent Ales și decât AKB-urile deja făcute. `studio.py verifica` respinge textul vorbit prea asemănător cu alt clip — rescrie, nu forța. Nu posta pe ATOMKIT un clip făcut pentru Atent Ales și invers (fără dubluri pe nicio platformă).
+- Cum: adaugi clipul în `scripts/brand_atomkit.py` (`C[nr]` + `SLOT[nr] = (data, ora)`), `python scripts/brand_atomkit.py <nr>` → `clipuri/<data>/AK_<data>_<ora>_AKB<nr>_<slug>.json` (`campanie: atomkit_brand`). Doar fapte din fișă; doar poze din `OK` (verificate pe planșă). Push (un spec pe rând), randare, cadre, voce (`cerere_voce.txt`), apoi `python scripts/metricool_postare.py <id> <v> [ora]` → o singură postare TikTok, pe **blogId 8595258**.
+- Reluabil: verifici întâi `getScheduledPosts` pe 8595258 (azi + mâine) și `publicat/AK_*`; nu dubla o postare existentă.
+- Raportul de la 20:13 include și ATOMKIT (câte clipuri programate pentru mâine din 3, hook-urile) și metricile TikTok ATOMKIT la analiza de la 10:13.
+- 05.12: AKB01 programat la 18:00 (455511731), AKB02 azi 20:30; AKB03–05 scrise pentru 06.12 (08:30 / 14:30 / 20:30).
+
 ## ⛔ 07–13.12: CAMPANIA ATOMKIT ÎNLOCUIEȘTE PROGRAMUL (Mădălin, 05.12) — are prioritate față de tot restul
 - În zilele 07, 08, 09, 10, 11, 12 și 13.12 **nu produce și nu programa clipuri obișnuite** (nici prize v5, nici cadouri). Nu programa nimic la 10:00, 13:00 sau 18:00 în aceste zile.
 - Clipurile campaniei (21, `docs/CAMPANIE_ATOMKIT_15.md`, fișierele `AA_<data>_<ora>_ATK<nr>_*`, cu `"campanie": "atomkit"` în spec) sunt produse și programate separat, la 09:00, 14:00 și 19:00, pe TikTok, Instagram, Facebook și YouTube. Rularea zilnică doar **verifică** în Metricool că postările campaniei din ziua respectivă și din ziua următoare există; dacă lipsește una și clipul e randat (`publicat/<id>.json`), o programează cu `python scripts/metricool_postare.py <id> 1` și raportează.
