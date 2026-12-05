@@ -74,8 +74,8 @@
   {
    "tip": "fapt",
    "fond": "inchis",
-   "ecran": "Închizi capacul.\n*Blat ordonat.*",
-   "voce": "Închizi capacul, iar blatul arată ordonat.",
+   "ecran": "Capacul la loc.\n*Blat ordonat.*",
+   "voce": "Cu capacul pus la loc, blatul arată ordonat.",
    "pauza": 0.45,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_73fc6917ef3dbb6b17de23572bab8a07.jpg?v=1795130128"
@@ -85,7 +85,7 @@
    "tip": "fapt",
    "fond": "inchis",
    "ecran": "Birou, bucătărie,\n*noptieră*",
-   "voce": "Se montează în blat sau în mobilier, iar șuruburile și capacele de montaj sunt în pachet.",
+   "voce": "Se montează în blat sau în mobilier. Șuruburile de montaj sunt în pachet.",
    "pauza": 0.45,
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_643c8ce48da9fe0762e3050b74cd6d45.jpg?v=1795130128"

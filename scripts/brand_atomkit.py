@@ -24,8 +24,8 @@ C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și
      ("QR", 1, "inchis", "Pui telefonul.\n*Se încarcă.*", "Pui telefonul compatibil pe zona dedicată și se încarcă, pe standard Qi.", None, "Qi"),
      ("QR", 7, "deschis", "Capac\n*rabatabil*", "Ridici capacul rabatabil", None, None),
      ("QR", 6, "deschis", "2 Schuko\n*+ 2 USB-A + 1 USB-C*", "și ai două prize Schuko, două porturi USB-A și un port USB-C.", "și ai 2 prize Schuko, 2 porturi USB-A și un port USB-C.", None),
-     ("QR", 4, "inchis", "Închizi capacul.\n*Blat ordonat.*", "Închizi capacul, iar blatul arată ordonat.", None, None),
-     ("QR", 3, "inchis", "Birou, bucătărie,\n*noptieră*", "Se montează în blat sau în mobilier, iar șuruburile și capacele de montaj sunt în pachet.", None, None)],
+     ("QR", 4, "inchis", "Capacul la loc.\n*Blat ordonat.*", "Cu capacul pus la loc, blatul arată ordonat.", None, None),
+     ("QR", 3, "inchis", "Birou, bucătărie,\n*noptieră*", "Se montează în blat sau în mobilier. Șuruburile de montaj sunt în pachet.", None, None)],
  fapte=["wireless Qi", "2 Schuko + 3 USB", "capac rabatabil"],
  tags="#prizaincorporabila #atomkit #incarcarewireless #organizare #amenajare")
 C[2] = dict(p="PDG", slug="GriFaraPrizeSubBirou", hook="vrei", titlu="Fără să mai cauți prize sub birou",
