@@ -18,7 +18,7 @@ PAUZA = 0.45
 SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30"),
         6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30"), 8: ("2026-12-07", "20:30"),
-        9: ("2026-12-08", "08:30")}
+        9: ("2026-12-08", "08:30"), 10: ("2026-12-08", "14:30"), 11: ("2026-12-08", "20:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -97,6 +97,23 @@ C[9] = dict(p="ZA", slug="CeIncapeInCilindru", hook="hai_sa_vedem", titlu="Ce as
      ("ZA", 1, "deschis", "Aluminiu și ABS,\n*cablu de 1,5 m*", "Corpul e din aluminiu și ABS. Cablul are un metru și jumătate. Apoi cilindrul coboară la loc, în blat.", "Corpul e din aluminiu și ABS. Cablul are 1,5 m. Apoi cilindrul coboară la loc, în blat.", None)],
  fapte=["3 prize, 2500 W", "USB-A + USB-C", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie")
+
+C[10] = dict(p="QIA", slug="CapaculRamaneJos", hook="uite_cum", titlu="Încarci telefonul cu capacul lăsat jos",
+ sc=[("QIA", 4, "deschis", "Încarci telefonul\n*cu capacul jos*", "Uite cum încarci telefonul fără să ridici capacul.", None, None),
+     ("QIA", 1, "inchis", "Zona Qi\n*rămâne deasupra*", "Zona de încărcare wireless Qi rămâne accesibilă și când capacul e lăsat jos.", None, "Qi"),
+     ("QIA", 7, "deschis", "Ridici capacul\n*doar pentru prize*", "Capacul rabatabil îl ridici doar când ai nevoie de prize și de porturi.", None, None),
+     ("QIA", 6, "inchis", "2 Schuko · 2 USB-A\n*+ 1 USB-C*", "Dedesubt: două Schuko, două USB-A și un USB-C.", "Dedesubt: 2 Schuko, 2 USB-A și un USB-C.", None),
+     ("QIA", 3, "inchis", "Cablu de 1,8 m,\n*ștecher european*", "Cablul are un metru și optzeci, cu ștecher european. Merge pe noptieră, pe birou sau pe blatul din bucătărie.", "Cablul are 1,8 m, cu ștecher european. Merge pe noptieră, pe birou sau pe blatul din bucătărie.", "1,8 m")],
+ fapte=["Qi cu capacul jos", "2 Schuko + 3 USB", "cablu 1,8 m"],
+ tags="#prizaincorporabila #atomkit #incarcarewireless #noptiera #mobilieralb")
+C[11] = dict(p="ONE", slug="BlatGrosSauSubtire", hook="avem", titlu="Priza pentru blat gros sau subțire",
+ sc=[("ONE", 0, "deschis", "Blat gros\n*sau subțire?*", "Avem o priză care intră și în blat gros, și în blat subțire.", None, None),
+     ("ONE", 3, "inchis", "Grosimea blatului:\n*8–60 mm*", "ATOMKIT One se montează în blaturi de la opt până la șaizeci de milimetri.", "ATOMKIT One se montează în blaturi de la 8 până la 60 mm.", "8–60 mm"),
+     ("ONE", 5, "deschis", "O gaură rotundă\n*+ inelul de prindere*", "Îți trebuie o gaură rotundă de o sută douăzeci și cinci de milimetri. Inelul de prindere e în pachet.", "Îți trebuie o gaură rotundă de 125 mm. Inelul de prindere e în pachet.", None),
+     ("ONE", 2, "inchis", "USB: 5 / 9 / 12 V\n*până la 18 W*", "Porturile USB lucrează pe cinci, nouă sau doisprezece volți. Până la optsprezece wați.", "Porturile USB lucrează pe 5, 9 sau 12 V. Până la 18 W.", None),
+     ("ONE", 0, "inchis", "Cablu de 1,5 m.\n*Apoi dispare.*", "Cablul are un metru și jumătate. Iar când nu-ți mai trebuie, priza se retrage complet în blat.", "Cablul are 1,5 m. Iar când nu-ți mai trebuie, priza se retrage complet în blat.", None)],
+ fapte=["blat 8–60 mm", "gaură 125 mm", "USB până la 18 W"],
+ tags="#prizaincorporabila #atomkit #blatbucatarie #prizaretractabila #amenajare")
 
 
 def compact(nr):

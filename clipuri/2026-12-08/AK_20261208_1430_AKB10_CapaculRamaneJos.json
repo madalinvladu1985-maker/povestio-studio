@@ -1,0 +1,150 @@
+{
+ "id": "AK_20261208_1430_AKB10_CapaculRamaneJos",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #10: Încarci telefonul cu capacul lăsat jos",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "fapte_din_fisa": [
+   "Qi cu capacul jos",
+   "2 Schuko + 3 USB",
+   "cablu 1,8 m"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-08",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Încarci telefonul\n*cu capacul jos*",
+   "voce": "Uite cum încarci telefonul fără să ridici capacul.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f887b75821175fd0b13a0facfe1d5ba0.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Zona Qi\n*rămâne deasupra*",
+   "voce": "Zona de încărcare wireless Qi rămâne accesibilă și când capacul e lăsat jos.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ecfa6f90276b7d16d34dc50d804fe11a.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ridici capacul\n*doar pentru prize*",
+   "voce": "Capacul rabatabil îl ridici doar când ai nevoie de prize și de porturi.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_56f238837153367918720babd6efca66.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "2 Schuko · 2 USB-A\n*+ 1 USB-C*",
+   "voce": "Dedesubt: două Schuko, două USB-A și un USB-C.",
+   "pauza": 0.45,
+   "subtitlu": "Dedesubt: 2 Schuko, 2 USB-A și un USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c7e89d453046c5adca2545c009b45c91.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Cablu de 1,8 m,\n*ștecher european*",
+   "voce": "Cablul are un metru și optzeci, cu ștecher european. Merge pe noptieră, pe birou sau pe blatul din bucătărie.",
+   "pauza": 0.45,
+   "subtitlu": "Cablul are 1,8 m, cu ștecher european. Merge pe noptieră, pe birou sau pe blatul din bucătărie.",
+   "eticheta": "1,8 m",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_65e40fb40a6cc589c2f166ffceaaeab2.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "Qi cu capacul jos",
+     "2 Schuko + 3 USB",
+     "cablu 1,8 m"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite_cum",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #10: Încarci telefonul cu capacul lăsat jos",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uite cum încarci telefonul fără să ridici capacul. 🔌\nQi cu capacul jos · 2 Schuko + 3 USB · cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #noptiera #mobilieralb"
+  },
+  "instagram": {
+   "text": "Uite cum încarci telefonul fără să ridici capacul. 🔌\n✅ Qi cu capacul jos\n✅ 2 Schuko + 3 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #noptiera #mobilieralb"
+  },
+  "facebook": {
+   "text": "Uite cum încarci telefonul fără să ridici capacul. 🔌\n✅ Qi cu capacul jos\n✅ 2 Schuko + 3 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_1430_AKB10_CapaculRamaneJos\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #noptiera #mobilieralb"
+  },
+  "threads": {
+   "text": "Uite cum încarci telefonul fără să ridici capacul. 🔌\n✅ Qi cu capacul jos\n✅ 2 Schuko + 3 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Încarci telefonul cu capacul lăsat jos | ATOMKIT",
+   "descriere": "Uite cum încarci telefonul fără să ridici capacul. 🔌\n✅ Qi cu capacul jos\n✅ 2 Schuko + 3 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_1430_AKB10_CapaculRamaneJos\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Încarci telefonul cu capacul lăsat jos. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_1430_AKB10_CapaculRamaneJos"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Încarci telefonul cu capacul lăsat jos",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
