@@ -130,10 +130,10 @@ C[13] = dict(p="ARG", slug="PanouDeTreiMilimetri", hook="stiai_ca", titlu="Un pa
  sc=[("ARG", 0, "deschis", "Panoul are\n*doar 3 mm*", "Știai că panoul prizei ăsteia are doar trei milimetri?", "Știai că panoul prizei ăsteia are doar 3 mm?", None),
      ("ARG", 2, "inchis", "Corpul stă\n*sub blat*", "Corpul stă sub blat. Deasupra rămâne panoul din aliaj de aluminiu.", None, None),
      ("ARG", 3, "deschis", "Sub blat:\n*7 cm adâncime*", "Sub blat îți trebuie șapte centimetri liberi, pentru carcasa de jos.", "Sub blat îți trebuie 7 cm liberi, pentru carcasa de jos.", "70 mm"),
-     ("ARG", 5, "inchis", "Decupaj\n*225 × 106 mm*", "Decupajul are două sute douăzeci și cinci pe o sută șase milimetri. Măsoară înainte să tai.", "Decupajul are 225 × 106 mm. Măsoară înainte să tai.", None),
-     ("ARG", 7, "deschis", "Wireless 15 W\n*+ USB-C PD 20 W*", "Sus ai încărcare wireless de cincisprezece wați, un USB-C de douăzeci de wați, un USB-A și o priză Schuko.", "Sus ai încărcare wireless de 15 W, un USB-C de 20 W, un USB-A și o priză Schuko.", None),
+     ("ARG", 5, "inchis", "Măsori întâi,\n*tai după*", "Dimensiunile decupajului sunt în fișă. Măsoară de două ori, apoi tai.", None, None),
+     ("ARG", 7, "deschis", "Telefonul,\n*direct pe panou*", "Telefonul compatibil se încarcă direct pe panou, wireless. Priza și porturile USB stau ascunse până se deschide.", None, "15 W"),
      ("ARG", 0, "inchis", "Cablu de 1,8 m.\n*Apoi se ascunde.*", "Cablul are un metru și optzeci. Iar când n-ai nevoie de ea, se ascunde complet în blat.", "Cablul are 1,8 m. Iar când n-ai nevoie de ea, se ascunde complet în blat.", None)],
- fapte=["panou 3 mm", "decupaj 225 × 106 mm", "wireless 15 W"],
+ fapte=["panou 3 mm", "7 cm sub blat", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #prizaretractabila #montaj #birou")
 
 def compact(nr):
