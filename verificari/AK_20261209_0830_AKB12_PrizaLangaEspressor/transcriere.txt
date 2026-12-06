@@ -1,14 +1,16 @@
-[ 0.00- 2.64] Hai să-ți arăt priza care stă lângă espresor.
-    Hai(0.00,p=0.86) să(0.34,p=0.95) -ți(0.50,p=0.87) arăt(0.58,p=1.00) priza(0.82,p=0.99) care(1.16,p=0.99) stă(1.38,p=0.98) lângă(1.54,p=0.99) espresor.(1.82,p=0.74)
-[ 3.18- 6.42] Are un capac glisant, îl trage într-o parte și prizele apar.
-    Are(3.18,p=0.98) un(3.30,p=1.00) capac(3.56,p=0.97) glisant,(3.78,p=0.96) îl(4.52,p=0.99) trage(4.74,p=0.72) într(4.96,p=0.98) -o(5.16,p=0.97) parte(5.22,p=0.92) și(5.46,p=0.97) prizele(5.68,p=0.96) apar.(6.18,p=0.99)
-[ 7.18-10.20] Când nu le folosești, capacul le ferește de praf.
-    Când(7.18,p=0.98) nu(7.42,p=1.00) le(7.60,p=1.00) folosești,(7.76,p=0.99) capacul(8.44,p=0.99) le(8.76,p=0.99) ferește(8.92,p=0.85) de(9.24,p=1.00) praf.(9.50,p=0.99)
-[10.50-14.38] Ai două prize Shuko, cu o putere totală de 2400 W.
-    Ai(10.50,p=0.97) două(10.72,p=0.86) prize(11.04,p=0.99) Shuko,(11.32,p=0.73) cu(11.82,p=1.00) o(11.96,p=1.00) putere(12.10,p=1.00) totală(12.38,p=1.00) de(12.94,p=0.91) 2400(13.18,p=0.95) W.(14.08,p=0.56)
-[15.12-19.66] Cât se face cafeaua, telefonul compatibil se încarcă wireless, pe standard QI.
-    Cât(15.12,p=0.95) se(15.36,p=1.00) face(15.74,p=0.99) cafeaua,(15.74,p=0.89) telefonul(16.38,p=1.00) compatibil(16.78,p=0.97) se(17.34,p=0.99) încarcă(17.58,p=0.99) wireless,(18.00,p=0.81) pe(18.62,p=1.00) standard(18.82,p=0.91) QI.(19.22,p=0.58)
-[20.18-24.84] Ai și un port USB-C, două porturi USB-A și un cablu de 1,8 m.
-    Ai(20.18,p=0.97) și(20.34,p=0.98) un(20.54,p=0.96) port(20.70,p=0.99) USB(20.90,p=0.97) -C,(21.26,p=0.92) două(21.68,p=0.97) porturi(21.88,p=0.97) USB(22.28,p=0.98) -A(22.78,p=0.97) și(22.96,p=0.92) un(23.14,p=0.98) cablu(23.40,p=0.84) de(23.64,p=0.99) 1(23.82,p=0.57) ,8(23.98,p=0.47) m.(24.84,p=0.56)
-[25.70-28.38] Descoperă gamma AtomKit pe www.atentales.ro
-    Descoperă(25.70,p=0.94) gamma(26.22,p=0.46) AtomKit(26.44,p=0.75) pe(26.98,p=0.98) www(27.26,p=0.41) .atentales(27.54,p=0.73) .ro(27.74,p=0.98)
+[ 0.00- 2.70] Hai să-ți arăt priza care stă lângă espresor.
+    Hai(0.00,p=0.87) să(0.36,p=0.95) -ți(0.50,p=0.86) arăt(0.58,p=1.00) priza(0.80,p=0.99) care(1.16,p=0.99) stă(1.40,p=0.98) lângă(1.54,p=0.99) espresor.(1.82,p=0.75)
+[ 3.18- 4.60] Are un capac glisant.
+    Are(3.18,p=0.98) un(3.28,p=0.99) capac(3.58,p=0.97) glisant.(3.82,p=0.98)
+[ 5.06- 7.28] Capacul alunecă într-o parte și prizele apar.
+    Capacul(5.06,p=0.96) alunecă(5.46,p=0.95) într(5.96,p=0.98) -o(6.08,p=0.98) parte(6.12,p=0.84) și(6.38,p=0.96) prizele(6.58,p=0.96) apar.(7.04,p=0.99)
+[ 8.06-10.96] Când nu le folosești, capacul le fereste de praf.
+    Când(8.06,p=0.98) nu(8.30,p=1.00) le(8.46,p=1.00) folosești,(8.64,p=0.99) capacul(9.28,p=0.99) le(9.64,p=0.99) fereste(9.80,p=0.59) de(10.10,p=1.00) praf.(10.38,p=0.99)
+[11.40-15.56] Ai două prize Shuko, cu o putere totală de 2400 de wati.
+    Ai(11.40,p=0.97) două(11.60,p=0.84) prize(11.92,p=0.99) Shuko,(12.20,p=0.70) cu(12.66,p=1.00) o(12.84,p=1.00) putere(12.96,p=1.00) totală(13.28,p=1.00) de(13.84,p=0.92) 2400(14.04,p=0.93) de(14.94,p=0.38) wati.(15.14,p=0.42)
+[16.08-20.66] Cât se face cafeaua, telefonul compatibil se încarcă wireless, pe standard QI.
+    Cât(16.08,p=0.97) se(16.24,p=1.00) face(16.62,p=0.99) cafeaua,(16.62,p=0.90) telefonul(17.26,p=1.00) compatibil(17.70,p=0.97) se(18.22,p=0.99) încarcă(18.46,p=0.99) wireless,(18.86,p=0.84) pe(19.52,p=1.00) standard(19.68,p=0.92) QI.(20.10,p=0.58)
+[21.06-25.76] Ai și un port USB-C, două porturi USB-A și un cablu de un metru și 80.
+    Ai(21.06,p=0.97) și(21.22,p=0.98) un(21.40,p=0.96) port(21.58,p=1.00) USB(21.78,p=0.97) -C,(22.14,p=0.92) două(22.54,p=0.98) porturi(22.76,p=0.97) USB(23.16,p=0.98) -A(23.68,p=0.95) și(23.84,p=0.94) un(24.00,p=0.98) cablu(24.28,p=0.85) de(24.52,p=0.99) un(24.70,p=0.49) metru(24.84,p=0.72) și(25.16,p=0.98) 80.(25.32,p=0.59)
+[26.58-29.26] Descoperă gamma AtomKit pe atentales.ro
+    Descoperă(26.58,p=0.94) gamma(27.10,p=0.50) AtomKit(27.36,p=0.79) pe(27.86,p=0.97) atentales(28.12,p=0.59) .ro(28.62,p=0.99)
