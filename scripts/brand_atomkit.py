@@ -83,7 +83,7 @@ C[7] = dict(p="CAPAC3", slug="TreiPrizeSubCapac", hook="stiai_ca", titlu="Trei p
  tags="#prizaincorporabila #atomkit #birouacasa #organizarebirou #amenajare")
 C[8] = dict(p="W1", slug="TelefonCeasTableta", hook="vrei", titlu="Telefon, ceas și tabletă, din același loc",
  sc=[("W1", 0, "deschis", "Telefon, ceas,\n*tabletă?*", "Vrei să încarci telefonul, ceasul și tableta din același loc?", None, None),
-     ("W1", 1, "inchis", "Telefonul:\n*îl așezi deasupra*", "Telefonul compatibil îl așezi pe zona dedicată. Fără niciun cablu.", None, "wireless"),
+     ("W1", 1, "inchis", "Telefonul:\n*îl așezi deasupra*", "Telefonul compatibil stă pe zona dedicată și se încarcă. Fără niciun cablu.", None, "wireless"),
      ("W1", 2, "deschis", "Ceasul și tableta:\n*2 porturi USB-A*", "Pentru ceasul inteligent și tabletă ai două porturi USB-A.", "Pentru ceasul inteligent și tabletă ai 2 porturi USB-A.", None),
      ("W1", 6, "inchis", "Plus o priză\n*Schuko*", "Mai rămâne o priză Schuko, pentru veioză sau pentru laptop.", None, "16 A"),
      ("W1", 0, "inchis", "Lemn, PAL\n*sau MDF*", "Se montează în lemn, PAL sau MDF. În noptieră, în comodă sau în masa de lucru.", None, None)],
