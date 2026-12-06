@@ -1,0 +1,162 @@
+{
+ "id": "AK_20261210_2030_AKB17_TreiPrizeInInsula",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #17: Trei prize pentru insula din bucătărie",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
+  "fapte_din_fisa": [
+   "3 prize, 16 A",
+   "USB-C + USB-A, 18 W",
+   "capac de protecție"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Trei prize\n*pentru insulă*",
+   "voce": "Avem trei prize pentru insula din bucătărie.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Tableta cu rețeta,\n*la îndemână*",
+   "voce": "Tableta cu rețeta stă lângă tine, conectată la portul USB.",
+   "pauza": 0.45,
+   "eticheta": "USB",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4101cb7059248adfbd9befcb4fa49a6a.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Pentru aparate\n*și electrocasnice mici*",
+   "voce": "Cele trei prize sunt pentru aparate electrice și electrocasnice mici.",
+   "pauza": 0.45,
+   "subtitlu": "Cele 3 prize sunt pentru aparate electrice și electrocasnice mici.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-C + USB-A\n*încărcare de 18 W*",
+   "voce": "Telefonul se încarcă rapid, cu optsprezece wați, pe USB-C sau USB-A.",
+   "pauza": 0.45,
+   "subtitlu": "Telefonul se încarcă rapid, cu 18 W, pe USB-C sau USB-A.",
+   "eticheta": "18 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4ddfc16eb13591e2472fe1ff2c14606d.jpg?v=1795130327"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Gata gătitul?\n*Capacul la loc.*",
+   "voce": "Gata gătitul? Capacul se lasă la loc, peste prize.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "16 A,\n*protecție pentru copii*",
+   "voce": "Are curent nominal de șaisprezece amperi și protecție pentru copii. Manualul de instalare e în cutie.",
+   "pauza": 0.45,
+   "subtitlu": "Are curent nominal de 16 A și protecție pentru copii. Manualul de instalare e în cutie.",
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize, 16 A",
+     "USB-C + USB-A, 18 W",
+     "capac de protecție"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #17: Trei prize pentru insula din bucătărie",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem trei prize pentru insula din bucătărie. 🔌\n3 prize, 16 A · USB-C + USB-A, 18 W · capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #insulabucatarie #bucatarie #organizarebucatarie"
+  },
+  "instagram": {
+   "text": "Avem trei prize pentru insula din bucătărie. 🔌\n✅ 3 prize, 16 A\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #insulabucatarie #bucatarie #organizarebucatarie"
+  },
+  "facebook": {
+   "text": "Avem trei prize pentru insula din bucătărie. 🔌\n✅ 3 prize, 16 A\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_2030_AKB17_TreiPrizeInInsula\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #insulabucatarie #bucatarie #organizarebucatarie"
+  },
+  "threads": {
+   "text": "Avem trei prize pentru insula din bucătărie. 🔌\n✅ 3 prize, 16 A\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Trei prize pentru insula din bucătărie | ATOMKIT",
+   "descriere": "Avem trei prize pentru insula din bucătărie. 🔌\n✅ 3 prize, 16 A\n✅ USB-C + USB-A, 18 W\n✅ capac de protecție\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_2030_AKB17_TreiPrizeInInsula\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Trei prize pentru insula din bucătărie. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_2030_AKB17_TreiPrizeInInsula"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Trei prize pentru insula din bucătărie",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
