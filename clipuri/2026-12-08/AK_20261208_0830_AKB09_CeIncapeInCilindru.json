@@ -1,0 +1,150 @@
+{
+ "id": "AK_20261208_0830_AKB09_CeIncapeInCilindru",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #9: Ce încape într-un singur cilindru",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "fapte_din_fisa": [
+   "3 prize, 2500 W",
+   "USB-A + USB-C",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-08",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce încape\n*într-un cilindru?*",
+   "voce": "Hai să vedem ce încape într-un singur cilindru.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Trei prize\n*până la 2500 W*",
+   "voce": "Trei prize, pentru aparate de până la două mii cinci sute de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Trei prize, pentru aparate de până la 2500 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-A 12 W\n*+ USB-C*",
+   "voce": "Un port USB-A de doisprezece wați și un port USB-C.",
+   "pauza": 0.45,
+   "subtitlu": "Un port USB-A de 12 W și un port USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_36ff1bd3476b64aa89344e5d0ec194d3.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Și încărcare\n*wireless 15 W*",
+   "voce": "Și încarci telefonul wireless, cu cincisprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Și încarci telefonul wireless, cu 15 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7e215094eb9a5a2b063d96d14f0f29e6.jpg?v=1795130131"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Aluminiu și ABS,\n*cablu de 1,5 m*",
+   "voce": "Corpul e din aluminiu și ABS. Cablul are un metru și jumătate. Când termini, cilindrul coboară în blat.",
+   "pauza": 0.45,
+   "subtitlu": "Corpul e din aluminiu și ABS. Cablul are 1,5 m. Când termini, cilindrul coboară în blat.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b910e057333a5b5d7f0bef898189a1e.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize, 2500 W",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #9: Ce încape într-un singur cilindru",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem ce încape într-un singur cilindru. 🔌\n3 prize, 2500 W · USB-A + USB-C · wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie"
+  },
+  "instagram": {
+   "text": "Hai să vedem ce încape într-un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie"
+  },
+  "facebook": {
+   "text": "Hai să vedem ce încape într-un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_0830_AKB09_CeIncapeInCilindru\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie"
+  },
+  "threads": {
+   "text": "Hai să vedem ce încape într-un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce încape într-un singur cilindru | ATOMKIT",
+   "descriere": "Hai să vedem ce încape într-un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_0830_AKB09_CeIncapeInCilindru\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce încape într-un singur cilindru. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_0830_AKB09_CeIncapeInCilindru"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce încape într-un singur cilindru",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
