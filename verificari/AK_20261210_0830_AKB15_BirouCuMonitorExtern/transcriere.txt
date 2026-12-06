@@ -1,14 +1,14 @@
-[ 0.00- 3.10] Hai să vedem ce-i trebuie unui birou cu monitor extern.
-    Hai(0.00,p=0.75) să(0.36,p=0.97) vedem(0.56,p=1.00) ce(0.84,p=1.00) -i(1.00,p=0.85) trebuie(1.14,p=1.00) unui(1.48,p=0.85) birou(1.82,p=0.86) cu(2.06,p=1.00) monitor(2.26,p=0.99) extern.(2.58,p=0.99)
-[ 4.04- 6.52] Un port HDMI pentru monitor, direct din blat.
-    Un(4.04,p=0.95) port(4.14,p=0.99) HDMI(4.38,p=0.99) pentru(4.88,p=0.71) monitor,(5.30,p=1.00) direct(6.00,p=0.99) din(6.10,p=1.00) blat.(6.30,p=0.93)
-[ 7.34-10.22] Un port LAN ca laptopul să aibă internet prin cablu.
-    Un(7.34,p=0.99) port(7.50,p=1.00) LAN(7.78,p=0.99) ca(8.10,p=0.71) laptopul(8.30,p=0.96) să(8.78,p=0.99) aibă(8.88,p=0.99) internet(9.14,p=0.77) prin(9.50,p=0.99) cablu.(9.72,p=0.78)
-[10.94-15.54] Două prize Shuko pentru laptop și lampă, plus USB-A și USB-C pentru telefon.
-    Două(10.94,p=0.94) prize(11.22,p=0.92) Shuko(11.50,p=0.72) pentru(11.84,p=0.99) laptop(12.16,p=0.98) și(12.52,p=0.99) lampă,(12.70,p=0.99) plus(13.30,p=0.99) USB(13.50,p=0.84) -A(13.94,p=0.90) și(14.10,p=0.98) USB(14.22,p=1.00) -C(14.60,p=1.00) pentru(14.78,p=1.00) telefon.(15.08,p=1.00)
-[16.38-19.02] Seara apeși capacul iar modul îl dispare în blat.
-    Seara(16.38,p=0.78) apeși(16.64,p=0.94) capacul(17.04,p=0.99) iar(17.42,p=0.78) modul(17.64,p=0.98) îl(17.98,p=0.77) dispare(18.22,p=0.94) în(18.56,p=0.99) blat.(18.80,p=0.99)
-[19.52-21.02] Cablul are 1.80 m.
-    Cablul(19.52,p=0.92) are(19.88,p=1.00) 1(20.00,p=0.74) .80(20.24,p=0.47) m.(21.02,p=0.46)
-[21.94-24.60] Descoperă gamma AtomKit pe www.atentales.ro
-    Descoperă(21.94,p=0.92) gamma(22.48,p=0.60) AtomKit(22.72,p=0.78) pe(23.26,p=0.99) www(23.48,p=0.50) .atentales(23.48,p=0.75) .ro(24.00,p=0.99)
+[ 0.00- 2.68] Hai să vedem ce trebuie la un birou cu monitor extern.
+    Hai(0.00,p=0.79) să(0.32,p=0.94) vedem(0.48,p=1.00) ce(0.72,p=0.99) trebuie(0.88,p=1.00) la(1.14,p=0.99) un(1.28,p=0.98) birou(1.46,p=0.91) cu(1.70,p=0.99) monitor(1.86,p=0.98) extern.(2.20,p=1.00)
+[ 3.58- 6.06] Un port HDMI pentru monitor, direct din blat.
+    Un(3.58,p=0.96) port(3.68,p=0.98) HDMI(3.90,p=0.98) pentru(4.40,p=0.78) monitor,(4.82,p=1.00) direct(5.52,p=0.99) din(5.64,p=1.00) blat.(5.84,p=0.92)
+[ 6.86- 9.68] Un port LAN ca laptopul să aibă internet prin cablu.
+    Un(6.86,p=0.99) port(7.04,p=1.00) LAN(7.32,p=0.99) ca(7.62,p=0.70) laptopul(7.82,p=0.97) să(8.32,p=0.99) aibă(8.42,p=0.99) internet(8.68,p=0.71) prin(9.02,p=0.99) cablu.(9.26,p=0.79)
+[10.48-15.06] Două prize Shuko pentru laptop și lampă, plus USB-A și USB-C pentru telefon.
+    Două(10.48,p=0.95) prize(10.72,p=0.89) Shuko(11.04,p=0.74) pentru(11.38,p=0.99) laptop(11.70,p=0.98) și(12.06,p=0.99) lampă,(12.22,p=0.99) plus(12.84,p=0.98) USB(13.02,p=0.86) -A(13.50,p=0.92) și(13.64,p=0.98) USB(13.76,p=1.00) -C(14.14,p=1.00) pentru(14.32,p=1.00) telefon.(14.60,p=1.00)
+[15.90-18.32] Seara apeși capacul, iar priza dispare în blat.
+    Seara(15.90,p=0.95) apeși(16.14,p=0.94) capacul,(16.50,p=0.98) iar(17.14,p=1.00) priza(17.34,p=0.99) dispare(17.58,p=0.92) în(17.96,p=0.99) blat.(18.14,p=0.99)
+[18.72-20.16] Cablul are 1.80 m.
+    Cablul(18.72,p=0.94) are(19.06,p=0.99) 1(19.16,p=0.65) .80(19.38,p=0.44) m.(20.16,p=0.49)
+[21.08-23.74] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(21.08,p=0.91) gamma(21.60,p=0.59) AtomKit(21.84,p=0.77) pe(22.36,p=0.99) www(22.58,p=0.49) .atentales(22.58,p=0.73) .ro(23.10,p=0.97)
