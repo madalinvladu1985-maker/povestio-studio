@@ -1,0 +1,160 @@
+{
+ "id": "AK_20261209_0830_AKB12_PrizaLangaEspressor",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #12: Priza de lângă espressor",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+  "fapte_din_fisa": [
+   "capac glisant",
+   "2 Schuko, 2400 W",
+   "wireless Qi"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-09",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Priza de lângă\n*espressor*",
+   "voce": "Hai să-ți arăt priza care stă lângă espressor.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Capac\n*glisant*",
+   "voce": "Are un capac glisant. Îl tragi într-o parte și prizele apar.",
+   "pauza": 0.45,
+   "eticheta": "glisant",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_20ffbca4dbb80a000fa3849620715d16.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ferite\n*de praf*",
+   "voce": "Când nu le folosești, capacul le ferește de praf.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "2 Schuko\n*2400 W în total*",
+   "voce": "Ai două prize Schuko, cu o putere totală de două mii patru sute de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Ai 2 prize Schuko, cu o putere totală de 2400 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6976d07832c23e907a685f0eb48d8945.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Telefonul\n*pe zona Qi*",
+   "voce": "Cât se face cafeaua, telefonul compatibil se încarcă wireless, pe standard Qi.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-C + 2 USB-A,\n*cablu de 1,8 m*",
+   "voce": "Ai și un port USB-C, două porturi USB-A și un cablu de un metru și optzeci.",
+   "pauza": 0.45,
+   "subtitlu": "Ai și un port USB-C, 2 porturi USB-A și un cablu de 1,8 m.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_20ffbca4dbb80a000fa3849620715d16.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "capac glisant",
+     "2 Schuko, 2400 W",
+     "wireless Qi"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #12: Priza de lângă espressor",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt priza care stă lângă espressor. 🔌\ncapac glisant · 2 Schuko, 2400 W · wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #espressor #organizarebucatarie"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt priza care stă lângă espressor. 🔌\n✅ capac glisant\n✅ 2 Schuko, 2400 W\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #espressor #organizarebucatarie"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt priza care stă lângă espressor. 🔌\n✅ capac glisant\n✅ 2 Schuko, 2400 W\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261209_0830_AKB12_PrizaLangaEspressor\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #espressor #organizarebucatarie"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt priza care stă lângă espressor. 🔌\n✅ capac glisant\n✅ 2 Schuko, 2400 W\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza de lângă espressor | ATOMKIT",
+   "descriere": "Hai să-ți arăt priza care stă lângă espressor. 🔌\n✅ capac glisant\n✅ 2 Schuko, 2400 W\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261209_0830_AKB12_PrizaLangaEspressor\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza de lângă espressor. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261209_0830_AKB12_PrizaLangaEspressor"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Priza de lângă espressor",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
