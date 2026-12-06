@@ -1,20 +1,18 @@
-[ 0.00- 3.00] Știai că panoul prizei ăstei are doar 3 milimetri?
-    Știai(0.00,p=0.87) că(0.46,p=0.99) panoul(0.58,p=0.91) prizei(0.98,p=0.91) ăstei(1.40,p=0.92) are(1.72,p=0.99) doar(1.86,p=1.00) 3(2.16,p=0.93) milimetri?(2.40,p=0.82)
-[ 3.80- 4.94] Corpul stă sub blat.
-    Corpul(3.80,p=0.96) stă(4.26,p=0.98) sub(4.40,p=0.98) blat.(4.66,p=0.96)
-[ 5.42- 8.22] Deasupra rămâne panoul din aliaj de aluminiu.
-    Deasupra(5.42,p=0.99) rămâne(5.86,p=0.98) panoul(6.16,p=0.95) din(6.58,p=0.99) aliaj(6.78,p=0.89) de(7.12,p=0.99) aluminiu.(7.30,p=0.92)
+[ 0.00- 3.02] Știai că panoul acestei prize are doar 3 milimetri?
+    Știai(0.00,p=0.93) că(0.44,p=0.99) panoul(0.58,p=0.90) acestei(0.94,p=0.99) prize(1.46,p=0.99) are(1.66,p=0.99) doar(1.86,p=1.00) 3(2.16,p=0.95) milimetri?(2.44,p=0.76)
+[ 3.80- 4.88] Corpul stă sub blat.
+    Corpul(3.80,p=0.96) stă(4.26,p=0.99) sub(4.40,p=0.98) blat.(4.66,p=0.97)
+[ 5.42- 8.18] Deasupra rămâne panoul din aliaj de aluminiu.
+    Deasupra(5.42,p=0.99) rămâne(5.86,p=0.98) panoul(6.16,p=0.95) din(6.56,p=1.00) aliaj(6.78,p=0.90) de(7.12,p=1.00) aluminiu.(7.30,p=0.90)
 [ 8.52-12.48] Sub blat îți trebuie 7 centimetri liberi pentru carcasa de jos.
-    Sub(8.52,p=0.95) blat(8.74,p=1.00) îți(9.02,p=0.86) trebuie(9.28,p=1.00) 7(9.64,p=0.89) centimetri(10.02,p=0.70) liberi(10.66,p=0.92) pentru(11.20,p=0.83) carcasa(11.50,p=0.93) de(11.94,p=1.00) jos.(12.18,p=0.99)
-[13.30-15.72] Dimensiunile decupajului sunt în fișă.
-    Dimensiunile(13.30,p=0.99) decupajului(13.94,p=0.95) sunt(14.58,p=1.00) în(14.80,p=0.99) fișă.(15.04,p=0.96)
-[15.90-17.58] Măsoară de două ori, apoi tai.
-    Măsoară(15.90,p=0.99) de(16.32,p=0.99) două(16.54,p=0.81) ori,(16.70,p=1.00) apoi(17.00,p=1.00) tai.(17.36,p=0.89)
-[18.36-21.44] Telefonul compatibil se încarcă direct pe panou wireless.
-    Telefonul(18.36,p=0.99) compatibil(18.94,p=0.98) se(19.40,p=1.00) încarcă(19.60,p=0.99) direct(20.00,p=0.99) pe(20.24,p=1.00) panou(20.44,p=0.71) wireless.(20.88,p=0.55)
-[21.84-25.00] Priza și porturile USB stau ascunse până se deschide.
-    Priza(21.84,p=0.86) și(22.14,p=0.98) porturile(22.30,p=0.98) USB(22.80,p=0.96) stau(23.28,p=0.99) ascunse(23.60,p=0.95) până(24.12,p=0.98) se(24.34,p=1.00) deschide.(24.58,p=0.99)
-[25.66-30.94] Cablul are 1,8 metri, iar când n-ai nevoie de ea, se ascunde complet în blat.
-    Cablul(25.66,p=0.76) are(26.20,p=0.99) 1(26.36,p=0.69) ,8(26.64,p=0.46) metri,(27.46,p=0.46) iar(27.94,p=0.98) când(28.16,p=0.60) n(28.40,p=0.93) -ai(28.50,p=1.00) nevoie(28.58,p=1.00) de(28.98,p=1.00) ea,(29.16,p=1.00) se(29.56,p=0.99) ascunde(29.62,p=0.97) complet(30.02,p=1.00) în(30.44,p=0.92) blat.(30.70,p=0.93)
-[31.80-34.32] Descoperă gamma AtomKit pe www.atentales.ro
-    Descoperă(31.80,p=0.94) gamma(32.24,p=0.70) AtomKit(32.48,p=0.77) pe(32.96,p=0.99) www(33.20,p=0.50) .atentales(33.20,p=0.76) .ro(33.72,p=0.99)
+    Sub(8.52,p=0.94) blat(8.74,p=1.00) îți(9.00,p=0.80) trebuie(9.28,p=1.00) 7(9.64,p=0.92) centimetri(10.02,p=0.72) liberi(10.66,p=0.94) pentru(11.20,p=0.80) carcasa(11.52,p=0.92) de(11.94,p=1.00) jos.(12.18,p=0.99)
+[13.24-16.26] Telefonul compatibil se încarcă direct pe panou wireless.
+    Telefonul(13.24,p=0.99) compatibil(13.76,p=0.98) se(14.20,p=0.99) încarcă(14.42,p=0.99) direct(14.82,p=0.99) pe(15.04,p=1.00) panou(15.28,p=0.79) wireless.(15.68,p=0.67)
+[16.64-19.88] Priza și porturile USB stau ascunse până se deschide.
+    Priza(16.64,p=0.94) și(16.96,p=0.98) porturile(17.12,p=0.99) USB(17.62,p=0.97) stau(18.08,p=0.99) ascunse(18.42,p=0.95) până(18.94,p=0.98) se(19.16,p=1.00) deschide.(19.38,p=0.99)
+[20.64-22.16] Cablul are 1.80 m.
+    Cablul(20.64,p=0.92) are(20.98,p=0.99) 1(21.10,p=0.76) .80(21.32,p=0.39) m.(22.16,p=0.54)
+[22.64-24.86] Apoi priza se ascunde complet în blat.
+    Apoi(22.64,p=1.00) priza(23.06,p=1.00) se(23.38,p=0.99) ascunde(23.56,p=0.96) complet(23.88,p=1.00) în(24.34,p=0.99) blat.(24.62,p=1.00)
+[25.64-28.24] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(25.64,p=0.91) gama(26.10,p=0.67) AtomKit(26.36,p=0.77) pe(26.88,p=0.99) www(27.14,p=0.47) .atentales(27.38,p=0.74) .ro(27.60,p=0.99)
