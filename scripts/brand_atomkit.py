@@ -145,11 +145,11 @@ C[14] = dict(p="Z", slug="TreiLaptopuriLaMasa", hook="vrei", titlu="Trei laptopu
  fapte=["3 prize", "USB-A + USB-C", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #masadeconferinta #birou #prizapopup")
 C[15] = dict(p="HDMI", slug="BirouCuMonitorExtern", hook="hai_sa_vedem", titlu="Ce îi trebuie unui birou cu monitor extern",
- sc=[("HDMI", 0, "deschis", "Birou cu\n*monitor extern?*", "Hai să vedem ce îi trebuie unui birou cu monitor extern.", None, None),
+ sc=[("HDMI", 0, "deschis", "Birou cu\n*monitor extern?*", "Hai să vedem ce trebuie la un birou cu monitor extern.", None, None),
      ("HDMI", 3, "inchis", "HDMI\n*direct din blat*", "Un port HDMI, pentru monitor, direct din blat.", None, "HDMI"),
      ("HDMI", 4, "inchis", "Internet\n*prin cablu*", "Un port LAN, ca laptopul să aibă internet prin cablu.", None, "LAN"),
      ("HDMI", 0, "deschis", "2 Schuko\n*+ USB-A + USB-C*", "Două prize Schuko, pentru laptop și lampă. Plus USB-A și USB-C, pentru telefon.", "2 prize Schuko, pentru laptop și lampă. Plus USB-A și USB-C, pentru telefon.", None),
-     ("HDMI", 2, "deschis", "Seara,\n*dispare în blat*", "Seara apeși capacul, iar modulul dispare în blat. Cablul are un metru și optzeci.", "Seara apeși capacul, iar modulul dispare în blat. Cablul are 1,8 m.", "1,8 m")],
+     ("HDMI", 2, "deschis", "Seara,\n*dispare în blat*", "Seara apeși capacul, iar priza dispare în blat. Cablul are un metru și optzeci.", "Seara apeși capacul, iar priza dispare în blat. Cablul are 1,8 m.", "1,8 m")],
  fapte=["HDMI + LAN", "2 Schuko + 2 USB", "cablu 1,8 m"],
  tags="#prizaincorporabila #atomkit #birouacasa #monitor #hdmi")
 
