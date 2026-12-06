@@ -1,16 +1,16 @@
-[ 0.00- 2.36] Hai să vedem ce încapă într-un singur cilindru.
-    Hai(0.00,p=0.78) să(0.30,p=0.91) vedem(0.46,p=1.00) ce(0.72,p=0.99) încapă(0.84,p=0.52) într(1.30,p=0.95) -un(1.42,p=1.00) singur(1.52,p=0.99) cilindru.(1.88,p=0.98)
-[ 3.22- 6.52] 3 prize pentru aparate de până la 2500 W.
-    3(3.22,p=0.50) prize(3.40,p=0.96) pentru(3.80,p=0.98) aparate(4.14,p=0.92) de(4.56,p=1.00) până(4.74,p=0.98) la(4.90,p=1.00) 2500(5.28,p=0.93) W.(5.78,p=0.32)
-[ 7.42-10.90] Un port USB-A de 12 W și un port USB-C.
-    Un(7.42,p=0.79) port(7.56,p=0.98) USB(7.78,p=0.96) -A(8.04,p=0.87) de(8.26,p=0.97) 12(8.42,p=0.99) W(8.96,p=0.93) și(9.20,p=0.94) un(9.40,p=0.97) port(9.54,p=1.00) USB(9.76,p=1.00) -C.(10.12,p=0.99)
-[11.10-14.08] Și încarci telefonul wireless cu 15 W.
-    Și(11.10,p=0.97) încarci(11.32,p=0.97) telefonul(11.66,p=1.00) wireless(12.24,p=0.81) cu(12.70,p=0.82) 15(12.94,p=0.98) W.(13.48,p=0.98)
-[14.92-16.72] Corpul e din aluminiu și ABS.
-    Corpul(14.92,p=0.97) e(15.32,p=0.93) din(15.42,p=0.99) aluminiu(15.64,p=0.81) și(16.12,p=0.99) ABS.(16.30,p=0.89)
-[17.38-18.66] Cablul are 1,5 m.
-    Cablul(17.38,p=0.87) are(17.76,p=0.99) 1(17.90,p=0.75) ,5(18.14,p=0.72) m.(18.66,p=0.73)
-[19.42-21.66] Când termin, cilindrul coboară în blat.
-    Când(19.42,p=0.93) termin,(19.70,p=0.94) cilindrul(20.38,p=0.99) coboară(20.78,p=1.00) în(21.30,p=0.99) blat.(21.46,p=0.94)
-[22.48-25.06] Descoperă gamma AtomKit pe www.atentales.ro
-    Descoperă(22.48,p=0.92) gamma(22.94,p=0.57) AtomKit(23.16,p=0.74) pe(23.72,p=0.99) www(23.98,p=0.51) .atentales(24.22,p=0.77) .ro(24.46,p=0.99)
+[ 0.00- 2.78] Hai să vedem ce ascunde un singur cilindru.
+    Hai(0.00,p=0.77) să(0.30,p=0.92) vedem(0.48,p=1.00) ce(0.72,p=0.99) ascunde(0.90,p=0.96) un(1.26,p=0.99) singur(1.50,p=0.99) cilindru.(1.78,p=0.99)
+[ 3.14- 6.88] Trei prize pentru aparate de până la 2500 de wati.
+    Trei(3.14,p=0.68) prize(3.40,p=0.98) pentru(3.72,p=0.98) aparate(4.02,p=0.75) de(4.48,p=1.00) până(4.64,p=0.98) la(4.82,p=1.00) 2500(5.18,p=0.90) de(5.82,p=0.44) wati.(6.28,p=0.50)
+[ 7.40-10.78] Un port USB-A de 12 W și un port USB-C.
+    Un(7.40,p=0.98) port(7.46,p=0.98) USB(7.68,p=0.96) -A(7.96,p=0.86) de(8.20,p=0.97) 12(8.32,p=0.98) W(8.86,p=0.36) și(9.10,p=0.62) un(9.28,p=0.98) port(9.46,p=1.00) USB(9.66,p=1.00) -C.(9.96,p=0.99)
+[11.02-13.96] Și încarci telefonul wireless cu 15 W.
+    Și(11.02,p=0.97) încarci(11.22,p=0.97) telefonul(11.58,p=1.00) wireless(12.16,p=0.88) cu(12.62,p=0.78) 15(12.84,p=0.99) W.(13.36,p=0.92)
+[14.80-16.40] Corpul e din aluminiu și ABS.
+    Corpul(14.80,p=0.97) e(15.16,p=0.93) din(15.24,p=0.99) aluminiu(15.44,p=0.80) și(15.88,p=0.98) ABS.(16.06,p=0.77)
+[16.96-18.18] Cablul are 1,5 m.
+    Cablul(16.96,p=0.90) are(17.32,p=1.00) 1(17.44,p=0.72) ,5(17.62,p=0.71) m.(18.18,p=0.68)
+[18.80-21.14] Apoi cilindrul coboară la loc, în blat.
+    Apoi(18.80,p=1.00) cilindrul(19.18,p=0.95) coboară(19.72,p=0.99) la(20.18,p=1.00) loc,(20.34,p=1.00) în(20.74,p=0.99) blat.(20.94,p=0.93)
+[22.02-24.58] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(22.02,p=0.92) gamma(22.48,p=0.52) AtomKit(22.72,p=0.71) pe(23.24,p=0.99) www(23.48,p=0.46) .atentales(23.48,p=0.77) .ro(24.00,p=0.99)
