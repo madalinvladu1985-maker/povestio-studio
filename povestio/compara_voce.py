@@ -30,7 +30,7 @@ def _norm(w: str) -> str:
 NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "cinci", "6": "sase", "7": "sapte",
           "8": "opt", "9": "noua", "10": "zece", "12": "doisprezece", "14": "paisprezece", "15": "cincisprezece",
           "18": "optsprezece", "20": "douazeci", "24": "douazecisipatru", "30": "treizeci", "36": "treizecisisase", "40": "patruzeci", "45": "patruzecisicinci", "60": "saizeci", "61": "saizecisiunu",
-          "48": "patruzecisiopt", "70": "saptezeci", "100": "suta"}
+          "48": "patruzecisiopt", "70": "saptezeci", "80": "optzeci", "100": "suta"}
 
 
 # numere rostite în mai multe cuvinte (textul e scris în litere; Whisper pune cifre)
