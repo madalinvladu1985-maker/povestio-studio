@@ -12,7 +12,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from campanie_atomkit import H as _H, OK as _OK, VOCE, SET, CTA_VOCE, REPO
 
 H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c")
-OK = dict(_OK, QR=[0, 1, 2, 3, 4, 5, 6, 7])  # planșa verificată 05.12: textele corespund fișei
+OK = dict(_OK, QR=[0, 1, 2, 3, 4, 5, 6, 7],  # planșa verificată 05.12: textele corespund fișei
+          ONE=[0, 3, 4])  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
 PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
 SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
@@ -108,13 +109,12 @@ C[10] = dict(p="QIA", slug="CapaculRamaneJos", hook="uite_cum", titlu="Încarci 
  tags="#prizaincorporabila #atomkit #incarcarewireless #noptiera #mobilieralb")
 C[11] = dict(p="ONE", slug="BlatGrosSauSubtire", hook="avem", titlu="Priza pentru blat gros sau subțire",
  sc=[("ONE", 0, "deschis", "Blat gros\n*sau subțire?*", "Avem o priză care intră și în blat gros, și în blat subțire.", None, None),
-     ("ONE", 3, "inchis", "Grosimea blatului:\n*8–60 mm*", "ATOMKIT One se montează în blaturi de la opt până la șaizeci de milimetri.", "ATOMKIT One se montează în blaturi de la 8 până la 60 mm.", "8–60 mm"),
-     ("ONE", 5, "deschis", "O gaură rotundă\n*+ inelul de prindere*", "Îți trebuie o gaură rotundă de o sută douăzeci și cinci de milimetri. Inelul de prindere e în pachet.", "Îți trebuie o gaură rotundă de 125 mm. Inelul de prindere e în pachet.", None),
-     ("ONE", 2, "inchis", "USB: 5 / 9 / 12 V\n*până la 18 W*", "Porturile USB lucrează pe cinci, nouă sau doisprezece volți. Până la optsprezece wați.", "Porturile USB lucrează pe 5, 9 sau 12 V. Până la 18 W.", None),
-     ("ONE", 0, "inchis", "Cablu de 1,5 m.\n*Apoi dispare.*", "Cablul are un metru și jumătate. Iar când nu-ți mai trebuie, priza se retrage complet în blat.", "Cablul are 1,5 m. Iar când nu-ți mai trebuie, priza se retrage complet în blat.", None)],
+     ("ONE", 4, "inchis", "Grosimea blatului:\n*8–60 mm*", "ATOMKIT One se montează în blaturi de la opt până la șaizeci de milimetri.", "ATOMKIT One se montează în blaturi de la 8 până la 60 mm.", "8–60 mm"),
+     ("ONE", 3, "deschis", "O gaură rotundă\n*+ inelul de prindere*", "Îți trebuie o gaură rotundă de o sută douăzeci și cinci de milimetri. Inelul de prindere e în pachet.", "Îți trebuie o gaură rotundă de 125 mm. Inelul de prindere e în pachet.", None),
+     ("ONE", 0, "inchis", "USB: 5 / 9 / 12 V\n*până la 18 W*", "Porturile USB lucrează pe cinci, nouă sau doisprezece volți. Până la optsprezece wați.", "Porturile USB lucrează pe 5, 9 sau 12 V. Până la 18 W.", None),
+     ("ONE", 4, "deschis", "Cablu de 1,5 m.\n*Apoi dispare.*", "Cablul are un metru și jumătate. Iar când nu-ți mai trebuie, priza se retrage complet în blat.", "Cablul are 1,5 m. Iar când nu-ți mai trebuie, priza se retrage complet în blat.", None)],
  fapte=["blat 8–60 mm", "gaură 125 mm", "USB până la 18 W"],
  tags="#prizaincorporabila #atomkit #blatbucatarie #prizaretractabila #amenajare")
-
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
