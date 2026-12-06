@@ -1,0 +1,163 @@
+{
+ "id": "AK_20261210_1430_AKB16_SaseConexiuniOBanda",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #16: Șase conexiuni într-o singură bandă",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
+  "fapte_din_fisa": [
+   "corp aprox. 26,5 cm",
+   "2 Schuko + 3 USB",
+   "wireless Qi"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Șase conexiuni,\n*o singură bandă*",
+   "voce": "Uite cum stau șase conexiuni într-o singură bandă.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Corpul:\n*aprox. 26,5 cm*",
+   "voce": "Corpul are în jur de douăzeci și șase de centimetri și jumătate.",
+   "pauza": 0.45,
+   "subtitlu": "Corpul are în jur de 26,5 cm.",
+   "eticheta": "26,5 cm",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ffdf9e3ac795371a8f7afdd7aade6dd5.jpg?v=1795130127"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2 Schuko\n*laptop + monitor*",
+   "voce": "Două prize Schuko: una pentru laptop, una pentru monitor.",
+   "pauza": 0.45,
+   "subtitlu": "2 prize Schuko: una pentru laptop, una pentru monitor.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_86f4b02010bc5085dc4e33572dc0ab18.jpg?v=1795130127"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Telefonul\n*pe cercul Qi*",
+   "voce": "Telefonul compatibil îl pui pe cerc și se încarcă wireless.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b9b555472a61fe20c4d591f888690b8.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2 USB-A\n*+ 1 USB-C*",
+   "voce": "Căștile și ceasul au două porturi USB-A și unul USB-C.",
+   "pauza": 0.45,
+   "subtitlu": "Căștile și ceasul au 2 porturi USB-A și unul USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2727f1547329abe29684c13bb933b01c.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Seara,\n*doar cercul se vede*",
+   "voce": "Seara pui capacul jos. La vedere rămâne doar cercul de încărcare. Cablul are un metru și optzeci.",
+   "pauza": 0.45,
+   "subtitlu": "Seara pui capacul jos. La vedere rămâne doar cercul de încărcare. Cablul are 1,8 m.",
+   "eticheta": "1,8 m",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_73fc6917ef3dbb6b17de23572bab8a07.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "corp aprox. 26,5 cm",
+     "2 Schuko + 3 USB",
+     "wireless Qi"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite_cum",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #16: Șase conexiuni într-o singură bandă",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uite cum stau șase conexiuni într-o singură bandă. 🔌\ncorp aprox. 26,5 cm · 2 Schuko + 3 USB · wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #incarcarewireless #setupbirou"
+  },
+  "instagram": {
+   "text": "Uite cum stau șase conexiuni într-o singură bandă. 🔌\n✅ corp aprox. 26,5 cm\n✅ 2 Schuko + 3 USB\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #incarcarewireless #setupbirou"
+  },
+  "facebook": {
+   "text": "Uite cum stau șase conexiuni într-o singură bandă. 🔌\n✅ corp aprox. 26,5 cm\n✅ 2 Schuko + 3 USB\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_1430_AKB16_SaseConexiuniOBanda\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #incarcarewireless #setupbirou"
+  },
+  "threads": {
+   "text": "Uite cum stau șase conexiuni într-o singură bandă. 🔌\n✅ corp aprox. 26,5 cm\n✅ 2 Schuko + 3 USB\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Șase conexiuni într-o singură bandă | ATOMKIT",
+   "descriere": "Uite cum stau șase conexiuni într-o singură bandă. 🔌\n✅ corp aprox. 26,5 cm\n✅ 2 Schuko + 3 USB\n✅ wireless Qi\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_1430_AKB16_SaseConexiuniOBanda\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Șase conexiuni într-o singură bandă. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_1430_AKB16_SaseConexiuniOBanda"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Șase conexiuni într-o singură bandă",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

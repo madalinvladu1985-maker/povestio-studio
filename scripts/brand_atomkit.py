@@ -21,7 +21,7 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30"), 8: ("2026-12-07", "20:30"),
         9: ("2026-12-08", "08:30"), 10: ("2026-12-08", "14:30"), 11: ("2026-12-08", "20:30"),
         12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
-        15: ("2026-12-10", "08:30")}
+        15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -152,6 +152,25 @@ C[15] = dict(p="HDMI", slug="BirouCuMonitorExtern", hook="hai_sa_vedem", titlu="
      ("HDMI", 2, "deschis", "Seara,\n*dispare în blat*", "Seara apeși capacul, iar priza dispare în blat. Cablul are un metru și optzeci.", "Seara apeși capacul, iar priza dispare în blat. Cablul are 1,8 m.", "1,8 m")],
  fapte=["HDMI + LAN", "2 Schuko + 2 USB", "cablu 1,8 m"],
  tags="#prizaincorporabila #atomkit #birouacasa #monitor #hdmi")
+
+C[16] = dict(p="QR", slug="SaseConexiuniOBanda", hook="uite_cum", titlu="Șase conexiuni într-o singură bandă",
+ sc=[("QR", 0, "deschis", "Șase conexiuni,\n*o singură bandă*", "Uite cum stau șase conexiuni într-o singură bandă.", None, None),
+     ("QR", 2, "inchis", "Corpul:\n*aprox. 26,5 cm*", "Corpul are în jur de douăzeci și șase de centimetri și jumătate.", "Corpul are în jur de 26,5 cm.", "26,5 cm"),
+     ("QR", 5, "deschis", "2 Schuko\n*laptop + monitor*", "Două prize Schuko: una pentru laptop, una pentru monitor.", "2 prize Schuko: una pentru laptop, una pentru monitor.", None),
+     ("QR", 1, "inchis", "Telefonul\n*pe cercul Qi*", "Telefonul compatibil îl pui pe cerc și se încarcă wireless.", None, "Qi"),
+     ("QR", 6, "deschis", "2 USB-A\n*+ 1 USB-C*", "Căștile și ceasul au două porturi USB-A și unul USB-C.", "Căștile și ceasul au 2 porturi USB-A și unul USB-C.", None),
+     ("QR", 4, "inchis", "Seara,\n*doar cercul se vede*", "Seara pui capacul jos. La vedere rămâne doar cercul de încărcare. Cablul are un metru și optzeci.", "Seara pui capacul jos. La vedere rămâne doar cercul de încărcare. Cablul are 1,8 m.", "1,8 m")],
+ fapte=["corp aprox. 26,5 cm", "2 Schuko + 3 USB", "wireless Qi"],
+ tags="#prizaincorporabila #atomkit #birouacasa #incarcarewireless #setupbirou")
+C[17] = dict(p="CAPAC3", slug="TreiPrizeInInsula", hook="avem", titlu="Trei prize pentru insula din bucătărie",
+ sc=[("CAPAC3", 0, "deschis", "Trei prize\n*pentru insulă*", "Avem trei prize pentru insula din bucătărie.", None, None),
+     ("CAPAC3", 2, "inchis", "Tableta cu rețeta,\n*la îndemână*", "Tableta cu rețeta stă lângă tine, conectată la portul USB.", None, "USB"),
+     ("CAPAC3", 5, "deschis", "Pentru aparate\n*și electrocasnice mici*", "Cele trei prize sunt pentru aparate electrice și electrocasnice mici.", "Cele 3 prize sunt pentru aparate electrice și electrocasnice mici.", None),
+     ("CAPAC3", 4, "deschis", "USB-C + USB-A\n*încărcare de 18 W*", "Telefonul se încarcă rapid, cu optsprezece wați, pe USB-C sau USB-A.", "Telefonul se încarcă rapid, cu 18 W, pe USB-C sau USB-A.", "18 W"),
+     ("CAPAC3", 5, "inchis", "Gata gătitul?\n*Capacul la loc.*", "Gata gătitul? Capacul se lasă la loc, peste prize.", None, None),
+     ("CAPAC3", 0, "inchis", "16 A,\n*protecție pentru copii*", "Are curent nominal de șaisprezece amperi și protecție pentru copii. Manualul de instalare e în cutie.", "Are curent nominal de 16 A și protecție pentru copii. Manualul de instalare e în cutie.", "16 A")],
+ fapte=["3 prize, 16 A", "USB-C + USB-A, 18 W", "capac de protecție"],
+ tags="#prizaincorporabila #atomkit #insulabucatarie #bucatarie #organizarebucatarie")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
