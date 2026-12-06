@@ -1,0 +1,151 @@
+{
+ "id": "AK_20261208_2030_AKB11_BlatGrosSauSubtire",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #11: Priza pentru blat gros sau subțire",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01.1-priza-incorporabila-retractabila-atomkit-one-usb-c-incarcare-wireless-15w.webp?v=1796500490",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01.1-priza-incorporabila-retractabila-atomkit-one-usb-c-incarcare-wireless-15w.webp?v=1796500490",
+  "fapte_din_fisa": [
+   "blat 8–60 mm",
+   "gaură 125 mm",
+   "USB până la 18 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-08",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Blat gros\n*sau subțire?*",
+   "voce": "Avem o priză care intră și în blat gros, și în blat subțire.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01.1-priza-incorporabila-retractabila-atomkit-one-usb-c-incarcare-wireless-15w.webp?v=1796500490"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Grosimea blatului:\n*8–60 mm*",
+   "voce": "ATOMKIT One se montează în blaturi de la opt până la șaizeci de milimetri.",
+   "pauza": 0.45,
+   "subtitlu": "ATOMKIT One se montează în blaturi de la 8 până la 60 mm.",
+   "eticheta": "8–60 mm",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03-atomkit-one-priza-mobilier-home-office.webp?v=1796500494"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "O gaură rotundă\n*+ inelul de prindere*",
+   "voce": "Îți trebuie o gaură rotundă de o sută douăzeci și cinci de milimetri. Inelul de prindere e în pachet.",
+   "pauza": 0.45,
+   "subtitlu": "Îți trebuie o gaură rotundă de 125 mm. Inelul de prindere e în pachet.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05-atomkit-one-priza-retractabila-control-tactil.webp?v=1796500494"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "USB: 5 / 9 / 12 V\n*până la 18 W*",
+   "voce": "Porturile USB lucrează pe cinci, nouă sau doisprezece volți. Până la optsprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Porturile USB lucrează pe 5, 9 sau 12 V. Până la 18 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02-atomkit-one-priza-birou-6-in-1.webp?v=1796500490"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Cablu de 1,5 m.\n*Apoi dispare.*",
+   "voce": "Cablul are un metru și jumătate. Iar când nu-ți mai trebuie, priza se retrage complet în blat.",
+   "pauza": 0.45,
+   "subtitlu": "Cablul are 1,5 m. Iar când nu-ți mai trebuie, priza se retrage complet în blat.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01.1-priza-incorporabila-retractabila-atomkit-one-usb-c-incarcare-wireless-15w.webp?v=1796500490"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01.1-priza-incorporabila-retractabila-atomkit-one-usb-c-incarcare-wireless-15w.webp?v=1796500490"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "blat 8–60 mm",
+     "gaură 125 mm",
+     "USB până la 18 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #11: Priza pentru blat gros sau subțire",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem o priză care intră și în blat gros, și în blat subțire. 🔌\nblat 8–60 mm · gaură 125 mm · USB până la 18 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #blatbucatarie #prizaretractabila #amenajare"
+  },
+  "instagram": {
+   "text": "Avem o priză care intră și în blat gros, și în blat subțire. 🔌\n✅ blat 8–60 mm\n✅ gaură 125 mm\n✅ USB până la 18 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #blatbucatarie #prizaretractabila #amenajare"
+  },
+  "facebook": {
+   "text": "Avem o priză care intră și în blat gros, și în blat subțire. 🔌\n✅ blat 8–60 mm\n✅ gaură 125 mm\n✅ USB până la 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_2030_AKB11_BlatGrosSauSubtire\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #blatbucatarie #prizaretractabila #amenajare"
+  },
+  "threads": {
+   "text": "Avem o priză care intră și în blat gros, și în blat subțire. 🔌\n✅ blat 8–60 mm\n✅ gaură 125 mm\n✅ USB până la 18 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Priza pentru blat gros sau subțire | ATOMKIT",
+   "descriere": "Avem o priză care intră și în blat gros, și în blat subțire. 🔌\n✅ blat 8–60 mm\n✅ gaură 125 mm\n✅ USB până la 18 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_2030_AKB11_BlatGrosSauSubtire\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priza pentru blat gros sau subțire. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_2030_AKB11_BlatGrosSauSubtire"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Priza pentru blat gros sau subțire",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
