@@ -1,0 +1,12 @@
+[ 0.00- 3.30] Vrei să încarci telefonul, ceasul și tableta din același loc?
+    Vrei(0.00,p=0.96) să(0.38,p=0.96) încarci(0.58,p=0.98) telefonul,(0.92,p=1.00) ceasul(1.54,p=1.00) și(1.94,p=0.97) tableta(2.08,p=0.72) din(2.52,p=0.99) același(2.72,p=0.99) loc?(3.12,p=1.00)
+[ 4.20- 8.20] Telefonul compatibil îl așez pe zona dedicată, fără niciun cablu.
+    Telefonul(4.20,p=0.97) compatibil(4.76,p=0.98) îl(5.28,p=0.99) așez(5.48,p=0.92) pe(5.72,p=1.00) zona(5.96,p=0.95) dedicată,(6.12,p=0.98) fără(7.02,p=1.00) niciun(7.20,p=0.98) cablu.(7.58,p=0.83)
+[ 8.80-12.48] Pentru ceasul inteligent și tableta ai două porturi USB-A.
+    Pentru(8.80,p=0.99) ceasul(9.08,p=1.00) inteligent(9.46,p=0.91) și(9.90,p=0.99) tableta(10.06,p=0.84) ai(10.48,p=0.91) două(10.64,p=0.87) porturi(10.84,p=0.99) USB(11.24,p=0.95) -A.(11.68,p=0.86)
+[12.82-15.82] Mai rămâne o priză Shuko, pentru veioză sau pentru laptop.
+    Mai(12.82,p=0.99) rămâne(12.94,p=0.98) o(13.20,p=0.99) priză(13.40,p=0.98) Shuko,(13.68,p=0.69) pentru(14.34,p=1.00) veioză(14.48,p=0.93) sau(15.02,p=0.99) pentru(15.18,p=0.98) laptop.(15.50,p=0.99)
+[16.64-21.76] Se montează în lemn, pal sau MDF, în noptieră, în comodă sau în masa de lucru.
+    Se(16.64,p=1.00) montează(16.76,p=0.90) în(17.18,p=0.99) lemn,(17.34,p=0.95) pal(17.86,p=0.91) sau(18.06,p=0.92) MDF,(18.32,p=0.83) în(19.14,p=0.99) noptieră,(19.28,p=0.99) în(19.94,p=0.99) comodă(20.04,p=0.98) sau(20.42,p=0.95) în(20.64,p=0.99) masa(20.82,p=0.95) de(21.00,p=1.00) lucru.(21.24,p=1.00)
+[22.34-24.92] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(22.34,p=0.94) gamma(22.82,p=0.57) AtomKit(23.04,p=0.75) pe(23.58,p=0.99) www(23.82,p=0.39) .atentales(23.82,p=0.77) .ro(24.32,p=0.99)
