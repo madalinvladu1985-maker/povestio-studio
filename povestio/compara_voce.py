@@ -47,7 +47,8 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "meet": "mit",
          "gamma": "gama",   # „gama ATOMKIT” — Whisper scrie „gamma” (ortografie, nu pronunție)
          "ti": "iti",   # „îți” rostit legat („birou-ți”), aceeași formă
-         "birouului": "biroului"}   # 06.12: Whisper dublează „u” (ortografie)
+         "birouului": "biroului",
+         "espresor": "espressor"}   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
 
 
 def _cuvinte(text: str):
@@ -102,7 +103,7 @@ def _transcriere(cale: Path):
                         out.extend([("la", float(m.group(2)), float(m.group(3)), "%"), ("suta", float(m.group(2)), float(m.group(3)), "%")])
     # 06.12: „un metru și optzeci” — Whisper scrie „1 ,80 m” (transcriere, nu pronunție)
     # 06.12: „un metru și jumătate” → „1 ,5 m” (la fel)
-    for zec, cuv in (("80", "optzeci"), ("5", "jumatate")):
+    for zec, cuv in (("80", "optzeci"), ("8", "optzeci"), ("5", "jumatate")):
         for i in range(len(out) - 2):
             if [_norm(x[3]) for x in out[i:i + 3]] == ["1", zec, "m"]:
                 t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])

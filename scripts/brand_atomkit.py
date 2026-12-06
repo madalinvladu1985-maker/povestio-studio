@@ -119,7 +119,7 @@ C[11] = dict(p="ONE", slug="BlatGrosSauSubtire", hook="avem", titlu="Priza pentr
 
 C[12] = dict(p="QI", slug="PrizaLangaEspressor", hook="hai_sa_iti_arat", titlu="Priza de lângă espressor",
  sc=[("QI", 0, "deschis", "Priza de lângă\n*espressor*", "Hai să-ți arăt priza care stă lângă espressor.", None, None),
-     ("QI", 3, "inchis", "Capac\n*glisant*", "Are un capac glisant. Îl tragi într-o parte și prizele apar.", None, "glisant"),
+     ("QI", 3, "inchis", "Capac\n*glisant*", "Are un capac glisant. Capacul alunecă într-o parte și prizele apar.", None, "glisant"),
      ("QI", 0, "deschis", "Ferite\n*de praf*", "Când nu le folosești, capacul le ferește de praf.", None, None),
      ("QI", 1, "inchis", "2 Schuko\n*2400 W în total*", "Ai două prize Schuko, cu o putere totală de două mii patru sute de wați.", "Ai 2 prize Schuko, cu o putere totală de 2400 W.", None),
      ("QI", 0, "inchis", "Telefonul\n*pe zona Qi*", "Cât se face cafeaua, telefonul compatibil se încarcă wireless, pe standard Qi.", None, "Qi"),
