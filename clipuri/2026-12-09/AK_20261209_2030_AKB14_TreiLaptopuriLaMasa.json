@@ -1,0 +1,150 @@
+{
+ "id": "AK_20261209_2030_AKB14_TreiLaptopuriLaMasa",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #14: Trei laptopuri la aceeași masă",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "3 prize",
+   "USB-A + USB-C",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-09",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Trei laptopuri\n*la aceeași masă?*",
+   "voce": "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Trei prize,\n*fiecare cu locul ei*",
+   "voce": "În mijlocul mesei urcă un cilindru cu trei prize. Câte una pentru fiecare laptop.",
+   "pauza": 0.45,
+   "eticheta": "3 prize",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Telefonul?\n*Stă deasupra.*",
+   "voce": "Telefonul compatibil stă deasupra și se încarcă wireless, cu cincisprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Telefonul compatibil stă deasupra și se încarcă wireless, cu 15 W.",
+   "eticheta": "15 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-A + USB-C\n*pentru restul*",
+   "voce": "Pentru căști sau tabletă mai ai un port USB-A și un port USB-C.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Gata lucrul?\n*Masa rămâne goală.*",
+   "voce": "La final, cilindrul coboară, iar masa rămâne goală, gata de cafea.",
+   "pauza": 0.45,
+   "eticheta": "pop-up",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #14: Trei laptopuri la aceeași masă",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor? 🔌\n3 prize · USB-A + USB-C · wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #masadeconferinta #birou #prizapopup"
+  },
+  "instagram": {
+   "text": "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #masadeconferinta #birou #prizapopup"
+  },
+  "facebook": {
+   "text": "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261209_2030_AKB14_TreiLaptopuriLaMasa\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #masadeconferinta #birou #prizapopup"
+  },
+  "threads": {
+   "text": "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Trei laptopuri la aceeași masă | ATOMKIT",
+   "descriere": "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor? 🔌\n✅ 3 prize\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261209_2030_AKB14_TreiLaptopuriLaMasa\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Trei laptopuri la aceeași masă. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261209_2030_AKB14_TreiLaptopuriLaMasa"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Trei laptopuri la aceeași masă",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

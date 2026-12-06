@@ -20,7 +20,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30"),
         6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30"), 8: ("2026-12-07", "20:30"),
         9: ("2026-12-08", "08:30"), 10: ("2026-12-08", "14:30"), 11: ("2026-12-08", "20:30"),
-        12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30")}
+        12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
+        15: ("2026-12-10", "08:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -134,6 +135,23 @@ C[13] = dict(p="ARG", slug="PanouDeTreiMilimetri", hook="stiai_ca", titlu="Un pa
      ("ARG", 0, "inchis", "Cablu de 1,8 m.\n*Apoi se ascunde.*", "Cablul are un metru și optzeci. Apoi priza se ascunde complet în blat.", "Cablul are 1,8 m. Apoi priza se ascunde complet în blat.", None)],
  fapte=["panou 3 mm", "7 cm sub blat", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #prizaretractabila #montaj #birou")
+
+C[14] = dict(p="Z", slug="TreiLaptopuriLaMasa", hook="vrei", titlu="Trei laptopuri la aceeași masă",
+ sc=[("Z", 4, "deschis", "Trei laptopuri\n*la aceeași masă?*", "Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor?", None, None),
+     ("Z", 6, "inchis", "Trei prize,\n*fiecare cu locul ei*", "În mijlocul mesei urcă un cilindru cu trei prize. Câte una pentru fiecare laptop.", None, "3 prize"),
+     ("Z", 0, "deschis", "Telefonul?\n*Stă deasupra.*", "Telefonul compatibil stă deasupra și se încarcă wireless, cu cincisprezece wați.", "Telefonul compatibil stă deasupra și se încarcă wireless, cu 15 W.", "15 W"),
+     ("Z", 6, "deschis", "USB-A + USB-C\n*pentru restul*", "Pentru căști sau tabletă mai ai un port USB-A și un port USB-C.", None, None),
+     ("Z", 7, "inchis", "Gata lucrul?\n*Masa rămâne goală.*", "La final, cilindrul coboară, iar masa rămâne goală, gata de cafea.", None, "pop-up")],
+ fapte=["3 prize", "USB-A + USB-C", "wireless 15 W"],
+ tags="#prizaincorporabila #atomkit #masadeconferinta #birou #prizapopup")
+C[15] = dict(p="HDMI", slug="BirouCuMonitorExtern", hook="hai_sa_vedem", titlu="Ce îi trebuie unui birou cu monitor extern",
+ sc=[("HDMI", 0, "deschis", "Birou cu\n*monitor extern?*", "Hai să vedem ce îi trebuie unui birou cu monitor extern.", None, None),
+     ("HDMI", 3, "inchis", "HDMI\n*direct din blat*", "Un port HDMI, pentru monitor, direct din blat.", None, "HDMI"),
+     ("HDMI", 4, "inchis", "Internet\n*prin cablu*", "Un port LAN, ca laptopul să aibă internet prin cablu.", None, "LAN"),
+     ("HDMI", 0, "deschis", "2 Schuko\n*+ USB-A + USB-C*", "Două prize Schuko, pentru laptop și lampă. Plus USB-A și USB-C, pentru telefon.", "2 prize Schuko, pentru laptop și lampă. Plus USB-A și USB-C, pentru telefon.", None),
+     ("HDMI", 2, "deschis", "Seara,\n*dispare în blat*", "Seara apeși capacul, iar modulul dispare în blat. Cablul are un metru și optzeci.", "Seara apeși capacul, iar modulul dispare în blat. Cablul are 1,8 m.", "1,8 m")],
+ fapte=["HDMI + LAN", "2 Schuko + 2 USB", "cablu 1,8 m"],
+ tags="#prizaincorporabila #atomkit #birouacasa #monitor #hdmi")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
