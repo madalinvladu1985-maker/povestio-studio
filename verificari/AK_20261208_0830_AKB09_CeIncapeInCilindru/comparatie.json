@@ -1,0 +1,42 @@
+{
+ "id": "AK_20261208_0830_AKB09_CeIncapeInCilindru",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.908,
+ "probleme": [
+  {
+   "scris": "incape",
+   "auzit": "încapă",
+   "secunda": 0.84,
+   "p_min": 0.52,
+   "blocheaza": true
+  },
+  {
+   "scris": "un metru si jumatate",
+   "auzit": "1 ,5 m",
+   "secunda": 17.9,
+   "p_min": 0.72,
+   "blocheaza": true
+  },
+  {
+   "scris": "termini",
+   "auzit": "termin,",
+   "secunda": 19.7,
+   "p_min": 0.94,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "W",
+   "secunda": 5.78,
+   "p": 0.32
+  },
+  {
+   "cuvant": "W",
+   "secunda": 5.78,
+   "p": 0.32
+  }
+ ],
+ "verdict": "respins"
+}

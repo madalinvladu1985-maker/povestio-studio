@@ -2,16 +2,8 @@
  "id": "AK_20261207_2030_AKB08_TelefonCeasTableta",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.976,
- "probleme": [
-  {
-   "scris": "asezi",
-   "auzit": "așez",
-   "secunda": 5.48,
-   "p_min": 0.92,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 1.0,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }
