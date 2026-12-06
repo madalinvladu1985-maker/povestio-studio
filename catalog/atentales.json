@@ -1,6 +1,6 @@
 {
  "domeniu": "atentales.ro",
- "actualizat": "2026-12-06T02:48:22Z",
+ "actualizat": "2026-12-06T22:23:18Z",
  "colectii": [
   {
    "handle": "auto-moto-interior",
@@ -70,7 +70,7 @@
   {
    "handle": "electronice",
    "titlu": "Electronice și accesorii",
-   "produse": 17
+   "produse": 22
   },
   {
    "handle": "beauty-epilare",
@@ -120,12 +120,12 @@
   {
    "handle": "casa-bucatarie-prize",
    "titlu": "Prize încorporabile",
-   "produse": 15
+   "produse": 20
   },
   {
    "handle": "electronice-prize",
    "titlu": "Prize și prelungitoare",
-   "produse": 16
+   "produse": 21
   },
   {
    "handle": "partener-cafelina",
@@ -170,7 +170,7 @@
   {
    "handle": "toate-produsele",
    "titlu": "Toate produsele",
-   "produse": 143
+   "produse": 148
   },
   {
    "handle": "par-uscatoare",
@@ -185,7 +185,7 @@
   {
    "handle": "vandute-de-atent-ales",
    "titlu": "Vândute de Atent Ales",
-   "produse": 81
+   "produse": 86
   },
   {
    "handle": "sport-outdoor-vanatoare",
@@ -204,6 +204,517 @@
   }
  ],
  "produse": [
+  {
+   "handle": "priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-neagra",
+   "titlu": "Priză încorporabilă în blat cu capac și buton, 2 prize Schuko, USB-A, USB-C, cablu 1,5 m, neagră",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza blat bucatarie",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat cu capac și buton  îți aduce curent și încărcare USB direct pe blatul de bucătărie, pe birou sau pe masa de lucru. Apeși butonul, capacul din aluminiu se deschide lin, iar când ai terminat îl închizi la loc și rămâne doar o ramă neagră, plată.\n De ce îți va plăcea\n 2 prize Schuko de 16 A pentru fierbător, mixer, laptop sau lampă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Capacul se deschide la apăsarea butonului și se închide plat\n Capac și ramă din aluminiu, corp din tablă de oțel\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB livrează 5 V / 2,1 A, suficient pentru telefon, căști sau tabletă. Pentru laptop folosește încărcătorul lui, conectat într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, bancuri de lucru, laterale de mobilier sau pardoseli. Nu se montează în zone umede sau ude. Dacă vrei și încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W . Pentru HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 2 × Schuko, 16 A, 250 V \n Tensiune și putere \n 230 V AC, maxim 3500 W \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Deschidere \n buton, capac rabatabil cu deschidere lină \n Ramă \n 266 × 118 mm \n Corp \n 220 × 109 mm \n Decupaj în blat \n 225 × 110 mm \n Adâncime de montaj \n 65 mm \n Grosime ramă \n 2 mm \n Material \n capac și ramă din aluminiu turnat, corp din tablă de oțel \n Protecție \n IP20, clasa de protecție I \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n negru \n Greutate \n aproximativ 1,8 kg \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV24 \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko, montat din fabrică\n Manual de utilizare\n Montaj\n Faci în blat un decupaj de 225 × 110 mm și verifici că ai cel puțin 65 mm liberi dedesubt. Așezi priza în decupaj, rama de 266 × 118 mm acoperă marginile, apoi conectezi ștecherul la o priză existentă. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-2-prize-schuko-usb-c-cablu-neagra.webp?v=1796593895",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-conexiuni-2-prize-usb.webp?v=1796593895",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-blat-bucatarie.webp?v=1796593658",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-capac-buton.webp?v=1796593659",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-birou-incarcare-telefon.webp?v=1796593659",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-dimensiuni-rama-decupaj.webp?v=1796593895"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-neagra"
+  },
+  {
+   "handle": "priza-incorporabila-birou-wireless-15w-3-prize-schuko-usb-a-usb-c-argintie",
+   "titlu": "Priză încorporabilă în birou cu capac, încărcare wireless 15 W, 3 prize Schuko, USB-A, USB-C, argintie",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza masa sedinte",
+    "priza wireless",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în birou cu încărcare wireless  îți aduce pe blat 3 prize Schuko și porturi USB-A și USB-C sub un capac rabatabil din aluminiu argintiu, plus un pad wireless de 15 W în ramă. Telefonul se încarcă doar așezat pe pad, iar laptopul, monitorul și lampa au curent direct din birou, fără prelungitoare pe masă.\n De ce îți va plăcea\n 3 prize Schuko pentru laptop, monitor, lampă sau alte aparate\n Încărcare wireless de 15 W pentru telefoanele compatibile: îl așezi pe padul din ramă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Ramă și capac din aliaj de aluminiu argintiu, corp cu cutie metalică\n Capacul se închide plat când nu folosești prizele\n Montaj în blat, cu elemente de fixare incluse\n Unde se potrivește\n Birouri de acasă, mese de ședință, recepții și blaturi de lucru unde vrei curent și încărcare la îndemână, cu masa ordonată. O găsești și în  varianta neagră . Dacă ai nevoie și de HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 3 × Schuko, 10 A \n Încărcare wireless \n 15 W, pad integrat în rama prizei \n Porturi USB \n 1 × USB-A, 1 × USB-C, 20 W \n Alimentare \n 110–220 V, 50 Hz \n Ramă \n 353 × 100 mm \n Decupaj în blat \n 340 × 72 mm \n Înălțime totală \n 65 mm \n Adâncime corp \n 60 mm \n Material \n aliaj de aluminiu, cutie inferioară din fier \n Culoare \n argintiu \n Greutate \n 1,6 kg \n Utilizare \n interior \n Cod produs \n MV351-Gri \n Conținutul pachetului\n 1 × priză încorporabilă cu capac și încărcare wireless\n Elemente de fixare pentru montajul în blat\n Montaj\n Priza se montează într-un decupaj de 340 × 72 mm în blat și se fixează cu elementele incluse. Rama de 353 × 100 mm acoperă marginile decupajului. Verifică înainte să ai cel puțin 65 mm liberi sub blat. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-argintie-incarcare-wireless-15w-telefon.webp?v=1796594364",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-incorporabila-wireless-argintie.webp?v=1796591302",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-argintie-wireless-15w-usb-20w.webp?v=1796594363",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-incorporabila-wireless-argintie-porturi.webp?v=1796591303",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-incorporabila-wireless-argintie-birou-lemn.webp?v=1796591302",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-incorporabila-wireless-argintie-sala-sedinte.webp?v=1796591302",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-incorporabila-wireless-argintie-dimensiuni.webp?v=1796591302",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv351-priza-incorporabila-wireless-argintie-montaj-4-pasi.webp?v=1796591303"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-birou-wireless-15w-3-prize-schuko-usb-a-usb-c-argintie"
+  },
+  {
+   "handle": "priza-incorporabila-birou-wireless-15w-3-prize-schuko-usb-a-usb-c-neagra",
+   "titlu": "Priză încorporabilă în birou cu capac, încărcare wireless 15 W, 3 prize Schuko, USB-A, USB-C, neagră",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza masa sedinte",
+    "priza wireless",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în birou cu încărcare wireless  îți aduce pe blat 3 prize Schuko și porturi USB-A și USB-C sub un capac rabatabil din aluminiu negru, plus un pad wireless de 15 W în ramă. Telefonul se încarcă doar așezat pe pad, iar laptopul, monitorul și lampa au curent direct din birou, fără prelungitoare pe masă.\n De ce îți va plăcea\n 3 prize Schuko pentru laptop, monitor, lampă sau alte aparate\n Încărcare wireless de 15 W pentru telefoanele compatibile: îl așezi pe padul din ramă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Ramă și capac din aliaj de aluminiu negru, corp cu cutie metalică\n Capacul se închide plat când nu folosești prizele\n Montaj în blat, cu elemente de fixare incluse\n Unde se potrivește\n Birouri de acasă, mese de ședință, recepții și blaturi de lucru unde vrei curent și încărcare la îndemână, cu masa ordonată. O găsești și în  varianta argintie . Dacă ai nevoie și de HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 3 × Schuko, 10 A \n Încărcare wireless \n 15 W, pad integrat în rama prizei \n Porturi USB \n 1 × USB-A, 1 × USB-C, 20 W \n Alimentare \n 110–220 V, 50 Hz \n Ramă \n 353 × 100 mm \n Decupaj în blat \n 340 × 72 mm \n Înălțime totală \n 65 mm \n Adâncime corp \n 60 mm \n Material \n aliaj de aluminiu, cutie inferioară din fier \n Culoare \n negru \n Greutate \n 1,6 kg \n Utilizare \n interior \n Cod produs \n MV350-Negru \n Conținutul pachetului\n 1 × priză încorporabilă cu capac și încărcare wireless\n Elemente de fixare pentru montajul în blat\n Montaj\n Priza se montează într-un decupaj de 340 × 72 mm în blat și se fixează cu elementele incluse. Rama de 353 × 100 mm acoperă marginile decupajului. Verifică înainte să ai cel puțin 65 mm liberi sub blat. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-15w-telefon-neagra.webp?v=1796591999",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-15w-3-prize-usb-c-neagra.webp?v=1796591271",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-15w-incarcare-telefon.webp?v=1796591999",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-3-prize-porturi-v2.webp?v=1796595082",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-birou-lemn.webp?v=1796591271",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-blat-piatra.webp?v=1796591271",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-birou-laptop.webp?v=1796591271",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv350-priza-incorporabila-wireless-sala-sedinte.webp?v=1796591271"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-birou-wireless-15w-3-prize-schuko-usb-a-usb-c-neagra"
+  },
+  {
+   "handle": "priza-incorporabila-birou-capac-2-prize-schuko-usb-a-usb-c-hdmi-retea-rj45-argintie",
+   "titlu": "Priză încorporabilă în birou cu capac, 2 prize Schuko, USB-A, USB-C, HDMI și rețea RJ45, argintie",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza masa sedinte",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă argintie în birou, cu capac  îți aduce pe masă curent, încărcare USB, rețea prin cablu și HDMI, fără prelungitoare și fără cabluri întinse pe blat. Ridici capacul din aluminiu când ai nevoie de ea și îl închizi plat când ai terminat. Rama și capacul argintii se potrivesc pe blaturile deschise la culoare.\n De ce îți va plăcea\n 2 prize Schuko pentru laptop, monitor, lampă sau alte aparate\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Port de rețea RJ45 (marcaj CAT.6) pentru internet prin cablu\n Port HDMI pentru monitor, proiector sau TV\n Ramă și capac rabatabil din aluminiu argintiu, panou interior negru\n Cleme metalice de fixare incluse\n Unde se potrivește\n Birouri de acasă, mese de ședință, recepții și spații de lucru unde vrei acces rapid la curent și la conexiuni, cu un blat ordonat. O găsești și în  varianta neagră . Pentru o variantă care se ascunde complet în blat, vezi  priza pop-up în mobilier cu HDMI și LAN .\n Specificații tehnice\n Prize \n 2 × Schuko, 110–240 V, 50/60 Hz, 10 A \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Rețea \n 1 × RJ45, marcaj CAT.6 \n Video \n 1 × HDMI \n Ramă \n 285 × 100 mm \n Decupaj în blat \n 272 × 72 mm \n Înălțime totală \n 65 mm \n Adâncime corp \n 60 mm \n Material \n aliaj de aluminiu \n Culoare \n argintiu (ramă și capac), panou interior negru \n Ștecher \n Schuko, în unghi \n Utilizare \n interior \n Cod produs \n MV200-Gri \n Conținutul pachetului\n 1 × priză încorporabilă cu capac și cablu de alimentare cu ștecher Schuko\n 2 × cleme metalice de fixare\n Montaj\n Priza se montează într-un decupaj de 272 × 72 mm în blat și se fixează cu clemele incluse. Rama de 285 × 100 mm acoperă marginile decupajului. Verifică înainte să ai cel puțin 65 mm liberi sub blat. Porturile HDMI și de rețea se conectează pe dedesubt, cu cablurile instalației tale. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-gri-priza-incorporabila-birou-argintie-hdmi-retea-usb-c.webp?v=1796589410",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-gri-porturi-schuko-usb-hdmi-rj45.webp?v=1796589410",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-gri-detaliu-usb-rj45-hdmi.webp?v=1796589409",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-gri-prize-schuko-10a.webp?v=1796589410",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-gri-dimensiuni-decupaj.webp?v=1796589410",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-gri-continut-pachet.webp?v=1796589410"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-birou-capac-2-prize-schuko-usb-a-usb-c-hdmi-retea-rj45-argintie"
+  },
+  {
+   "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra",
+   "titlu": "Priză încorporabilă în blat ATOMKIT®, 2 prize Schuko, 2 USB-A, 1 USB-C, capac glisant, neagră",
+   "brand": "ATOMKIT",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "atomkit",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat ATOMKIT® cu capac glisant  înlocuiește prelungitorul de pe birou sau de pe blatul de bucătărie cu un modul elegant, montat la nivelul suprafeței. Are 2 prize Schuko, 2 porturi USB-A și un port USB-C, iar capacul glisant le acoperă când nu le folosești.\n De ce îți va plăcea\n 2 prize Schuko pentru laptop, monitor sau electrocasnice mici\n 2 porturi USB-A și 1 port USB-C (2 A)\n Capac glisant anti-praf\n Panou superior din aluminiu, doză din ABS\n Cablu de 1,8 m inclus\n Unde se potrivește\n Pe birou, pe masa de lucru, pe insula de bucătărie sau în sala de ședințe. Dacă vrei și încărcare wireless, vezi  priza încorporabilă cu wireless Qi și capac glisant . Pentru un buton de oprire, alege  priza de blat cu buton ON/OFF .\n Specificații tehnice\n Prize \n 2 × Schuko \n Porturi USB \n 2 × USB-A, 1 × USB-C (2 A) \n Putere maximă \n 2400 W \n Curent nominal \n 16 A \n Cablu \n 1,8 m, ștecher european \n Protecții \n împământare, capac glisant \n Material \n panou din aluminiu, doză din ABS \n Montaj \n încastrat în blat, fixare cu șuruburi \n Culoare \n negru \n Utilizare \n interior \n Montaj\n Priza se montează într-o decupare în blat, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0002-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0003-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0004-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0005-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0006-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0007-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0008-6856127250820030595.jpg?v=1795133468",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/0009-6856127250820030595.jpg?v=1795133468"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-capac-glisant-neagra"
+  },
+  {
+   "handle": "pistol-masaj-muscular-30-viteze-6-capete",
+   "titlu": "Pistol de masaj muscular cu 30 de viteze, 6 capete și motor brushless",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Masaj și relaxare"
+   ],
+   "colectii": [
+    "confort-masaj",
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Pistol de masaj muscular cu motor brushless, 30 de niveluri de viteză și șase capete interschimbabile. Accesoriile permit alegerea suprafeței de contact, iar viteza se poate adapta unei rutine de masaj acasă. Setul include cablu de încărcare, geantă de transport și manual de utilizare.\n 30 de niveluri de viteză.\n 6 capete interschimbabile și motor brushless.\n Geantă de transport și cablu de încărcare incluse.\n  Respectă instrucțiunile produsului înainte de utilizare.\n Conținutul pachetului\n 1 × pistol de masaj\n6 × capete de masaj interschimbabile\n1 × cablu de încărcare\n1 × geantă de transport și depozitare\n1 × manual de utilizare",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/Designfaratitlu_91_-converted-from-png.webp?v=1794166717"
+   ],
+   "url": "https://atentales.ro/products/pistol-masaj-muscular-30-viteze-6-capete"
+  },
+  {
+   "handle": "set-2-cotiere-compresive-silicon-banda-reglabila",
+   "titlu": "Set 2 cotiere compresive cu perniță din silicon și bandă reglabilă",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Suporturi și orteze"
+   ],
+   "colectii": [
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Setul include două cotiere compresive pentru cot, fiecare cu bandă reglabilă și perniță din silicon integrată. Tricotajul elastic se adaptează mișcărilor brațului, iar banda permite ajustarea fixării. Cele două bucăți pot fi purtate separat sau pentru ambele coate, în culoarea și mărimea selectate.\n 2 cotiere în set.\n Bandă reglabilă și perniță din silicon.\n Material flexibil, ușor de pus și de scos.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.\n Conținutul pachetului\n  2 cotiere compresive pentru cot, fiecare cu bandă reglabilă și perniță din silicon integrată, în culoarea și mărimea selectate.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-set-2-cotiere-gri-1400x1400-converted-from-png.webp?v=1794166798",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-01-1400x1400-converted-from-png.webp?v=1794166799",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-02-1400x1400-converted-from-png.webp?v=1794166798",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-03-1400x1400-converted-from-png.webp?v=1794166798",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-04-1400x1400-converted-from-png.webp?v=1794166798",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-05-1400x1400-converted-from-png.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-06-1400x1400-converted-from-png.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/SanoAlint-cotiere-07-1400x1400-converted-from-png.webp?v=1794166797"
+   ],
+   "url": "https://atentales.ro/products/set-2-cotiere-compresive-silicon-banda-reglabila"
+  },
+  {
+   "handle": "centura-lombara-placa-sustinere-detasabila",
+   "titlu": "Centură lombară cu placă de susținere detașabilă și plasă respirabilă",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Suporturi și orteze"
+   ],
+   "colectii": [
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Centura lombară combină un material din plasă pentru aerisire cu o placă de susținere detașabilă. Benzile reglabile permit ajustarea fixării în zona lombară, în funcție de mărimea aleasă și de confortul la purtare. Placa se poate îndepărta pentru a adapta modul de utilizare.\n Placă de susținere detașabilă.\n Plasă pentru aerisire.\n Benzi pentru fixare reglabilă.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/Designfaratitlu-2026-09-27T114542.553-converted-from-png.webp?v=1794166718"
+   ],
+   "url": "https://atentales.ro/products/centura-lombara-placa-sustinere-detasabila"
+  },
+  {
+   "handle": "centura-lombara-subtire-femei-discreta-sub-haine",
+   "titlu": "Centură lombară subțire pentru femei, discretă sub haine",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Suporturi și orteze"
+   ],
+   "colectii": [
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Centura lombară pentru femei are un design subțire, potrivit pentru purtare discretă sub haine. Materialul moale și neted, benzile reglabile și închiderea cu arici permit ajustarea fixării în zona lombară. Formatul compact este ușor de luat în geantă pentru activitățile zilnice.\n Design subțire, discret sub haine.\n Benzi reglabile și închidere cu arici.\n Material moale și format compact.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01-centura-lombara-bej-produs.webp?v=1794166796",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02-centura-lombara-bej-panouri-sustinere.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03-centura-lombara-bej-reglaj.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04-centura-lombara-bej-purtare-discreta.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05-centura-lombara-bej-birou.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06-centura-lombara-bej-plimbari.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07-centura-lombara-bej-miscare.webp?v=1794166797",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08-centura-lombara-bej-ghid-marimi.webp?v=1794166796"
+   ],
+   "url": "https://atentales.ro/products/centura-lombara-subtire-femei-discreta-sub-haine"
+  },
+  {
+   "handle": "suport-postural-reglabil-copii",
+   "titlu": "Suport postural reglabil pentru copii, bretele late de 5 cm",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Suporturi și orteze"
+   ],
+   "colectii": [
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Suportul postural pentru copii oferă sprijin în zona spatelui, umerilor și taliei. Bretelele late de 5 cm, benzile încrucișate și închiderea reglabilă cu arici permit ajustarea fixării. Este disponibil pentru băieți și fete, în variantele de culoare roz și verde mentă, conform opțiunilor produsului.\n Bretele late de 5 cm.\n Benzi încrucișate și fixare reglabilă.\n Variante de culoare roz și verde mentă.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/suport-postural-roz-fata-cadru-studiu_5466abc1-130e-4b32-b9d4-3f969747a34f.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/suport-postural-albastru-baiat-cadru-studiu.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02-suport-postural-copii-baieti-fete.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03-suport-postural-copii-constructie.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04-suport-postural-copii-reglaj.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06-suport-postural-copii-teme.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07-suport-postural-copii-activitati-acasa.webp?v=1794166716",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08-suport-postural-copii-detalii.webp?v=1794166716"
+   ],
+   "url": "https://atentales.ro/products/suport-postural-reglabil-copii"
+  },
+  {
+   "handle": "set-2-comprese-gel-genunchi-cald-rece",
+   "titlu": "Set 2 comprese cu gel pentru genunchi, cald/rece, reutilizabile",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Comprese cald-rece"
+   ],
+   "colectii": [
+    "confort-comprese",
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "O compresă cu gel pe care o poți folosi la rece sau la cald, pentru confort local. Cele două benzi reglabile ajută la fixare, iar reversul moale oferă o suprafață plăcută la contact.\n 2 comprese reutilizabile în set.\n Aplicare la rece sau la cald, conform instrucțiunilor.\n Două benzi reglabile și revers moale.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01_Principala_cc1469c4-cfe3-40bf-9a34-f947eb71dd04.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02_Rece.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03_Cald.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04_Fixare_cbb12ac7-7d50-4ac6-a3d5-a37d23fcc7cf.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05_Texturi.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06_Dimensiuni.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07_Aplicare.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08_Pasi.webp?v=1794166675"
+   ],
+   "url": "https://atentales.ro/products/set-2-comprese-gel-genunchi-cald-rece"
+  },
+  {
+   "handle": "set-2-comprese-gel-glezna-cald-rece",
+   "titlu": "Set 2 comprese cu gel pentru gleznă, cald/rece, reutilizabile",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Comprese cald-rece"
+   ],
+   "colectii": [
+    "confort-comprese",
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Când glezna cere o pauză, ai la îndemână o compresă pe care o poți folosi la rece sau la cald. Forma înfășoară glezna, călcâiul și talpa, iar banda reglabilă o menține în poziție fără să o ții cu mâna. Setul include două comprese reutilizabile, pentru folosire separat sau pe ambele picioare.\n 2 comprese reutilizabile în set.\n Aplicare la rece sau la cald, conform instrucțiunilor.\n Bandă reglabilă și suprafață moale.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01_Principala_fe35d239-189c-402a-9484-8c86e99267e4.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02_Acoperire.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03_Rece.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04_Cald.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05_Textura.webp?v=1794166676",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06_Reglare.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07_Pasi.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08_Pauza.webp?v=1794166675"
+   ],
+   "url": "https://atentales.ro/products/set-2-comprese-gel-glezna-cald-rece"
+  },
+  {
+   "handle": "compresa-gel-umar-rece-reutilizabila",
+   "titlu": "Compresă cu gel pentru umăr, aplicare la rece, reutilizabilă",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Comprese cald-rece"
+   ],
+   "colectii": [
+    "confort-comprese",
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Pentru disconfortul la umăr, ai la îndemână o compresă cu gel pentru aplicare la rece. Banda peste piept și prinderea în jurul brațului mențin produsul în poziție, fără să îl ții cu mâna. Fixarea se reglează, iar compresa poate fi folosită din nou.\n Aplicare la rece, conform instrucțiunilor.\n Fixare reglabilă peste piept și în jurul brațului.\n Exterior textil moale și utilizare repetată.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01_Principala_155715ca-9fda-4277-9488-6481392722e6.webp?v=1794166674",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02_Atunci_Cand.webp?v=1794166674",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03_Zone.webp?v=1794166674",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04_Reglare.webp?v=1794166675",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05_Gel.webp?v=1794166674",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06_Textura.webp?v=1794166674",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07_Pasi_14435105-e145-4534-9c9b-a8dfcac9d7b3.webp?v=1794166674",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08_Dupa_Miscare.webp?v=1794166675"
+   ],
+   "url": "https://atentales.ro/products/compresa-gel-umar-rece-reutilizabila"
+  },
+  {
+   "handle": "set-2-genunchiere-compresive-gel-tije-laterale",
+   "titlu": "Set 2 genunchiere compresive cu gel și tije laterale",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Suporturi și orteze"
+   ],
+   "colectii": [
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Pentru momentele în care ai nevoie de mai multă susținere la genunchi. Tricotajul elastic se așază pe picior, gelul înconjoară zona rotulei, iar tijele laterale completează structura genunchierei. Benzile de silicon de la interior ajută la menținerea în poziție. Setul conține două bucăți, pentru ambii genunchi.\n 2 genunchiere elastice în set.\n Gel în zona rotulei și tije laterale.\n Benzi interioare de silicon pentru fixare.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/Set_2_Genunchiere_121abbb9-3889-49b7-875d-26b30e8f0d5a.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/Set_2_Genunchiere_Detalii.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02-inel-silicon-rotula.webp?v=1794166615",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03-suport-lateral.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04-banda-elastica-silicon.webp?v=1794166614",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05-tabel-marimi-centimetri.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06-genunchiere-antrenament.webp?v=1794166615",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07-genunchiere-alergare.webp?v=1794166613"
+   ],
+   "url": "https://atentales.ro/products/set-2-genunchiere-compresive-gel-tije-laterale"
+  },
+  {
+   "handle": "centura-sustinere-gravide-reglabila-bej",
+   "titlu": "Centură de susținere pentru gravide, reglabilă, panou din plasă, bej",
+   "brand": "Atent Ales",
+   "tip": "Sănătate și confort",
+   "taguri": [
+    "Suporturi și orteze"
+   ],
+   "colectii": [
+    "sanatate-confort",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Susținere sub burtică, cu un reglaj pe care îl adaptezi corpului tău. Centura pentru gravide are un panou frontal lat din plasă, benzi elastice și închidere cu arici la spate.\n Panou frontal lat din plasă.\n Benzi elastice și închidere reglabilă cu arici.\n Culoare bej pentru ținutele de maternitate.\n  Respectă instrucțiunile produsului și alege mărimea sau varianta potrivită înainte de utilizare.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/01-prezentare-principala.webp?v=1794166612",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/02-sustinere-sub-burtica.webp?v=1794166612",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03-reglaj-la-spate.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/04-material-si-textura.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05-aplicare-simpla.webp?v=1794166612",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06-rutina-de-acasa.webp?v=1794166613",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07-plimbare.webp?v=1794166612",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08-fata-si-spate.webp?v=1794166614"
+   ],
+   "url": "https://atentales.ro/products/centura-sustinere-gravide-reglabila-bej"
+  },
+  {
+   "handle": "perie-de-indreptat-parul-2-in-1-ionica-crem",
+   "titlu": "Perie de îndreptat părul 2 în 1, ionică, crem",
+   "brand": "Vlateo",
+   "tip": "Îngrijirea părului",
+   "taguri": [
+    "Aparate de coafat",
+    "Plăci de păr",
+    "vlateo"
+   ],
+   "colectii": [
+    "aparate-coafat",
+    "par-placi",
+    "toate-produsele",
+    "vlateo",
+    "vandute-de-atent-ales",
+    "ingrijire-par"
+   ],
+   "disponibil": false,
+   "descriere": "Peria de îndreptat părul 2 în 1  are placă integrată și netezește părul dintr-o singură trecere, fără să-l tragă. Se încălzește în câteva secunde, are trei trepte de temperatură și tehnologie ionică.\n De ce îți va plăcea\n Perie și placă 2 în 1\n Gata de folosire în câteva secunde\n 3 trepte de temperatură\n Tehnologie ionică și design anti-arsură\n Cui i se potrivește\n Este potrivită pentru folosire zilnică și în călătorii. Pentru control digital al temperaturii, vezi  peria de îndreptat cu LCD și 14 trepte . Pentru păr și barbă, alege  peria electrică 3 în 1 .\n Căldură și temperatură\n Se încălzește rapid și are trei trepte de temperatură, pentru păr fin, normal sau gros.\n Siguranță și tehnologie ionică\n Design anti-arsură, care protejează scalpul și mâinile. Tehnologia ionică ajută la netezirea firului și la reducerea electrizării.\n Caracteristici\n Perie și placă de îndreptat într-un singur aparat.\n Păr neted dintr-o trecere.\n Gata de folosire în câteva secunde.\n Trei trepte de temperatură.\n Potrivită pentru folosire zilnică și călătorii.\n  Specificații tehnice\n Tip produs \n Perie electrică de îndreptat 2 în 1 \n Trepte de temperatură \n 3 \n Tehnologie \n ionică \n Culoare \n crem \n Vezi toate modelele din categoria  aparate de coafat : styluri cu aer cald, perii, plăci, ondulatoare și uscătoare de păr.",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-1.webp?v=1794146048",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-2.webp?v=1794146048",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-3.webp?v=1794146049",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-4.webp?v=1794146048",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-5.webp?v=1794146049",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-6.webp?v=1794146048",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-7.webp?v=1794146048",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-de-indreptat-parul-2-in-1-vlateo-ionica-crem-8.webp?v=1794146048"
+   ],
+   "url": "https://atentales.ro/products/perie-de-indreptat-parul-2-in-1-ionica-crem"
+  },
+  {
+   "handle": "perie-smart-pentru-masarea-scalpului-cu-led",
+   "titlu": "Perie smart pentru masarea scalpului, cu LED",
+   "brand": "Vlateo",
+   "tip": "Îngrijirea părului",
+   "taguri": [
+    "Cosmetice și îngrijire pentru păr",
+    "vlateo"
+   ],
+   "colectii": [
+    "par-cosmetice",
+    "toate-produsele",
+    "vlateo",
+    "vandute-de-atent-ales",
+    "ingrijire-par"
+   ],
+   "disponibil": false,
+   "descriere": "Set pentru îngrijirea scalpului: perie de masaj cu lumină roșie și microvibrații, plus ser cu biotină care se aplică direct la rădăcină.\n Peria smart 3 în 1\n Lumină roșie LED, pentru o rutină de îngrijire relaxantă a scalpului.\n Microvibrații de înaltă frecvență, pentru un masaj plăcut.\n Sistem de distribuire cu vârfuri, prin care serul ajunge pe scalp, nu doar pe fir.\n  Serul cu biotină\n Conține biotină (vitamina B7). Formula pe bază de apă este gândită să nu înfunde rezervorul periei.\n Mod de utilizare\n Pune serul în rezervorul periei sau pulverizează 3–4 doze pe scalp, în zone diferite.\n Pornește vibrațiile și lumina roșie.\n Masează scalpul cu mișcări circulare timp de aproximativ 10 minute.\n  Produs cosmetic și de îngrijire personală; nu este dispozitiv medical și nu înlocuiește sfatul unui medic.\n Conținutul pachetului\n Perie de masaj cu lumină roșie\n Ser cu biotină\n Cablu de încărcare USB\n Manual de utilizare",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-1.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-2.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-3.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-4.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-5.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-6.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-7.webp?v=1794145871",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-smart-pentru-masarea-scalpului-cu-led-8.webp?v=1794145871"
+   ],
+   "url": "https://atentales.ro/products/perie-smart-pentru-masarea-scalpului-cu-led"
+  },
+  {
+   "handle": "priza-incorporabila-birou-capac-2-prize-schuko-usb-a-usb-c-hdmi-retea-rj45-neagra",
+   "titlu": "Priză încorporabilă în birou cu capac, 2 prize Schuko, USB-A, USB-C, HDMI și rețea RJ45, neagră",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza masa sedinte",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în birou cu capac  îți aduce pe masă curent, încărcare USB, rețea prin cablu și HDMI, fără prelungitoare și fără cabluri întinse pe blat. Ridici capacul din aluminiu când ai nevoie de ea și îl închizi plat când ai terminat.\n De ce îți va plăcea\n 2 prize Schuko pentru laptop, monitor, lampă sau alte aparate\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Port de rețea RJ45 (marcaj CAT.6) pentru internet prin cablu\n Port HDMI pentru monitor, proiector sau TV\n Capac rabatabil și ramă din aluminiu negru periat\n Cleme metalice de fixare incluse\n Unde se potrivește\n Birouri de acasă, mese de ședință, recepții și spații de lucru unde vrei acces rapid la curent și la conexiuni, cu un blat ordonat. O găsești și în  varianta argintie . Pentru o variantă care se ascunde complet în blat, vezi  priza pop-up în mobilier cu HDMI și LAN .\n Specificații tehnice\n Prize \n 2 × Schuko, 110–240 V, 50/60 Hz, 10 A \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Rețea \n 1 × RJ45, marcaj CAT.6 \n Video \n 1 × HDMI \n Ramă \n 285 × 100 mm \n Decupaj în blat \n 272 × 72 mm \n Înălțime totală \n 65 mm \n Adâncime corp \n 60 mm \n Material \n aliaj de aluminiu \n Culoare \n negru \n Ștecher \n Schuko, în unghi \n Utilizare \n interior \n Cod produs \n MV200-Negru \n Conținutul pachetului\n 1 × priză încorporabilă cu capac și cablu de alimentare cu ștecher Schuko\n 2 × cleme metalice de fixare\n Montaj\n Priza se montează într-un decupaj de 272 × 72 mm în blat și se fixează cu clemele incluse. Rama de 285 × 100 mm acoperă marginile decupajului. Verifică înainte să ai cel puțin 65 mm liberi sub blat. Porturile HDMI și de rețea se conectează pe dedesubt, cu cablurile instalației tale. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-birou-hdmi-retea-usb-c-neagra.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-porturi-schuko-usb-hdmi-rj45.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-birou-lemn.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-birou-laptop.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-birou-acasa.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-detaliu-usb-c.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-dimensiuni-decupaj.webp?v=1796587040",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv200-priza-incorporabila-continut-pachet.webp?v=1796587040"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-birou-capac-2-prize-schuko-usb-a-usb-c-hdmi-retea-rj45-neagra"
+  },
   {
    "handle": "uscator-de-par-1600-w-cu-ionizare",
    "titlu": "Uscător de păr 1600 W cu ionizare, 2 trepte, difuzor și concentrator, negru",
@@ -1207,13 +1718,14 @@
    "disponibil": true,
    "descriere": "Priza încastrabilă ATOMKIT® cu USB-C PD 20 W  este soluția compactă pentru biroul, noptiera sau dulapul unde ai nevoie de curent și de încărcare rapidă a telefonului. Are o priză cu împământare, un port USB-C Power Delivery de 20 W și un port USB-A, montate într-un modul rotund, discret, cu finisaj gri.\n De ce îți va plăcea\n Port USB-C Power Delivery de 20 W pentru încărcare rapidă\n Port USB-A și o priză de alimentare\n Inel de etanșare și clapetă de protecție\n Panou din aliaj de aluminiu, doză din PC ignifug\n Cablu de alimentare preatașat\n Unde se potrivește\n Merge foarte bine în noptiere, birouri, mese de lucru, mobilier de living sau dulapuri cu electronice. Dacă vrei același model în negru, vezi  priza încastrabilă ATOMKIT® neagră . Pentru mai multe prize și încărcare wireless, alege  priza încastrabilă cu încărcare wireless Qi .\n Specificații tehnice\n Prize \n 1 × priză cu împământare \n Porturi USB \n 1 × USB-C PD 20 W, 1 × USB-A \n Curent nominal \n 16 A \n Protecții \n împământare, inel de etanșare, clapetă \n Material \n panou din aliaj de aluminiu, doză din PC ignifug \n Cablu \n preatașat \n Montaj \n încastrat în mobilier, fixare cu șuruburi \n Culoare \n gri \n Utilizare \n interior \n Montaj\n Priza se montează într-o decupare în blat sau mobilier, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3b46ffe17ac9ee008944726ab0c9b611.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/03-priza-pop-up-schuko-porturi-usb-vedere-frontala.webp?v=1796515868",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/06-priza-incastrabila-birou-capac-inchis.webp?v=1796515868",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/07-priza-incorporabila-blat-bucatarie.webp?v=1796515868",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/05-detaliu-priza-schuko-contacte-impamantare.webp?v=1796515868",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/08-priza-birou-port-usb-c-incarcare-telefon.webp?v=1796515868",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5f268ced20b98d74851180a310a80b54.jpg?v=1795130329"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-atomkit-usb-c-20w-gri-fundal-alb.webp?v=1796569648",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-atomkit-gri-vedere-frontala.webp?v=1796569781",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-gri-blat-bucatarie.webp?v=1796569781",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-gri-incarcare-telefon-birou.webp?v=1796569782",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-gri-detaliu-porturi-usb-c-usb-a.webp?v=1796569781",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-gri-dimensiuni-decupaj-140x106.webp?v=1796569781",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-gri-continut-pachet-cablu-suruburi.webp?v=1796570975",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv74-priza-incastrabila-gri-noptiera-dormitor.webp?v=1796569782"
    ],
    "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-gri"
   },
@@ -1237,14 +1749,14 @@
    "disponibil": true,
    "descriere": "Priza încastrabilă ATOMKIT® cu USB-C PD 20 W  este soluția compactă pentru biroul, noptiera sau dulapul unde ai nevoie de curent și de încărcare rapidă a telefonului. Are o priză cu împământare, un port USB-C Power Delivery de 20 W și un port USB-A, montate într-un modul rotund, discret, cu finisaj negru.\n De ce îți va plăcea\n Port USB-C Power Delivery de 20 W pentru încărcare rapidă\n Port USB-A și o priză de alimentare\n Inel de etanșare și clapetă de protecție\n Panou din aliaj de aluminiu, doză din PC ignifug\n Cablu de alimentare preatașat\n Unde se potrivește\n Merge foarte bine în noptiere, birouri, mese de lucru, mobilier de living sau dulapuri cu electronice. Dacă vrei același model într-o nuanță mai deschisă, vezi  priza încastrabilă ATOMKIT® gri . Pentru mai multe prize și încărcare wireless, alege  priza încorporabilă ATOMKIT® cu încărcare wireless .\n Specificații tehnice\n Prize \n 1 × priză cu împământare \n Porturi USB \n 1 × USB-C PD 20 W, 1 × USB-A \n Curent nominal \n 16 A \n Protecții \n împământare, inel de etanșare, clapetă \n Material \n panou din aliaj de aluminiu, doză din PC ignifug \n Cablu \n preatașat \n Montaj \n încastrat în mobilier, fixare cu șuruburi \n Culoare \n negru \n Utilizare \n interior \n Montaj\n Priza se montează într-o decupare în blat sau mobilier, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9530f8577679e7a502eb658920193053.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_d0ffc1292bfb4c8d20572e147affbc41.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2a689e9737bfdbd73252877aa0012afa.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5384c00934429894476917106c0138ea.jpg?v=1795130326",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0be55338b44a5e7403a674fa5014f413.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_bc6fbe9400522465e65427289fdff914.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_df3897d7b68c0a19bb281bccee7369de.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6426bbc49054e0a1a851e8ed9ab04491.jpg?v=1795130327"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-atomkit-usb-c-20w-neagra-fundal-alb.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-vedere-frontala.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-blat-bucatarie.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-incarcare-telefon-birou.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-detaliu-porturi.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-dimensiuni-decupaj.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-continut-pachet.webp?v=1796571609",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-noptiera.webp?v=1796571609"
    ],
    "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra"
   },
@@ -1297,16 +1809,16 @@
     "vandute-de-atent-ales"
    ],
    "disponibil": true,
-   "descriere": "Priza încorporabilă în blat ATOMKIT® cu 3 prize  îți dă locuri suficiente pentru toate aparatele, direct în blatul de birou, de bucătărie sau de pe masa de ședință. Pe lângă cele 3 prize, ai un port USB-C și un port USB-A cu încărcare rapidă de 18 W, totul sub un capac de protecție.\n De ce îți va plăcea\n 3 prize pentru aparate electrice și electrocasnice mici\n 1 port USB-C și 1 port USB-A, încărcare rapidă de 18 W\n Capac de protecție\n Montaj discret în blat\n Protecție pentru copii\n Unde se potrivește\n Potrivită pentru birouri, săli de conferință, bucătării și mese de lucru. Dacă ai nevoie de un buton de oprire, vezi  priza de blat ATOMKIT® cu buton ON/OFF . Pentru încărcare wireless, alege  priza încorporabilă cu wireless Qi și capac glisant .\n Specificații tehnice\n Prize \n 3 × prize standard \n Porturi USB \n 1 × USB-C, 1 × USB-A (18 W) \n Curent nominal \n 16 A \n Protecții \n capac, protecție pentru copii \n Montaj \n încastrat în blat, fixare cu șuruburi \n Material \n plastic \n Culoare \n negru \n Utilizare \n interior \n Conținutul pachetului\n 1 × priză încorporabilă ATOMKIT®\n Manual de instalare și utilizare\n Montaj\n Priza se montează într-o decupare în blat, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "descriere": "Priza încorporabilă în blat ATOMKIT® cu 3 prize  îți dă locuri suficiente pentru toate aparatele, direct în blatul de birou, de bucătărie sau de pe masa de ședință. Pe lângă cele 3 prize, ai două porturi USB-A și un port USB-C, cu încărcare rapidă de 18 W, totul sub un capac de protecție.\n De ce îți va plăcea\n 3 prize pentru aparate electrice și electrocasnice mici\n 2 porturi USB-A și 1 port USB-C, încărcare rapidă de 18 W\n Capac de protecție\n Montaj discret în blat\n Protecție pentru copii\n Unde se potrivește\n Potrivită pentru birouri, săli de conferință, bucătării și mese de lucru. Dacă ai nevoie de un buton de oprire, vezi  priza de blat ATOMKIT® cu buton ON/OFF . Pentru încărcare wireless, alege  priza încorporabilă cu wireless Qi și capac glisant .\n Specificații tehnice\n Prize \n 3 × prize standard \n Porturi USB \n 2 × USB-A, 1 × USB-C (18 W) \n Curent nominal \n 16 A \n Protecții \n capac, protecție pentru copii \n Montaj \n încastrat în blat, fixare cu șuruburi \n Material \n plastic \n Culoare \n negru \n Utilizare \n interior \n Conținutul pachetului\n 1 × priză încorporabilă ATOMKIT®\n Manual de instalare și utilizare\n Montaj\n Priza se montează într-o decupare în blat, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f79948e868a784c6501ae8744c8893fb.jpg?v=1795130325",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_68467a3d884d8679454f79fe1099aee5.jpg?v=1795130326",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4101cb7059248adfbd9befcb4fa49a6a.jpg?v=1795130325",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_11651d08e8171688ca01596c060494ab.jpg?v=1795130326",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4ddfc16eb13591e2472fe1ff2c14606d.jpg?v=1795130327",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ee1325501a5b20d3d83cdbcb8c247f51.jpg?v=1795130326",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0d5d561781c8b702f1ceb581419ee170.jpg?v=1795130325",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1a144cf4f1de332b405945f0de1513d.jpg?v=1795130325"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-vedere-frontala.webp?v=1796572460",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-insula-bucatarie.webp?v=1796572459",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-birou-incarcare-telefon.webp?v=1796572460",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-capac-prize-usb.webp?v=1796572460",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-dimensiuni-decupaj-270x70.webp?v=1796572459",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-continut-pachet.webp?v=1796572459",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-inchisa-pe-birou.webp?v=1796573749"
    ],
    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra"
   },
@@ -1331,13 +1843,13 @@
    "descriere": "Priza încorporabilă în blat ATOMKIT® cu buton ON/OFF  îți pune la îndemână 2 prize Schuko și 3 porturi USB, iar butonul ON/OFF îți permite să întrerupi rapid alimentarea. E practică pe insula de bucătărie, pe birou sau pe masa de lucru.\n De ce îți va plăcea\n 2 prize Schuko, până la 2400 W\n 2 porturi USB-A (5 V / 2 A) și 1 port USB-C\n Buton ON/OFF pentru întreruperea alimentării\n Doză de încastrare inclusă\n Cablu de 1,8 m, cu ștecher european\n Unde se potrivește\n Bucătării, insule, birouri de acasă și ateliere. Dacă vrei și încărcare wireless, vezi  priza încorporabilă în blat cu încărcare wireless Qi . Pentru 3 prize, alege  priza de blat ATOMKIT® cu 3 prize și capac .\n Specificații tehnice\n Prize \n 2 × Schuko \n Porturi USB \n 2 × USB-A 5 V / 2 A, 1 × USB-C \n Putere maximă \n 2400 W \n Curent maxim \n 16 A \n Buton ON/OFF \n Da \n Cablu \n 1,8 m, ștecher european \n Montaj \n încastrat în blat sau mobilier, doză inclusă \n Material \n plastic \n Culoare \n negru \n Greutate \n aprox. 600 g \n Utilizare \n interior \n Montaj\n Priza se montează într-o decupare în blat sau mobilier, folosind doza inclusă, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cea2d513089b9c2172f327130993157e.jpg?v=1795130326",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e3b929e6c0e58de9e2fcd4cd0ded5a6a.jpg?v=1795130324",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_cf15b6bf71ebae7ccf575d89f4fdf38b.jpg?v=1795130324",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_4d179addbcb988a71af350847d087204.jpg?v=1795130326",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a35548e56d1cfaf4f14683ae8c0ad867.jpg?v=1795130324",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a3d22e1a69193a1ae3da2011ed7bd576.jpg?v=1795130324",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_448f0fb93f4f0565884fe1166c725af8.jpg?v=1795130325"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-birou-acasa.webp?v=1796574560",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-insula-bucatarie.webp?v=1796574560",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-masa-sedinte.webp?v=1796574560",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-prize-usb-buton.webp?v=1796574600",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-dimensiuni-decupaj-160x55.webp?v=1796574600",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-continut-pachet.webp?v=1796574600"
    ],
    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra"
   },
@@ -1362,13 +1874,13 @@
    "descriere": "Priza pop-up ATOMKIT® cu HDMI și rețea  aduce în masa de ședință sau în birou tot ce ai nevoie pentru o prezentare: curent, încărcare USB, conexiune la internet prin cablu și HDMI pentru proiector sau monitor. Apare cu o mișcare lină când o folosești și dispare complet în blat când ai terminat.\n De ce îți va plăcea\n 2 prize 16 A / 250 V, plus USB-A și USB-C\n Port de rețea LAN și port HDMI, utile în sala de ședințe\n Deschidere lină și silențioasă la 45 de grade\n Șablon de decupare inclus, pentru montaj ușor\n Se poate monta pe orizontală sau pe verticală\n Unde se potrivește\n Săli de conferință, birouri open space, recepții și birouri de acasă cu monitor extern. Pentru o variantă cu încărcare wireless, vezi  priza retractabilă în mobilier cu wireless 15 W  sau  priza pop-up 5 în 1 ATOMKIT® One Z .\n Specificații tehnice\n Prize \n 2 × Schuko, 16 A / 250 V \n Porturi \n 1 × USB-A, 1 × USB-C, 1 × LAN, 1 × HDMI \n Cablu \n 1,8 m \n Dimensiuni \n 26,6 × 11,8 cm \n Material \n aluminiu, partea inferioară din plastic \n Protecții \n protecție la supratensiune, capac \n Montaj \n încastrat în blat (lemn, MDF, granit), fixare cu șuruburi \n Culoare \n negru \n Greutate \n aprox. 1 kg \n Utilizare \n interior \n Conținutul pachetului\n 1 × priză pop-up ATOMKIT®\n Șablon pentru decupare\n Instrucțiuni de montaj\n Montaj\n Priza se montează într-o decupare în blat, folosind șablonul inclus, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0a6776f496f34abbc15c5476f14be5b0.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7a36076ce91ebb21d42853db1ce2deba.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_224c376e56724544b73db222938e33f0.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5dcc27f15197d391e1c8bd268b31b67d.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90087443cdc15e5eb3aab74fec6e74a0.png?v=1795130221"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-hdmi-lan-vedere-frontala.webp?v=1796575726",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-masa-sedinte.webp?v=1796575726",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-acasa.webp?v=1796575726",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-dimensiuni-montaj.webp?v=1796575766",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-continut-pachet.webp?v=1796575766"
    ],
    "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra"
   },
@@ -1393,13 +1905,13 @@
    "descriere": "Priza încorporabilă în blat ATOMKIT®  aduce curentul și încărcarea telefonului exact unde lucrezi: pe birou, pe blatul de bucătărie sau pe insula din living. Are 2 prize Schuko, un port USB-C, 2 porturi USB-A și o zonă de încărcare wireless Qi, totul într-un singur modul montat la nivelul blatului. Scapi de prelungitoarele de pe masă și de cablurile care atârnă.\n De ce îți va plăcea\n 2 prize Schuko, putere totală de 2400 W\n 1 port USB-C și 2 porturi USB-A\n Încărcare wireless Qi pentru telefoanele compatibile\n Capac glisant, care protejează prizele de praf\n Cablu de 1,8 m, cu ștecher european\n Unde se potrivește\n Este o alegere bună pentru biroul de acasă, blatul de bucătărie unde folosești espressorul sau blenderul, masa de conferință ori noptiera din dormitor. Dacă vrei aceeași priză în varianta albă, vezi  priza încastrabilă ATOMKIT® albă, cu încărcare wireless . Pentru un model care se ascunde complet în blat, alege  priza pop-up 5 în 1 ATOMKIT® One Z .\n Specificații tehnice\n Prize \n 2 × Schuko \n Putere totală \n 2400 W \n Porturi USB \n 1 × USB-C, 2 × USB-A \n Încărcare wireless \n Da, standard Qi \n Curent nominal \n 16 A \n Cablu \n 1,8 m, ștecher european \n Protecții \n capac glisant \n Montaj \n încastrat în blat, fixare cu șuruburi \n Material \n plastic \n Culoare \n negru \n Utilizare \n interior \n Montaj\n Priza se montează într-o decupare în blat sau mobilier și se fixează cu șuruburi, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier : pop-up, retractabile și încastrabile, cu USB-C și încărcare wireless.",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6976d07832c23e907a685f0eb48d8945.jpg?v=1795130221",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_21f6fd65f789340176cbe1d03956ea8f.jpg?v=1795130220",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_20ffbca4dbb80a000fa3849620715d16.jpg?v=1795130220",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_27602a1e1d6fda6e8cfce6a9329f2851.jpg?v=1795130220",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_13fd9eac68da6dad605cae674317f184.jpg?v=1795130220",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_69a0fbceb33e7fa6e80b50ca0f511de6.jpg?v=1795130220",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a12a9f60994128ebce7604eda80598c6.jpg?v=1795130220"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-vedere-sus.webp?v=1796578109",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-masa-sedinte.webp?v=1796578109",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-prize-usb-capac.webp?v=1796578151",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-dimensiuni.webp?v=1796578151"
    ],
    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac"
   },
@@ -1454,14 +1966,14 @@
    "disponibil": true,
    "descriere": "Priza încorporabilă ATOMKIT® cu încărcare wireless  adună într-un singur loc alimentarea clasică, două porturi USB-A și o zonă de încărcare fără fir. O montezi în noptieră, birou sau blat și îți încarci telefonul doar așezându-l pe priză.\n De ce îți va plăcea\n Încărcare wireless: așezi dispozitivul compatibil pe zona dedicată\n 2 porturi USB-A pentru telefon, tabletă sau ceas inteligent\n Priză Schuko pentru aparatele obișnuite\n Se montează în lemn, PAL sau MDF\n Protecție pentru copii\n Unde se potrivește\n Noptiere, birouri, mese de lucru, comode sau blaturi de bucătărie. Dacă ai nevoie de două prize și USB-C, vezi  priza încorporabilă în blat cu wireless Qi și 2 prize Schuko . Pentru încărcare rapidă prin USB-C, alege  priza încastrabilă cu USB-C PD 20 W .\n Specificații tehnice\n Prize \n 1 × Schuko \n Porturi USB \n 2 × USB-A \n Încărcare wireless \n Da \n Tensiune \n 230 V \n Curent nominal \n 16 A \n Protecții \n protecție pentru copii \n Montaj \n încastrat în mobilier, fixare cu șuruburi \n Material \n plastic \n Culoare \n negru \n Utilizare \n interior \n Montaj\n Priza se montează într-o decupare în mobilier sau blat, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e4927ac8e05875436a48affcf82f663.jpg?v=1795130219",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f29b6bc1562e30ebd0f7fc8fa9f8db0c.jpg?v=1795130219",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_14c776a6ed3220f4aba62bd85f1d8039.jpg?v=1795130218",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1419352987758ab439287621e4badd12.jpg?v=1795130219",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9882a6da8883e9627a2f4a5d20a492cb.jpg?v=1795130219",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_01e42b5e8d5c765398522df157980582.jpg?v=1795130218",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7cf000a766b0556f6fc347ce0802b793.jpg?v=1795130219"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-3-in-1-telefon-wireless-15w.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-birou-telefon.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-bucatarie.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-sala-sedinte.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-functii.webp?v=1796583176",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-dimensiuni-decupaj.webp?v=1796583176"
    ],
    "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra"
   },
@@ -1485,14 +1997,14 @@
    "disponibil": true,
    "descriere": "Priza retractabilă în mobilier ATOMKIT®  se ridică din blat când ai nevoie de curent și se ascunde complet când ai terminat. Are o priză Schuko, un port USB-A, un port USB-C Power Delivery de 20 W și încărcare wireless de 15 W, într-un finisaj argintiu din aluminiu.\n De ce îți va plăcea\n Încărcare wireless de 15 W pentru telefoanele compatibile\n Port USB PD de 20 W și port USB-A\n Mecanism cu revenire lentă, se ascunde complet în blat\n Panou din aliaj de aluminiu și carcasă din PC\n Cablu de alimentare de 1,8 m\n Unde se potrivește\n Birouri de acasă, mese de conferință, insule de bucătărie sau mobilier de living. Pentru o variantă cu HDMI și rețea, vezi  priza pop-up în mobilier cu HDMI și LAN . Pentru mai multe prize, alege  priza retractabilă ATOMKIT® One cu 3 prize .\n Specificații tehnice\n Prize \n 1 × Schuko \n Porturi USB \n USB-A, USB-C PD 20 W \n Încărcare wireless \n 15 W \n Curent nominal \n 16 A \n Dimensiuni panou \n 238 × 118 × 3 mm \n Dimensiuni carcasă inferioară \n 225 × 106 × 70 mm \n Decupaj blat \n 225 × 106 mm \n Cablu \n 1,8 m \n Material \n panou din aliaj de aluminiu, carcasă din PC \n Culoare \n argintiu \n Montaj \n încastrat în mobilier, fixare cu șuruburi \n Utilizare \n interior \n Montaj\n Priza se montează într-un decupaj de 225 × 106 mm, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f6554e3d26fc969bedcb2276e1d82208.jpg?v=1795130131",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_339d23e27f1f70656668b12162de82ff.jpg?v=1795130130",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_617655eea0fef85446cf9a658393f1a1.jpg?v=1795130130",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_66378cc7546f6147b09e545d35ff7399.jpg?v=1795130130",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0019ab5ef06def432701a52777b85f9c.jpg?v=1795130131",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c0da2051af4060fb6bd5c7e7e98855f3.jpg?v=1795130132",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e8a4d0d8e1aaa7bd5c4230f1647859d7.jpg?v=1795130132",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_a5e07d38f6d9a74be66b0722b7a65d43.jpg?v=1795130130"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-inchisa-vedere-sus.webp?v=1796584419",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-birou-telefon.webp?v=1796584419",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-bucatarie.webp?v=1796584419",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-noptiera-telefon.webp?v=1796584420",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-sala-sedinte.webp?v=1796584419",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-functii.webp?v=1796584419",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-dimensiuni-decupaj.webp?v=1796584420"
    ],
    "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w"
   },
@@ -1579,13 +2091,13 @@
    "descriere": "Priza încastrabilă ATOMKIT® cu încărcare wireless Qi  îți aduce curentul și încărcarea telefonului direct în birou, masa de lucru sau blatul de bucătărie. Are 2 prize Schuko, 2 porturi USB-A și un port USB-C, iar zona de încărcare wireless rămâne accesibilă și cu capacul închis. Finisajul alb se potrivește cu mobilierul deschis la culoare.\n De ce îți va plăcea\n 2 prize Schuko, 2 porturi USB-A și 1 port USB-C, într-un singur loc\n Încărcare wireless Qi, accesibilă și cu capacul închis\n Capac rabatabil care acoperă prizele și porturile când nu le folosești\n Montaj încastrat, care eliberează spațiul de pe blat\n Cablu de 1,8 m, cu ștecher european\n Unde se potrivește\n Birouri, bucătării albe, mese de lucru sau mobilier de living. O variantă neagră asemănătoare este  priza încorporabilă în blat cu wireless Qi, neagră . Pentru un model care se ascunde complet în blat, vezi  priza pop-up 5 în 1 ATOMKIT® One ZA albă .\n Specificații tehnice\n Prize \n 2 × Schuko \n Porturi USB \n 2 × USB-A, 1 × USB-C \n Încărcare wireless \n Da, standard Qi \n Curent nominal \n 16 A \n Cablu \n 1,8 m, ștecher european \n Dimensiuni produs \n 265 × 90 × 60 mm \n Decupaj pentru montaj \n 235 × 75 mm \n Montaj \n încastrat în blat sau mobilier, fixare cu șuruburi \n Material \n plastic \n Culoare \n alb \n Utilizare \n interior \n Conținutul pachetului\n 1 × priză încastrabilă ATOMKIT®\n Șuruburi de montaj\n Montaj\n Priza se montează într-un decupaj de 235 × 75 mm, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ecfa6f90276b7d16d34dc50d804fe11a.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c3d3781f2c4ce73f409019837af15d51.jpg?v=1795130129",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_65e40fb40a6cc589c2f166ffceaaeab2.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f887b75821175fd0b13a0facfe1d5ba0.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3338276ebdb6a0a4053c09ae0382d67e.jpg?v=1795130129",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_c7e89d453046c5adca2545c009b45c91.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_56f238837153367918720babd6efca66.jpg?v=1795130130"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-vedere-frontala.webp?v=1796580855",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-telefon-vertical-wireless-15w.webp?v=1796581424",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-pe-birou.webp?v=1796580855",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-bucatarie.webp?v=1796580855",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-sala-sedinte.webp?v=1796580855",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-functii-6-in-1.webp?v=1796580855",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-dimensiuni-decupaj.webp?v=1796580856"
    ],
    "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba"
   },
@@ -1610,13 +2122,13 @@
    "descriere": "Priza încorporabilă în blat ATOMKIT® cu încărcare wireless Qi  este un bloc multipriză escamotabil, gândit pentru montaj direct în blat sau mobilier. Alimentezi aparatele și încarci telefonul dintr-un singur punct, iar capacul rabatabil păstrează blatul ordonat când priza nu este folosită.\n De ce îți va plăcea\n 2 prize Schuko, 2 porturi USB-A și 1 port USB-C, pentru mai multe dispozitive deodată\n Încărcare wireless Qi: așezi telefonul compatibil pe suprafața dedicată\n Capac rabatabil, pentru un aspect curat al blatului\n Cablu de alimentare de 1,8 m, cu ștecher european\n Șuruburi și capace de montaj incluse\n Unde se potrivește\n Birouri de acasă, insule și blaturi de bucătărie, mese de lucru sau mobilier de living. Dacă vrei varianta albă, vezi  priza încastrabilă cu wireless Qi, albă . Pentru un model cu capac glisant, alege  priza încorporabilă cu wireless Qi și capac glisant .\n Specificații tehnice\n Prize \n 2 × Schuko \n Porturi USB \n 2 × USB-A, 1 × USB-C \n Încărcare wireless \n Da, standard Qi \n Curent nominal \n 16 A \n Cablu \n 1,8 m, ștecher european \n Lungime corp \n aprox. 26,5 cm \n Montaj \n încastrat în blat sau mobilier, fixare cu șuruburi \n Material \n plastic \n Culoare \n negru havana \n Utilizare \n interior \n Conținutul pachetului\n 1 × priză încorporabilă ATOMKIT®\n Șuruburi și capace de montaj\n Montaj\n Priza se montează într-o decupare în blat sau mobilier, conform instrucțiunilor din pachet. Pentru conectarea la rețeaua electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b9b555472a61fe20c4d591f888690b8.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_ffdf9e3ac795371a8f7afdd7aade6dd5.jpg?v=1795130127",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_643c8ce48da9fe0762e3050b74cd6d45.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_73fc6917ef3dbb6b17de23572bab8a07.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_86f4b02010bc5085dc4e33572dc0ab18.jpg?v=1795130127",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_2727f1547329abe29684c13bb933b01c.jpg?v=1795130128",
-    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7988f4bc9dc4e8f58c504c2a0f65f4da.jpg?v=1795130128"
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-vedere-frontala.webp?v=1796580303",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-telefon-vertical-wireless-15w.webp?v=1796581423",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-pe-birou.webp?v=1796580303",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-bucatarie.webp?v=1796580303",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-sala-sedinte.webp?v=1796580303",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-functii-6-in-1.webp?v=1796580303",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-dimensiuni-decupaj.webp?v=1796580303"
    ],
    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c"
   },
@@ -1629,7 +2141,6 @@
     "Suporturi și orteze"
    ],
    "colectii": [
-    "confort-suporturi",
     "sanatate-confort",
     "toate-produsele",
     "vandute-de-atent-ales"
@@ -1657,7 +2168,6 @@
     "Suporturi și orteze"
    ],
    "colectii": [
-    "confort-suporturi",
     "sanatate-confort",
     "toate-produsele",
     "vandute-de-atent-ales"
