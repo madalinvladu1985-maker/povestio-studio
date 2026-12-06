@@ -1,0 +1,151 @@
+{
+ "id": "AK_20261210_0830_AKB15_BirouCuMonitorExtern",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #15: Ce îi trebuie unui birou cu monitor extern",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "fapte_din_fisa": [
+   "HDMI + LAN",
+   "2 Schuko + 2 USB",
+   "cablu 1,8 m"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Birou cu\n*monitor extern?*",
+   "voce": "Hai să vedem ce îi trebuie unui birou cu monitor extern.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "HDMI\n*direct din blat*",
+   "voce": "Un port HDMI, pentru monitor, direct din blat.",
+   "pauza": 0.45,
+   "eticheta": "HDMI",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7a36076ce91ebb21d42853db1ce2deba.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Internet\n*prin cablu*",
+   "voce": "Un port LAN, ca laptopul să aibă internet prin cablu.",
+   "pauza": 0.45,
+   "eticheta": "LAN",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e30bde91846176d707e48a39e926054.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2 Schuko\n*+ USB-A + USB-C*",
+   "voce": "Două prize Schuko, pentru laptop și lampă. Plus USB-A și USB-C, pentru telefon.",
+   "pauza": 0.45,
+   "subtitlu": "2 prize Schuko, pentru laptop și lampă. Plus USB-A și USB-C, pentru telefon.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Seara,\n*dispare în blat*",
+   "voce": "Seara apeși capacul, iar modulul dispare în blat. Cablul are un metru și optzeci.",
+   "pauza": 0.45,
+   "subtitlu": "Seara apeși capacul, iar modulul dispare în blat. Cablul are 1,8 m.",
+   "eticheta": "1,8 m",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_90a6432cb02cf2b9e6d62a88a3da5464.jpg?v=1795130222"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "HDMI + LAN",
+     "2 Schuko + 2 USB",
+     "cablu 1,8 m"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #15: Ce îi trebuie unui birou cu monitor extern",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem ce îi trebuie unui birou cu monitor extern. 🔌\nHDMI + LAN · 2 Schuko + 2 USB · cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #monitor #hdmi"
+  },
+  "instagram": {
+   "text": "Hai să vedem ce îi trebuie unui birou cu monitor extern. 🔌\n✅ HDMI + LAN\n✅ 2 Schuko + 2 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #monitor #hdmi"
+  },
+  "facebook": {
+   "text": "Hai să vedem ce îi trebuie unui birou cu monitor extern. 🔌\n✅ HDMI + LAN\n✅ 2 Schuko + 2 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_0830_AKB15_BirouCuMonitorExtern\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #monitor #hdmi"
+  },
+  "threads": {
+   "text": "Hai să vedem ce îi trebuie unui birou cu monitor extern. 🔌\n✅ HDMI + LAN\n✅ 2 Schuko + 2 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce îi trebuie unui birou cu monitor extern | ATOMKIT",
+   "descriere": "Hai să vedem ce îi trebuie unui birou cu monitor extern. 🔌\n✅ HDMI + LAN\n✅ 2 Schuko + 2 USB\n✅ cablu 1,8 m\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_0830_AKB15_BirouCuMonitorExtern\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce îi trebuie unui birou cu monitor extern. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261210_0830_AKB15_BirouCuMonitorExtern"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce îi trebuie unui birou cu monitor extern",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
