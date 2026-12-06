@@ -1,0 +1,45 @@
+{
+ "id": "AK_20261210_0830_AKB15_BirouCuMonitorExtern",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.954,
+ "probleme": [
+  {
+   "scris": "ii",
+   "auzit": "i",
+   "secunda": 1.0,
+   "p_min": 0.85,
+   "blocheaza": true
+  },
+  {
+   "scris": "modulul",
+   "auzit": "modul îl",
+   "secunda": 17.64,
+   "p_min": 0.77,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "80",
+   "secunda": 20.0,
+   "p": 0.46
+  },
+  {
+   "cuvant": "80",
+   "secunda": 20.0,
+   "p": 0.46
+  },
+  {
+   "cuvant": "80",
+   "secunda": 20.0,
+   "p": 0.46
+  },
+  {
+   "cuvant": "80",
+   "secunda": 20.0,
+   "p": 0.46
+  }
+ ],
+ "verdict": "respins"
+}
