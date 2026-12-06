@@ -34,3 +34,16 @@ Voci (`studio.py voci 2026-12-06 casa-bucatarie-prize par-placi par-perii-styler
 - Clipurile vechi de la 08:00 și 19:00 au fost înlocuite în Metricool (aceleași postări, actualizate cu clipul nou și ora nouă); spec-urile lor sunt mutate în `anulate/2026-12-03_format_v5/`.
 - 10:00 `AA_20261206_1000_PrizaCinciMufe` (priza cu capac glisant — în locul prizei cu 1 priză, ale cărei poze scriu „2 prize Schuko”; Liviu Mihai, 18,4 s): 453264763 + TikTok 453264789 + Pinterest 453264809 (?v=2).
 - 18:00 `AA_20261206_1800_StylerDouaPiese` (styler 7 în 1, „Două piese par identice. Nu sunt.”, Corina Ioana, 16,8 s): 453264836 + TikTok 453264858 + Pinterest 453264873 (?v=2).
+
+## Rularea de 10:13 (06.12)
+- Atent Ales: 06.12 3/3 (10:00 publicat pe toate rețelele, inclusiv TikTok 7716098417650339094 și Pinterest; 13:00 și 18:00 „Pending”). 07.12 și 08.12 = campania ATOMKIT: ATK la 09/14/19 (IG/FB/YT + TikTok) există pe ambele zile. Nimic de produs pe Atent Ales.
+- ATOMKIT (8595258): rețele = doar TikTok (nicio rețea nouă). 08.12 completat azi: AKB10 14:30 (456166841) și AKB11 20:30 (456167771) → 08.12 3/3.
+- Metrici: `performanta/metrici/2026-12-06.json` (24 de măsurători: 05.12 la 24 h, 04.12 la 48 h, 03.12 la 72 h) + `performanta/metrici/atomkit_2026-12-06.json` (TikTok ATOMKIT). `studio.py analiza`: țintă 5 000, 0/6, dimensiunile tot neconcludente.
+- **Test v5 vs v4, ziua 2 (05.12):**
+  - IG skip în primele 3 s (`IGRE30`): v5 76,5 % (10:00 PrizaTelefonCapac) și 80,0 % (18:00 StylerTreaptaUnu) · v4 41,3 % (13:00 OndulatorMitCaldura) → **v4**.
+  - IG timp mediu (`IGRE24`): v5 2,4 s / 3,7 s · v4 8,9 s → **v4**. IG vizualizări: v5 18 / 11 · v4 135.
+  - FB timp mediu (`FBRE13`): v5 2 s / 1 s · v4 2 s → **v4**. FB vizualizări: v5 190 / 199 · v4 242.
+  - TikTok: v5 80 (10:00), 92 (18:00), 78 (PrizaAscunsaMasa mutată la 13:00) — fără v4 pe TikTok.
+  - Verdict ziua 2: **v4 3 – 0 v5**. Scor test: v5 0/2 (după ziua 1: v4 2–1). Programul obișnuit e suspendat 07–13.12 (campania), deci testul se încheie cu 06.12 (de măsurat la 10:13 pe 07.12); v5 nu mai poate ajunge la 5/7.
+- **Instagram 04.12 la 48 h** rămâne mic pentru v5 (10:00: 13 viz.), dar v4 a urcat (13:00: 50) și placa v5 de la 18:00 a ajuns la 55. Nu e o scădere pe tot contul: v4 de pe 05.12 a avut 135 (cel mai bun IG din 3 zile). Clipurile v5 scurte (~18 s) sunt sărite în primele 3 s de 3 din 4 privitori pe IG.
+- **ATOMKIT TikTok (cont separat @atentales):** AKB01 433 viz. (cel mai bun TikTok din ambele conturi), AKB02 252 — de 3–5 ori peste TikTok-ul Atent Ales (78–104).
