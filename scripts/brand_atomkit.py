@@ -144,7 +144,7 @@ C[14] = dict(p="Z", slug="TreiLaptopuriLaMasa", hook="vrei", titlu="Trei laptopu
      ("Z", 7, "inchis", "Gata lucrul?\n*Masa rămâne goală.*", "La final, cilindrul coboară, iar masa rămâne goală, gata de cafea.", None, "pop-up")],
  fapte=["3 prize", "USB-A + USB-C", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #masadeconferinta #birou #prizapopup")
-C[15] = dict(p="HDMI", slug="BirouCuMonitorExtern", hook="hai_sa_vedem", titlu="Ce îi trebuie unui birou cu monitor extern",
+C[15] = dict(p="HDMI", slug="BirouCuMonitorExtern", hook="hai_sa_vedem", titlu="Ce trebuie la un birou cu monitor extern",
  sc=[("HDMI", 0, "deschis", "Birou cu\n*monitor extern?*", "Hai să vedem ce trebuie la un birou cu monitor extern.", None, None),
      ("HDMI", 3, "inchis", "HDMI\n*direct din blat*", "Un port HDMI, pentru monitor, direct din blat.", None, "HDMI"),
      ("HDMI", 4, "inchis", "Internet\n*prin cablu*", "Un port LAN, ca laptopul să aibă internet prin cablu.", None, "LAN"),

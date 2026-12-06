@@ -8,3 +8,10 @@
 - compara_voce.py: „espresor” (ortografie), „1 ,8 m” / „1 ,8 metri” = un metru și optzeci (transcriere).
 - `metricool_postare.py`: cu `--retele=` trebuie dată și ora (altfel ia `--retele` drept oră).
 - Rămâne: 09.12 20:30 AKB14 (hook următor: `vrei`; produse încă nefolosite pe brand: PD — dar ATK07 e PD pe 09.12, deci altul; ONEA nu).
+
+## Rularea de 20:13 (06.12)
+- Atent Ales: 07.12 și 08.12 = campania ATK01–06 (09/14/19, IG/FB/YT + TikTok) există în Metricool. Nimic de produs.
+- ATOMKIT (8595258): rețele = doar TikTok (nicio rețea nouă).
+- 09.12 20:30 · `AK_20261209_2030_AKB14_TreiLaptopuriLaMasa` — One Z negru mat, hook `vrei` „Vrei ca trei colegi să lucreze la aceeași masă, fără prelungitor?”; unghi: masa de lucru / conferință (fișa: „mese de conferință”), 3 prize = câte una pe laptop, Qi 15 W, USB-A + USB-C. Prima variantă („blatul închis la culoare”) era oglinda lui ATK09 (ZA, „blatul alb”, același 09.12) → rescrisă. v1 `ok` (0,993), 27,4 s, Bogdan. Metricool TikTok 456686060.
+- 09.12 ATOMKIT: 3/3.
+- Pozele PD (neagră) de pe site arată o cutie pop-up dreptunghiulară cu capac (o planșă cu „2 prize Schuko”), iar fișa spune „modul rotund” cu 1 priză → PD evitat pe ATOMKIT până se clarifică (ATK07 09.12 și ATK19 13.12 îl folosesc — de semnalat lui Mădălin).
