@@ -2,15 +2,8 @@
  "id": "AK_20261210_2030_AKB17_TreiPrizeInInsula",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.952,
+ "potrivire": 0.966,
  "probleme": [
-  {
-   "scris": "saisprezece",
-   "auzit": "16",
-   "secunda": 21.48,
-   "p_min": 1.0,
-   "blocheaza": true
-  },
   {
    "scris": "",
    "auzit": "Vă mulțumim pentru vizionare!",
@@ -20,5 +13,5 @@
   }
  ],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }
