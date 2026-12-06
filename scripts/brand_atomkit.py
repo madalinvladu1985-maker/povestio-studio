@@ -89,12 +89,12 @@ C[8] = dict(p="W1", slug="TelefonCeasTableta", hook="vrei", titlu="Telefon, ceas
      ("W1", 0, "inchis", "Lemn, PAL\n*sau MDF*", "Se montează în lemn, PAL sau MDF. În noptieră, în comodă sau în masa de lucru.", None, None)],
  fapte=["wireless", "2 USB-A", "1 Schuko"],
  tags="#prizaincorporabila #atomkit #incarcarewireless #dormitor #organizare")
-C[9] = dict(p="ZA", slug="CeIncapeInCilindru", hook="hai_sa_vedem", titlu="Ce încape într-un singur cilindru",
- sc=[("ZA", 0, "deschis", "Ce încape\n*într-un cilindru?*", "Hai să vedem ce încape într-un singur cilindru.", None, None),
+C[9] = dict(p="ZA", slug="CeIncapeInCilindru", hook="hai_sa_vedem", titlu="Ce ascunde un singur cilindru",
+ sc=[("ZA", 0, "deschis", "Ce ascunde\n*un cilindru?*", "Hai să vedem ce ascunde un singur cilindru.", None, None),
      ("ZA", 3, "inchis", "Trei prize\n*până la 2500 W*", "Trei prize, pentru aparate de până la două mii cinci sute de wați.", "Trei prize, pentru aparate de până la 2500 W.", None),
      ("ZA", 2, "deschis", "USB-A 12 W\n*+ USB-C*", "Un port USB-A de doisprezece wați și un port USB-C.", "Un port USB-A de 12 W și un port USB-C.", None),
      ("ZA", 6, "inchis", "Și încărcare\n*wireless 15 W*", "Și încarci telefonul wireless, cu cincisprezece wați.", "Și încarci telefonul wireless, cu 15 W.", None),
-     ("ZA", 1, "deschis", "Aluminiu și ABS,\n*cablu de 1,5 m*", "Corpul e din aluminiu și ABS. Cablul are un metru și jumătate. Când termini, cilindrul coboară în blat.", "Corpul e din aluminiu și ABS. Cablul are 1,5 m. Când termini, cilindrul coboară în blat.", None)],
+     ("ZA", 1, "deschis", "Aluminiu și ABS,\n*cablu de 1,5 m*", "Corpul e din aluminiu și ABS. Cablul are un metru și jumătate. Apoi cilindrul coboară la loc, în blat.", "Corpul e din aluminiu și ABS. Cablul are 1,5 m. Apoi cilindrul coboară la loc, în blat.", None)],
  fapte=["3 prize, 2500 W", "USB-A + USB-C", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie")
 

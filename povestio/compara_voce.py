@@ -101,11 +101,13 @@ def _transcriere(cale: Path):
                     if "%" in bucata:   # Whisper scrie „3%” pentru „trei la sută” — nu e greșeală de pronunție
                         out.extend([("la", float(m.group(2)), float(m.group(3)), "%"), ("suta", float(m.group(2)), float(m.group(3)), "%")])
     # 06.12: „un metru și optzeci” — Whisper scrie „1 ,80 m” (transcriere, nu pronunție)
-    for i in range(len(out) - 2):
-        if [_norm(x[3]) for x in out[i:i + 3]] == ["1", "80", "m"]:
-            t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])
-            out[i:i + 3] = [(w_, t, p_, out[i + 1][3]) for w_ in ["un", "metru", "si", "optzeci"]]
-            break
+    # 06.12: „un metru și jumătate” → „1 ,5 m” (la fel)
+    for zec, cuv in (("80", "optzeci"), ("5", "jumatate")):
+        for i in range(len(out) - 2):
+            if [_norm(x[3]) for x in out[i:i + 3]] == ["1", zec, "m"]:
+                t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])
+                out[i:i + 3] = [(w_, t, p_, out[i + 1][3]) for w_ in ["un", "metru", "si", cuv]]
+                break
     return out
 
 
