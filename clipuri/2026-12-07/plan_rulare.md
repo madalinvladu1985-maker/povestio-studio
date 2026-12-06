@@ -7,3 +7,10 @@
 - 07.12 14:30 · `AK_20261207_1430_AKB07_TreiPrizeSubCapac` — priza cu 3 prize și capac, hook `stiai_ca` „Știai că trei prize încap sub un singur capac?”; unghi: biroul de acasă. v1 respins („pot”→„poți”, „cobori”→„cobor”); v2 („încap”, „lași capacul jos”) ok, 29,8 s. Metricool TikTok 455850468.
 - compara_voce.py: „1,80 m”, „în cap”/„încap”, „birouului” și „Vă mulțumim pentru vizionare” (halucinație la final) = transcriere, nu pronunție.
 - Rămâne: 07.12 20:30 AKB08 (hook următor: `vrei`; produse încă nefolosite pe brand: QIA, W1, ZA, ONEA, PD).
+
+## Rularea de 05:13 (06.12)
+- Atent Ales: 06.12 3/3 programate; 07.12 campania ATK01–03 există în Metricool (09/14/19, IG/FB/YT + TikTok). Nimic de făcut.
+- ATOMKIT (8595258): rețele = doar TikTok (nicio rețea nouă).
+- 07.12 20:30 · `AK_20261207_2030_AKB08_TelefonCeasTableta` — priza W1 (wireless + 2 USB-A + 1 Schuko), hook `vrei` „Vrei să încarci telefonul, ceasul și tableta din același loc?”; unghi: stația de încărcare pe noptieră/comodă. v1 respins („așezi”→„așez”); v2 („stă pe zona dedicată”) ok, 25,7 s, Bogdan. Metricool TikTok 456028019.
+- 07.12 ATOMKIT: 3/3 programate.
+- Notă workflow: două push-uri de spec la câteva secunde → a doua randare pică la „Salvare manifeste” (conflict); „rerun” nu ajută (rulează pe commitul vechi și rerandează și clipul deja salvat). Fă push la un spec, așteaptă manifestul, apoi următorul.
