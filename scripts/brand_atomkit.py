@@ -127,12 +127,11 @@ C[12] = dict(p="QI", slug="PrizaLangaEspressor", hook="hai_sa_iti_arat", titlu="
  fapte=["capac glisant", "2 Schuko, 2400 W", "wireless Qi"],
  tags="#prizaincorporabila #atomkit #bucatarie #espressor #organizarebucatarie")
 C[13] = dict(p="ARG", slug="PanouDeTreiMilimetri", hook="stiai_ca", titlu="Un panou de doar 3 mm deasupra blatului",
- sc=[("ARG", 0, "deschis", "Panoul are\n*doar 3 mm*", "Știai că panoul prizei ăsteia are doar trei milimetri?", "Știai că panoul prizei ăsteia are doar 3 mm?", None),
+ sc=[("ARG", 0, "deschis", "Panoul are\n*doar 3 mm*", "Știai că panoul acestei prize are doar trei milimetri?", "Știai că panoul acestei prize are doar 3 mm?", None),
      ("ARG", 2, "inchis", "Corpul stă\n*sub blat*", "Corpul stă sub blat. Deasupra rămâne panoul din aliaj de aluminiu.", None, None),
      ("ARG", 3, "deschis", "Sub blat:\n*7 cm adâncime*", "Sub blat îți trebuie șapte centimetri liberi, pentru carcasa de jos.", "Sub blat îți trebuie 7 cm liberi, pentru carcasa de jos.", "70 mm"),
-     ("ARG", 5, "inchis", "Măsori întâi,\n*tai după*", "Dimensiunile decupajului sunt în fișă. Măsoară de două ori, apoi tai.", None, None),
      ("ARG", 7, "deschis", "Telefonul,\n*direct pe panou*", "Telefonul compatibil se încarcă direct pe panou, wireless. Priza și porturile USB stau ascunse până se deschide.", None, "15 W"),
-     ("ARG", 0, "inchis", "Cablu de 1,8 m.\n*Apoi se ascunde.*", "Cablul are un metru și optzeci. Iar când n-ai nevoie de ea, se ascunde complet în blat.", "Cablul are 1,8 m. Iar când n-ai nevoie de ea, se ascunde complet în blat.", None)],
+     ("ARG", 0, "inchis", "Cablu de 1,8 m.\n*Apoi se ascunde.*", "Cablul are un metru și optzeci. Apoi priza se ascunde complet în blat.", "Cablul are 1,8 m. Apoi priza se ascunde complet în blat.", None)],
  fapte=["panou 3 mm", "7 cm sub blat", "wireless 15 W"],
  tags="#prizaincorporabila #atomkit #prizaretractabila #montaj #birou")
 

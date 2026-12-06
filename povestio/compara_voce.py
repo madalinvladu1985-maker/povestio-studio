@@ -105,7 +105,7 @@ def _transcriere(cale: Path):
     # 06.12: „un metru și jumătate” → „1 ,5 m” (la fel)
     for zec, cuv in (("80", "optzeci"), ("8", "optzeci"), ("5", "jumatate")):
         for i in range(len(out) - 2):
-            if [_norm(x[3]) for x in out[i:i + 3]] == ["1", zec, "m"]:
+            if [_norm(x[3]) for x in out[i:i + 3]] in (["1", zec, "m"], ["1", zec, "metri"]):
                 t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])
                 out[i:i + 3] = [(w_, t, p_, out[i + 1][3]) for w_ in ["un", "metru", "si", cuv]]
                 break
