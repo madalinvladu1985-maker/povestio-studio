@@ -1,0 +1,18 @@
+[ 0.00- 2.40] Avem trei prize pentru insula din bucătărie.
+    Avem(0.00,p=0.90) trei(0.44,p=0.80) prize(0.74,p=0.97) pentru(0.96,p=1.00) insula(1.24,p=0.97) din(1.60,p=1.00) bucătărie.(1.78,p=0.89)
+[ 3.28- 6.28] Tableta cu rețeta stă lângă tine, conectată la portul USB.
+    Tableta(3.28,p=0.98) cu(3.64,p=0.99) rețeta(3.78,p=0.97) stă(4.12,p=0.98) lângă(4.26,p=0.98) tine,(4.60,p=0.99) conectată(4.98,p=1.00) la(5.38,p=1.00) portul(5.50,p=0.99) USB.(5.88,p=0.98)
+[ 7.16-11.42] Cele trei prize sunt pentru aparate electrice și electrocasnice mici.
+    Cele(7.16,p=0.98) trei(7.42,p=0.99) prize(7.66,p=1.00) sunt(7.94,p=1.00) pentru(8.16,p=1.00) aparate(8.54,p=0.97) electrice(8.94,p=0.90) și(9.52,p=0.98) electrocasnice(9.66,p=0.97) mici.(10.56,p=0.99)
+[11.64-16.22] Telefonul se încarcă rapid, cu 18 W, pe USB-C sau USB-A.
+    Telefonul(11.64,p=0.99) se(12.12,p=1.00) încarcă(12.26,p=0.99) rapid,(12.66,p=0.99) cu(13.02,p=0.99) 18(13.12,p=0.98) W,(13.66,p=0.61) pe(14.10,p=0.99) USB(14.24,p=0.95) -C(14.62,p=0.85) sau(14.86,p=0.99) USB(15.04,p=0.99) -A.(15.54,p=0.98)
+[16.54-19.70] Gata gătitul, capacul se lasă la loc peste prize.
+    Gata(16.54,p=1.00) gătitul,(16.78,p=1.00) capacul(17.70,p=0.99) se(18.14,p=1.00) lasă(18.28,p=0.99) la(18.54,p=1.00) loc(18.72,p=1.00) peste(18.88,p=0.93) prize.(19.22,p=1.00)
+[20.34-23.90] Are curent nominal de 16 Amperi și protecție pentru copii.
+    Are(20.34,p=0.97) curent(20.48,p=0.94) nominal(20.90,p=1.00) de(21.28,p=0.97) 16(21.48,p=1.00) Amperi(22.16,p=0.67) și(22.64,p=0.95) protecție(22.80,p=0.96) pentru(23.24,p=1.00) copii.(23.56,p=1.00)
+[24.48-26.58] Manualul de instalare e în cutie.
+    Manualul(24.48,p=0.89) de(25.00,p=1.00) instalare(25.20,p=0.97) e(25.70,p=0.90) în(25.90,p=0.99) cutie.(26.12,p=0.96)
+[27.32-29.98] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(27.32,p=0.91) gama(27.80,p=0.78) AtomKit(28.06,p=0.75) pe(28.58,p=0.98) www(28.80,p=0.55) .atentales(28.80,p=0.75) .ro(29.32,p=0.93)
+[30.00-30.38] Vă mulțumim pentru vizionare!
+    Vă(30.00,p=0.18) mulțumim(30.00,p=0.79) pentru(30.26,p=0.33) vizionare!(30.30,p=0.80)
