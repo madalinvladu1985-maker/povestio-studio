@@ -1,0 +1,10 @@
+# Plan rulare 09.12 (ziua 3 a campaniei ATOMKIT pe Atent Ales)
+
+## Rularea de 15:13 (06.12)
+- Atent Ales: 06.12 18:00 (IG/FB/YT/Threads + TikTok + Pinterest) încă programat; 07.12 campania ATK01–03 (09/14/19, IG/FB/YT + TikTok) există. Nimic de produs.
+- ATOMKIT (8595258): rețele = doar TikTok (nicio rețea nouă). 07.12 și 08.12: 3/3.
+- 09.12 08:30 · `AK_20261209_0830_AKB12_PrizaLangaEspressor` — priza QI neagră (prima dată pe brand), hook `hai_sa_iti_arat` „Hai să-ți arăt priza care stă lângă espressor.”; unghi: blatul de bucătărie, capacul glisant care ferește prizele de praf, 2400 W total, Qi cât se face cafeaua, cablu 1,8 m. Poze 0, 3, 1 (pozele 2 „5 în 1”, 4 „15 W”, 5 „siguranță”, 6 dimensiuni, 7 „majoritatea dispozitivelor” — neconforme cu fișa, evitate). v1 respins („tragi”→„trage”); v2 („Capacul alunecă într-o parte”) `de_ascultat`, 30 s, Bogdan. Metricool TikTok 456384984.
+- 09.12 14:30 · `AK_20261209_1430_AKB13_PanouDeTreiMilimetri` — priza retractabilă argintie (ARG), hook `stiai_ca` „Știai că panoul acestei prize are doar trei milimetri?”; unghi: montaj — panou 3 mm, carcasa de jos 70 mm adâncime, wireless pe panou. Am scos decupajul 225×106 (e în ATK11 pe 10.12). v1 35 s + „ăsteia”→„ăstei”; v2 (fără scena de măsurat, „acestei”) `de_ascultat`, 29 s. Metricool TikTok 456386497.
+- compara_voce.py: „espresor” (ortografie), „1 ,8 m” / „1 ,8 metri” = un metru și optzeci (transcriere).
+- `metricool_postare.py`: cu `--retele=` trebuie dată și ora (altfel ia `--retele` drept oră).
+- Rămâne: 09.12 20:30 AKB14 (hook următor: `vrei`; produse încă nefolosite pe brand: PD — dar ATK07 e PD pe 09.12, deci altul; ONEA nu).
