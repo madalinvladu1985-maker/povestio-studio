@@ -1,0 +1,23 @@
+{
+ "id": "AK_20261208_1430_AKB10_CapaculRamaneJos",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.978,
+ "probleme": [
+  {
+   "scris": "optzeci",
+   "auzit": "80,",
+   "secunda": 18.48,
+   "p_min": 0.51,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Qi",
+   "secunda": 4.92,
+   "p": 0.32
+  }
+ ],
+ "verdict": "respins"
+}

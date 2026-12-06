@@ -1,0 +1,20 @@
+{
+ "id": "AK_20261208_2030_AKB11_BlatGrosSauSubtire",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.994,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "de",
+   "secunda": 7.28,
+   "p": 0.37
+  },
+  {
+   "cuvant": "W",
+   "secunda": 20.16,
+   "p": 0.27
+  }
+ ],
+ "verdict": "de_ascultat"
+}

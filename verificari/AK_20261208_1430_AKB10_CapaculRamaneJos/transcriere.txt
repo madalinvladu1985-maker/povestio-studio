@@ -1,0 +1,14 @@
+[ 0.00- 3.26] Uite cum încarci telefonul fără să ridici capacul.
+    Uite(0.00,p=0.95) cum(0.42,p=0.99) încarci(0.54,p=0.94) telefonul(0.96,p=0.98) fără(1.56,p=0.99) să(1.84,p=0.98) ridici(1.98,p=0.95) capacul.(2.24,p=0.97)
+[ 3.66- 7.98] Zona de încărcare wireless Qi rămâne accesibilă și când capacul e lăsat jos.
+    Zona(3.66,p=0.93) de(3.86,p=0.99) încărcare(4.04,p=0.99) wireless(4.46,p=0.60) Qi(4.92,p=0.32) rămâne(5.24,p=0.97) accesibilă(5.58,p=1.00) și(6.26,p=0.96) când(6.40,p=0.99) capacul(6.60,p=1.00) e(7.08,p=0.90) lăsat(7.20,p=1.00) jos.(7.54,p=0.99)
+[ 8.74-12.78] Capacul rabatabil îl ridici doar când ai nevoie de prize și de porturi.
+    Capacul(8.74,p=0.97) rabatabil(9.12,p=0.93) îl(9.72,p=0.98) ridici(10.02,p=0.97) doar(10.36,p=1.00) când(10.70,p=1.00) ai(10.86,p=1.00) nevoie(11.00,p=1.00) de(11.40,p=1.00) prize(11.62,p=0.99) și(11.88,p=0.99) de(12.04,p=0.98) porturi.(12.26,p=0.99)
+[13.46-16.98] Dedesubt, două Shuko, două USB-A și un USB-C.
+    Dedesubt,(13.46,p=0.75) două(14.12,p=0.83) Shuko,(14.32,p=0.60) două(14.78,p=0.98) USB(15.02,p=0.84) -A(15.44,p=0.91) și(15.62,p=0.96) un(15.76,p=0.96) USB(15.94,p=0.99) -C.(16.28,p=0.99)
+[17.38-20.30] Cablul are un metru și 80, cu ștecher european.
+    Cablul(17.38,p=0.89) are(17.68,p=0.99) un(17.80,p=0.61) metru(18.00,p=0.63) și(18.34,p=0.94) 80,(18.48,p=0.51) cu(19.12,p=0.99) ștecher(19.30,p=0.92) european.(19.64,p=0.88)
+[20.74-23.74] Merge pe noptieră, pe birou sau pe blatul din bucătărie.
+    Merge(20.74,p=0.99) pe(20.92,p=1.00) noptieră,(21.06,p=0.97) pe(21.66,p=1.00) birou(21.78,p=0.79) sau(22.14,p=0.91) pe(22.34,p=1.00) blatul(22.58,p=0.96) din(22.96,p=1.00) bucătărie.(23.08,p=1.00)
+[24.52-27.14] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(24.52,p=0.92) gamma(24.98,p=0.53) AtomKit(25.22,p=0.71) pe(25.74,p=0.99) www(25.98,p=0.40) .atentales(25.98,p=0.73) .ro(26.52,p=0.97)

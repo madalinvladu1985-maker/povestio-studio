@@ -1,0 +1,16 @@
+[ 0.00- 3.34] Avem o priză care intră și în blat, gros și în blat subțire.
+    Avem(0.00,p=0.72) o(0.42,p=1.00) priză(0.60,p=0.73) care(0.82,p=0.99) intră(1.04,p=0.89) și(1.26,p=0.95) în(1.44,p=0.95) blat,(1.66,p=0.95) gros(2.00,p=0.97) și(2.16,p=0.99) în(2.40,p=0.91) blat(2.44,p=0.99) subțire.(2.70,p=0.92)
+[ 4.14- 8.14] AtomKit One se montează în blaturi de la 8 până la 60 de milimetri.
+    AtomKit(4.14,p=0.69) One(4.56,p=0.71) se(4.80,p=0.99) montează(4.96,p=0.89) în(5.32,p=0.99) blaturi(5.54,p=0.96) de(5.88,p=0.99) la(5.98,p=1.00) 8(6.12,p=0.97) până(6.36,p=0.73) la(6.60,p=1.00) 60(6.82,p=1.00) de(7.28,p=0.37) milimetri.(7.54,p=0.88)
+[ 8.74-12.92] Îți trebuie o gaură rotundă de 120 și 5 de milimetri.
+    Îți(8.74,p=0.96) trebuie(8.90,p=1.00) o(9.22,p=0.99) gaură(9.40,p=0.94) rotundă(9.68,p=0.99) de(10.20,p=0.98) 120(10.44,p=0.87) și(11.14,p=0.91) 5(11.58,p=0.98) de(11.96,p=0.93) milimetri.(12.22,p=0.98)
+[13.14-14.80] Inelul de prindere e în pachet.
+    Inelul(13.14,p=0.97) de(13.62,p=1.00) prindere(13.78,p=0.99) e(14.16,p=0.75) în(14.26,p=0.98) pachet.(14.46,p=0.97)
+[15.58-20.60] Porturile USB lucrează pe 5, 9 sau 12 volti, până la 18 W.
+    Porturile(15.58,p=0.99) USB(16.06,p=0.98) lucrează(16.44,p=0.99) pe(16.86,p=1.00) 5,(17.06,p=0.99) 9(17.50,p=0.98) sau(17.82,p=0.99) 12(18.02,p=1.00) volti,(18.66,p=0.69) până(19.20,p=0.99) la(19.44,p=1.00) 18(19.60,p=0.99) W.(20.16,p=0.27)
+[21.38-22.78] Cablul are 1,5 m.
+    Cablul(21.38,p=0.90) are(21.80,p=0.99) 1(21.90,p=0.75) ,5(22.16,p=0.75) m.(22.78,p=0.64)
+[23.40-26.82] Iar când nu-ți mai trebuie, priza se retrage complet în blat.
+    Iar(23.40,p=0.98) când(23.80,p=0.91) nu(23.94,p=1.00) -ți(24.10,p=0.96) mai(24.20,p=0.99) trebuie,(24.42,p=1.00) priza(25.18,p=0.99) se(25.40,p=0.99) retrage(25.60,p=0.82) complet(25.96,p=1.00) în(26.36,p=0.99) blat.(26.60,p=0.99)
+[26.82-30.24] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(26.82,p=0.95) gama(28.16,p=0.72) AtomKit(28.40,p=0.87) pe(28.92,p=1.00) www(29.14,p=0.51) .atentales(29.14,p=0.81) .ro(29.66,p=0.99)
