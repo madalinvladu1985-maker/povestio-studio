@@ -1,0 +1,149 @@
+{
+ "id": "AK_20261207_2030_AKB08_TelefonCeasTableta",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #8: Telefon, ceas și tabletă, din același loc",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218",
+  "fapte_din_fisa": [
+   "wireless",
+   "2 USB-A",
+   "1 Schuko"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-07",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Telefon, ceas,\n*tabletă?*",
+   "voce": "Vrei să încarci telefonul, ceasul și tableta din același loc?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Telefonul:\n*îl așezi deasupra*",
+   "voce": "Telefonul compatibil îl așezi pe zona dedicată. Fără niciun cablu.",
+   "pauza": 0.45,
+   "eticheta": "wireless",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9e4927ac8e05875436a48affcf82f663.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ceasul și tableta:\n*2 porturi USB-A*",
+   "voce": "Pentru ceasul inteligent și tabletă ai două porturi USB-A.",
+   "pauza": 0.45,
+   "subtitlu": "Pentru ceasul inteligent și tabletă ai 2 porturi USB-A.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f29b6bc1562e30ebd0f7fc8fa9f8db0c.jpg?v=1795130219"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Plus o priză\n*Schuko*",
+   "voce": "Mai rămâne o priză Schuko, pentru veioză sau pentru laptop.",
+   "pauza": 0.45,
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_01e42b5e8d5c765398522df157980582.jpg?v=1795130218"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Lemn, PAL\n*sau MDF*",
+   "voce": "Se montează în lemn, PAL sau MDF. În noptieră, în comodă sau în masa de lucru.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f02374f4d4f60bbd02f4b42e04bd48bb.jpg?v=1795130218"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless",
+     "2 USB-A",
+     "1 Schuko"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #8: Telefon, ceas și tabletă, din același loc",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei să încarci telefonul, ceasul și tableta din același loc? 🔌\nwireless · 2 USB-A · 1 Schuko\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #dormitor #organizare"
+  },
+  "instagram": {
+   "text": "Vrei să încarci telefonul, ceasul și tableta din același loc? 🔌\n✅ wireless\n✅ 2 USB-A\n✅ 1 Schuko\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #dormitor #organizare"
+  },
+  "facebook": {
+   "text": "Vrei să încarci telefonul, ceasul și tableta din același loc? 🔌\n✅ wireless\n✅ 2 USB-A\n✅ 1 Schuko\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_2030_AKB08_TelefonCeasTableta\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #dormitor #organizare"
+  },
+  "threads": {
+   "text": "Vrei să încarci telefonul, ceasul și tableta din același loc? 🔌\n✅ wireless\n✅ 2 USB-A\n✅ 1 Schuko\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Telefon, ceas și tabletă, din același loc | ATOMKIT",
+   "descriere": "Vrei să încarci telefonul, ceasul și tableta din același loc? 🔌\n✅ wireless\n✅ 2 USB-A\n✅ 1 Schuko\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_2030_AKB08_TelefonCeasTableta\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Telefon, ceas și tabletă, din același loc. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261207_2030_AKB08_TelefonCeasTableta"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Telefon, ceas și tabletă, din același loc",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

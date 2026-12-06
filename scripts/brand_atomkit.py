@@ -17,7 +17,8 @@ PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
 SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30"),
-        6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30")}
+        6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30"), 8: ("2026-12-07", "20:30"),
+        9: ("2026-12-08", "08:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -80,6 +81,22 @@ C[7] = dict(p="CAPAC3", slug="TreiPrizeSubCapac", hook="stiai_ca", titlu="Trei p
      ("CAPAC3", 2, "deschis", "Birou, bucătărie,\n*masă de ședință*", "Merge pe birou, în bucătărie sau pe masa de ședință.", None, None)],
  fapte=["3 prize", "USB-C + USB-A, 18 W", "capac de protecție"],
  tags="#prizaincorporabila #atomkit #birouacasa #organizarebirou #amenajare")
+C[8] = dict(p="W1", slug="TelefonCeasTableta", hook="vrei", titlu="Telefon, ceas și tabletă, din același loc",
+ sc=[("W1", 0, "deschis", "Telefon, ceas,\n*tabletă?*", "Vrei să încarci telefonul, ceasul și tableta din același loc?", None, None),
+     ("W1", 1, "inchis", "Telefonul:\n*îl așezi deasupra*", "Telefonul compatibil îl așezi pe zona dedicată. Fără niciun cablu.", None, "wireless"),
+     ("W1", 2, "deschis", "Ceasul și tableta:\n*2 porturi USB-A*", "Pentru ceasul inteligent și tabletă ai două porturi USB-A.", "Pentru ceasul inteligent și tabletă ai 2 porturi USB-A.", None),
+     ("W1", 6, "inchis", "Plus o priză\n*Schuko*", "Mai rămâne o priză Schuko, pentru veioză sau pentru laptop.", None, "16 A"),
+     ("W1", 0, "inchis", "Lemn, PAL\n*sau MDF*", "Se montează în lemn, PAL sau MDF. În noptieră, în comodă sau în masa de lucru.", None, None)],
+ fapte=["wireless", "2 USB-A", "1 Schuko"],
+ tags="#prizaincorporabila #atomkit #incarcarewireless #dormitor #organizare")
+C[9] = dict(p="ZA", slug="CeIncapeInCilindru", hook="hai_sa_vedem", titlu="Ce încape într-un singur cilindru",
+ sc=[("ZA", 0, "deschis", "Ce încape\n*într-un cilindru?*", "Hai să vedem ce încape într-un singur cilindru.", None, None),
+     ("ZA", 3, "inchis", "Trei prize\n*până la 2500 W*", "Trei prize, pentru aparate de până la două mii cinci sute de wați.", "Trei prize, pentru aparate de până la 2500 W.", None),
+     ("ZA", 2, "deschis", "USB-A 12 W\n*+ USB-C*", "Un port USB-A de doisprezece wați și un port USB-C.", "Un port USB-A de 12 W și un port USB-C.", None),
+     ("ZA", 6, "inchis", "Și încărcare\n*wireless 15 W*", "Și încarci telefonul wireless, cu cincisprezece wați.", "Și încarci telefonul wireless, cu 15 W.", None),
+     ("ZA", 1, "deschis", "Aluminiu și ABS,\n*cablu de 1,5 m*", "Corpul e din aluminiu și ABS. Cablul are un metru și jumătate. Când termini, cilindrul coboară în blat.", "Corpul e din aluminiu și ABS. Cablul are 1,5 m. Când termini, cilindrul coboară în blat.", None)],
+ fapte=["3 prize, 2500 W", "USB-A + USB-C", "wireless 15 W"],
+ tags="#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie")
 
 
 def compact(nr):
