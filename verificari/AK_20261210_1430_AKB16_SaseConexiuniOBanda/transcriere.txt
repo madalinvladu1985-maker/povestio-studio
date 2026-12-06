@@ -1,0 +1,18 @@
+[ 0.00- 2.84] Uite cum stau 6 conexiuni într-o singură bandă.
+    Uite(0.00,p=0.97) cum(0.46,p=0.98) stau(0.70,p=0.99) 6(0.90,p=0.87) conexiuni(1.22,p=0.96) într(1.78,p=0.65) -o(2.00,p=1.00) singură(2.02,p=0.81) bandă.(2.48,p=0.98)
+[ 3.72- 7.62] Corpul are în jur de 20 și 6 de centimetri și jumătate.
+    Corpul(3.72,p=0.96) are(4.10,p=0.99) în(4.22,p=0.94) jur(4.40,p=0.97) de(4.52,p=0.99) 20(4.80,p=0.97) și(5.22,p=0.70) 6(5.38,p=0.98) de(5.78,p=0.54) centimetri(6.00,p=0.85) și(6.44,p=0.96) jumătate.(6.64,p=0.99)
+[ 7.98-11.26] Două prize Shuko, una pentru laptop, una pentru monitor.
+    Două(7.98,p=0.92) prize(8.20,p=0.96) Shuko,(8.50,p=0.79) una(9.14,p=1.00) pentru(9.36,p=1.00) laptop,(9.66,p=0.99) una(10.26,p=0.99) pentru(10.46,p=1.00) monitor.(10.80,p=1.00)
+[12.12-15.14] Telefonul compatibil îl pui pe cerc și se încarcă wireless.
+    Telefonul(12.12,p=0.99) compatibil(12.62,p=0.98) îl(13.08,p=0.99) pui(13.24,p=0.99) pe(13.36,p=1.00) cerc(13.60,p=0.92) și(13.86,p=0.97) se(14.02,p=0.98) încarcă(14.22,p=0.99) wireless.(14.64,p=0.90)
+[15.98-19.98] Căștile și ceasul au două porturi USB-A și unul USB-C.
+    Căștile(15.98,p=0.98) și(16.40,p=0.99) ceasul(16.56,p=0.99) au(16.96,p=0.99) două(17.08,p=0.90) porturi(17.36,p=0.99) USB(17.78,p=0.94) -A(18.16,p=0.91) și(18.34,p=0.98) unul(18.50,p=0.97) USB(18.82,p=0.88) -C.(19.14,p=1.00)
+[20.34-23.44] Capacul rabatabil acoperă prizele când nu-ți trebuie.
+    Capacul(20.34,p=0.98) rabatabil(20.76,p=0.93) acoperă(21.34,p=0.98) prizele(21.70,p=0.99) când(22.12,p=0.98) nu(22.44,p=1.00) -ți(22.60,p=0.94) trebuie.(22.74,p=1.00)
+[23.74-27.12] Lungimea cablului? Un metru și optzeci.
+    Lungimea(23.74,p=0.97) cablului?(24.20,p=0.98) Un(25.06,p=0.43) metru(25.32,p=0.92) și(25.72,p=0.99) optzeci.(25.96,p=0.65)
+[27.38-29.96] Descoperă gama AtomKit pe www.attentales.ro
+    Descoperă(27.38,p=0.87) gama(27.84,p=0.71) AtomKit(28.12,p=0.82) pe(28.60,p=0.98) www(28.88,p=0.45) .attentales(29.14,p=0.74) .ro(29.36,p=0.98)
+[30.00-30.60] Vă mulțumim pentru vizionare!
+    Vă(30.00,p=0.23) mulțumim(30.00,p=0.77) pentru(30.26,p=0.36) vizionare!(30.40,p=0.81)

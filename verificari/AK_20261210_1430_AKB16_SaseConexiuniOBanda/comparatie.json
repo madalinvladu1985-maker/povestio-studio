@@ -1,0 +1,23 @@
+{
+ "id": "AK_20261210_1430_AKB16_SaseConexiuniOBanda",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.953,
+ "probleme": [
+  {
+   "scris": "",
+   "auzit": "Vă mulțumim pentru vizionare!",
+   "secunda": 30.0,
+   "p_min": 0.23,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Un",
+   "secunda": 25.06,
+   "p": 0.43
+  }
+ ],
+ "verdict": "de_ascultat"
+}
