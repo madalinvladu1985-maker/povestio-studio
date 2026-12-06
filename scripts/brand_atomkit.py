@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from campanie_atomkit import H as _H, OK as _OK, VOCE, SET, CTA_VOCE, REPO
 
 H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c")
-OK = dict(_OK, QR=[0, 1, 2, 3, 4, 5, 6, 7],  # planșa verificată 05.12: textele corespund fișei
+OK = dict(_OK, QR=[0, 1, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem18-*.webp); 2 = „15W” (nu e în fișă), 7 = cote decupaj (nu sunt în fișă) → NU. AKB01 folosea indicii vechi
           ONE=[0, 3, 4])  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
 PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
@@ -155,11 +155,11 @@ C[15] = dict(p="HDMI", slug="BirouCuMonitorExtern", hook="hai_sa_vedem", titlu="
 
 C[16] = dict(p="QR", slug="SaseConexiuniOBanda", hook="uite_cum", titlu="Șase conexiuni într-o singură bandă",
  sc=[("QR", 0, "deschis", "Șase conexiuni,\n*o singură bandă*", "Uite cum stau șase conexiuni într-o singură bandă.", None, None),
-     ("QR", 2, "inchis", "Corpul:\n*aprox. 26,5 cm*", "Corpul are în jur de douăzeci și șase de centimetri și jumătate.", "Corpul are în jur de 26,5 cm.", "26,5 cm"),
-     ("QR", 5, "deschis", "2 Schuko\n*laptop + monitor*", "Două prize Schuko: una pentru laptop, una pentru monitor.", "2 prize Schuko: una pentru laptop, una pentru monitor.", None),
-     ("QR", 1, "inchis", "Telefonul\n*pe cercul Qi*", "Telefonul compatibil îl pui pe cerc și se încarcă wireless.", None, "Qi"),
+     ("QR", 1, "inchis", "Corpul:\n*aprox. 26,5 cm*", "Corpul are în jur de douăzeci și șase de centimetri și jumătate.", "Corpul are în jur de 26,5 cm.", "26,5 cm"),
+     ("QR", 3, "deschis", "2 Schuko\n*laptop + monitor*", "Două prize Schuko: una pentru laptop, una pentru monitor.", "2 prize Schuko: una pentru laptop, una pentru monitor.", None),
+     ("QR", 4, "inchis", "Telefonul\n*pe cercul Qi*", "Telefonul compatibil îl pui pe cerc și se încarcă wireless.", None, "Qi"),
      ("QR", 6, "deschis", "2 USB-A\n*+ 1 USB-C*", "Căștile și ceasul au două porturi USB-A și unul USB-C.", "Căștile și ceasul au 2 porturi USB-A și unul USB-C.", None),
-     ("QR", 4, "inchis", "Seara,\n*doar cercul se vede*", "Seara pui capacul jos. La vedere rămâne doar cercul de încărcare. Cablul are un metru și optzeci.", "Seara pui capacul jos. La vedere rămâne doar cercul de încărcare. Cablul are 1,8 m.", "1,8 m")],
+     ("QR", 5, "inchis", "Capac rabatabil,\n*cablu de 1,8 m*", "Capacul rabatabil acoperă prizele când nu-ți trebuie. Lungimea cablului: un metru și optzeci.", "Capacul rabatabil acoperă prizele când nu-ți trebuie. Lungimea cablului: 1,8 m.", "1,8 m")],
  fapte=["corp aprox. 26,5 cm", "2 Schuko + 3 USB", "wireless Qi"],
  tags="#prizaincorporabila #atomkit #birouacasa #incarcarewireless #setupbirou")
 C[17] = dict(p="CAPAC3", slug="TreiPrizeInInsula", hook="avem", titlu="Trei prize pentru insula din bucătărie",
