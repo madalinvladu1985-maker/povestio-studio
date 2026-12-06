@@ -1,0 +1,63 @@
+{
+  "id": "AK_20261208_0830_AKB09_CeIncapeInCilindru",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-08/AK_20261208_0830_AKB09_CeIncapeInCilindru.json",
+  "programare": {
+    "data": "2026-12-08",
+    "ora": "08:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Hai să vedem ce ascunde un singur cilindru. 🔌\n3 prize, 2500 W · USB-A + USB-C · wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie"
+    },
+    "instagram": {
+      "text": "Hai să vedem ce ascunde un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie"
+    },
+    "facebook": {
+      "text": "Hai să vedem ce ascunde un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_0830_AKB09_CeIncapeInCilindru\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #insulabucatarie"
+    },
+    "threads": {
+      "text": "Hai să vedem ce ascunde un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ce ascunde un singur cilindru | ATOMKIT",
+      "descriere": "Hai să vedem ce ascunde un singur cilindru. 🔌\n✅ 3 prize, 2500 W\n✅ USB-A + USB-C\n✅ wireless 15 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_0830_AKB09_CeIncapeInCilindru\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Ce ascunde un singur cilindru. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261208_0830_AKB09_CeIncapeInCilindru"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+    "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+    "fapte_din_fisa": [
+      "3 prize, 2500 W",
+      "USB-A + USB-C",
+      "wireless 15 W"
+    ]
+  },
+  "actualizat": "2026-12-06T03:48:56+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 371 caractere, mult sub ținta slotului (560).",
+    "5 secvențe de 5 cuvinte identice cu AA_20261209_1900_ATK09_OneZAAlba.",
+    "8 secvențe de 5 cuvinte identice cu AA_20261207_0900_ATK01_OneZAscunsaInBlat."
+  ],
+  "durata_s": 25.4,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AK_20261208_0830_AKB09_CeIncapeInCilindru.mp4",
+    "jpg": "AK_20261208_0830_AKB09_CeIncapeInCilindru.jpg",
+    "srt": "AK_20261208_0830_AKB09_CeIncapeInCilindru.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-08/AK_20261208_0830_AKB09_CeIncapeInCilindru.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-08/AK_20261208_0830_AKB09_CeIncapeInCilindru.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-08/AK_20261208_0830_AKB09_CeIncapeInCilindru.srt"
+}
