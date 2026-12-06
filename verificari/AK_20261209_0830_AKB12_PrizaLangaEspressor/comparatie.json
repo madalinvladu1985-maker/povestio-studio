@@ -1,0 +1,37 @@
+{
+ "id": "AK_20261209_0830_AKB12_PrizaLangaEspressor",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.926,
+ "probleme": [
+  {
+   "scris": "espressor",
+   "auzit": "espresor",
+   "secunda": 1.82,
+   "p_min": 0.74,
+   "blocheaza": true
+  },
+  {
+   "scris": "tragi",
+   "auzit": "trage",
+   "secunda": 4.74,
+   "p_min": 0.72,
+   "blocheaza": true
+  },
+  {
+   "scris": "un metru si optzeci",
+   "auzit": "1 ,8 m",
+   "secunda": 23.82,
+   "p_min": 0.47,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "gamma",
+   "secunda": 26.22,
+   "p": 0.46
+  }
+ ],
+ "verdict": "respins"
+}
