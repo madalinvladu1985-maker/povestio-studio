@@ -1,0 +1,16 @@
+[ 0.00- 3.54] Știai că telefonul se poate încărca direct pe blatul din bucătărie?
+    Știai(0.00,p=0.95) că(0.56,p=0.99) telefonul(0.72,p=1.00) se(1.20,p=0.98) poate(1.34,p=0.99) încărca(1.56,p=0.99) direct(1.96,p=0.98) pe(2.28,p=1.00) blatul(2.46,p=0.94) din(2.82,p=1.00) bucătărie?(2.96,p=1.00)
+[ 4.30- 7.74] Pe cercul din stânga, telefonul compatibil se încarcă wireless.
+    Pe(4.30,p=0.99) cercul(4.54,p=0.76) din(4.92,p=1.00) stânga,(5.14,p=0.98) telefonul(5.70,p=0.99) compatibil(6.06,p=0.97) se(6.56,p=0.99) încarcă(6.80,p=0.99) wireless.(7.20,p=0.90)
+[ 8.60-12.40] Sub capacul rabatabil, mixerul și fierbătorul au două prize Shuko.
+    Sub(8.60,p=0.90) capacul(8.74,p=0.97) rabatabil,(9.22,p=0.98) mixerul(9.86,p=0.97) și(10.32,p=0.97) fierbătorul(10.44,p=0.98) au(11.12,p=0.98) două(11.32,p=0.93) prize(11.66,p=0.98) Shuko.(12.00,p=0.67)
+[13.26-17.24] Tableta cu rețete are două porturi USB-A și unul USB-C.
+    Tableta(13.26,p=0.99) cu(13.62,p=0.99) rețete(13.76,p=0.96) are(14.08,p=0.99) două(14.26,p=0.95) porturi(14.52,p=0.99) USB(14.92,p=0.90) -A(15.32,p=0.90) și(15.66,p=0.97) unul(15.86,p=0.98) USB(16.14,p=0.98) -C.(16.50,p=1.00)
+[17.54-19.12] Finisajul e negru Havana.
+    Finisajul(17.54,p=0.98) e(18.08,p=0.96) negru(18.20,p=0.86) Havana.(18.66,p=0.74)
+[19.52-22.28] Curentul nominal, 16 amperi.
+    Curentul(19.52,p=0.90) nominal,(19.92,p=1.00) 16(20.66,p=1.00) amperi.(21.24,p=0.81)
+[22.54-25.82] Pentru legarea la rețea recomandăm un electrician autorizat.
+    Pentru(22.54,p=0.99) legarea(22.82,p=0.98) la(23.14,p=1.00) rețea(23.34,p=0.96) recomandăm(23.66,p=0.90) un(24.20,p=0.96) electrician(24.40,p=0.93) autorizat.(24.90,p=1.00)
+[26.36-28.96] Descoperă gamma AtomKit pe www.attentales.ro.
+    Descoperă(26.36,p=0.92) gamma(26.82,p=0.60) AtomKit(27.08,p=0.80) pe(27.60,p=0.98) www(27.86,p=0.42) .attentales(28.14,p=0.74) .ro.(28.34,p=0.98)
