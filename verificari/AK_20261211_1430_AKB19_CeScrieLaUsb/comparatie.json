@@ -2,42 +2,48 @@
  "id": "AK_20261211_1430_AKB19_CeScrieLaUsb",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.943,
+ "potrivire": 0.966,
  "probleme": [
   {
-   "scris": "volti",
-   "auzit": "volts",
-   "secunda": 6.44,
-   "p_min": 0.29,
-   "blocheaza": true
-  },
-  {
-   "scris": "schuko",
-   "auzit": "șuco",
-   "secunda": 13.8,
-   "p_min": 0.65,
+   "scris": "wati",
+   "auzit": "vați",
+   "secunda": 16.12,
+   "p_min": 0.48,
    "blocheaza": true
   },
   {
    "scris": "incastrat",
    "auzit": "în castrat,",
-   "secunda": 22.86,
-   "p_min": 0.92,
+   "secunda": 21.96,
+   "p_min": 0.86,
    "blocheaza": false
-  },
-  {
-   "scris": "stecher",
-   "auzit": "ștechere",
-   "secunda": 28.0,
-   "p_min": 0.8,
-   "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
-   "cuvant": "wati",
-   "secunda": 17.0,
-   "p": 0.42
+   "cuvant": ",8",
+   "secunda": 27.4,
+   "p": 0.38
+  },
+  {
+   "cuvant": ",8",
+   "secunda": 27.4,
+   "p": 0.38
+  },
+  {
+   "cuvant": ",8",
+   "secunda": 27.4,
+   "p": 0.38
+  },
+  {
+   "cuvant": ",8",
+   "secunda": 27.4,
+   "p": 0.38
+  },
+  {
+   "cuvant": "gamma",
+   "secunda": 29.9,
+   "p": 0.45
   }
  ],
  "verdict": "respins"
