@@ -1,0 +1,20 @@
+[ 0.00- 2.24] Hai să vedem aceeași priză în trei încăperi.
+    Hai(0.00,p=0.74) să(0.34,p=0.96) vedem(0.48,p=1.00) aceeași(0.74,p=0.95) priză(1.16,p=0.98) în(1.40,p=0.95) trei(1.56,p=0.85) încăperi.(1.76,p=0.97)
+[ 3.04- 7.40] Pe biroul de acasă, laptopul stă pe o priză Shuko, monitorul pe-a doua.
+    Pe(3.04,p=0.99) biroul(3.16,p=0.76) de(3.52,p=1.00) acasă,(3.74,p=0.96) laptopul(4.12,p=0.94) stă(4.68,p=0.99) pe(4.74,p=0.99) o(4.90,p=0.97) priză(5.06,p=1.00) Shuko,(5.30,p=0.71) monitorul(6.06,p=1.00) pe(6.66,p=0.73) -a(6.82,p=0.73) doua.(6.96,p=0.81)
+[ 7.98-10.72] Pe blatul din bucătărie, blenderul are priza lui.
+    Pe(7.98,p=1.00) blatul(8.12,p=0.97) din(8.52,p=1.00) bucătărie,(8.64,p=1.00) blenderul(9.50,p=0.83) are(9.92,p=0.98) priza(10.12,p=0.98) lui.(10.42,p=0.99)
+[11.14-13.98] Telefonul se încarcă wireless, pe standard Qi.
+    Telefonul(11.14,p=0.99) se(11.62,p=1.00) încarcă(11.78,p=0.99) wireless,(12.22,p=0.87) pe(12.94,p=1.00) standard(13.14,p=0.90) Qi.(13.60,p=0.92)
+[14.76-19.30] La masa de ședințe, colegii au un port USB-C și două porturi USB-A.
+    La(14.76,p=0.98) masa(14.88,p=0.83) de(15.10,p=1.00) ședințe,(15.26,p=0.98) colegii(15.90,p=0.96) au(16.14,p=0.99) un(16.32,p=0.98) port(16.50,p=0.99) USB(16.74,p=0.95) -C(17.12,p=0.91) și(17.36,p=0.98) două(17.56,p=0.96) porturi(17.80,p=0.97) USB(18.16,p=0.99) -A.(18.58,p=0.98)
+[19.60-21.84] Apoi tragi capacul glisant peste prize.
+    Apoi(19.60,p=0.99) tragi(19.86,p=0.85) capacul(20.10,p=0.99) glisant(20.60,p=0.97) peste(21.04,p=0.99) prize.(21.36,p=0.99)
+[22.08-24.78] Rămâne o bandă neagră, la nivelul blatului.
+    Rămâne(22.08,p=0.98) o(22.24,p=1.00) bandă(22.40,p=1.00) neagră,(22.66,p=0.99) la(23.18,p=1.00) nivelul(23.28,p=1.00) blatului.(23.74,p=0.99)
+[25.02-27.96] Putere totală, 2400 de vați.
+    Putere(25.02,p=0.98) totală,(25.34,p=1.00) 2400(26.20,p=0.90) de(27.26,p=0.57) vați.(27.46,p=0.49)
+[27.96-29.80] Cablul are 1,80 m.
+    Cablul(27.96,p=0.82) are(28.52,p=0.99) 1(28.66,p=0.83) ,80(28.88,p=0.50) m.(29.76,p=0.51)
+[30.62-33.24] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(30.62,p=0.90) gama(31.16,p=0.68) AtomKit(31.42,p=0.81) pe(31.88,p=0.99) www(32.16,p=0.46) .atentales(32.16,p=0.72) .ro(32.66,p=0.96)
