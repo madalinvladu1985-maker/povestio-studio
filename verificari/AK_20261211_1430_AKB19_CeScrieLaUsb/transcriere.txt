@@ -1,18 +1,18 @@
-[ 0.00- 2.96] Știai că la o priză de blat contează și ce scrie la USB?
-    Știai(0.00,p=0.87) că(0.50,p=0.99) la(0.58,p=0.99) o(0.74,p=0.99) priză(0.90,p=0.98) de(1.08,p=1.00) blat(1.26,p=0.93) contează(1.42,p=0.97) și(1.90,p=0.96) ce(2.08,p=1.00) scrie(2.24,p=0.94) la(2.44,p=0.99) USB?(2.64,p=0.95)
-[ 3.88- 7.68] La priza asta cele două porturi USB adaug 5V și 2A.
-    La(3.88,p=0.97) priza(4.06,p=0.80) asta(4.40,p=1.00) cele(4.62,p=0.60) două(4.86,p=0.95) porturi(5.12,p=0.99) USB(5.52,p=0.97) adaug(5.96,p=0.53) 5V(6.28,p=0.70) și(6.86,p=0.96) 2A.(7.12,p=0.90)
-[ 8.56-11.22] Mai ai și un port USB-C pentru al treilea cablu.
-    Mai(8.56,p=0.99) ai(8.72,p=0.99) și(8.86,p=0.99) un(9.00,p=0.99) port(9.10,p=0.99) USB(9.32,p=0.99) -C(9.68,p=0.84) pentru(9.98,p=0.84) al(10.30,p=0.95) treilea(10.50,p=0.96) cablu.(10.88,p=0.82)
-[11.90-14.74] Laptopul și monitorul merg pe cele două Shuko.
-    Laptopul(11.90,p=0.99) și(12.44,p=0.99) monitorul(12.54,p=1.00) merg(13.08,p=0.97) pe(13.32,p=1.00) cele(13.52,p=1.00) două(13.78,p=0.97) Shuko.(14.02,p=0.55)
-[15.00-17.44] Puterea maximă, 2400W.
-    Puterea(15.00,p=0.97) maximă,(15.42,p=0.98) 2400W.(16.10,p=0.79)
-[17.86-20.38] Curentul maxim, 16A.
-    Curentul(17.86,p=0.91) maxim,(18.34,p=0.97) 16A.(18.98,p=0.99)
-[20.96-24.78] Corpul e din plastic negru și are în jur de 600 grame.
-    Corpul(20.96,p=0.97) e(21.30,p=0.92) din(21.40,p=0.99) plastic(21.60,p=0.97) negru(21.94,p=0.96) și(22.34,p=0.98) are(22.42,p=0.97) în(22.54,p=0.99) jur(22.74,p=0.98) de(22.86,p=0.99) 600(23.12,p=0.99) grame.(23.70,p=0.74)
-[25.00-28.30] Priza vine cu doză de încastrare și cablu cu ștecher european.
-    Priza(25.00,p=0.94) vine(25.30,p=0.98) cu(25.48,p=1.00) doză(25.70,p=0.98) de(25.98,p=1.00) încastrare(26.10,p=0.86) și(26.62,p=0.99) cablu(26.84,p=0.90) cu(27.14,p=0.99) ștecher(27.32,p=0.90) european.(27.66,p=0.80)
-[28.30-31.64] Descoperă gama AtomKit pe www.atentales.ro
-    Descoperă(28.30,p=0.96) gama(29.54,p=0.75) AtomKit(29.76,p=0.85) pe(30.28,p=0.99) www(30.52,p=0.52) .atentales(30.52,p=0.83) .ro(31.04,p=0.98)
+[ 0.00- 2.98] Știai că la o priză de blat contează și ce scrie la USB?
+    Știai(0.00,p=0.85) că(0.50,p=0.98) la(0.58,p=0.99) o(0.74,p=0.99) priză(0.90,p=0.97) de(1.10,p=1.00) blat(1.26,p=0.95) contează(1.40,p=0.97) și(1.90,p=0.97) ce(2.08,p=1.00) scrie(2.26,p=0.94) la(2.44,p=0.98) USB?(2.64,p=0.96)
+[ 3.94- 7.52] Porturile USB-A de la priza asta, 5 volts și 2 amperi.
+    Porturile(3.94,p=0.97) USB(4.38,p=0.95) -A(4.84,p=0.87) de(4.98,p=0.97) la(5.08,p=1.00) priza(5.24,p=0.96) asta,(5.48,p=1.00) 5(6.12,p=0.98) volts(6.44,p=0.29) și(6.72,p=0.94) 2(6.90,p=0.98) amperi.(7.10,p=0.80)
+[ 8.34-11.04] Mai ai și un port USB-C pentru al treilea cablu.
+    Mai(8.34,p=0.99) ai(8.48,p=0.99) și(8.64,p=0.98) un(8.76,p=0.99) port(8.90,p=0.99) USB(9.08,p=0.98) -C(9.42,p=0.94) pentru(9.74,p=0.68) al(10.06,p=0.90) treilea(10.26,p=0.97) cablu.(10.64,p=0.89)
+[11.68-14.34] Laptopul și monitorul merg pe cele două șuco.
+    Laptopul(11.68,p=0.99) și(12.20,p=0.99) monitorul(12.32,p=1.00) merg(12.86,p=0.98) pe(13.10,p=1.00) cele(13.28,p=0.99) două(13.54,p=0.94) șuco.(13.80,p=0.65)
+[14.74-17.40] Puterea maximă, 2400 de wati.
+    Puterea(14.74,p=0.98) maximă,(15.18,p=0.98) 2400(15.86,p=0.90) de(16.80,p=0.57) wati.(17.00,p=0.42)
+[17.64-20.46] Curentul maxim, 16 amperi.
+    Curentul(17.64,p=0.93) maxim,(18.10,p=0.98) 16(18.78,p=1.00) amperi.(19.32,p=0.99)
+[20.72-24.96] Corpul e din plastic negru și se montează în castrat, în blat sau în mobilier.
+    Corpul(20.72,p=0.97) e(21.08,p=0.93) din(21.16,p=1.00) plastic(21.36,p=0.96) negru(21.74,p=0.96) și(22.12,p=0.98) se(22.24,p=1.00) montează(22.44,p=0.90) în(22.86,p=0.99) castrat,(23.00,p=0.92) în(23.70,p=0.99) blat(23.90,p=0.99) sau(24.06,p=0.99) în(24.26,p=0.99) mobilier.(24.40,p=0.93)
+[25.74-28.96] Priza vine cu doză de încastrare și cablu cu ștechere european.
+    Priza(25.74,p=0.93) vine(26.00,p=0.99) cu(26.18,p=1.00) doză(26.40,p=0.98) de(26.68,p=1.00) încastrare(26.80,p=0.93) și(27.32,p=0.99) cablu(27.52,p=0.90) cu(27.82,p=0.99) ștechere(28.00,p=0.80) european.(28.42,p=0.86)
+[28.96-32.32] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(28.96,p=0.96) gama(30.24,p=0.73) AtomKit(30.46,p=0.83) pe(31.00,p=0.99) www(31.20,p=0.49) .atentales(31.20,p=0.78) .ro(31.72,p=0.97)
