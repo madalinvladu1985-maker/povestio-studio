@@ -64,3 +64,18 @@ Formula: **≤ 12 cuvinte, un lucru concret + miza**, apoi bucla deschisă într
 | `numar` | Primul rând = o cifră din fișă („7 accesorii.”, „15 W fără fir.”). | TikTok, Instagram |
 
 Reguli: prima linie se vede fără „mai mult” → acolo stă cârligul. TikTok scurt (≤ 150 caractere până la CTA). Facebook mai conversațional, cu linkul UTM. Threads fără ton de reclamă. YouTube: titlu cu cuvintele căutate. Fiecare text se termină cu „Conținut realizat cu ajutorul AI.”.
+
+## Actualizarea de luni, 07.12 (Metricool 04–06.12, ATOMKIT 05–06.12)
+| Ce | Rezultat |
+|---|---|
+| Instagram v4 (ilustrații, buclă, ~40 s) | 50–135 viz., timp mediu 8,7–9,3 s, skip 3 s 41–58 % — **cel mai bun pe IG în fiecare zi** |
+| Instagram v5 (produsul întâi, ~18 s) | 13–55 viz., 2,2–5,6 s, skip 59–90 % |
+| Facebook (ambele formate) | 190–242 viz., 1–3 s timp mediu — fără diferență clară |
+| TikTok Atent Ales (text-întrebare scurt) | 80–107 viz. |
+| TikTok ATOMKIT (hook „Știai că / Hai să vedem / Uite cum / Vrei să”, 25–33 s, poze reale) | 358–722 viz. — **de 4–8 ori peste TikTok-ul Atent Ales** |
+
+Ce a mers (aplică de acum):
+1. **Hook-urile de tip „comparație / alegere”** pe ATOMKIT („Hai să vedem: One sau One Z?” 722, „Știai că o priză de blat poate avea și wireless, și capac?” 721) și „cum se mișcă” („Uite cum coboară încet o priză în masă.” 695) > hook-ul cu cifra seacă („…se deschide la 45 de grade.” 358).
+2. Pe Instagram câștigă clipul cu buclă narativă și ~40 s; clipul scurt „produsul întâi” e sărit în primele 3 s. Din 14.12: v4 rămâne la cadouri; v5 doar unde Mădălin decide altfel.
+3. Stiluri de descriere: pe IG `lista_emoji` cu „Mit / Fals” și „Piesa uitată” (135 și 119 viz.) > `salveaza` (30) și `numar` (16–55). Pe TikTok, `intrebare_deschisa` scurtă rămâne regula (toate 80–107; nicio diferență între stiluri).
+4. Facebook: postarea v4 de 06.12 13:00 a dat eroare („The video was not uploaded”) — de verificat statusul FB după fiecare publicare.
