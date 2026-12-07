@@ -36,8 +36,8 @@ NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "
 # numere rostite în mai multe cuvinte (textul e scris în litere; Whisper pune cifre)
 MULTI = {"2500": ["doi", "mii", "cinci", "sute"], "2400": ["doi", "mii", "patru", "sute"], "125": ["o", "suta", "douazeci", "si", "cinci"],
          "120": ["o", "suta", "douazeci"], "225": ["doi", "sute", "douazeci", "si", "cinci"], "106": ["o", "suta", "sase"],
-         "235": ["doi", "sute", "treizeci", "si", "cinci"], "75": ["saptezeci", "si", "cinci"], "1500": ["o", "mie", "cinci", "sute"]}
-UNIT = {"w": ["de", "wati"], "mm": ["de", "milimetri"], "v": ["de", "volti"]}
+         "235": ["doi", "sute", "treizeci", "si", "cinci"], "75": ["saptezeci", "si", "cinci"], "1500": ["o", "mie", "cinci", "sute"], "600": ["sase", "sute"]}
+UNIT = {"w": ["de", "wati"], "mm": ["de", "milimetri"], "v": ["de", "volti"], "a": ["de", "amperi"], "g": ["de", "grame"]}   # 07.12: „2A”, „16A”, „600 g” (transcriere)
 
 
 # forme scrise diferit pentru același număr (Whisper scrie „2” pentru „două”)
@@ -81,7 +81,7 @@ def _transcriere(cale: Path):
                 if n in ("niciun", "nicio"):   # textul e normalizat la „nici un” / „nici o”
                     out.extend([("nici", float(m.group(2)), float(m.group(3)), bucata), (n[4:], float(m.group(2)), float(m.group(3)), bucata)])
                     continue
-                mw = re.fullmatch(r"(\d+)(w|mm|v)?", n)
+                mw = re.fullmatch(r"(\d+)(w|mm|v|a|g)?", n)
                 if mw and (mw.group(1) in MULTI or (mw.group(2) and mw.group(1) in NUMERE)):
                     # Whisper scrie cifre + unitate („2500W”, „120 mm”) pentru numere rostite în cuvinte — transcriere, nu pronunție
                     t, p_ = float(m.group(2)), float(m.group(3))
@@ -91,7 +91,7 @@ def _transcriere(cale: Path):
                         u = u[1:]
                     out.extend((w_, t, p_, bucata) for w_ in nr + u)
                     continue
-                if n in UNIT:   # unitatea scrisă separat („120 mm”, „15 W”)
+                if n in UNIT and (n not in ("a", "g") or (out and re.fullmatch(r"\d+", _norm(out[-1][3])))):   # unitatea scrisă separat („120 mm”, „15 W”)
                     u = UNIT[n]
                     if out and re.fullmatch(r"\d+", _norm(out[-1][3])) and 1 <= int(_norm(out[-1][3])) % 100 <= 19:
                         u = u[1:]   # „cincisprezece wați”, fără „de”

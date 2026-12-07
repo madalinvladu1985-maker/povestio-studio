@@ -186,10 +186,10 @@ C[18] = dict(p="QIA", slug="PrizaAlbaBirouAlb", hook="hai_sa_iti_arat", titlu="O
  tags="#prizaincorporabila #atomkit #biroualb #incarcarewireless #designinterior")
 C[19] = dict(p="ONOFF", slug="CeScrieLaUsb", hook="stiai_ca", titlu="Ce scrie la USB pe o priză de blat",
  sc=[("ONOFF", 0, "deschis", "Ce scrie\n*la USB?*", "Știai că la o priză de blat contează și ce scrie la USB?", None, None),
-     ("ONOFF", 1, "deschis", "USB-A:\n*5 V / 2 A*", "La priza asta, cele două porturi USB-A dau cinci volți și doi amperi.", "La priza asta, cele 2 porturi USB-A dau 5 V și 2 A.", "5 V / 2 A"),
+     ("ONOFF", 1, "deschis", "USB-A:\n*5 V / 2 A*", "Porturile USB-A de la priza asta? Cinci volți și doi amperi.", "Porturile USB-A de la priza asta? 5 V și 2 A.", "5 V / 2 A"),
      ("ONOFF", 2, "inchis", "+ 1 port\n*USB-C*", "Mai ai și un port USB-C, pentru al treilea cablu.", None, None),
      ("ONOFF", 4, "inchis", "2 Schuko,\n*până la 2400 W*", "Laptopul și monitorul merg pe cele două Schuko. Puterea maximă: două mii patru sute de wați. Curentul maxim: șaisprezece amperi.", "Laptopul și monitorul merg pe cele 2 Schuko. Puterea maximă: 2400 W. Curentul maxim: 16 A.", "16 A"),
-     ("ONOFF", 3, "deschis", "Plastic negru,\n*aprox. 600 g*", "Corpul e din plastic negru și are în jur de șase sute de grame.", "Corpul e din plastic negru și are în jur de 600 g.", None),
+     ("ONOFF", 3, "deschis", "În blat\n*sau în mobilier*", "Corpul e din plastic negru și se montează încastrat, în blat sau în mobilier.", None, None),
      ("ONOFF", 7, "inchis", "Doză inclusă,\n*ștecher european*", "Priza vine cu doză de încastrare și cablu cu ștecher european.", None, None)],
  fapte=["USB-A 5 V / 2 A", "2 Schuko, 2400 W", "16 A"],
  tags="#prizaincorporabila #atomkit #usbc #birou #amenajare")

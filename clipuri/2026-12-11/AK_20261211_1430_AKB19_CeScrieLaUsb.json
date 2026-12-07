@@ -43,9 +43,9 @@
    "tip": "fapt",
    "fond": "deschis",
    "ecran": "USB-A:\n*5 V / 2 A*",
-   "voce": "La priza asta, cele două porturi USB-A dau cinci volți și doi amperi.",
+   "voce": "Porturile USB-A de la priza asta? Cinci volți și doi amperi.",
    "pauza": 0.45,
-   "subtitlu": "La priza asta, cele 2 porturi USB-A dau 5 V și 2 A.",
+   "subtitlu": "Porturile USB-A de la priza asta? 5 V și 2 A.",
    "eticheta": "5 V / 2 A",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560"
@@ -76,10 +76,9 @@
   {
    "tip": "fapt",
    "fond": "deschis",
-   "ecran": "Plastic negru,\n*aprox. 600 g*",
-   "voce": "Corpul e din plastic negru și are în jur de șase sute de grame.",
+   "ecran": "În blat\n*sau în mobilier*",
+   "voce": "Corpul e din plastic negru și se montează încastrat, în blat sau în mobilier.",
    "pauza": 0.45,
-   "subtitlu": "Corpul e din plastic negru și are în jur de 600 g.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-insula-bucatarie.webp?v=1796574560"
    }
