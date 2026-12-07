@@ -1,0 +1,152 @@
+{
+ "id": "AK_20261213_0830_AKB24_PatruConexiuniOPriza",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #24: O priză, patru conexiuni",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "fapte_din_fisa": [
+   "wireless 15 W",
+   "1 Schuko, 16 A",
+   "USB-C PD 20 W"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "O priză,\n*patru conexiuni*",
+   "voce": "Hai să-ți arăt o priză cu patru conexiuni.",
+   "pauza": 0.45,
+   "subtitlu": "Hai să-ți arăt o priză cu 4 conexiuni.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Unu:\n*telefonul, fără cablu*",
+   "voce": "Prima e chiar pe panou. Telefonul compatibil se încarcă wireless, cu cincisprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Prima e chiar pe panou. Telefonul compatibil se încarcă wireless, cu 15 W.",
+   "eticheta": "15 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-birou-telefon.webp?v=1796584419"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Doi:\n*o priză Schuko*",
+   "voce": "A doua e o priză Schuko, pentru laptop sau pentru lampă.",
+   "pauza": 0.45,
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-sala-sedinte.webp?v=1796584419"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Trei și patru:\n*USB-A + USB-C PD 20 W*",
+   "voce": "Apoi un port USB-A și un port USB-C, cu Power Delivery de douăzeci de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Apoi un port USB-A și un port USB-C, cu Power Delivery de 20 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-bucatarie.webp?v=1796584419"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Gata?\n*Rămâne doar panoul*",
+   "voce": "La final, priza coboară. Pe birou rămâne doar un panou argintiu, din aluminiu.",
+   "pauza": 0.45,
+   "eticheta": "aluminiu",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-inchisa-vedere-sus.webp?v=1796584419"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless 15 W",
+     "1 Schuko, 16 A",
+     "USB-C PD 20 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #24: O priză, patru conexiuni",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt o priză cu 4 conexiuni. 🔌\nwireless 15 W · 1 Schuko, 16 A · USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birouacasa #setupbirou"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt o priză cu 4 conexiuni. 🔌\n✅ wireless 15 W\n✅ 1 Schuko, 16 A\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birouacasa #setupbirou"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt o priză cu 4 conexiuni. 🔌\n✅ wireless 15 W\n✅ 1 Schuko, 16 A\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261213_0830_AKB24_PatruConexiuniOPriza\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birouacasa #setupbirou"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt o priză cu 4 conexiuni. 🔌\n✅ wireless 15 W\n✅ 1 Schuko, 16 A\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O priză, patru conexiuni | ATOMKIT",
+   "descriere": "Hai să-ți arăt o priză cu 4 conexiuni. 🔌\n✅ wireless 15 W\n✅ 1 Schuko, 16 A\n✅ USB-C PD 20 W\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261213_0830_AKB24_PatruConexiuniOPriza\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O priză, patru conexiuni. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261213_0830_AKB24_PatruConexiuniOPriza"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "O priză, patru conexiuni",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

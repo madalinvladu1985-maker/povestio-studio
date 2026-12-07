@@ -30,7 +30,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30"),
         18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30"),
         20: ("2026-12-11", "20:30"), 21: ("2026-12-12", "08:30"),
-        22: ("2026-12-12", "14:30"), 23: ("2026-12-12", "20:30")}  # 19 adăugat după manifestul lui 18
+        22: ("2026-12-12", "14:30"), 23: ("2026-12-12", "20:30"),
+        24: ("2026-12-13", "08:30")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -235,6 +236,14 @@ C[23] = dict(p="HDMI", slug="PrizaPentruReceptie", hook="avem", titlu="O priză 
      ("HDMI", 7, "deschis", "În cutie:\n*șablon + instrucțiuni*", "În cutie găsești priza, șablonul pentru decupare și instrucțiunile de montaj.", None, None)],
  fapte=["ramă din aluminiu", "HDMI + LAN", "protecție la supratensiune"],
  tags="#prizaincorporabila #atomkit #receptie #birou #hdmi")
+C[24] = dict(p="ARG", slug="PatruConexiuniOPriza", hook="hai_sa_iti_arat", titlu="O priză, patru conexiuni",
+ sc=[("ARG", 0, "deschis", "O priză,\n*patru conexiuni*", "Hai să-ți arăt o priză cu patru conexiuni.", "Hai să-ți arăt o priză cu 4 conexiuni.", None),
+     ("ARG", 2, "inchis", "Unu:\n*telefonul, fără cablu*", "Prima e chiar pe panou. Telefonul compatibil se încarcă wireless, cu cincisprezece wați.", "Prima e chiar pe panou. Telefonul compatibil se încarcă wireless, cu 15 W.", "15 W"),
+     ("ARG", 5, "deschis", "Doi:\n*o priză Schuko*", "A doua e o priză Schuko, pentru laptop sau pentru lampă.", None, "16 A"),
+     ("ARG", 3, "inchis", "Trei și patru:\n*USB-A + USB-C PD 20 W*", "Apoi un port USB-A și un port USB-C, cu Power Delivery de douăzeci de wați.", "Apoi un port USB-A și un port USB-C, cu Power Delivery de 20 W.", None),
+     ("ARG", 1, "deschis", "Gata?\n*Rămâne doar panoul*", "La final, priza coboară. Pe birou rămâne doar un panou argintiu, din aluminiu.", None, "aluminiu")],
+ fapte=["wireless 15 W", "1 Schuko, 16 A", "USB-C PD 20 W"],
+ tags="#prizaincorporabila #atomkit #prizaretractabila #birouacasa #setupbirou")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
