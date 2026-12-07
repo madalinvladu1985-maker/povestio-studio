@@ -31,7 +31,7 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30"),
         20: ("2026-12-11", "20:30"), 21: ("2026-12-12", "08:30"),
         22: ("2026-12-12", "14:30"), 23: ("2026-12-12", "20:30"),
-        24: ("2026-12-13", "08:30")}  # 19 adăugat după manifestul lui 18
+        24: ("2026-12-13", "08:30"), 25: ("2026-12-13", "14:30")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -244,6 +244,15 @@ C[24] = dict(p="ARG", slug="PatruConexiuniOPriza", hook="hai_sa_iti_arat", titlu
      ("ARG", 1, "deschis", "Gata?\n*Rămâne doar panoul*", "La final, priza coboară. Pe birou rămâne doar un panou argintiu, din aluminiu.", None, "aluminiu")],
  fapte=["wireless 15 W", "1 Schuko, 16 A", "USB-C PD 20 W"],
  tags="#prizaincorporabila #atomkit #prizaretractabila #birouacasa #setupbirou")
+C[25] = dict(p="QR", slug="TelefonPeBlatulDinBucatarie", hook="stiai_ca", titlu="Telefonul, încărcat pe blatul din bucătărie",
+ sc=[("QR", 4, "deschis", "Telefonul,\n*pe blatul din bucătărie?*", "Știai că telefonul se poate încărca direct pe blatul din bucătărie?", None, None),
+     ("QR", 1, "deschis", "Cercul Qi,\n*la nivelul blatului*", "Pe cercul din stânga, telefonul compatibil se încarcă wireless.", None, "Qi"),
+     ("QR", 3, "inchis", "Ridici capacul:\n*2 prize Schuko*", "Sub capacul rabatabil, mixerul și fierbătorul au două prize Schuko.", "Sub capacul rabatabil, mixerul și fierbătorul au 2 prize Schuko.", None),
+     ("QR", 6, "deschis", "+ 2 USB-A\n*+ 1 USB-C*", "Tableta cu rețete are două porturi USB-A și unul USB-C.", "Tableta cu rețete are 2 porturi USB-A și unul USB-C.", None),
+     ("QR", 5, "inchis", "Negru havana,\n*16 A*", "Finisajul e negru havana. Curentul nominal: șaisprezece amperi.", "Finisajul e negru havana. Curentul nominal: 16 A.", "16 A"),
+     ("QR", 1, "inchis", "Legarea la rețea:\n*electrician autorizat*", "Pentru legarea la rețea, recomandăm un electrician autorizat.", None, None)],
+ fapte=["wireless Qi", "2 Schuko + 3 USB", "negru havana"],
+ tags="#prizaincorporabila #atomkit #bucatarie #incarcarewireless #blatbucatarie")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]

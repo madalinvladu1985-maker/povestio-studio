@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261213_1430_AKB25_TelefonPeBlatulDinBucatarie",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #25: Telefonul, încărcat pe blatul din bucătărie",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
+  "fapte_din_fisa": [
+   "wireless Qi",
+   "2 Schuko + 3 USB",
+   "negru havana"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Telefonul,\n*pe blatul din bucătărie?*",
+   "voce": "Știai că telefonul se poate încărca direct pe blatul din bucătărie?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-bucatarie.webp?v=1796580303"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Cercul Qi,\n*la nivelul blatului*",
+   "voce": "Pe cercul din stânga, telefonul compatibil se încarcă wireless.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-vedere-frontala.webp?v=1796580303"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Ridici capacul:\n*2 prize Schuko*",
+   "voce": "Sub capacul rabatabil, mixerul și fierbătorul au două prize Schuko.",
+   "pauza": 0.45,
+   "subtitlu": "Sub capacul rabatabil, mixerul și fierbătorul au 2 prize Schuko.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-pe-birou.webp?v=1796580303"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "+ 2 USB-A\n*+ 1 USB-C*",
+   "voce": "Tableta cu rețete are două porturi USB-A și unul USB-C.",
+   "pauza": 0.45,
+   "subtitlu": "Tableta cu rețete are 2 porturi USB-A și unul USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-functii-6-in-1.webp?v=1796580303"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Negru havana,\n*16 A*",
+   "voce": "Finisajul e negru havana. Curentul nominal: șaisprezece amperi.",
+   "pauza": 0.45,
+   "subtitlu": "Finisajul e negru havana. Curentul nominal: 16 A.",
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-sala-sedinte.webp?v=1796580303"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Legarea la rețea:\n*electrician autorizat*",
+   "voce": "Pentru legarea la rețea, recomandăm un electrician autorizat.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-vedere-frontala.webp?v=1796580303"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "wireless Qi",
+     "2 Schuko + 3 USB",
+     "negru havana"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #25: Telefonul, încărcat pe blatul din bucătărie",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că telefonul se poate încărca direct pe blatul din bucătărie? 🔌\nwireless Qi · 2 Schuko + 3 USB · negru havana\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #incarcarewireless #blatbucatarie"
+  },
+  "instagram": {
+   "text": "Știai că telefonul se poate încărca direct pe blatul din bucătărie? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ negru havana\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #incarcarewireless #blatbucatarie"
+  },
+  "facebook": {
+   "text": "Știai că telefonul se poate încărca direct pe blatul din bucătărie? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ negru havana\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261213_1430_AKB25_TelefonPeBlatulDinBucatarie\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #incarcarewireless #blatbucatarie"
+  },
+  "threads": {
+   "text": "Știai că telefonul se poate încărca direct pe blatul din bucătărie? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ negru havana\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Telefonul, încărcat pe blatul din bucătărie | ATOMKIT",
+   "descriere": "Știai că telefonul se poate încărca direct pe blatul din bucătărie? 🔌\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\n✅ negru havana\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261213_1430_AKB25_TelefonPeBlatulDinBucatarie\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Telefonul, încărcat pe blatul din bucătărie. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261213_1430_AKB25_TelefonPeBlatulDinBucatarie"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Telefonul, încărcat pe blatul din bucătărie",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
