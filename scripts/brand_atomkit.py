@@ -15,6 +15,7 @@ H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-pri
 OK = dict(_OK, QR=[0, 1, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem18-*.webp); 2 = „15W” (nu e în fișă), 7 = cote decupaj (nu sunt în fișă) → NU. AKB01 folosea indicii vechi
           ONE=[0, 3, 4],
           ONOFF=[0, 1, 2, 3, 4, 7],  # 07.12: poze noi pe site (rem17-*); 5 = „indicator luminos”, 6 = cote 190×60 / decupaj 160×55 (nu sunt în fișă) → NU
+          QI=[0, 1, 2, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem12-*); 7 = 430/280/100 mm + decupaj 267×70 (nu sunt în fișă) → NU
           QIA=[0, 1, 3, 4, 5, 7])  # 07.12: poze noi (rem114-*); 2 = „15W” (fișa nu dă puterea Qi), 6 = „6 în 1” → NU; 7 = 265×90×60 + decupaj 235×75 (în fișă)  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
 PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
@@ -25,7 +26,7 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
         15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30"),
         18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30"),
-        20: ("2026-12-11", "20:30")}  # 19 adăugat după manifestul lui 18
+        20: ("2026-12-11", "20:30"), 21: ("2026-12-12", "08:30")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -203,6 +204,15 @@ C[20] = dict(p="ZA", slug="BlatulLiberDupaGatit", hook="vrei", titlu="Blatul lib
      ("ZA", 3, "inchis", "Orificiu\n*de 120 mm*", "Se montează într-un orificiu de o sută douăzeci de milimetri.", "Se montează într-un orificiu de 120 mm.", "120 mm")],
  fapte=["3 prize, 16 A", "protecție la suprasarcină", "orificiu 120 mm"],
  tags="#prizaincorporabila #atomkit #prizapopup #insulabucatarie #bucatariealba")
+C[21] = dict(p="QI", slug="TreiIncaperiOPriza", hook="hai_sa_vedem", titlu="Aceeași priză, în trei încăperi",
+ sc=[("QI", 1, "deschis", "Aceeași priză,\n*trei încăperi*", "Hai să vedem aceeași priză în trei încăperi.", None, None),
+     ("QI", 3, "deschis", "Biroul\n*de acasă*", "Pe biroul de acasă, laptopul stă pe o priză Schuko. Monitorul, pe a doua.", None, "2 Schuko"),
+     ("QI", 4, "inchis", "Blatul\n*din bucătărie*", "Pe blatul din bucătărie, blenderul are priza lui. Telefonul se încarcă wireless, pe standard Qi.", None, "Qi"),
+     ("QI", 5, "deschis", "Masa\n*de ședințe*", "La masa de ședințe, colegii au un port USB-C și două porturi USB-A.", "La masa de ședințe, colegii au un port USB-C și 2 porturi USB-A.", None),
+     ("QI", 2, "inchis", "Capacul glisant,\n*peste prize*", "Apoi tragi capacul glisant peste prize. Rămâne o bandă neagră, la nivelul blatului.", None, "glisant"),
+     ("QI", 6, "deschis", "2400 W în total,\n*cablu de 1,8 m*", "Putere totală: două mii patru sute de wați. Cablul are un metru și optzeci.", "Putere totală: 2400 W. Cablul are 1,8 m.", None)],
+ fapte=["birou, bucătărie, ședințe", "wireless Qi", "USB-C + 2 USB-A"],
+ tags="#prizaincorporabila #atomkit #birouacasa #bucatarie #salasedinte")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]

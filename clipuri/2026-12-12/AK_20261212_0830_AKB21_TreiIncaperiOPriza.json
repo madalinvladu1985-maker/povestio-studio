@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261212_0830_AKB21_TreiIncaperiOPriza",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #21: Aceeași priză, în trei încăperi",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+  "fapte_din_fisa": [
+   "birou, bucătărie, ședințe",
+   "wireless Qi",
+   "USB-C + 2 USB-A"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Aceeași priză,\n*trei încăperi*",
+   "voce": "Hai să vedem aceeași priză în trei încăperi.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-vedere-sus.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Biroul\n*de acasă*",
+   "voce": "Pe biroul de acasă, laptopul stă pe o priză Schuko. Monitorul, pe a doua.",
+   "pauza": 0.45,
+   "eticheta": "2 Schuko",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Blatul\n*din bucătărie*",
+   "voce": "Pe blatul din bucătărie, blenderul are priza lui. Telefonul se încarcă wireless, pe standard Qi.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Masa\n*de ședințe*",
+   "voce": "La masa de ședințe, colegii au un port USB-C și două porturi USB-A.",
+   "pauza": 0.45,
+   "subtitlu": "La masa de ședințe, colegii au un port USB-C și 2 porturi USB-A.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-masa-sedinte.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Capacul glisant,\n*peste prize*",
+   "voce": "Apoi tragi capacul glisant peste prize. Rămâne o bandă neagră, la nivelul blatului.",
+   "pauza": 0.45,
+   "eticheta": "glisant",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "2400 W în total,\n*cablu de 1,8 m*",
+   "voce": "Putere totală: două mii patru sute de wați. Cablul are un metru și optzeci.",
+   "pauza": 0.45,
+   "subtitlu": "Putere totală: 2400 W. Cablul are 1,8 m.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-prize-usb-capac.webp?v=1796578151"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "birou, bucătărie, ședințe",
+     "wireless Qi",
+     "USB-C + 2 USB-A"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #21: Aceeași priză, în trei încăperi",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem aceeași priză în trei încăperi. 🔌\nbirou, bucătărie, ședințe · wireless Qi · USB-C + 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #salasedinte"
+  },
+  "instagram": {
+   "text": "Hai să vedem aceeași priză în trei încăperi. 🔌\n✅ birou, bucătărie, ședințe\n✅ wireless Qi\n✅ USB-C + 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #salasedinte"
+  },
+  "facebook": {
+   "text": "Hai să vedem aceeași priză în trei încăperi. 🔌\n✅ birou, bucătărie, ședințe\n✅ wireless Qi\n✅ USB-C + 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_0830_AKB21_TreiIncaperiOPriza\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #salasedinte"
+  },
+  "threads": {
+   "text": "Hai să vedem aceeași priză în trei încăperi. 🔌\n✅ birou, bucătărie, ședințe\n✅ wireless Qi\n✅ USB-C + 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Aceeași priză, în trei încăperi | ATOMKIT",
+   "descriere": "Hai să vedem aceeași priză în trei încăperi. 🔌\n✅ birou, bucătărie, ședințe\n✅ wireless Qi\n✅ USB-C + 2 USB-A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_0830_AKB21_TreiIncaperiOPriza\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Aceeași priză, în trei încăperi. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_0830_AKB21_TreiIncaperiOPriza"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Aceeași priză, în trei încăperi",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

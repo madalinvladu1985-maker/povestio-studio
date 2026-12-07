@@ -51,6 +51,7 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "espresor": "espressor",
          "ci": "qi", "chi": "qi",
          "suco": "schuko",
+         "xa": "za",   # 07.12: „One ZA” transcris „One Xa” (v1 cu același text: „ZA”) — transcriere
          "vati": "wati"}   # 07.12: „wați” se rostește „vați” (ortografie)   # 07.12: „Schuko” transcris „șuco”   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
 
 
