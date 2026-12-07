@@ -1,6 +1,6 @@
 {
  "domeniu": "atentales.ro",
- "actualizat": "2026-12-06T22:23:18Z",
+ "actualizat": "2026-12-07T02:55:17Z",
  "colectii": [
   {
    "handle": "auto-moto-interior",
@@ -70,7 +70,7 @@
   {
    "handle": "electronice",
    "titlu": "Electronice și accesorii",
-   "produse": 22
+   "produse": 25
   },
   {
    "handle": "beauty-epilare",
@@ -120,12 +120,12 @@
   {
    "handle": "casa-bucatarie-prize",
    "titlu": "Prize încorporabile",
-   "produse": 20
+   "produse": 23
   },
   {
    "handle": "electronice-prize",
    "titlu": "Prize și prelungitoare",
-   "produse": 21
+   "produse": 24
   },
   {
    "handle": "partener-cafelina",
@@ -170,7 +170,7 @@
   {
    "handle": "toate-produsele",
    "titlu": "Toate produsele",
-   "produse": 148
+   "produse": 151
   },
   {
    "handle": "par-uscatoare",
@@ -185,7 +185,7 @@
   {
    "handle": "vandute-de-atent-ales",
    "titlu": "Vândute de Atent Ales",
-   "produse": 86
+   "produse": 89
   },
   {
    "handle": "sport-outdoor-vanatoare",
@@ -205,6 +205,98 @@
  ],
  "produse": [
   {
+   "handle": "priza-incorporabila-blat-wireless-15w-2-prize-schuko-usb-c-pd-20w-neagra",
+   "titlu": "Priză încorporabilă în blat cu încărcare wireless 15 W, 2 prize Schuko, USB-C PD 20 W, USB-A, neagră",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza blat bucatarie",
+    "priza wireless",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat cu încărcare wireless  adună într-o singură ramă neagră 2 prize Schuko, un port USB-C cu Power Delivery 20 W, un port USB-A și un pad wireless de 15 W. Prizele stau sub un capac rabatabil, iar padul din dreapta rămâne mereu la îndemână: pui telefonul pe el și se încarcă, chiar și cu capacul închis.\n De ce îți va plăcea\n 5 conexiuni într-un singur loc: 2 prize Schuko, USB-C, USB-A și pad wireless\n Încărcare wireless de 15 W pentru telefoanele compatibile Qi\n Port USB-C cu Power Delivery 20 W, pentru încărcarea rapidă a telefonului sau tabletei\n Capac cu amortizor, care se deschide lent la 45°\n Ramă din aliaj de aluminiu negru, plată pe blat când capacul e închis\n Încărcarea rapidă prin USB-C și încărcarea wireless de 15 W funcționează doar cu dispozitivele care suportă Power Delivery, respectiv standardul Qi. Pentru laptop folosește încărcătorul lui, conectat într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de ședință, recepții și mobilier de living. Nu se montează în zone umede. Dacă ai nevoie de 3 prize, vezi  priza încorporabilă cu 3 prize și wireless 15 W . Pentru o variantă fără wireless, vezi  priza încorporabilă cu buton, 2 prize și USB .\n Specificații tehnice\n Prize \n 2 × Schuko \n Încărcare wireless \n 15 W, standard Qi \n USB-C \n 1 port, Power Delivery 20 W \n USB-A \n 1 port \n Deschidere \n capac rabatabil cu amortizor, deschidere lentă la 45° \n Ramă \n 266 × 118 mm \n Corp \n 230 × 105 mm \n Înălțime corp \n 70 mm \n Decupaj în blat \n 235 × 110 mm \n Material \n ramă din aliaj de aluminiu, bază din plastic ignifug \n Alimentare \n cablu cu ștecher Schuko \n Culoare \n negru \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV300-Negru \n Conținutul pachetului\n 1 × priză încorporabilă cu încărcare wireless și cablu cu ștecher Schuko\n Montaj\n Faci în blat un decupaj de 235 × 110 mm și verifici că ai cel puțin 70 mm liberi dedesubt. Așezi priza în decupaj, rama de 266 × 118 mm acoperă marginile, apoi conectezi ștecherul la o priză existentă. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-wireless-15w-2-prize-usb-c-pd20w-neagra.webp?v=1796599259",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-incarcare-wireless-15w-telefon.webp?v=1796599260",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-5-in-1-conexiuni.webp?v=1796599260",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-blat-bucatarie.webp?v=1796599260",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-birou-usb-c-pd20w.webp?v=1796599260",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-capac-inchis-wireless.webp?v=1796599260",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv300-priza-incorporabila-dimensiuni-decupaj.webp?v=1796599259"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-blat-wireless-15w-2-prize-schuko-usb-c-pd-20w-neagra"
+  },
+  {
+   "handle": "priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-alba",
+   "titlu": "Priză încorporabilă în blat cu capac și buton, 2 prize Schuko, USB-A, USB-C, cablu 1,5 m, albă",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza blat bucatarie",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat cu capac și buton  îți aduce curent și încărcare USB direct pe blatul de bucătărie, pe birou sau pe masa de lucru. Apeși butonul, capacul din aluminiu se deschide lin, iar când ai terminat îl închizi la loc și rămâne doar o ramă albă, plată.\n De ce îți va plăcea\n 2 prize Schuko de 16 A pentru fierbător, mixer, laptop sau lampă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Capacul se deschide la apăsarea butonului și se închide plat\n Capac, ramă, prize și porturi albe, potrivite pentru mobilier deschis la culoare\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB livrează 5 V / 2,1 A, suficient pentru telefon, căști sau tabletă. Pentru laptop folosește încărcătorul lui, conectat într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, bancuri de lucru, laterale de mobilier sau pardoseli. Nu se montează în zone umede sau ude. O găsești și în  varianta neagră  și în  varianta argintie . Dacă vrei și încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W . Pentru HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 2 × Schuko, 16 A, 250 V \n Tensiune și putere \n 230 V AC, maxim 3500 W \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Deschidere \n buton, capac rabatabil cu deschidere lină \n Ramă \n 266 × 118 mm \n Corp \n 220 × 109 mm \n Decupaj în blat \n 225 × 110 mm \n Adâncime de montaj \n 65 mm \n Grosime ramă \n 2 mm \n Material \n capac și ramă din aluminiu turnat, corp din tablă de oțel \n Protecție \n IP20, clasa de protecție I \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n alb (ramă, capac și prize), corp negru \n Greutate \n aproximativ 1,8 kg \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV24-Alb \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko, montat din fabrică\n Manual de utilizare\n Montaj\n Faci în blat un decupaj de 225 × 110 mm și verifici că ai cel puțin 65 mm liberi dedesubt. Așezi priza în decupaj, rama de 266 × 118 mm acoperă marginile, apoi conectezi ștecherul la o priză existentă. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-alb-priza-incorporabila-blat-2-prize-schuko-usb-a-usb-c.webp?v=1796596933",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-alb-priza-incorporabila-conexiuni.webp?v=1796596933",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-alb-priza-incorporabila-blat-bucatarie.webp?v=1796596933",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-alb-priza-incorporabila-capac-buton.webp?v=1796596933",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-alb-priza-incorporabila-birou-telefon.webp?v=1796596933",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-alb-priza-incorporabila-dimensiuni.webp?v=1796596933"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-alba"
+  },
+  {
+   "handle": "priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-argintie",
+   "titlu": "Priză încorporabilă în blat cu capac și buton, 2 prize Schuko, USB-A, USB-C, cablu 1,5 m, argintie",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza blat bucatarie",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat cu capac și buton  îți aduce curent și încărcare USB direct pe blatul de bucătărie, pe birou sau pe masa de lucru. Apeși butonul, capacul din aluminiu se deschide lin, iar când ai terminat îl închizi la loc și rămâne doar o ramă argintie, plată.\n De ce îți va plăcea\n 2 prize Schuko de 16 A pentru fierbător, mixer, laptop sau lampă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Capacul se deschide la apăsarea butonului și se închide plat\n Capac și ramă din aluminiu argintiu, prize și porturi albe\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB livrează 5 V / 2,1 A, suficient pentru telefon, căști sau tabletă. Pentru laptop folosește încărcătorul lui, conectat într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, bancuri de lucru, laterale de mobilier sau pardoseli. Nu se montează în zone umede sau ude. O găsești și în  varianta neagră  și în  varianta albă . Dacă vrei și încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W . Pentru HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 2 × Schuko, 16 A, 250 V \n Tensiune și putere \n 230 V AC, maxim 3500 W \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Deschidere \n buton, capac rabatabil cu deschidere lină \n Ramă \n 266 × 118 mm \n Corp \n 220 × 109 mm \n Decupaj în blat \n 225 × 110 mm \n Adâncime de montaj \n 65 mm \n Grosime ramă \n 2 mm \n Material \n capac și ramă din aluminiu turnat, corp din tablă de oțel \n Protecție \n IP20, clasa de protecție I \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n argintiu (ramă și capac), prize albe, corp negru \n Greutate \n aproximativ 1,8 kg \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV24-Argintiu \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko, montat din fabrică\n Manual de utilizare\n Montaj\n Faci în blat un decupaj de 225 × 110 mm și verifici că ai cel puțin 65 mm liberi dedesubt. Așezi priza în decupaj, rama de 266 × 118 mm acoperă marginile, apoi conectezi ștecherul la o priză existentă. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-argintiu-priza-incorporabila-blat-2-prize-schuko-usb-a-usb-c.webp?v=1796596074",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-argintiu-priza-incorporabila-conexiuni.webp?v=1796596074",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-argintiu-priza-incorporabila-blat-bucatarie.webp?v=1796596074",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-argintiu-priza-incorporabila-capac-buton.webp?v=1796596074",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-argintiu-priza-incorporabila-birou-telefon.webp?v=1796596074",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-argintiu-priza-incorporabila-dimensiuni.webp?v=1796596074"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-argintie"
+  },
+  {
    "handle": "priza-incorporabila-blat-capac-buton-2-prize-schuko-usb-a-usb-c-neagra",
    "titlu": "Priză încorporabilă în blat cu capac și buton, 2 prize Schuko, USB-A, USB-C, cablu 1,5 m, neagră",
    "brand": "Atent Ales",
@@ -223,7 +315,7 @@
     "vandute-de-atent-ales"
    ],
    "disponibil": false,
-   "descriere": "Priza încorporabilă în blat cu capac și buton  îți aduce curent și încărcare USB direct pe blatul de bucătărie, pe birou sau pe masa de lucru. Apeși butonul, capacul din aluminiu se deschide lin, iar când ai terminat îl închizi la loc și rămâne doar o ramă neagră, plată.\n De ce îți va plăcea\n 2 prize Schuko de 16 A pentru fierbător, mixer, laptop sau lampă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Capacul se deschide la apăsarea butonului și se închide plat\n Capac și ramă din aluminiu, corp din tablă de oțel\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB livrează 5 V / 2,1 A, suficient pentru telefon, căști sau tabletă. Pentru laptop folosește încărcătorul lui, conectat într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, bancuri de lucru, laterale de mobilier sau pardoseli. Nu se montează în zone umede sau ude. Dacă vrei și încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W . Pentru HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 2 × Schuko, 16 A, 250 V \n Tensiune și putere \n 230 V AC, maxim 3500 W \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Deschidere \n buton, capac rabatabil cu deschidere lină \n Ramă \n 266 × 118 mm \n Corp \n 220 × 109 mm \n Decupaj în blat \n 225 × 110 mm \n Adâncime de montaj \n 65 mm \n Grosime ramă \n 2 mm \n Material \n capac și ramă din aluminiu turnat, corp din tablă de oțel \n Protecție \n IP20, clasa de protecție I \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n negru \n Greutate \n aproximativ 1,8 kg \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV24 \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko, montat din fabrică\n Manual de utilizare\n Montaj\n Faci în blat un decupaj de 225 × 110 mm și verifici că ai cel puțin 65 mm liberi dedesubt. Așezi priza în decupaj, rama de 266 × 118 mm acoperă marginile, apoi conectezi ștecherul la o priză existentă. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "descriere": "Priza încorporabilă în blat cu capac și buton  îți aduce curent și încărcare USB direct pe blatul de bucătărie, pe birou sau pe masa de lucru. Apeși butonul, capacul din aluminiu se deschide lin, iar când ai terminat îl închizi la loc și rămâne doar o ramă neagră, plată.\n De ce îți va plăcea\n 2 prize Schuko de 16 A pentru fierbător, mixer, laptop sau lampă\n Port USB-A și port USB-C pentru telefon, căști sau tabletă\n Capacul se deschide la apăsarea butonului și se închide plat\n Capac și ramă din aluminiu, corp din tablă de oțel\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB livrează 5 V / 2,1 A, suficient pentru telefon, căști sau tabletă. Pentru laptop folosește încărcătorul lui, conectat într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, bancuri de lucru, laterale de mobilier sau pardoseli. Nu se montează în zone umede sau ude. O găsești și în  varianta argintie  și în  varianta albă . Dacă vrei și încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W . Pentru HDMI și rețea, vezi  priza încorporabilă cu HDMI și RJ45 .\n Specificații tehnice\n Prize \n 2 × Schuko, 16 A, 250 V \n Tensiune și putere \n 230 V AC, maxim 3500 W \n Porturi USB \n 1 × USB-A, 1 × USB-C, 5 V / 2,1 A \n Deschidere \n buton, capac rabatabil cu deschidere lină \n Ramă \n 266 × 118 mm \n Corp \n 220 × 109 mm \n Decupaj în blat \n 225 × 110 mm \n Adâncime de montaj \n 65 mm \n Grosime ramă \n 2 mm \n Material \n capac și ramă din aluminiu turnat, corp din tablă de oțel \n Protecție \n IP20, clasa de protecție I \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n negru \n Greutate \n aproximativ 1,8 kg \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV24 \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko, montat din fabrică\n Manual de utilizare\n Montaj\n Faci în blat un decupaj de 225 × 110 mm și verifici că ai cel puțin 65 mm liberi dedesubt. Așezi priza în decupaj, rama de 266 × 118 mm acoperă marginile, apoi conectezi ștecherul la o priză existentă. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-2-prize-schuko-usb-c-cablu-neagra.webp?v=1796593895",
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv24-priza-incorporabila-conexiuni-2-prize-usb.webp?v=1796593895",
