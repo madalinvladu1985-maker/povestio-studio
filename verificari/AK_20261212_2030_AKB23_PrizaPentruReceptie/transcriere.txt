@@ -1,0 +1,12 @@
+[ 0.00- 2.64] Avem o priză pentru biroul de la recepție.
+    Avem(0.00,p=0.93) o(0.40,p=1.00) priză(0.60,p=0.91) pentru(0.78,p=1.00) biroul(1.06,p=0.84) de(1.40,p=1.00) la(1.56,p=1.00) recepție.(1.72,p=0.89)
+[ 3.08- 7.48] Rama e din aluminiu, iar partea de jos, din plastic, cântărește cam un kilogram.
+    Rama(3.08,p=0.96) e(3.22,p=0.95) din(3.36,p=1.00) aluminiu,(3.54,p=0.95) iar(4.14,p=0.99) partea(4.28,p=0.99) de(4.56,p=1.00) jos,(4.70,p=0.99) din(4.98,p=1.00) plastic,(5.18,p=0.98) cântărește(6.24,p=0.96) cam(6.72,p=0.99) un(6.90,p=0.48) kilogram.(7.10,p=0.84)
+[ 8.46-14.08] Două prize Shuko, un port de rețea și HDMI, plus USB-A și USB-C pentru telefon.
+    Două(8.46,p=0.95) prize(8.70,p=0.99) Shuko,(9.00,p=0.74) un(9.52,p=0.99) port(9.68,p=1.00) de(9.88,p=0.99) rețea(10.08,p=0.84) și(10.36,p=0.98) HDMI,(10.58,p=0.96) plus(11.74,p=0.99) USB(11.92,p=0.82) -A(12.34,p=0.89) și(12.56,p=0.98) USB(12.66,p=1.00) -C(13.06,p=1.00) pentru(13.30,p=0.84) telefon.(13.64,p=1.00)
+[14.84-18.40] Are protecție la supratensiune, iar peste prize stă un capac.
+    Are(14.84,p=0.98) protecție(15.06,p=0.98) la(15.52,p=1.00) supratensiune,(15.68,p=0.87) iar(16.86,p=1.00) peste(17.04,p=1.00) prize(17.36,p=0.99) stă(17.72,p=0.98) un(17.84,p=1.00) capac.(18.08,p=0.91)
+[19.12-23.84] În cutie găsești priza, șablonul pentru decupare și instrucțiunile de montaj.
+    În(19.12,p=1.00) cutie(19.36,p=0.97) găsești(19.68,p=0.97) priza,(20.12,p=1.00) șablonul(20.68,p=0.80) pentru(21.16,p=1.00) decupare(21.44,p=0.99) și(22.02,p=0.97) instrucțiunile(22.24,p=0.99) de(22.92,p=1.00) montaj.(23.14,p=0.99)
+[24.38-26.96] Descoperă gama AtomKit pe www.atentales.ro
+    Descoperă(24.38,p=0.93) gama(24.84,p=0.69) AtomKit(25.10,p=0.76) pe(25.60,p=0.99) www(25.88,p=0.44) .atentales(26.14,p=0.73) .ro(26.36,p=0.98)

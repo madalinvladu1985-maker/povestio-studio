@@ -1,14 +1,14 @@
-[ 0.00- 1.74] Uite cum faci loc pe noptiera.
-    Uite(0.00,p=0.95) cum(0.42,p=0.99) faci(0.60,p=0.99) loc(0.86,p=0.99) pe(0.98,p=0.99) noptiera.(1.14,p=0.76)
-[ 2.64- 6.86] Priza intră în noptieră și adună trei lucruri într-o singură piesă.
-    Priza(2.64,p=0.89) intră(2.88,p=0.68) în(3.24,p=0.98) noptieră(3.40,p=0.99) și(4.04,p=0.90) adună(4.42,p=0.99) trei(4.72,p=0.83) lucruri(4.98,p=1.00) într(5.32,p=0.98) -o(5.56,p=1.00) singură(5.58,p=1.00) piesă.(6.00,p=0.97)
-[ 7.18-10.58] Veioza merge pe priza Shuko de 16 amperi.
-    Veioza(7.18,p=0.77) merge(7.48,p=0.99) pe(7.72,p=1.00) priza(7.98,p=0.98) Shuko(8.24,p=0.76) de(8.60,p=0.78) 16(8.84,p=0.99) amperi.(9.50,p=0.82)
-[10.86-15.54] Telefonul compatibil îl lași deasupra, pe zona wireless, și se încarcă.
-    Telefonul(10.86,p=0.99) compatibil(11.36,p=0.98) îl(11.90,p=0.99) lași(12.08,p=0.89) deasupra,(12.30,p=0.99) pe(13.02,p=1.00) zona(13.06,p=0.95) wireless,(13.30,p=0.62) și(14.38,p=0.99) se(14.44,p=1.00) încarcă.(14.62,p=0.99)
-[15.88-18.76] Pentru ceas sau căștia ai două porturi USB-A.
-    Pentru(15.88,p=1.00) ceas(16.24,p=0.98) sau(16.50,p=0.93) căștia(16.70,p=0.91) ai(17.02,p=0.93) două(17.22,p=0.87) porturi(17.42,p=0.98) USB(17.84,p=0.94) -A.(18.22,p=0.89)
-[19.22-22.98] Are protecție pentru copii și se prinde în mobilier cu șuruburi.
-    Are(19.22,p=0.98) protecție(19.40,p=0.98) pentru(19.88,p=1.00) copii(20.16,p=1.00) și(20.52,p=0.91) se(21.12,p=1.00) prinde(21.34,p=0.99) în(21.56,p=1.00) mobilier(21.74,p=0.91) cu(22.18,p=0.96) șuruburi.(22.34,p=0.99)
-[23.62-26.26] Descoperă gama AtomKit pe www.attentales.ro
-    Descoperă(23.62,p=0.92) gama(24.08,p=0.73) AtomKit(24.36,p=0.82) pe(24.84,p=0.99) www(25.12,p=0.38) .attentales(25.38,p=0.71) .ro(25.60,p=0.99)
+[ 0.00- 2.22] Uite cum faci loc pe noptieră.
+    Uite(0.00,p=0.95) cum(0.42,p=0.99) faci(0.60,p=0.99) loc(0.86,p=0.99) pe(0.98,p=0.99) noptieră.(1.14,p=0.67)
+[ 2.62- 6.80] Priza intră în noptieră și adună trei lucruri într-o singură piesă.
+    Priza(2.62,p=0.91) intră(2.88,p=0.94) în(3.24,p=0.98) noptieră(3.40,p=1.00) și(4.04,p=0.89) adună(4.42,p=0.99) trei(4.72,p=0.84) lucruri(4.98,p=1.00) într(5.32,p=0.98) -o(5.50,p=1.00) singură(5.58,p=1.00) piesă.(6.00,p=0.96)
+[ 7.18-10.04] Veioza merge pe priza Shuko de 16 amperi.
+    Veioza(7.18,p=0.78) merge(7.48,p=0.99) pe(7.72,p=1.00) priza(7.96,p=0.97) Shuko(8.24,p=0.78) de(8.60,p=0.73) 16(8.84,p=0.99) amperi.(9.50,p=0.84)
+[10.86-15.50] Telefonul compatibil îl lași deasupra, pe zona wireless, și se încarcă.
+    Telefonul(10.86,p=0.99) compatibil(11.40,p=0.98) îl(11.90,p=0.99) lași(12.10,p=0.83) deasupra,(12.30,p=0.99) pe(13.02,p=1.00) zona(13.06,p=0.95) wireless,(13.30,p=0.63) și(14.38,p=0.99) se(14.44,p=1.00) încarcă.(14.62,p=0.99)
+[15.92-18.40] Ceasul și căștile au două porturi USB-A.
+    Ceasul(15.92,p=0.97) și(16.28,p=0.99) căștile(16.42,p=0.98) au(16.78,p=0.99) două(16.96,p=0.94) porturi(17.16,p=0.99) USB(17.56,p=0.85) -A.(17.94,p=0.91)
+[18.84-22.70] Are protecție pentru copii și se prinde în mobilier cu șuruburi.
+    Are(18.84,p=0.98) protecție(19.02,p=0.99) pentru(19.50,p=1.00) copii(19.80,p=1.00) și(20.18,p=0.91) se(20.74,p=1.00) prinde(20.96,p=0.99) în(21.20,p=1.00) mobilier(21.36,p=0.92) cu(21.80,p=0.97) șuruburi.(21.98,p=0.99)
+[23.26-25.92] Descoperă gamma AtomKit pe www.atentales.ro.
+    Descoperă(23.26,p=0.93) gamma(23.72,p=0.51) AtomKit(23.96,p=0.80) pe(24.48,p=0.99) www(24.72,p=0.44) .atentales(24.72,p=0.70) .ro.(25.20,p=0.93)

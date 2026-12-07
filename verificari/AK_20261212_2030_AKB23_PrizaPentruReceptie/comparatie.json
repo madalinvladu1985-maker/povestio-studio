@@ -1,0 +1,15 @@
+{
+ "id": "AK_20261212_2030_AKB23_PrizaPentruReceptie",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.992,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "un",
+   "secunda": 6.9,
+   "p": 0.48
+  }
+ ],
+ "verdict": "de_ascultat"
+}
