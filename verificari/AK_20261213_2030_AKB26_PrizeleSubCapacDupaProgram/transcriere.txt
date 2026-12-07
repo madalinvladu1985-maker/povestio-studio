@@ -1,0 +1,16 @@
+[ 0.00- 2.62] Vrei ca prizele să stea sub capac după program?
+    Vrei(0.00,p=0.97) ca(0.42,p=0.99) prizele(0.64,p=0.96) să(1.00,p=0.87) stea(1.22,p=0.99) sub(1.34,p=0.99) capac(1.58,p=0.96) după(1.88,p=0.97) program?(2.22,p=0.99)
+[ 3.56- 6.14] Ziua ridici capacul și totul e direct în blat.
+    Ziua(3.56,p=0.83) ridici(3.80,p=0.89) capacul(4.12,p=1.00) și(4.76,p=0.82) totul(4.94,p=1.00) e(5.30,p=0.92) direct(5.40,p=0.99) în(5.70,p=0.99) blat.(5.88,p=0.92)
+[ 6.96-11.50] Sunt trei prize pentru laptop, monitor și lampă, cu protecție pentru copii.
+    Sunt(6.96,p=0.99) trei(7.14,p=0.79) prize(7.46,p=0.99) pentru(7.78,p=0.98) laptop,(8.08,p=0.99) monitor(8.60,p=0.99) și(8.98,p=0.99) lampă,(9.18,p=0.99) cu(9.76,p=1.00) protecție(9.98,p=0.99) pentru(10.38,p=1.00) copii.(10.66,p=1.00)
+[11.82-16.58] Plus două porturi USB-A și unul USB-C, cu încărcare rapidă de 18 W.
+    Plus(11.82,p=0.98) două(11.98,p=0.95) porturi(12.22,p=0.98) USB(12.60,p=0.98) -A(12.94,p=0.90) și(13.20,p=0.98) unul(13.36,p=0.99) USB(13.66,p=0.94) -C,(14.02,p=1.00) cu(14.58,p=1.00) încărcare(14.70,p=1.00) rapidă(15.10,p=1.00) de(15.52,p=1.00) 18(15.64,p=0.98) W.(16.16,p=0.65)
+[17.46-19.70] Seara, capacul coboară peste prize.
+    Seara,(17.46,p=0.95) capacul(18.22,p=1.00) coboară(18.58,p=0.99) peste(18.94,p=1.00) prize.(19.18,p=1.00)
+[20.12-21.94] Și masa arată din nou ordonată.
+    Și(20.12,p=0.95) masa(20.26,p=0.86) arată(20.46,p=1.00) din(20.82,p=0.99) nou(21.02,p=1.00) ordonată.(21.20,p=0.93)
+[22.62-25.26] În cutie găsești priza și manualul de instalare.
+    În(22.62,p=1.00) cutie(22.80,p=0.95) găsești(23.08,p=0.98) priza(23.46,p=1.00) și(23.78,p=1.00) manualul(23.98,p=0.99) de(24.44,p=1.00) instalare.(24.66,p=0.97)
+[25.96-28.56] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(25.96,p=0.93) gamma(26.40,p=0.56) AtomKit(26.66,p=0.73) pe(27.16,p=0.98) www(27.44,p=0.51) .atentales(27.72,p=0.67) .ro(28.00,p=1.00)
