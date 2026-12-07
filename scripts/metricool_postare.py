@@ -51,6 +51,9 @@ if s.get("campanie") == "atomkit_brand":
         for n, k in (("instagram", "instagramData"), ("facebook", "facebookData"), ("youtube", "youtubeData"), ("threads", "threadsData")):
             if n not in princ: main.pop(k, None)
         main["firstCommentText"] = ""
+        # 07.12: Facebook conectat pe ATOMKIT → linkul colecției după CTA (ca la Atent Ales)
+        L = "https://atentales.ro/collections/casa-bucatarie-prize"
+        if L not in main["text"]: main["text"] = main["text"].replace("pe atentales.ro.\n", f"pe atentales.ro. {L}\n", 1)
         print(json.dumps(main, ensure_ascii=False))
     if "pinterest" in ret:
         if not board: print("# Pinterest conectat, dar fără --pin-board=<id>: află boardul ATOMKIT și reia", file=sys.stderr)
