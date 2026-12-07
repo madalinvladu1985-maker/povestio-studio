@@ -48,7 +48,8 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "gamma": "gama",   # „gama ATOMKIT” — Whisper scrie „gamma” (ortografie, nu pronunție)
          "ti": "iti",   # „îți” rostit legat („birou-ți”), aceeași formă
          "birouului": "biroului",
-         "espresor": "espressor"}   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
+         "espresor": "espressor",
+         "ci": "qi", "chi": "qi"}   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
 
 
 def _cuvinte(text: str):

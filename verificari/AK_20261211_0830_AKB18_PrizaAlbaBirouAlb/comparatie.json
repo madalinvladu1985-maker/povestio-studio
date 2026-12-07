@@ -2,15 +2,8 @@
  "id": "AK_20261211_0830_AKB18_PrizaAlbaBirouAlb",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.964,
+ "potrivire": 0.976,
  "probleme": [
-  {
-   "scris": "qi",
-   "auzit": "ci",
-   "secunda": 9.8,
-   "p_min": 0.19,
-   "blocheaza": true
-  },
   {
    "scris": "dedesubt",
    "auzit": "De desubt",
@@ -21,10 +14,15 @@
  ],
  "de_ascultat": [
   {
+   "cuvant": "ci",
+   "secunda": 9.8,
+   "p": 0.19
+  },
+  {
    "cuvant": "și",
    "secunda": 20.66,
    "p": 0.49
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
