@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261211_0830_AKB18_PrizaAlbaBirouAlb",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #18: O priză albă pentru un birou alb",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "fapte_din_fisa": [
+   "finisaj alb",
+   "wireless Qi",
+   "2 Schuko + 3 USB"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-11",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Pentru un\n*birou alb*",
+   "voce": "Hai să-ți arăt o priză albă, pentru un birou alb.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-pe-birou.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Stă în blat,\n*nu pe blat*",
+   "voce": "Stă încastrată în blat. Iar spațiul de pe birou rămâne liber.",
+   "pauza": 0.45,
+   "eticheta": "încastrată",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-vedere-frontala.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Telefonul\n*direct pe priză*",
+   "voce": "Telefonul compatibil îl lași pe zona Qi și se încarcă wireless.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "2 Schuko · 2 USB-A\n*+ 1 USB-C*",
+   "voce": "Ridici capacul. Dedesubt stau două prize Schuko și trei porturi USB. Două de tip A, unul de tip C.",
+   "pauza": 0.45,
+   "subtitlu": "Ridici capacul. Dedesubt stau 2 prize Schuko și 3 porturi USB. 2 de tip A, unul de tip C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-sala-sedinte.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Corpul:\n*265 × 90 mm*",
+   "voce": "Corpul are douăzeci și șase de centimetri și jumătate, pe nouă centimetri.",
+   "pauza": 0.45,
+   "subtitlu": "Corpul are 26,5 cm, pe 9 cm.",
+   "eticheta": "265 × 90 mm",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-dimensiuni-decupaj.webp?v=1796580856"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Birou, bucătărie,\n*living*",
+   "voce": "Se potrivește pe birou, în bucătăria albă sau în mobilierul din living.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-bucatarie.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "finisaj alb",
+     "wireless Qi",
+     "2 Schuko + 3 USB"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #18: O priză albă pentru un birou alb",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt o priză albă, pentru un birou alb. 🔌\nfinisaj alb · wireless Qi · 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #biroualb #incarcarewireless #designinterior"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt o priză albă, pentru un birou alb. 🔌\n✅ finisaj alb\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #biroualb #incarcarewireless #designinterior"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt o priză albă, pentru un birou alb. 🔌\n✅ finisaj alb\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_0830_AKB18_PrizaAlbaBirouAlb\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #biroualb #incarcarewireless #designinterior"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt o priză albă, pentru un birou alb. 🔌\n✅ finisaj alb\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O priză albă pentru un birou alb | ATOMKIT",
+   "descriere": "Hai să-ți arăt o priză albă, pentru un birou alb. 🔌\n✅ finisaj alb\n✅ wireless Qi\n✅ 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_0830_AKB18_PrizaAlbaBirouAlb\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O priză albă pentru un birou alb. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_0830_AKB18_PrizaAlbaBirouAlb"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "O priză albă pentru un birou alb",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

@@ -13,7 +13,9 @@ from campanie_atomkit import H as _H, OK as _OK, VOCE, SET, CTA_VOCE, REPO
 
 H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c")
 OK = dict(_OK, QR=[0, 1, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem18-*.webp); 2 = „15W” (nu e în fișă), 7 = cote decupaj (nu sunt în fișă) → NU. AKB01 folosea indicii vechi
-          ONE=[0, 3, 4])  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
+          ONE=[0, 3, 4],
+          ONOFF=[0, 1, 2, 3, 4, 7],  # 07.12: poze noi pe site (rem17-*); 5 = „indicator luminos”, 6 = cote 190×60 / decupaj 160×55 (nu sunt în fișă) → NU
+          QIA=[0, 1, 3, 4, 5, 7])  # 07.12: poze noi (rem114-*); 2 = „15W” (fișa nu dă puterea Qi), 6 = „6 în 1” → NU; 7 = 265×90×60 + decupaj 235×75 (în fișă)  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
 PAUZA = 0.45
 # nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
 SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
@@ -21,7 +23,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30"), 8: ("2026-12-07", "20:30"),
         9: ("2026-12-08", "08:30"), 10: ("2026-12-08", "14:30"), 11: ("2026-12-08", "20:30"),
         12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
-        15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30")}
+        15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30"),
+        18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30")}
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -171,6 +174,25 @@ C[17] = dict(p="CAPAC3", slug="TreiPrizeInInsula", hook="avem", titlu="Trei priz
      ("CAPAC3", 0, "inchis", "16 A,\n*protecție pentru copii*", "Are curent nominal de șaisprezece amperi și protecție pentru copii. Manualul de instalare e în cutie.", "Are curent nominal de 16 A și protecție pentru copii. Manualul de instalare e în cutie.", "16 A")],
  fapte=["3 prize, 16 A", "USB-C + USB-A, 18 W", "capac de protecție"],
  tags="#prizaincorporabila #atomkit #insulabucatarie #bucatarie #organizarebucatarie")
+
+C[18] = dict(p="QIA", slug="PrizaAlbaBirouAlb", hook="hai_sa_iti_arat", titlu="O priză albă pentru un birou alb",
+ sc=[("QIA", 3, "deschis", "Pentru un\n*birou alb*", "Hai să-ți arăt o priză albă, pentru un birou alb.", None, None),
+     ("QIA", 1, "inchis", "Stă în blat,\n*nu pe blat*", "Stă încastrată în blat. Iar spațiul de pe birou rămâne liber.", None, "încastrată"),
+     ("QIA", 0, "deschis", "Telefonul\n*direct pe priză*", "Telefonul compatibil îl lași pe zona Qi și se încarcă wireless.", None, "Qi"),
+     ("QIA", 5, "inchis", "2 Schuko · 2 USB-A\n*+ 1 USB-C*", "Ridici capacul. Dedesubt stau două prize Schuko și trei porturi USB. Două de tip A, unul de tip C.", "Ridici capacul. Dedesubt stau 2 prize Schuko și 3 porturi USB. 2 de tip A, unul de tip C.", None),
+     ("QIA", 7, "deschis", "Corpul:\n*265 × 90 mm*", "Corpul are douăzeci și șase de centimetri și jumătate, pe nouă centimetri.", "Corpul are 26,5 cm, pe 9 cm.", "265 × 90 mm"),
+     ("QIA", 4, "inchis", "Birou, bucătărie,\n*living*", "Se potrivește pe birou, în bucătăria albă sau în mobilierul din living.", None, None)],
+ fapte=["finisaj alb", "wireless Qi", "2 Schuko + 3 USB"],
+ tags="#prizaincorporabila #atomkit #biroualb #incarcarewireless #designinterior")
+C[19] = dict(p="ONOFF", slug="CeScrieLaUsb", hook="stiai_ca", titlu="Ce scrie la USB pe o priză de blat",
+ sc=[("ONOFF", 0, "deschis", "Ce scrie\n*la USB?*", "Știai că la o priză de blat contează și ce scrie la USB?", None, None),
+     ("ONOFF", 1, "deschis", "USB-A:\n*5 V / 2 A*", "La priza asta, cele două porturi USB-A dau cinci volți și doi amperi.", "La priza asta, cele 2 porturi USB-A dau 5 V și 2 A.", "5 V / 2 A"),
+     ("ONOFF", 2, "inchis", "+ 1 port\n*USB-C*", "Mai ai și un port USB-C, pentru al treilea cablu.", None, None),
+     ("ONOFF", 4, "inchis", "2 Schuko,\n*până la 2400 W*", "Pentru laptop și monitor, două prize Schuko. Până la două mii patru sute de wați, cu un curent maxim de șaisprezece amperi.", "Pentru laptop și monitor, 2 prize Schuko. Până la 2400 W, cu un curent maxim de 16 A.", "16 A"),
+     ("ONOFF", 3, "deschis", "Plastic negru,\n*aprox. 600 g*", "Corpul e din plastic negru și are în jur de șase sute de grame.", "Corpul e din plastic negru și are în jur de 600 g.", None),
+     ("ONOFF", 7, "inchis", "Doză inclusă,\n*ștecher european*", "Priza vine cu doză de încastrare și cablu cu ștecher european.", None, None)],
+ fapte=["USB-A 5 V / 2 A", "2 Schuko, 2400 W", "16 A"],
+ tags="#prizaincorporabila #atomkit #usbc #birou #amenajare")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
