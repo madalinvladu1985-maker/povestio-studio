@@ -1,0 +1,17 @@
+{
+ "id": "AK_20261212_1430_AKB22_LocPeNoptiera",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.961,
+ "probleme": [
+  {
+   "scris": "casti",
+   "auzit": "căștia",
+   "secunda": 16.7,
+   "p_min": 0.91,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
