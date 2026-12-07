@@ -8,3 +8,7 @@
 - 11.12 14:30 · `AK_20261211_1430_AKB19_CeScrieLaUsb` — ONOFF, hook `stiai_ca` „Știai că la o priză de blat contează și ce scrie la USB?”; unghi: citim fișa (USB-A 2 A la 5 V, USB-C, 2 Schuko 2400 W, 16 A, plastic negru, încastrat, doză, cablu 1,8 m). v1 respins („USB-A dau” → „adaug”), v2 respins („volți” → „volts”, „ștecher” → „ștechere”), v3 `de_ascultat`, 33 s. Metricool TikTok 457144283.
 - compara_voce.py: „ci”=Qi, „șuco”=Schuko, „vați”=wați, „2A/16A” = amperi, „600 g” (transcriere).
 - Rămâne: 11.12 20:30 AKB20 (hook `vrei`). Pe 11.12 campania are W1 (ATK13) și Z (ATK14, ATK15) → alt produs (ex. QI, ARG, CAPAC3 sau HDMI, dacă au trecut 2 zile; verifică pozele față de planșă).
+
+## Rularea de 10:13 (07.12)
+- 11.12 20:30 · `AK_20261211_2030_AKB20_BlatulLiberDupaGatit` — ZA (albă), hook `vrei` „Vrei ca blatul să rămână liber după gătit?”; unghi: blatul liber, pop-up coborât, 3 prize 2500 W, protecție la suprasarcină + termosiguranță, wireless 15 W, orificiu 120 mm. v1 36,9 s (prea lung) → v2 27,6 s; „respins” doar pentru „ZA” transcris „Xa” (v1, același text: „ZA”) → `compara_voce.py`. Bogdan. Metricool TikTok 457356300.
+- 11.12 ATOMKIT: 3/3.
