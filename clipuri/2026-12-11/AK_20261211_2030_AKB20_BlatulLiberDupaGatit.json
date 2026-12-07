@@ -1,0 +1,164 @@
+{
+ "id": "AK_20261211_2030_AKB20_BlatulLiberDupaGatit",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #20: Blatul liber după gătit",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "fapte_din_fisa": [
+   "3 prize, 16 A",
+   "protecție la suprasarcină",
+   "orificiu 120 mm"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-11",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Blatul liber\n*după gătit?*",
+   "voce": "Vrei ca blatul să rămână liber după gătit?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b910e057333a5b5d7f0bef898189a1e.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Coborâtă în blat,\n*cât nu-ți trebuie*",
+   "voce": "Cât timp nu-ți trebuie, ATOMKIT One ZA rămâne coborâtă în blat.",
+   "pauza": 0.45,
+   "eticheta": "pop-up",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Mixer, cafetieră,\n*încărcător*",
+   "voce": "Când o ridici, mixerul, cafetiera și încărcătorul au trei prize. Până la două mii cinci sute de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Când o ridici, mixerul, cafetiera și încărcătorul au 3 prize. Până la 2500 W.",
+   "eticheta": "2500 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_36ff1bd3476b64aa89344e5d0ec194d3.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Protecție\n*la suprasarcină*",
+   "voce": "Are protecție la suprasarcină și termosiguranță. Curentul maxim: șaisprezece amperi.",
+   "pauza": 0.45,
+   "subtitlu": "Are protecție la suprasarcină și termosiguranță. Curentul maxim: 16 A.",
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7e215094eb9a5a2b063d96d14f0f29e6.jpg?v=1795130131"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Telefonul,\n*wireless 15 W*",
+   "voce": "Telefonul compatibil se încarcă wireless pe partea de sus, cu cincisprezece wați.",
+   "pauza": 0.45,
+   "subtitlu": "Telefonul compatibil se încarcă wireless pe partea de sus, cu 15 W.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Orificiu\n*de 120 mm*",
+   "voce": "Se montează într-un orificiu de o sută douăzeci de milimetri. Pentru legarea la rețea, e recomandat un electrician autorizat.",
+   "pauza": 0.45,
+   "subtitlu": "Se montează într-un orificiu de 120 mm. Pentru legarea la rețea, e recomandat un electrician autorizat.",
+   "eticheta": "120 mm",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize, 16 A",
+     "protecție la suprasarcină",
+     "orificiu 120 mm"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #20: Blatul liber după gătit",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Vrei ca blatul să rămână liber după gătit? 🔌\n3 prize, 16 A · protecție la suprasarcină · orificiu 120 mm\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #insulabucatarie #bucatariealba"
+  },
+  "instagram": {
+   "text": "Vrei ca blatul să rămână liber după gătit? 🔌\n✅ 3 prize, 16 A\n✅ protecție la suprasarcină\n✅ orificiu 120 mm\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #insulabucatarie #bucatariealba"
+  },
+  "facebook": {
+   "text": "Vrei ca blatul să rămână liber după gătit? 🔌\n✅ 3 prize, 16 A\n✅ protecție la suprasarcină\n✅ orificiu 120 mm\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_2030_AKB20_BlatulLiberDupaGatit\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #insulabucatarie #bucatariealba"
+  },
+  "threads": {
+   "text": "Vrei ca blatul să rămână liber după gătit? 🔌\n✅ 3 prize, 16 A\n✅ protecție la suprasarcină\n✅ orificiu 120 mm\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Blatul liber după gătit | ATOMKIT",
+   "descriere": "Vrei ca blatul să rămână liber după gătit? 🔌\n✅ 3 prize, 16 A\n✅ protecție la suprasarcină\n✅ orificiu 120 mm\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_2030_AKB20_BlatulLiberDupaGatit\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Blatul liber după gătit. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_2030_AKB20_BlatulLiberDupaGatit"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Blatul liber după gătit",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

@@ -24,7 +24,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         9: ("2026-12-08", "08:30"), 10: ("2026-12-08", "14:30"), 11: ("2026-12-08", "20:30"),
         12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
         15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30"),
-        18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30")}  # 19 adăugat după manifestul lui 18
+        18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30"),
+        20: ("2026-12-11", "20:30")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -193,6 +194,15 @@ C[19] = dict(p="ONOFF", slug="CeScrieLaUsb", hook="stiai_ca", titlu="Ce scrie la
      ("ONOFF", 7, "inchis", "Doză inclusă,\n*cablu de 1,8 m*", "Priza vine cu doză de încastrare. Iar cablul are un metru și optzeci.", "Priza vine cu doză de încastrare. Iar cablul are 1,8 m.", None)],
  fapte=["USB-A 5 V / 2 A", "2 Schuko, 2400 W", "16 A"],
  tags="#prizaincorporabila #atomkit #usbc #birou #amenajare")
+C[20] = dict(p="ZA", slug="BlatulLiberDupaGatit", hook="vrei", titlu="Blatul liber după gătit",
+ sc=[("ZA", 1, "deschis", "Blatul liber\n*după gătit?*", "Vrei ca blatul să rămână liber după gătit?", None, None),
+     ("ZA", 3, "deschis", "Coborâtă în blat,\n*cât nu-ți trebuie*", "Cât timp nu-ți trebuie, ATOMKIT One ZA rămâne coborâtă în blat.", None, "pop-up"),
+     ("ZA", 2, "inchis", "Mixer, cafetieră,\n*încărcător*", "Când o ridici, mixerul, cafetiera și încărcătorul au trei prize. Până la două mii cinci sute de wați.", "Când o ridici, mixerul, cafetiera și încărcătorul au 3 prize. Până la 2500 W.", "2500 W"),
+     ("ZA", 6, "inchis", "Protecție\n*la suprasarcină*", "Are protecție la suprasarcină și termosiguranță. Curentul maxim: șaisprezece amperi.", "Are protecție la suprasarcină și termosiguranță. Curentul maxim: 16 A.", "16 A"),
+     ("ZA", 0, "deschis", "Telefonul,\n*wireless 15 W*", "Telefonul compatibil se încarcă wireless pe partea de sus, cu cincisprezece wați.", "Telefonul compatibil se încarcă wireless pe partea de sus, cu 15 W.", None),
+     ("ZA", 3, "inchis", "Orificiu\n*de 120 mm*", "Se montează într-un orificiu de o sută douăzeci de milimetri. Pentru legarea la rețea, e recomandat un electrician autorizat.", "Se montează într-un orificiu de 120 mm. Pentru legarea la rețea, e recomandat un electrician autorizat.", "120 mm")],
+ fapte=["3 prize, 16 A", "protecție la suprasarcină", "orificiu 120 mm"],
+ tags="#prizaincorporabila #atomkit #prizapopup #insulabucatarie #bucatariealba")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
