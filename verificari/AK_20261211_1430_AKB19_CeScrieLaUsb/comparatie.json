@@ -2,15 +2,8 @@
  "id": "AK_20261211_1430_AKB19_CeScrieLaUsb",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.966,
+ "potrivire": 0.977,
  "probleme": [
-  {
-   "scris": "wati",
-   "auzit": "vați",
-   "secunda": 16.12,
-   "p_min": 0.48,
-   "blocheaza": true
-  },
   {
    "scris": "incastrat",
    "auzit": "în castrat,",
@@ -20,6 +13,11 @@
   }
  ],
  "de_ascultat": [
+  {
+   "cuvant": "vați",
+   "secunda": 16.12,
+   "p": 0.48
+  },
   {
    "cuvant": ",8",
    "secunda": 27.4,
@@ -46,5 +44,5 @@
    "p": 0.45
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
