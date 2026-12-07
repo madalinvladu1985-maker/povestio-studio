@@ -53,10 +53,10 @@
   {
    "tip": "fapt",
    "fond": "inchis",
-   "ecran": "Mixer, cafetieră,\n*încărcător*",
-   "voce": "Când o ridici, mixerul, cafetiera și încărcătorul au trei prize. Până la două mii cinci sute de wați.",
+   "ecran": "Trei prize\n*pentru blat*",
+   "voce": "Când o ridici, ai trei prize. Până la două mii cinci sute de wați.",
    "pauza": 0.45,
-   "subtitlu": "Când o ridici, mixerul, cafetiera și încărcătorul au 3 prize. Până la 2500 W.",
+   "subtitlu": "Când o ridici, ai 3 prize. Până la 2500 W.",
    "eticheta": "2500 W",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_36ff1bd3476b64aa89344e5d0ec194d3.jpg?v=1795130130"
@@ -66,10 +66,9 @@
    "tip": "fapt",
    "fond": "inchis",
    "ecran": "Protecție\n*la suprasarcină*",
-   "voce": "Are protecție la suprasarcină și termosiguranță. Curentul maxim: șaisprezece amperi.",
+   "voce": "Are protecție la suprasarcină și termosiguranță.",
    "pauza": 0.45,
-   "subtitlu": "Are protecție la suprasarcină și termosiguranță. Curentul maxim: 16 A.",
-   "eticheta": "16 A",
+   "eticheta": "16 A, 250 V",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7e215094eb9a5a2b063d96d14f0f29e6.jpg?v=1795130131"
    }
@@ -78,9 +77,9 @@
    "tip": "fapt",
    "fond": "deschis",
    "ecran": "Telefonul,\n*wireless 15 W*",
-   "voce": "Telefonul compatibil se încarcă wireless pe partea de sus, cu cincisprezece wați.",
+   "voce": "Sus, telefonul compatibil se încarcă wireless, cu cincisprezece wați.",
    "pauza": 0.45,
-   "subtitlu": "Telefonul compatibil se încarcă wireless pe partea de sus, cu 15 W.",
+   "subtitlu": "Sus, telefonul compatibil se încarcă wireless, cu 15 W.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130"
    }
@@ -89,9 +88,9 @@
    "tip": "fapt",
    "fond": "inchis",
    "ecran": "Orificiu\n*de 120 mm*",
-   "voce": "Se montează într-un orificiu de o sută douăzeci de milimetri. Pentru legarea la rețea, e recomandat un electrician autorizat.",
+   "voce": "Se montează într-un orificiu de o sută douăzeci de milimetri.",
    "pauza": 0.45,
-   "subtitlu": "Se montează într-un orificiu de 120 mm. Pentru legarea la rețea, e recomandat un electrician autorizat.",
+   "subtitlu": "Se montează într-un orificiu de 120 mm.",
    "eticheta": "120 mm",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130"

@@ -197,10 +197,10 @@ C[19] = dict(p="ONOFF", slug="CeScrieLaUsb", hook="stiai_ca", titlu="Ce scrie la
 C[20] = dict(p="ZA", slug="BlatulLiberDupaGatit", hook="vrei", titlu="Blatul liber după gătit",
  sc=[("ZA", 1, "deschis", "Blatul liber\n*după gătit?*", "Vrei ca blatul să rămână liber după gătit?", None, None),
      ("ZA", 3, "deschis", "Coborâtă în blat,\n*cât nu-ți trebuie*", "Cât timp nu-ți trebuie, ATOMKIT One ZA rămâne coborâtă în blat.", None, "pop-up"),
-     ("ZA", 2, "inchis", "Mixer, cafetieră,\n*încărcător*", "Când o ridici, mixerul, cafetiera și încărcătorul au trei prize. Până la două mii cinci sute de wați.", "Când o ridici, mixerul, cafetiera și încărcătorul au 3 prize. Până la 2500 W.", "2500 W"),
-     ("ZA", 6, "inchis", "Protecție\n*la suprasarcină*", "Are protecție la suprasarcină și termosiguranță. Curentul maxim: șaisprezece amperi.", "Are protecție la suprasarcină și termosiguranță. Curentul maxim: 16 A.", "16 A"),
-     ("ZA", 0, "deschis", "Telefonul,\n*wireless 15 W*", "Telefonul compatibil se încarcă wireless pe partea de sus, cu cincisprezece wați.", "Telefonul compatibil se încarcă wireless pe partea de sus, cu 15 W.", None),
-     ("ZA", 3, "inchis", "Orificiu\n*de 120 mm*", "Se montează într-un orificiu de o sută douăzeci de milimetri. Pentru legarea la rețea, e recomandat un electrician autorizat.", "Se montează într-un orificiu de 120 mm. Pentru legarea la rețea, e recomandat un electrician autorizat.", "120 mm")],
+     ("ZA", 2, "inchis", "Trei prize\n*pentru blat*", "Când o ridici, ai trei prize. Până la două mii cinci sute de wați.", "Când o ridici, ai 3 prize. Până la 2500 W.", "2500 W"),
+     ("ZA", 6, "inchis", "Protecție\n*la suprasarcină*", "Are protecție la suprasarcină și termosiguranță.", None, "16 A, 250 V"),
+     ("ZA", 0, "deschis", "Telefonul,\n*wireless 15 W*", "Sus, telefonul compatibil se încarcă wireless, cu cincisprezece wați.", "Sus, telefonul compatibil se încarcă wireless, cu 15 W.", None),
+     ("ZA", 3, "inchis", "Orificiu\n*de 120 mm*", "Se montează într-un orificiu de o sută douăzeci de milimetri.", "Se montează într-un orificiu de 120 mm.", "120 mm")],
  fapte=["3 prize, 16 A", "protecție la suprasarcină", "orificiu 120 mm"],
  tags="#prizaincorporabila #atomkit #prizapopup #insulabucatarie #bucatariealba")
 
