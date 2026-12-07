@@ -1,0 +1,61 @@
+{
+  "id": "AK_20261212_2030_AKB23_PrizaPentruReceptie",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-12/AK_20261212_2030_AKB23_PrizaPentruReceptie.json",
+  "programare": {
+    "data": "2026-12-12",
+    "ora": "20:30"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Avem o priză pentru biroul de la recepție. 🔌\nramă din aluminiu · HDMI + LAN · protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+    },
+    "instagram": {
+      "text": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+    },
+    "facebook": {
+      "text": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_2030_AKB23_PrizaPentruReceptie\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+    },
+    "threads": {
+      "text": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "O priză pentru biroul de la recepție | ATOMKIT",
+      "descriere": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_2030_AKB23_PrizaPentruReceptie\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "O priză pentru biroul de la recepție. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_2030_AKB23_PrizaPentruReceptie"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+    "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+    "fapte_din_fisa": [
+      "ramă din aluminiu",
+      "HDMI + LAN",
+      "protecție la supratensiune"
+    ]
+  },
+  "actualizat": "2026-12-07T13:20:42+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Vocea are 397 caractere, mult sub ținta slotului (560)."
+  ],
+  "durata_s": 27.7,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v5_produs_intai",
+  "fisiere": {
+    "mp4": "AK_20261212_2030_AKB23_PrizaPentruReceptie.mp4",
+    "jpg": "AK_20261212_2030_AKB23_PrizaPentruReceptie.jpg",
+    "srt": "AK_20261212_2030_AKB23_PrizaPentruReceptie.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AK_20261212_2030_AKB23_PrizaPentruReceptie.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AK_20261212_2030_AKB23_PrizaPentruReceptie.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AK_20261212_2030_AKB23_PrizaPentruReceptie.srt"
+}
