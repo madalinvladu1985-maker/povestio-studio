@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261211_1430_AKB19_CeScrieLaUsb",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #19: Ce scrie la USB pe o priză de blat",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "fapte_din_fisa": [
+   "USB-A 5 V / 2 A",
+   "2 Schuko, 2400 W",
+   "16 A"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-11",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce scrie\n*la USB?*",
+   "voce": "Știai că la o priză de blat contează și ce scrie la USB?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "USB-A:\n*5 V / 2 A*",
+   "voce": "La priza asta, cele două porturi USB-A dau cinci volți și doi amperi.",
+   "pauza": 0.45,
+   "subtitlu": "La priza asta, cele 2 porturi USB-A dau 5 V și 2 A.",
+   "eticheta": "5 V / 2 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "+ 1 port\n*USB-C*",
+   "voce": "Mai ai și un port USB-C, pentru al treilea cablu.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-birou-acasa.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "2 Schuko,\n*până la 2400 W*",
+   "voce": "Laptopul și monitorul merg pe cele două Schuko. Puterea maximă: două mii patru sute de wați. Curentul maxim: șaisprezece amperi.",
+   "pauza": 0.45,
+   "subtitlu": "Laptopul și monitorul merg pe cele 2 Schuko. Puterea maximă: 2400 W. Curentul maxim: 16 A.",
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-masa-sedinte.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Plastic negru,\n*aprox. 600 g*",
+   "voce": "Corpul e din plastic negru și are în jur de șase sute de grame.",
+   "pauza": 0.45,
+   "subtitlu": "Corpul e din plastic negru și are în jur de 600 g.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-insula-bucatarie.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Doză inclusă,\n*ștecher european*",
+   "voce": "Priza vine cu doză de încastrare și cablu cu ștecher european.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-continut-pachet.webp?v=1796574600"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "USB-A 5 V / 2 A",
+     "2 Schuko, 2400 W",
+     "16 A"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #19: Ce scrie la USB pe o priză de blat",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Știai că la o priză de blat contează și ce scrie la USB? 🔌\nUSB-A 5 V / 2 A · 2 Schuko, 2400 W · 16 A\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #birou #amenajare"
+  },
+  "instagram": {
+   "text": "Știai că la o priză de blat contează și ce scrie la USB? 🔌\n✅ USB-A 5 V / 2 A\n✅ 2 Schuko, 2400 W\n✅ 16 A\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #birou #amenajare"
+  },
+  "facebook": {
+   "text": "Știai că la o priză de blat contează și ce scrie la USB? 🔌\n✅ USB-A 5 V / 2 A\n✅ 2 Schuko, 2400 W\n✅ 16 A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_1430_AKB19_CeScrieLaUsb\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #birou #amenajare"
+  },
+  "threads": {
+   "text": "Știai că la o priză de blat contează și ce scrie la USB? 🔌\n✅ USB-A 5 V / 2 A\n✅ 2 Schuko, 2400 W\n✅ 16 A\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce scrie la USB pe o priză de blat | ATOMKIT",
+   "descriere": "Știai că la o priză de blat contează și ce scrie la USB? 🔌\n✅ USB-A 5 V / 2 A\n✅ 2 Schuko, 2400 W\n✅ 16 A\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_1430_AKB19_CeScrieLaUsb\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce scrie la USB pe o priză de blat. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261211_1430_AKB19_CeScrieLaUsb"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce scrie la USB pe o priză de blat",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

@@ -24,7 +24,7 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         9: ("2026-12-08", "08:30"), 10: ("2026-12-08", "14:30"), 11: ("2026-12-08", "20:30"),
         12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
         15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30"),
-        18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30")}
+        18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -188,7 +188,7 @@ C[19] = dict(p="ONOFF", slug="CeScrieLaUsb", hook="stiai_ca", titlu="Ce scrie la
  sc=[("ONOFF", 0, "deschis", "Ce scrie\n*la USB?*", "Știai că la o priză de blat contează și ce scrie la USB?", None, None),
      ("ONOFF", 1, "deschis", "USB-A:\n*5 V / 2 A*", "La priza asta, cele două porturi USB-A dau cinci volți și doi amperi.", "La priza asta, cele 2 porturi USB-A dau 5 V și 2 A.", "5 V / 2 A"),
      ("ONOFF", 2, "inchis", "+ 1 port\n*USB-C*", "Mai ai și un port USB-C, pentru al treilea cablu.", None, None),
-     ("ONOFF", 4, "inchis", "2 Schuko,\n*până la 2400 W*", "Pentru laptop și monitor, două prize Schuko. Până la două mii patru sute de wați, cu un curent maxim de șaisprezece amperi.", "Pentru laptop și monitor, 2 prize Schuko. Până la 2400 W, cu un curent maxim de 16 A.", "16 A"),
+     ("ONOFF", 4, "inchis", "2 Schuko,\n*până la 2400 W*", "Laptopul și monitorul merg pe cele două Schuko. Puterea maximă: două mii patru sute de wați. Curentul maxim: șaisprezece amperi.", "Laptopul și monitorul merg pe cele 2 Schuko. Puterea maximă: 2400 W. Curentul maxim: 16 A.", "16 A"),
      ("ONOFF", 3, "deschis", "Plastic negru,\n*aprox. 600 g*", "Corpul e din plastic negru și are în jur de șase sute de grame.", "Corpul e din plastic negru și are în jur de 600 g.", None),
      ("ONOFF", 7, "inchis", "Doză inclusă,\n*ștecher european*", "Priza vine cu doză de încastrare și cablu cu ștecher european.", None, None)],
  fapte=["USB-A 5 V / 2 A", "2 Schuko, 2400 W", "16 A"],
