@@ -223,7 +223,7 @@ C[22] = dict(p="W1", slug="LocPeNoptiera", hook="uite_cum", titlu="Loc liber pe 
      ("W1", 1, "deschis", "Trei lucruri,\n*o singură piesă*", "Priza intră în noptieră. Și adună trei lucruri într-o singură piesă.", None, "încastrată"),
      ("W1", 4, "inchis", "Veioza\n*pe priza Schuko*", "Veioza merge pe priza Schuko, de șaisprezece amperi.", "Veioza merge pe priza Schuko, de 16 A.", "16 A"),
      ("W1", 3, "deschis", "Telefonul,\n*fără cablu*", "Telefonul compatibil îl lași deasupra, pe zona wireless. Și se încarcă.", None, "wireless"),
-     ("W1", 5, "inchis", "Ceasul și căștile:\n*2 porturi USB-A*", "Pentru ceas sau căști ai două porturi USB-A.", "Pentru ceas sau căști ai 2 porturi USB-A.", None),
+     ("W1", 5, "inchis", "Ceasul și căștile:\n*2 porturi USB-A*", "Ceasul și căștile au două porturi USB-A.", "Ceasul și căștile au 2 porturi USB-A.", None),
      ("W1", 1, "inchis", "Protecție\n*pentru copii*", "Are protecție pentru copii. Și se prinde în mobilier cu șuruburi.", None, None)],
  fapte=["1 Schuko, 16 A", "2 USB-A", "wireless"],
  tags="#prizaincorporabila #atomkit #noptiera #dormitor #incarcarewireless")
