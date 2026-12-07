@@ -1,0 +1,38 @@
+{
+ "id": "AK_20261211_1430_AKB19_CeScrieLaUsb",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.92,
+ "probleme": [
+  {
+   "scris": "a dau",
+   "auzit": "adaug",
+   "secunda": 5.96,
+   "p_min": 0.53,
+   "blocheaza": true
+  },
+  {
+   "scris": "doi amperi",
+   "auzit": "2A",
+   "secunda": 7.12,
+   "p_min": 0.9,
+   "blocheaza": true
+  },
+  {
+   "scris": "saisprezece amperi",
+   "auzit": "16A",
+   "secunda": 18.98,
+   "p_min": 0.99,
+   "blocheaza": true
+  },
+  {
+   "scris": "sase sute de",
+   "auzit": "600",
+   "secunda": 23.12,
+   "p_min": 0.99,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
