@@ -43,9 +43,9 @@
    "tip": "fapt",
    "fond": "deschis",
    "ecran": "USB-A:\n*5 V / 2 A*",
-   "voce": "Porturile USB-A de la priza asta? Cinci volți și doi amperi.",
+   "voce": "Porturile USB-A de la priza asta? Doi amperi.",
    "pauza": 0.45,
-   "subtitlu": "Porturile USB-A de la priza asta? 5 V și 2 A.",
+   "subtitlu": "Porturile USB-A de la priza asta? 2 A, la 5 V.",
    "eticheta": "5 V / 2 A",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560"
@@ -86,9 +86,10 @@
   {
    "tip": "fapt",
    "fond": "inchis",
-   "ecran": "Doză inclusă,\n*ștecher european*",
-   "voce": "Priza vine cu doză de încastrare și cablu cu ștecher european.",
+   "ecran": "Doză inclusă,\n*cablu de 1,8 m*",
+   "voce": "Priza vine cu doză de încastrare. Iar cablul are un metru și optzeci.",
    "pauza": 0.45,
+   "subtitlu": "Priza vine cu doză de încastrare. Iar cablul are 1,8 m.",
    "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-continut-pachet.webp?v=1796574600"
    }
