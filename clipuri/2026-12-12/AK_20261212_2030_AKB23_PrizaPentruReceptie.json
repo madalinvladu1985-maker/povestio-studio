@@ -1,0 +1,150 @@
+{
+ "id": "AK_20261212_2030_AKB23_PrizaPentruReceptie",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #23: O priză pentru biroul de la recepție",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "fapte_din_fisa": [
+   "ramă din aluminiu",
+   "HDMI + LAN",
+   "protecție la supratensiune"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "O priză\n*pentru recepție*",
+   "voce": "Avem o priză pentru biroul de la recepție.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-masa-sedinte.webp?v=1796575726"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ramă din\n*aluminiu*",
+   "voce": "Rama e din aluminiu, iar partea de jos, din plastic. Cântărește cam un kilogram.",
+   "pauza": 0.45,
+   "subtitlu": "Rama e din aluminiu, iar partea de jos, din plastic. Cântărește aprox. 1 kg.",
+   "eticheta": "aprox. 1 kg",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-hdmi-lan-vedere-frontala.webp?v=1796575726"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Curent, internet\n*și imagine*",
+   "voce": "Două prize Schuko, un port de rețea și HDMI. Plus USB-A și USB-C, pentru telefon.",
+   "pauza": 0.45,
+   "subtitlu": "2 prize Schuko, un port de rețea și HDMI. Plus USB-A și USB-C, pentru telefon.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Protecție\n*la supratensiune*",
+   "voce": "Are protecție la supratensiune. Iar peste prize stă un capac.",
+   "pauza": 0.45,
+   "eticheta": "16 A / 250 V",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "În cutie:\n*șablon + instrucțiuni*",
+   "voce": "În cutie găsești priza, șablonul pentru decupare și instrucțiunile de montaj.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-continut-pachet.webp?v=1796575766"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "ramă din aluminiu",
+     "HDMI + LAN",
+     "protecție la supratensiune"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #23: O priză pentru biroul de la recepție",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem o priză pentru biroul de la recepție. 🔌\nramă din aluminiu · HDMI + LAN · protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+  },
+  "instagram": {
+   "text": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+  },
+  "facebook": {
+   "text": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_2030_AKB23_PrizaPentruReceptie\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+  },
+  "threads": {
+   "text": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O priză pentru biroul de la recepție | ATOMKIT",
+   "descriere": "Avem o priză pentru biroul de la recepție. 🔌\n✅ ramă din aluminiu\n✅ HDMI + LAN\n✅ protecție la supratensiune\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_2030_AKB23_PrizaPentruReceptie\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "O priză pentru biroul de la recepție. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_2030_AKB23_PrizaPentruReceptie"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "O priză pentru biroul de la recepție",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
