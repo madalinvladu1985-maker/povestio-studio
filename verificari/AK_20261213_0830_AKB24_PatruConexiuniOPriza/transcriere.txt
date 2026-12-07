@@ -1,0 +1,16 @@
+[ 0.00- 2.56] Hai să-ți arăt o priză cu patru conexiuni.
+    Hai(0.00,p=0.83) să(0.34,p=0.96) -ți(0.48,p=0.83) arăt(0.58,p=0.99) o(0.76,p=1.00) priză(0.96,p=0.96) cu(1.14,p=1.00) patru(1.30,p=0.97) conexiuni.(1.64,p=0.96)
+[ 3.10- 4.14] Prima e chiar pe panou.
+    Prima(3.10,p=0.98) e(3.28,p=0.93) chiar(3.40,p=1.00) pe(3.58,p=1.00) panou.(3.82,p=0.96)
+[ 4.32- 7.82] Telefonul compatibil se încarcă wireless, cu 15 W.
+    Telefonul(4.32,p=0.98) compatibil(4.84,p=0.96) se(5.34,p=0.99) încarcă(5.54,p=0.99) wireless,(5.94,p=0.92) cu(6.68,p=0.99) 15(6.80,p=0.83) W.(7.46,p=0.66)
+[ 8.62-12.04] A doua e o priză Shuko pentru laptop sau pentru lampă.
+    A(8.62,p=0.99) doua(8.86,p=0.95) e(8.96,p=0.97) o(9.10,p=0.99) priză(9.26,p=1.00) Shuko(9.52,p=0.74) pentru(9.88,p=0.59) laptop(10.30,p=0.98) sau(10.70,p=0.99) pentru(10.96,p=0.68) lampă.(11.34,p=0.99)
+[12.46-17.12] Apoi un port USB-A și un port USB-C, cu power delivery de 20 W.
+    Apoi(12.46,p=0.99) un(12.64,p=0.86) port(12.84,p=0.99) USB(13.14,p=0.97) -A(13.56,p=0.92) și(13.76,p=0.93) un(13.92,p=0.93) port(14.08,p=1.00) USB(14.28,p=1.00) -C,(14.68,p=1.00) cu(15.22,p=1.00) power(15.30,p=0.76) delivery(15.70,p=0.93) de(16.12,p=0.98) 20(16.36,p=0.99) W.(16.76,p=0.77)
+[17.90-19.46] La final priza coboară.
+    La(17.90,p=1.00) final(18.16,p=1.00) priza(18.48,p=0.88) coboară.(18.90,p=1.00)
+[19.74-22.92] Pe birou rămâne doar un panou argintiu, din aluminiu.
+    Pe(19.74,p=0.99) birou(19.94,p=0.85) rămâne(20.24,p=0.98) doar(20.58,p=1.00) un(20.76,p=0.97) panou(20.96,p=1.00) argintiu,(21.22,p=0.86) din(21.92,p=1.00) aluminiu.(22.06,p=0.92)
+[23.42-25.96] Descoperă gamma AtomKit pe www.atentales.ro.
+    Descoperă(23.42,p=0.92) gamma(23.88,p=0.54) AtomKit(24.12,p=0.78) pe(24.62,p=0.98) www(24.88,p=0.45) .atentales(24.88,p=0.73) .ro.(25.38,p=0.99)
