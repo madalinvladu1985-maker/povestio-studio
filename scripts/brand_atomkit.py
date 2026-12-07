@@ -14,6 +14,9 @@ from campanie_atomkit import H as _H, OK as _OK, VOCE, SET, CTA_VOCE, REPO
 H = dict(_H, QR="priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c")
 OK = dict(_OK, QR=[0, 1, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem18-*.webp); 2 = „15W” (nu e în fișă), 7 = cote decupaj (nu sunt în fișă) → NU. AKB01 folosea indicii vechi
           ONE=[0, 3, 4],
+          W1=[1, 3, 4, 5],  # 07.12: poze noi pe site (rem10-v3-*); 0, 2, 6 = „15W” / „5 V / 2,1 A” (nu sunt în fișă), 7 = cote 195×60 (nu sunt în fișă) → NU; CTA pe poza 1
+          HDMI=[0, 1, 2, 3, 4, 5, 6, 7],  # 07.12: planșa nouă (mv25-*): 5 = porturi (în fișă), 6 = ramă 26,6 × 11,8 cm (în fișă), 7 = conținutul pachetului (în fișă)
+          ARG=[0, 1, 2, 3, 4, 5, 7],  # 07.12: planșa nouă (mv70-*); 6 = „buton de deschidere” (nu e în fișă) → NU
           ONOFF=[0, 1, 2, 3, 4, 7],  # 07.12: poze noi pe site (rem17-*); 5 = „indicator luminos”, 6 = cote 190×60 / decupaj 160×55 (nu sunt în fișă) → NU
           QI=[0, 1, 2, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem12-*); 7 = 430/280/100 mm + decupaj 267×70 (nu sunt în fișă) → NU
           QIA=[0, 1, 3, 4, 5, 7])  # 07.12: poze noi (rem114-*); 2 = „15W” (fișa nu dă puterea Qi), 6 = „6 în 1” → NU; 7 = 265×90×60 + decupaj 235×75 (în fișă)  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
@@ -26,7 +29,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         12: ("2026-12-09", "08:30"), 13: ("2026-12-09", "14:30"), 14: ("2026-12-09", "20:30"),
         15: ("2026-12-10", "08:30"), 16: ("2026-12-10", "14:30"), 17: ("2026-12-10", "20:30"),
         18: ("2026-12-11", "08:30"), 19: ("2026-12-11", "14:30"),
-        20: ("2026-12-11", "20:30"), 21: ("2026-12-12", "08:30")}  # 19 adăugat după manifestul lui 18
+        20: ("2026-12-11", "20:30"), 21: ("2026-12-12", "08:30"),
+        22: ("2026-12-12", "14:30"), 23: ("2026-12-12", "20:30")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -214,6 +218,24 @@ C[21] = dict(p="QI", slug="TreiIncaperiOPriza", hook="hai_sa_vedem", titlu="Acee
  fapte=["birou, bucătărie, ședințe", "wireless Qi", "USB-C + 2 USB-A"],
  tags="#prizaincorporabila #atomkit #birouacasa #bucatarie #salasedinte")
 
+C[22] = dict(p="W1", slug="LocPeNoptiera", hook="uite_cum", titlu="Loc liber pe noptieră", p0=1,
+ sc=[("W1", 4, "deschis", "Loc liber\n*pe noptieră*", "Uite cum faci loc pe noptieră.", None, None),
+     ("W1", 1, "deschis", "Trei lucruri,\n*o singură piesă*", "Priza intră în noptieră. Și adună trei lucruri într-o singură piesă.", None, "încastrată"),
+     ("W1", 4, "inchis", "Veioza\n*pe priza Schuko*", "Veioza merge pe priza Schuko, de șaisprezece amperi.", "Veioza merge pe priza Schuko, de 16 A.", "16 A"),
+     ("W1", 3, "deschis", "Telefonul,\n*fără cablu*", "Telefonul compatibil îl lași deasupra, pe zona wireless. Și se încarcă.", None, "wireless"),
+     ("W1", 5, "inchis", "Ceasul și căștile:\n*2 porturi USB-A*", "Pentru ceas sau căști ai două porturi USB-A.", "Pentru ceas sau căști ai 2 porturi USB-A.", None),
+     ("W1", 1, "inchis", "Protecție\n*pentru copii*", "Are protecție pentru copii. Și se prinde în mobilier cu șuruburi.", None, None)],
+ fapte=["1 Schuko, 16 A", "2 USB-A", "wireless"],
+ tags="#prizaincorporabila #atomkit #noptiera #dormitor #incarcarewireless")
+C[23] = dict(p="HDMI", slug="PrizaPentruReceptie", hook="avem", titlu="O priză pentru biroul de la recepție",
+ sc=[("HDMI", 2, "deschis", "O priză\n*pentru recepție*", "Avem o priză pentru biroul de la recepție.", None, None),
+     ("HDMI", 1, "deschis", "Ramă din\n*aluminiu*", "Rama e din aluminiu, iar partea de jos, din plastic. Cântărește cam un kilogram.", "Rama e din aluminiu, iar partea de jos, din plastic. Cântărește aprox. 1 kg.", "aprox. 1 kg"),
+     ("HDMI", 5, "deschis", "Curent, internet\n*și imagine*", "Două prize Schuko, un port de rețea și HDMI. Plus USB-A și USB-C, pentru telefon.", "2 prize Schuko, un port de rețea și HDMI. Plus USB-A și USB-C, pentru telefon.", None),
+     ("HDMI", 4, "inchis", "Protecție\n*la supratensiune*", "Are protecție la supratensiune. Iar peste prize stă un capac.", None, "16 A / 250 V"),
+     ("HDMI", 7, "deschis", "În cutie:\n*șablon + instrucțiuni*", "În cutie găsești priza, șablonul pentru decupare și instrucțiunile de montaj.", None, None)],
+ fapte=["ramă din aluminiu", "HDMI + LAN", "protecție la supratensiune"],
+ tags="#prizaincorporabila #atomkit #receptie #birou #hdmi")
+
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
     cid = f"AK_{data.replace('-', '')}_{ora.replace(':', '')}_AKB{nr:02d}_{c['slug']}"
@@ -229,12 +251,12 @@ def compact(nr):
     cta = CTA_VOCE.replace("AtentAles.ro", "atentales.ro")
     text = f"{hook} 🔌\n" + "\n".join(f"✅ {f}" for f in c["fapte"]) + f"\n{cta}"
     return cid, {
-     'motor': 5, 'campanie': 'atomkit_brand', 'id': cid, 'data': data, 'ora': ora, 'handle': H[c['p']], 'poza': 0,
+     'motor': 5, 'campanie': 'atomkit_brand', 'id': cid, 'data': data, 'ora': ora, 'handle': H[c['p']], 'poza': c.get('p0', 0),
      'categorie': 'casa-bucatarie-prize', 'categorie_titlu': 'Prize încorporabile',
      'unghi': f"brandul ATOMKIT #{nr}: {c['titlu']}", 'avatar': 'cine își amenajează bucătăria, biroul sau livingul',
      'stare_txt': 'curiozitate, apoi încredere', 'stare': 'curiozitate', 'registru': 'brand_atomkit', 'hook_tip': c['hook'],
      'tinta': 560, 'voce_id': VOCE, 'voce_setari': SET, 'fapte': c['fapte'], 'scene': scene,
-     'cta': {'poza': 0, 'ecran': 'Descoperă gama ATOMKIT\npe *atentales.ro*', 'voce': CTA_VOCE,
+     'cta': {'poza': c.get('p0', 0), 'ecran': 'Descoperă gama ATOMKIT\npe *atentales.ro*', 'voce': CTA_VOCE,
              'fapte': c['fapte'], 'buton': 'atentales.ro'},
      'text': text,
      'texte': {'tiktok': f"{hook} 🔌\n" + " · ".join(c["fapte"]) + f"\n{cta}"},

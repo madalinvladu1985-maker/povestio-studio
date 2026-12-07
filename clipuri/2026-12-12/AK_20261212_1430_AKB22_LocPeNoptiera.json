@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261212_1430_AKB22_LocPeNoptiera",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #22: Loc liber pe noptieră",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-3-in-1-telefon-wireless-15w.webp?v=1796583176",
+  "fapte_din_fisa": [
+   "1 Schuko, 16 A",
+   "2 USB-A",
+   "wireless"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "14:30"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Loc liber\n*pe noptieră*",
+   "voce": "Uite cum faci loc pe noptieră.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Trei lucruri,\n*o singură piesă*",
+   "voce": "Priza intră în noptieră. Și adună trei lucruri într-o singură piesă.",
+   "pauza": 0.45,
+   "eticheta": "încastrată",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Veioza\n*pe priza Schuko*",
+   "voce": "Veioza merge pe priza Schuko, de șaisprezece amperi.",
+   "pauza": 0.45,
+   "subtitlu": "Veioza merge pe priza Schuko, de 16 A.",
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Telefonul,\n*fără cablu*",
+   "voce": "Telefonul compatibil îl lași deasupra, pe zona wireless. Și se încarcă.",
+   "pauza": 0.45,
+   "eticheta": "wireless",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-bucatarie.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Ceasul și căștile:\n*2 porturi USB-A*",
+   "voce": "Pentru ceas sau căști ai două porturi USB-A.",
+   "pauza": 0.45,
+   "subtitlu": "Pentru ceas sau căști ai 2 porturi USB-A.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-sala-sedinte.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Protecție\n*pentru copii*",
+   "voce": "Are protecție pentru copii. Și se prinde în mobilier cu șuruburi.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "1 Schuko, 16 A",
+     "2 USB-A",
+     "wireless"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite_cum",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #22: Loc liber pe noptieră",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uite cum faci loc pe noptieră. 🔌\n1 Schuko, 16 A · 2 USB-A · wireless\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #noptiera #dormitor #incarcarewireless"
+  },
+  "instagram": {
+   "text": "Uite cum faci loc pe noptieră. 🔌\n✅ 1 Schuko, 16 A\n✅ 2 USB-A\n✅ wireless\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #noptiera #dormitor #incarcarewireless"
+  },
+  "facebook": {
+   "text": "Uite cum faci loc pe noptieră. 🔌\n✅ 1 Schuko, 16 A\n✅ 2 USB-A\n✅ wireless\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_1430_AKB22_LocPeNoptiera\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #noptiera #dormitor #incarcarewireless"
+  },
+  "threads": {
+   "text": "Uite cum faci loc pe noptieră. 🔌\n✅ 1 Schuko, 16 A\n✅ 2 USB-A\n✅ wireless\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Loc liber pe noptieră | ATOMKIT",
+   "descriere": "Uite cum faci loc pe noptieră. 🔌\n✅ 1 Schuko, 16 A\n✅ 2 USB-A\n✅ wireless\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_1430_AKB22_LocPeNoptiera\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Loc liber pe noptieră. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261212_1430_AKB22_LocPeNoptiera"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Loc liber pe noptieră",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
