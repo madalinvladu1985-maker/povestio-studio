@@ -33,3 +33,4 @@
 ## Corecție la cererea lui Mădălin (08.12, 15:35) — erori YouTube
 - Singura eroare YouTube (04–08.12): ATK04 08.12 09:00 (455223062) — „Quota exceeded … Video Uploads per day” (cota aplicației Metricool la Google). FB și IG publicate. Repostat doar pe YouTube la 16:30 (459322655). 14:00 pe YouTube a trecut (cota resetată).
 - Altă eroare găsită: 06.12 13:00 Facebook (placa „patru lucruri”, 452178853) — „The video was not uploaded.”
+- 16:41: repostarea YouTube ATK04 publicată: https://www.youtube.com/shorts/g5Xacmrnzkc
