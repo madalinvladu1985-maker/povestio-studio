@@ -30,3 +30,6 @@
 - Atent Ales (8391098): campania ATK 08.12 19:00 și 09.12 (09:00, 14:00, 19:00) există în Metricool (IG/FB/YT + TikTok separat). Nimic de produs (campania 07–13.12).
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 08.12 20:30 și 09.12 (08:30, 14:30, 20:30) pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
 - Nimic de produs sau de programat la această rulare.
+## Corecție la cererea lui Mădălin (08.12, 15:35) — erori YouTube
+- Singura eroare YouTube (04–08.12): ATK04 08.12 09:00 (455223062) — „Quota exceeded … Video Uploads per day” (cota aplicației Metricool la Google). FB și IG publicate. Repostat doar pe YouTube la 16:30 (459322655). 14:00 pe YouTube a trecut (cota resetată).
+- Altă eroare găsită: 06.12 13:00 Facebook (placa „patru lucruri”, 452178853) — „The video was not uploaded.”
