@@ -13,3 +13,14 @@
 - Atent Ales (8391098): campania ATK pe 08.12 și 09.12 (09:00, 14:00, 19:00; IG/FB/YT + TikTok separat) există toată în Metricool. Nimic de produs (campania 07–13.12).
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 08.12 și 09.12: 3/3 pe TikTok + Facebook. Clipurile ATOMKIT sunt deja programate până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
 - Nimic de produs sau de programat la această rulare.
+
+## Rularea de 10:13 (08.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): campania ATK pe 08.12 (14:00, 19:00 rămase) și 09.12 (09:00, 14:00, 19:00) există în Metricool (IG/FB/YT + TikTok separat). Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 08.12 (14:30, 20:30) și 09.12 (3/3) pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
+- Metrici înregistrate: `performanta/metrici/2026-12-08.json` (34 de măsurători: AA 05.12 ~72 h, AA 06.12 ~48 h, ATK01–03 ~24 h, AKB01–08 TikTok + AKB08 Facebook). `studio.py analiza`: tot neconcludent; ținta 5 000: 0/6.
+- Ce arată cifrele:
+  - Campania ATK pe Atent Ales (07.12): Facebook 217–236 viz./clip (ca formula obișnuită), TikTok 54–80, Instagram slab (ATK01 22, ATK02 3 cu 0,8 s timp mediu, ATK03 2).
+  - TikTok ATOMKIT (contul @atentales): 550–730 viz./clip la 1–3 zile (AKB01 727, AKB03 728, AKB04 708 cu 6 aprecieri + 1 distribuire), de ~7–8× peste TikTok Atent Ales (54–99). Vizionare completă 2–3 %. Hook-urile `stiai_ca` / `hai_sa_vedem` / `uite_cum` / `avem` / `vrei_sa` au rezultate apropiate → niciun tip nu iese în față; rotația continuă.
+  - Facebook ATOMKIT: AKB08 125 viz. în ~15 h (prima postare FB pe brand), 3 s timp mediu.
+  - Atent Ales înainte de campanie: placa „patru lucruri” (v4, 13:00) 119 IG / 9,3 s; ondulatorul „mit căldură” (v4) 135 IG / 8,9 s / 243 FB — v4 rămâne peste v5 pe Instagram.
