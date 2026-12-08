@@ -34,3 +34,10 @@
 - Singura eroare YouTube (04–08.12): ATK04 08.12 09:00 (455223062) — „Quota exceeded … Video Uploads per day” (cota aplicației Metricool la Google). FB și IG publicate. Repostat doar pe YouTube la 16:30 (459322655). 14:00 pe YouTube a trecut (cota resetată).
 - Altă eroare găsită: 06.12 13:00 Facebook (placa „patru lucruri”, 452178853) — „The video was not uploaded.”
 - 16:41: repostarea YouTube ATK04 publicată: https://www.youtube.com/shorts/g5Xacmrnzkc
+
+## Rularea de 20:13 (08.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): campania ATK pe 09.12 (09:00 ATK07, 14:00 ATK08, 19:00 ATK09; IG/FB/YT + TikTok separat) există în Metricool. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 08.12 20:30 și 09.12 (AKB12 08:30, AKB13 14:30, AKB14 20:30) pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
+- Erori de publicare (07.12 08:00 – 08.12 20:13): doar YouTube ATK04 (cota Metricool), deja repostat la 16:30 și publicat. Nimic nou.
+- Raportul de seară trimis lui Mădălin. Sold ElevenLabs (estimat): 49 618 credite, resetare 29.12.
