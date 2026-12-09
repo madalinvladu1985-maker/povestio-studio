@@ -11,3 +11,10 @@
 - 10.12 20:30 · `AK_20261210_2030_AKB17_TreiPrizeInInsula` — CAPAC3, hook `avem` „Avem trei prize pentru insula din bucătărie.”; unghi: insula din bucătărie (tableta cu rețeta pe USB, electrocasnice mici, 18 W, capacul la loc, 16 A, protecție copii, manual). Poze 0, 2, 5, 4, 5, 0. v1 30,7 s; „respins” doar pentru „16” transcris în cifre → `compara_voce.py`: 16 = șaisprezece → `ok` (0,966). Metricool TikTok 456918014.
 - **10.12 ATOMKIT: 3/3.** Următorul: AKB18 (11.12 08:30, hook `hai_sa_iti_arat`).
 - Poze care NU mai corespund fișei (verificat 07.12): PDG (gri) — acum cutie pop-up dreptunghiulară, ca PD; ONEA (albă) — „6 în 1”, USB-C, touchscreen, ca ONE. Nu le folosi pe ATOMKIT. Atenție: campania folosește ONEA (ATK16) și PD (ATK07, ATK19) — clipurile sunt deja randate/programate, de semnalat lui Mădălin.
+
+## Rularea de 00:13 (10.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): 10.12 ATK10 09:00, ATK11 14:00, ATK12 19:00 și 11.12 ATK13 09:00, ATK14 14:00, ATK15 19:00 — toate există (IG/FB/YT + TikTok separat), PENDING. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 10.12 AKB15/16/17 și 11.12 AKB18/19/20 pe TikTok + Facebook, PENDING. Programat până pe 13.12; următorul: AKB27 (14.12 08:30).
+- Erori de publicare (08.12 12:00 – 10.12 00:13): niciuna pe ambele branduri.
+- Nimic de produs sau de programat la această rulare.
