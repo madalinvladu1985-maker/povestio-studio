@@ -29,3 +29,16 @@
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12 și 10.12: 3/3 pe TikTok + Facebook.
 - Erori de publicare (07.12 17:00 – 09.12 05:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655, publicat). Nimic nou.
 - Nimic de produs sau de programat la această rulare.
+
+## Rularea de 10:13 (09.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): campania ATK 09.12 (09:00 ATK07 publicat pe IG/FB/YT + TikTok; 14:00 ATK08, 19:00 ATK09 PENDING) și 10.12 (09:00, 14:00, 19:00, IG/FB/YT + TikTok separat) există. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12 (08:30 publicat, 14:30, 20:30) și 10.12 (3/3) pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
+- Erori de publicare (08.12 00:00 – 09.12 10:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655). Nimic nou.
+- Metrici înregistrate: `performanta/metrici/2026-12-09.json` (40 de măsurători: AA 06.12 ~72 h, ATK01–03 ~48 h, ATK04–06 ~24 h pe IG/FB/TikTok; ATOMKIT AKB01–11 TikTok, AKB08–11 Facebook). `studio.py analiza`: tot neconcludent; ținta 5 000: 0/6.
+- Ce arată cifrele:
+  - Campania ATK pe Atent Ales, Instagram: ATK04 9 viz., ATK05 2, ATK06 3, toate cu 100 % skip în primele 3 s și 0,8–1,6 s timp mediu (ATK01–03: 23 / 4 / 3). Instagram respinge formatul campaniei (produs din primul cadru, fără poveste). Pentru comparație, placa v4 de pe 06.12: 119 viz., 9,3 s, 44,5 % skip.
+  - Facebook Atent Ales: 210–239 viz./clip (ATK04 220, ATK05 225, ATK06 210) — la fel ca formula obișnuită; timp mediu 1–3 s.
+  - TikTok Atent Ales: ATK 60–83 viz. (ATK04 80 cu 5 aprecieri + 1 distribuire), sub cadourile v5 de pe 06.12 (90–96).
+  - TikTok ATOMKIT (@atentales): AKB01–10 stabil la 641–729 viz. (AKB11 239 la ~16 h); toate tipurile de hook în aceeași bandă → nu hook-ul decide, ci distribuția contului. Facebook ATOMKIT: 156–201 viz./clip, 1–2 s timp mediu.
+  - Concluzie pentru 14.12 (revenirea la program): pe Instagram, slotul de 13:00 rămâne v4 (formula „butonul uitat”); formatul „produsul întâi” (v5/campanie) nu prinde pe IG. De propus lui Mădălin în raportul de seară.
