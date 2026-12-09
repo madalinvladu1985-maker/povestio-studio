@@ -1,6 +1,6 @@
 {
  "domeniu": "atentales.ro",
- "actualizat": "2026-12-08T02:53:31Z",
+ "actualizat": "2026-12-09T03:01:13Z",
  "colectii": [
   {
    "handle": "auto-moto-interior",
@@ -70,7 +70,7 @@
   {
    "handle": "electronice",
    "titlu": "Electronice și accesorii",
-   "produse": 25
+   "produse": 27
   },
   {
    "handle": "beauty-epilare",
@@ -120,12 +120,12 @@
   {
    "handle": "casa-bucatarie-prize",
    "titlu": "Prize încorporabile",
-   "produse": 23
+   "produse": 25
   },
   {
    "handle": "electronice-prize",
    "titlu": "Prize și prelungitoare",
-   "produse": 24
+   "produse": 26
   },
   {
    "handle": "partener-cafelina",
@@ -170,7 +170,7 @@
   {
    "handle": "toate-produsele",
    "titlu": "Toate produsele",
-   "produse": 151
+   "produse": 153
   },
   {
    "handle": "par-uscatoare",
@@ -185,7 +185,7 @@
   {
    "handle": "vandute-de-atent-ales",
    "titlu": "Vândute de Atent Ales",
-   "produse": 89
+   "produse": 91
   },
   {
    "handle": "sport-outdoor-vanatoare",
@@ -204,6 +204,68 @@
   }
  ],
  "produse": [
+  {
+   "handle": "priza-incorporabila-blat-capac-3-prize-schuko-usb-c-usb-a-argintie",
+   "titlu": "Priză încorporabilă în blat cu capac, 3 prize Schuko, USB-C, USB-A, cablu 1,5 m, argintie",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza blat bucatarie",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat cu capac  îți aduce trei prize Schuko și două porturi USB exact unde ai nevoie de ele: pe blatul de bucătărie, pe birou, pe masa de ședințe sau pe lateralul mobilierului. Ridici capacul, conectezi aparatele, iar când ai terminat îl închizi și rămâne doar o ramă argintie, plată.\n De ce îți va plăcea\n 3 prize Schuko pentru fierbător, mixer, laptop, monitor sau lampă\n Port USB-C și port USB-A pentru telefon, căști sau tabletă\n Capac rabatabil care acoperă prizele când nu le folosești\n Carcasă din aliaj de aluminiu, cu ramă argintie\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB sunt marcate 5 V / 3 A și sunt potrivite pentru telefon, căști sau tabletă. Laptopul îl conectezi cu încărcătorul lui, într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, mese de ședințe, noptiere sau laterale de mobilier. Se montează orizontal în blat sau vertical, în lateralul unei piese de mobilier. Nu se montează în zone umede sau ude. O găsești și în  varianta neagră . Dacă vrei doar 2 prize, vezi  priza încorporabilă cu buton și 2 prize Schuko . Pentru încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W .\n Specificații tehnice\n Prize \n 3 × Schuko, marcaj 110–240 V, 50/60 Hz, 10 A \n Porturi USB \n 1 × USB-C, 1 × USB-A, marcaj 5 V / 3 A \n Capac \n rabatabil, acoperă prizele și porturile \n Decupaj în blat \n 272 × 72 mm \n Montaj \n orizontal în blat sau vertical în lateralul mobilierului \n Material \n aliaj de aluminiu \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n argintiu (ramă și capac), panou negru \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV71-Gri \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko\n Manual de instalare și utilizare\n Montaj\n Faci în blat un decupaj de 272 × 72 mm, așezi priza în decupaj și o fixezi, apoi conectezi ștecherul la o priză existentă. Măsoară produsul primit înainte să decupezi blatul. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-blat-3-prize-schuko-usb-c-usb-a-argintie.webp?v=1796764044",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-conexiuni-prize-usb.webp?v=1796764045",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-blat-bucatarie.webp?v=1796764045",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-birou-incarcare-telefon-usb-c.webp?v=1796764045",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-lateral-mobilier-noptiera.webp?v=1796764045",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-capac-inchis.webp?v=1796764045",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv71-gri-priza-incorporabila-decupaj-272x72.webp?v=1796764044"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-blat-capac-3-prize-schuko-usb-c-usb-a-argintie"
+  },
+  {
+   "handle": "priza-incorporabila-blat-capac-3-prize-schuko-usb-c-usb-a-neagra",
+   "titlu": "Priză încorporabilă în blat cu capac, 3 prize Schuko, USB-C, USB-A, cablu 1,5 m, neagră",
+   "brand": "Atent Ales",
+   "tip": "Electronice și accesorii",
+   "taguri": [
+    "priza birou",
+    "priza blat bucatarie",
+    "Prize incorporabile",
+    "Prize și prelungitoare"
+   ],
+   "colectii": [
+    "electronice",
+    "casa-bucatarie-prize",
+    "electronice-prize",
+    "toate-produsele",
+    "vandute-de-atent-ales"
+   ],
+   "disponibil": false,
+   "descriere": "Priza încorporabilă în blat cu capac  îți aduce trei prize Schuko și două porturi USB exact unde ai nevoie de ele: pe blatul de bucătărie, pe birou, pe masa de ședințe sau pe lateralul mobilierului. Ridici capacul, conectezi aparatele, iar când ai terminat îl închizi și rămâne doar o ramă neagră, plată.\n De ce îți va plăcea\n 3 prize Schuko pentru fierbător, mixer, laptop, monitor sau lampă\n Port USB-C și port USB-A pentru telefon, căști sau tabletă\n Capac rabatabil care acoperă prizele când nu le folosești\n Carcasă din aliaj de aluminiu, cu ramă neagră\n Vine cu cablu de 1,5 m și ștecher Schuko, gata de conectat\n Porturile USB sunt marcate 5 V / 3 A și sunt potrivite pentru telefon, căști sau tabletă. Laptopul îl conectezi cu încărcătorul lui, într-una dintre prize.\n Unde se potrivește\n Blaturi de bucătărie, birouri, mese de lucru, mese de ședințe, noptiere sau laterale de mobilier. Se montează orizontal în blat sau vertical, în lateralul unei piese de mobilier. Nu se montează în zone umede sau ude. O găsești și în  varianta argintie . Dacă vrei doar 2 prize, vezi  priza încorporabilă cu buton și 2 prize Schuko . Pentru încărcare wireless, vezi  priza încorporabilă cu încărcare wireless 15 W .\n Specificații tehnice\n Prize \n 3 × Schuko, marcaj 110–240 V, 50/60 Hz, 10 A \n Porturi USB \n 1 × USB-C, 1 × USB-A, marcaj 5 V / 3 A \n Capac \n rabatabil, acoperă prizele și porturile \n Decupaj în blat \n 272 × 72 mm \n Montaj \n orizontal în blat sau vertical în lateralul mobilierului \n Material \n aliaj de aluminiu \n Cablu \n 1,5 m, cu ștecher Schuko \n Culoare \n negru \n Utilizare \n interior, nu în zone umede \n Cod produs \n MV68-1 \n Conținutul pachetului\n 1 × priză încorporabilă cu cablu de 1,5 m și ștecher Schuko\n Manual de instalare și utilizare\n Montaj\n Faci în blat un decupaj de 272 × 72 mm, așezi priza în decupaj și o fixezi, apoi conectezi ștecherul la o priză existentă. Măsoară produsul primit înainte să decupezi blatul. Pentru legarea fixă la instalația electrică, recomandăm un electrician autorizat.\n Vezi toate modelele din categoria  prize încorporabile în blat și mobilier .",
+   "imagini": [
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-blat-3-prize-schuko-usb-c-usb-a-neagra.webp?v=1796763965",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-conexiuni-prize-usb.webp?v=1796763965",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-blat-bucatarie.webp?v=1796763965",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-birou-incarcare-telefon-usb-c.webp?v=1796763965",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-lateral-mobilier-noptiera.webp?v=1796763965",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-capac-inchis.webp?v=1796763966",
+    "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-1-priza-incorporabila-decupaj-272x72.webp?v=1796763964"
+   ],
+   "url": "https://atentales.ro/products/priza-incorporabila-blat-capac-3-prize-schuko-usb-c-usb-a-neagra"
+  },
   {
    "handle": "priza-incorporabila-blat-wireless-15w-2-prize-schuko-usb-c-pd-20w-neagra",
    "titlu": "Priză încorporabilă în blat cu încărcare wireless 15 W, 2 prize Schuko, USB-C PD 20 W, USB-A, neagră",
@@ -2685,7 +2747,7 @@
     "ingrijire-par"
    ],
    "disponibil": true,
-   "descriere": "Placa și ondulatorul de păr 4 în 1  îți dau patru stiluri cu un singur aparat: păr drept, bucle, creponat și valuri retro. Tubul de 36 mm are glazură ceramică, iar temperatura se reglează în 12 trepte, între 120 și 230 °C.\n De ce îți va plăcea\n 4 stiluri: drept, bucle, creponat, valuri retro\n Tub de 36 mm cu glazură ceramică\n 12 trepte, 120–230 °C\n Afișaj LED și blocare plăci\n Cui i se potrivește\n Este potrivit pentru cine vrea să schimbe des coafura. Pentru îndreptare și creponare cu seruri cadou, vezi  placa multifuncțională 4 în 1 cu 2 seruri . Pentru valuri ample, alege  ondulatorul triplu .\n Tub de 36 mm cu glazură ceramică\n Căldura se distribuie uniform, iar părul alunecă ușor pe suprafața glazurată.\n Control al temperaturii\n 120–150 °C: păr fin, deteriorat sau vopsit.\n 160–190 °C: păr normal sau vopsit.\n 200–230 °C: păr gros sau rebel.\n  Caracteristici\n Mecanism de conversie 4 în 1.\n Afișaj LED în timp real.\n Mâner ergonomic.\n Oprire automată după 60 de minute.\n Blocarea plăcilor pentru depozitare.\n  Recomandări\n Folosește aparatul doar pe păr uscat.\n Aplică un produs de protecție termică.\n Nu ține aparatul prea mult timp pe aceeași șuviță.\n  Specificații tehnice\n Tip produs \n Placă și ondulator multifuncțional 4 în 1 \n Funcții \n îndreptare, ondulare, creponare, valuri retro \n Diametru tub \n 36 mm \n Interval temperatură \n 120–230 °C (12 trepte) \n Timp de încălzire \n aproximativ 3 minute până la 200 °C \n Material plăci \n aluminiu cu glazură ceramică \n Afișaj \n digital LED \n Cablu \n rotativ 360°, cu inel de agățare \n Putere \n 60 W \n Blocare plăci \n da \n Oprire automată \n după 60 de minute \n   Conținutul pachetului\n Aparat 4 în 1\n Cutie originală\n Vezi toate modelele din categoria  aparate de coafat : styluri cu aer cald, perii, plăci, ondulatoare și uscătoare de păr.",
+   "descriere": "Placa și ondulatorul de păr 4 în 1  îți dau patru stiluri cu un singur aparat: păr drept, bucle, creponat și valuri retro. Tubul de 36 mm are glazură ceramică, iar temperatura se reglează în 12 trepte, între 120 și 230 °C.\n De ce îți va plăcea\n 4 stiluri: drept, bucle, creponat, valuri retro\n Tub de 36 mm cu glazură ceramică\n 12 trepte, 120–230 °C\n Afișaj LED și blocare plăci\n Cui i se potrivește\n Este potrivit pentru cine vrea să schimbe des coafura. Pentru îndreptare și creponare cu seruri cadou, vezi  placa multifuncțională 4 în 1 cu 2 seruri . Pentru valuri ample, alege  ondulatorul triplu .\n Tub de 36 mm cu glazură ceramică\n Căldura se distribuie uniform, iar părul alunecă ușor pe suprafața glazurată.\n Control al temperaturii\n 120–150 °C: păr fin, deteriorat sau vopsit.\n 160–190 °C: păr normal sau vopsit.\n 200–230 °C: păr gros sau rebel.\n Caracteristici\n Mecanism de conversie 4 în 1.\n Afișaj LED în timp real.\n Mâner ergonomic.\n Oprire automată după 60 de minute.\n Blocarea plăcilor pentru depozitare.\n  Recomandări\n Folosește aparatul doar pe păr uscat.\n Aplică un produs de protecție termică.\n Nu ține aparatul prea mult timp pe aceeași șuviță.\n Specificații tehnice\n Tip produs \n Placă și ondulator multifuncțional 4 în 1 \n Funcții \n îndreptare, ondulare, creponare, valuri retro \n Diametru tub \n 36 mm \n Interval temperatură \n 120–230 °C (12 trepte) \n Timp de încălzire \n aproximativ 3 minute până la 200 °C \n Material plăci \n aluminiu cu glazură ceramică \n Afișaj \n digital LED \n Cablu \n rotativ 360°, cu inel de agățare \n Putere \n 60 W \n Blocare plăci \n da \n Oprire automată \n după 60 de minute \n   Conținutul pachetului\n Aparat 4 în 1\n Cutie originală\n Vezi toate modelele din categoria  aparate de coafat : styluri cu aer cald, perii, plăci, ondulatoare și uscătoare de păr.",
    "imagini": [
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
     "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-2.webp?v=1794145870",
