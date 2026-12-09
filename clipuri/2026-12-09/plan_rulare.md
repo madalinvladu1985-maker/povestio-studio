@@ -42,3 +42,10 @@
   - TikTok Atent Ales: ATK 60–83 viz. (ATK04 80 cu 5 aprecieri + 1 distribuire), sub cadourile v5 de pe 06.12 (90–96).
   - TikTok ATOMKIT (@atentales): AKB01–10 stabil la 641–729 viz. (AKB11 239 la ~16 h); toate tipurile de hook în aceeași bandă → nu hook-ul decide, ci distribuția contului. Facebook ATOMKIT: 156–201 viz./clip, 1–2 s timp mediu.
   - Concluzie pentru 14.12 (revenirea la program): pe Instagram, slotul de 13:00 rămâne v4 (formula „butonul uitat”); formatul „produsul întâi” (v5/campanie) nu prinde pe IG. De propus lui Mădălin în raportul de seară.
+
+## Rularea de 15:13 (09.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): campania ATK 09.12 (09:00 ATK07 și 14:00 ATK08 publicate pe IG/FB/YT + TikTok; 19:00 ATK09 PENDING) și 10.12 (09:00, 14:00, 19:00, IG/FB/YT + TikTok separat, PENDING) există. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12 (08:30 și 14:30 publicate, 20:30 PENDING) și 10.12 (3/3) pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
+- Erori de publicare (08.12 03:00 – 09.12 15:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655, publicat). Nimic nou.
+- Nimic de produs sau de programat la această rulare.
