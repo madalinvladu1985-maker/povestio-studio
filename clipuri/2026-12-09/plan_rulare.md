@@ -49,3 +49,10 @@
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12 (08:30 și 14:30 publicate, 20:30 PENDING) și 10.12 (3/3) pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
 - Erori de publicare (08.12 03:00 – 09.12 15:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655, publicat). Nimic nou.
 - Nimic de produs sau de programat la această rulare.
+
+## Rularea de 20:13 (09.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): campania ATK pe 09.12 publicată integral (ATK07 09:00, ATK08 14:00, ATK09 19:00 pe IG/FB/YT + TikTok). 10.12: ATK10 09:00, ATK11 14:00, ATK12 19:00 (IG/FB/YT + TikTok separat) PENDING. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12: AKB12 și AKB13 publicate, AKB14 20:30 PENDING. 10.12: AKB15 08:30, AKB16 14:30, AKB17 20:30 pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
+- Erori de publicare (08.12 08:00 – 09.12 20:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655, publicat). Nimic nou.
+- Raportul de seară trimis lui Mădălin. Sold ElevenLabs (estimat): 49 618 credite, resetare 29.12.
