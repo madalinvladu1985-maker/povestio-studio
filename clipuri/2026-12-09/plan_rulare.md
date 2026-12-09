@@ -22,3 +22,10 @@
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12 și 10.12: 3/3 pe TikTok + Facebook. Programat până pe 13.12 inclusiv; următorul: AKB27 (14.12 08:30).
 - Erori de publicare (07.12 12:00 – 09.12 00:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655, publicat). Nimic nou.
 - Nimic de produs sau de programat la această rulare.
+
+## Rularea de 05:13 (09.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): campania ATK pe 09.12 (09:00, 14:00, 19:00) și 10.12 (09:00, 14:00, 19:00) există în Metricool (IG/FB/YT + TikTok separat, toate PENDING). Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 09.12 și 10.12: 3/3 pe TikTok + Facebook.
+- Erori de publicare (07.12 17:00 – 09.12 05:13): doar YouTube ATK04 (cota Metricool), deja repostat (459322655, publicat). Nimic nou.
+- Nimic de produs sau de programat la această rulare.
