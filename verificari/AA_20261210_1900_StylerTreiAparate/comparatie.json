@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261210_1900_StylerTreiAparate",
+ "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "voce_masculina": false,
+ "potrivire": 0.978,
+ "probleme": [
+  {
+   "scris": "schimbi",
+   "auzit": "schimb",
+   "secunda": 6.3,
+   "p_min": 0.86,
+   "blocheaza": false
+  },
+  {
+   "scris": "in",
+   "auzit": "",
+   "secunda": 35.06,
+   "p_min": 0.0,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

@@ -1,0 +1,12 @@
+[ 0.00-10.74] Știai că aparatul ăsta înlocuiește uscătorul, peria și ondulatorul, schimb doar accesoriul, sunt șapte, în aceeași cutie.
+    Știai(0.00,p=0.84) că(0.80,p=0.97) aparatul(0.96,p=0.99) ăsta(1.64,p=0.99) înlocuiește(1.94,p=0.92) uscătorul,(2.66,p=0.99) peria(4.26,p=0.98) și(4.64,p=0.98) ondulatorul,(4.80,p=0.90) schimb(6.30,p=0.86) doar(6.52,p=0.99) accesoriul,(6.84,p=0.88) sunt(8.34,p=0.97) șapte,(8.58,p=0.95) în(9.42,p=0.99) aceeași(9.72,p=0.98) cutie.(10.18,p=0.98)
+[11.04-20.42] Și partea pe care puțini o observă, pentru bucle, are două capete, unul spre stânga, unul spre dreapta.
+    Și(11.04,p=0.95) partea(11.26,p=0.98) pe(11.70,p=0.98) care(11.84,p=1.00) puțini(12.02,p=0.92) o(12.50,p=0.97) observă,(12.66,p=0.98) pentru(14.14,p=1.00) bucle,(14.50,p=0.96) are(14.98,p=0.99) două(15.24,p=0.95) capete,(15.70,p=0.99) unul(17.10,p=0.99) spre(17.48,p=0.98) stânga,(17.72,p=0.99) unul(19.10,p=1.00) spre(19.50,p=1.00) dreapta.(19.76,p=0.99)
+[20.76-27.14] Căldura și viteza au câte trei trepte, vine într-un ambalaj elegant, gata de oferit.
+    Căldura(20.76,p=0.99) și(21.16,p=1.00) viteza(21.38,p=0.95) au(21.88,p=0.98) câte(22.06,p=0.98) trei(22.36,p=0.80) trepte,(22.68,p=0.99) vine(23.62,p=0.89) într(23.84,p=0.99) -un(24.04,p=1.00) ambalaj(24.18,p=0.95) elegant,(24.70,p=0.93) gata(25.74,p=0.98) de(25.96,p=1.00) oferit.(26.18,p=0.97)
+[27.14-31.10] Trei aparate, un singur cadou sub brad.
+    Trei(27.14,p=0.64) aparate,(27.66,p=0.97) un(29.02,p=0.97) singur(29.20,p=0.99) cadou(29.64,p=0.97) sub(30.02,p=0.97) brad.(30.32,p=0.95)
+[31.74-33.84] Ales ATENT pentru ea.
+    Ales(31.74,p=0.69) ATENT(31.96,p=0.73) pentru(32.60,p=0.98) ea.(33.20,p=0.89)
+[34.10-37.48] Alege Stylerul 7.1 pe atentales.ro
+    Alege(34.10,p=0.77) Stylerul(34.44,p=0.67) 7(35.06,p=0.82) .1(35.40,p=0.74) pe(35.74,p=0.81) atentales(36.02,p=0.58) .ro(36.70,p=0.99)
