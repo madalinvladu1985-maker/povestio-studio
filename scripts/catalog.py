@@ -46,6 +46,8 @@ cat = {"domeniu": DOMENIU, "actualizat": time.strftime("%Y-%m-%dT%H:%M:%SZ", tim
            "handle": h, "titlu": p["title"], "brand": p.get("vendor"), "tip": p.get("product_type"),
            "taguri": p.get("tags"), "colectii": membri.get(h, []),
            "disponibil": any(v.get("available") for v in p.get("variants", [])),
+           "variante": [{"sku": v.get("sku"), "titlu": v.get("title"), "id": v.get("id"),
+                         "disponibil": v.get("available")} for v in p.get("variants", [])],
            "descriere": text(p.get("body_html"))[:4000],
            "imagini": [i["src"] for i in p.get("images", [])][:8],
            "url": f"https://{DOMENIU}/products/{h}"} for h, p in produse.items()]}
