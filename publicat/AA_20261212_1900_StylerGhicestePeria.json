@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261212_1900_StylerGhicestePeria",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-12/AA_20261212_1900_StylerGhicestePeria.json",
+  "programare": {
+    "data": "2026-12-12",
+    "ora": "19:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Rotundă sau plată: care e pentru volum? 🎄 Scrie răspunsul, apoi vezi clipul. Alege stylerul cu 7 accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+    },
+    "instagram": {
+      "text": "Rotundă sau plată? 🎄\n\nPeria rotundă e pentru volum. Cea plată, 2 în 1, usucă și îndreaptă. Iar dacă vrea bucle, are două capete de ondulare cu aer și un difuzor pentru bucle.\n3 trepte de căldură · 3 de viteză · 1400 W\nTu ai fi ghicit?\nAlege stylerul cu 7 accesorii pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+    },
+    "facebook": {
+      "text": "Ghicitoare de Crăciun 🎄 Care perie e pentru volum?\n1️⃣ Peria rotundă: volum\n2️⃣ Peria 2 în 1: uscare și îndreptare\n3️⃣ Două capete de ondulare (stânga și dreapta) și difuzor pentru bucle\nStyler și uscător 7 în 1, motor de 1400 W, 3 trepte de căldură și 3 de viteză, într-un ambalaj gata de oferit.\nAi ghicit? Alege stylerul cu 7 accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_1900_StylerGhicestePeria\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+    },
+    "threads": {
+      "text": "Ghicitoare rapidă: peria rotundă sau peria plată, care e pentru volum? Răspunsul e în clip. 🎄\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ghicește care perie e pentru volum. Styler 7 în 1, cadou de Crăciun pentru ea",
+      "descriere": "Ghicește care perie e pentru volum: cea rotundă. Peria 2 în 1 usucă și îndreaptă. Styler și uscător de păr 7 în 1 cu motor de 1400 W, aer de 20 m/s, 3 trepte de temperatură și 3 de viteză, două capete de ondulare cu efect Coandă (stânga și dreapta), difuzor pentru bucle, difuzor standard și duză de netezire. Ambalaj elegant, gata de oferit de Crăciun. Alege stylerul cu 7 accesorii pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_1900_StylerGhicestePeria\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadou de Crăciun pentru ea 🎄 Styler și uscător 7 în 1: perie rotundă pentru volum, perie 2 în 1 pentru uscare și îndreptare, 3 trepte de căldură și 3 de viteză, 1400 W. Alege stylerul cu 7 accesorii pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261212_1900_StylerGhicestePeria"
+    },
+    "first_comment": "Ai ghicit din prima? Rotundă sau plată? 🎄"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "fapte_din_fisa": [
+      "perie rotundă pentru volum; perie 2 în 1 pentru uscare și îndreptare",
+      "3 trepte de temperatură, 3 trepte de viteză",
+      "motor de 1400 W, viteza aerului 20 m/s",
+      "7 accesorii, ambalaj elegant, potrivit pentru cadou"
+    ]
+  },
+  "actualizat": "2026-12-10T22:24:36+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "4 secvențe de 5 cuvinte identice cu AA_20261206_1800_StylerDouaPiese."
+  ],
+  "durata_s": 26.8,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261212_1900_StylerGhicestePeria.mp4",
+    "jpg": "AA_20261212_1900_StylerGhicestePeria.jpg",
+    "srt": "AA_20261212_1900_StylerGhicestePeria.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AA_20261212_1900_StylerGhicestePeria.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AA_20261212_1900_StylerGhicestePeria.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AA_20261212_1900_StylerGhicestePeria.srt",
+  "nota": "manifest scris de agent: randarea din 22:24Z a reușit (MP4 în release), dar commit-ul manifestelor a căzut la rebase"
+}
