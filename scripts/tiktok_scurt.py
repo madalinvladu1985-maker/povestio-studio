@@ -21,9 +21,10 @@ TT["AK_20261211_0830_AKB18_PrizaAlbaBirouAlb"] = dict(
  cta_sus="Priză încastrabilă albă", tiktok="Câte cabluri ai tu sub birou? 🔌", hook_tip="numara_cu_mine")
 TT["AA_20261211_0900_ATK13_WirelessCompacta"] = dict(
  hook=dict(pexels=10567193, x=0.45, start=0.5, ecran="Încărcătorul,\n*după tine?*", voce="Încă tragi cablul încărcătorului după tine?", eticheta="ACASĂ"),
- sc=[(0, "Wireless,\n*în mobilier*", "Uite o priză care intră în mobilier. Cu încărcare wireless.", None, "WIRELESS"),
-     (1, "1 Schuko\n*+ 2 USB-A*", "Plus o priză Schuko și două porturi USB-A.", "Plus o priză Schuko și 2 porturi USB-A.", None),
-     (3, "Lângă cafetieră\n*sau pe noptieră*", "Lângă cafetieră sau pe noptieră.", None, None)],
+ # 11.12: pozele de pe site s-au schimbat (rem10-v3-*); doar OK[W1] = 1, 3, 4, 5 (0, 2, 6 = „15W”/„5 V / 2,1 A”, 7 = cote — nu sunt în fișă)
+ sc=[("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176", "Wireless,\n*în mobilier*", "Uite o priză care intră în mobilier. Cu încărcare wireless.", None, "WIRELESS"),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176", "1 Schuko\n*+ 2 USB-A*", "Plus o priză Schuko și două porturi USB-A.", "Plus o priză Schuko și 2 porturi USB-A.", None),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-bucatarie.webp?v=1796583176", "Noptieră, birou\n*sau blat*", "Pe noptieră, pe birou sau în blatul din bucătărie.", None, None)],
  cta_sus="Priză încorporabilă cu wireless", tiktok="Unde stă încărcătorul tău acum? 🔌", hook_tip="ce_nu_vezi")
 TT["AA_20261211_1400_PerieRotativaDeCe"] = dict(
  hook=dict(pexels=6813255, x=0.5, start=1, ecran="Ghicește\n*ce e în cutie*", voce="Ghicește ce se rotește singur în cutia asta.", eticheta="CADOU DE CRĂCIUN"),
@@ -65,7 +66,7 @@ def compact(cid):
               "eticheta": h["eticheta"], "culoare_eticheta": "coral", "ecran": h["ecran"], "marime_ecran": 92,
               "titlu_instant": True, "voce": h["voce"], "pauza": 0.1}]
     for i, (k, ecran, voce, sub, et) in enumerate(t["sc"]):
-        s = {"tip": "explica", "imagine": {"url": poze[k], "intreaga": True}, "ecran": ecran, "marime_ecran": 92,
+        s = {"tip": "explica", "imagine": {"url": k if isinstance(k, str) else poze[k], "intreaga": True}, "ecran": ecran, "marime_ecran": 92,
              "voce": voce, "pauza": 0.1, "culoare_eticheta": ["teal", "albastru", "coral"][i % 3]}
         if sub: s["subtitlu"] = sub
         if et: s["eticheta"] = et
