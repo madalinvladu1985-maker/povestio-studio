@@ -81,22 +81,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Bucle\n*în două direcții*",
    "marime_ecran": 96,
-   "voce": "Și partea pe care puțini o observă? Pentru bucle are două capete. Unul spre stânga, unul spre dreapta.",
-   "pauza": 0.1,
-   "decor": "hartie"
-  },
-  {
-   "tip": "explica",
-   "imagine": {
-    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-8.webp?v=1794145782",
-    "intreaga": true
-   },
-   "eticheta": "1400 W",
-   "culoare_eticheta": "albastru",
-   "ecran": "3 trepte de căldură,\n*3 viteze*",
-   "marime_ecran": 84,
-   "voce": "Căldura și viteza au câte trei trepte.",
-   "subtitlu": "Căldura și viteza au câte 3 trepte.",
+   "voce": "Și buclele? Două capete. Unul spre stânga, unul spre dreapta.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -155,7 +140,7 @@
     540,
     1100
    ],
-   "voce": "Trei aparate, un singur cadou sub brad. Ales atent, pentru ea.",
+   "voce": "Trei aparate, un singur cadou. Ales atent, pentru ea.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -228,6 +213,7 @@
  },
  "titlu_scurt": "Trei aparate, un singur cadou",
  "voce_setari": {
-  "elevenlabs_model": "eleven_multilingual_v2"
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "viteza": 1.1
  }
 }
