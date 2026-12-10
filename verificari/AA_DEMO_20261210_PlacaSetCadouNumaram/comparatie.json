@@ -1,0 +1,45 @@
+{
+ "id": "AA_DEMO_20261210_PlacaSetCadouNumaram",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "voce_masculina": false,
+ "potrivire": 0.899,
+ "probleme": [
+  {
+   "scris": "",
+   "auzit": "cei",
+   "secunda": 1.16,
+   "p_min": 0.9,
+   "blocheaza": false
+  },
+  {
+   "scris": "e",
+   "auzit": "ai",
+   "secunda": 1.48,
+   "p_min": 0.56,
+   "blocheaza": true
+  },
+  {
+   "scris": "cutia",
+   "auzit": "cutiea",
+   "secunda": 1.64,
+   "p_min": 0.6,
+   "blocheaza": false
+  },
+  {
+   "scris": "extra late prind",
+   "auzit": "extralate, printr",
+   "secunda": 6.56,
+   "p_min": 0.77,
+   "blocheaza": false
+  },
+  {
+   "scris": "alege setul",
+   "auzit": "Alegesetul",
+   "secunda": 22.38,
+   "p_min": 0.82,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

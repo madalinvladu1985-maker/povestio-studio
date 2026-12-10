@@ -1,0 +1,22 @@
+[ 0.00- 2.38] Hai să-ți arăt cei ce-ai în cutiea asta roz.
+    Hai(0.00,p=0.76) să(0.62,p=0.95) -ți(0.74,p=0.82) arăt(0.86,p=0.98) cei(1.16,p=0.90) ce(1.36,p=0.99) -ai(1.48,p=0.56) în(1.56,p=0.98) cutiea(1.64,p=0.60) asta(2.04,p=0.69) roz.(2.16,p=0.80)
+[ 2.52- 4.72] 4 lucruri, un singur cadou.
+    4(2.52,p=0.59) lucruri,(2.80,p=0.97) un(3.54,p=0.91) singur(3.68,p=0.99) cadou.(4.04,p=0.99)
+[ 5.02- 8.60] 1. Placa cu plăci extralate, printr-șuvițe mai mari.
+    1.(5.02,p=0.58) Placa(5.72,p=0.84) cu(6.00,p=1.00) plăci(6.20,p=0.99) extralate,(6.56,p=0.77) printr(7.52,p=0.77) -șuvițe(7.66,p=0.82) mai(8.12,p=0.98) mari.(8.40,p=0.99)
+[ 9.02-11.62] Pe ecran, alegi una din șapte trepte de căldură.
+    Pe(9.02,p=0.97) ecran,(9.18,p=0.92) alegi(9.54,p=0.78) una(9.80,p=0.90) din(9.94,p=1.00) șapte(10.14,p=0.93) trepte(10.48,p=0.97) de(10.82,p=1.00) căldură.(11.00,p=0.99)
+[11.84-12.94] Și ce mai e în cutie?
+    Și(11.84,p=0.88) ce(11.96,p=0.98) mai(12.14,p=0.98) e(12.30,p=0.86) în(12.38,p=0.98) cutie?(12.50,p=0.99)
+[13.00-14.62] 2. Husa din catifea.
+    2.(13.00,p=0.98) Husa(13.56,p=0.87) din(13.82,p=1.00) catifea.(14.06,p=0.88)
+[14.74-16.02] 3. Două clame.
+    3.(14.74,p=0.99) Două(15.34,p=0.60) clame.(15.66,p=0.90)
+[16.12-17.56] 4. Un elastic.
+    4.(16.12,p=1.00) Un(16.82,p=0.99) elastic.(17.04,p=0.96)
+[18.00-19.90] 4 lucruri, un singur cadou.
+    4(18.00,p=0.99) lucruri,(18.38,p=0.96) un(18.98,p=1.00) singur(19.08,p=1.00) cadou.(19.44,p=1.00)
+[20.38-21.86] Ales ATENT pentru Crăciun.
+    Ales(20.38,p=0.78) ATENT(20.54,p=0.57) pentru(20.94,p=0.98) Crăciun.(21.24,p=0.92)
+[22.38-24.64] Alegesetul ei pe atentales.ro
+    Alegesetul(22.38,p=0.82) ei(22.90,p=0.97) pe(23.04,p=0.98) atentales(23.20,p=0.59) .ro(23.84,p=0.99)
