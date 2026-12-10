@@ -2,20 +2,27 @@
  "id": "AA_20261210_1900_StylerTreiAparate",
  "voce_id": "uRxQlQMA1BPSSdj5gXIK",
  "voce_masculina": false,
- "potrivire": 0.978,
+ "potrivire": 0.897,
  "probleme": [
   {
    "scris": "schimbi",
    "auzit": "schimb",
-   "secunda": 6.3,
-   "p_min": 0.86,
+   "secunda": 6.64,
+   "p_min": 0.85,
    "blocheaza": false
   },
   {
-   "scris": "in",
-   "auzit": "",
-   "secunda": 35.06,
-   "p_min": 0.0,
+   "scris": "stylerul",
+   "auzit": "Styler ul",
+   "secunda": 25.6,
+   "p_min": 0.75,
+   "blocheaza": false
+  },
+  {
+   "scris": "unu",
+   "auzit": "unul",
+   "secunda": 26.76,
+   "p_min": 0.75,
    "blocheaza": false
   }
  ],
