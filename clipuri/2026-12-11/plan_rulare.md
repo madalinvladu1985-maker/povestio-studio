@@ -22,3 +22,17 @@
 - MV86: SKU-ul spune „ROZ”, dar pozele de pe site arată aparatul negru cu auriu → culoarea nu se menționează; de semnalat lui Mădălin.
 - Workflow „verificare voce” a căzut o dată la `apt-get install ffmpeg` (infrastructură); rerulat, a trecut.
 - Pentru 12.12 (14:00, 19:00 în locul ATK17/ATK18): produse posibile MV87 placa set cadou și MV12 styler (folosite pe 10.12 → 12.12 e la 2 zile), sau MV85 doar cu pozele 0 și 4 + Pexels. Hook-uri folosite: hai_sa_iti_arat, stiai_ca, vrei_sa_stii, uite → următoarele: ghiceste, numara_cu_mine, ce_nu_vezi, doi_intr_unul.
+
+## Test TikTok scurt (_TT) — Mădălin, 11.12 ~00:15: „da” (7 zile, ambele branduri, doar TikTok)
+- Motiv (Metricool): ATOMKIT TikTok 96–99 % For You, timp mediu 1–3 s din 25–31 s, vizionări complete ~0 → clipurile rămân la grupul de test (~650–730); Atent Ales TikTok 60–110 din 02.12 (500–580 pe 27–28.11, căderea pe 29–30.11, ziua cu ~10 postări).
+- Cod: `scripts/tiktok_scurt.py` (nou), `render4` CTA fără voce, `fac_spec` (format_tiktok, poza_cta), verificări fără conflict bază/_TT, `compara_voce` „cii” = Qi. Reguli în AGENT_ZILNIC → „TEST TIKTOK SCURT”.
+- 11.12, toate 6 postările TikTok au media _TT (restul rețelelor neschimbate):
+  - 08:30 ATOMKIT AKB18_TT (16,2 s, hook Pexels 6804656 „Câte cabluri ai sub birou?”, voce de_ascultat — „Qi” transcris „cii”) → TikTok 463151838
+  - 09:00 Atent Ales ATK13_TT v2 (17,8 s, 10567193 „Încă tragi cablul încărcătorului după tine?”; pozele W1 noi rem10-v3, OK 1/3/4, CTA pe poza 1) → 463151858
+  - 14:00 Atent Ales peria_TT (17,1 s, 6813255 „Ghicește ce se rotește singur în cutia asta.”, ok) → 463148677
+  - 14:30 ATOMKIT AKB19_TT (15,7 s, 3255274 „Câte telefoane se încarcă la o ședință?”, ok) → 463148718
+  - 19:00 Atent Ales placa_TT (18,6 s, 5745613 „Câte coafuri încap într-un singur cadou?”, ok) → 463148697
+  - 20:30 ATOMKIT AKB20_TT (15,8 s, 3444432 bucătărie goală — cadru nou verificat, „Blatul e liber. Unde sunt prizele?”, ok) → 463148749
+- Cadre Pexels noi verificate: 3444432 (insulă de bucătărie goală, panoramare), 3444433 (chiuvetă/bucătărie), 3773488 (bucătărie, doar 3 cadre).
+- ATK13: pozele produsului W1 de pe site s-au schimbat (rem10-v3-*); clipul de bază ATK13 (IG/FB/YT 09:00) e randat cu pozele vechi.
+- Pentru 12.12: fiecare slot TikTok primește _TT la rulările următoare (AGENT_ZILNIC).
