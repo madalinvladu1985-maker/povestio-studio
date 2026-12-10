@@ -1,0 +1,6 @@
+[ 0.00- 2.58] Încă tragi cablul încărcătorului după tine?
+    Încă(0.00,p=0.94) tragi(0.70,p=0.78) cablul(0.88,p=0.93) încărcătorului(1.26,p=0.99) după(2.02,p=0.99) tine?(2.28,p=0.99)
+[ 2.94- 6.06] Uite o priză care intră în mobilier, cu încărcare wireless.
+    Uite(2.94,p=0.99) o(3.12,p=0.93) priză(3.30,p=0.98) care(3.54,p=0.98) intră(3.78,p=0.87) în(4.00,p=0.98) mobilier,(4.16,p=0.98) cu(4.90,p=1.00) încărcare(5.02,p=1.00) wireless.(5.46,p=0.76)
+[ 6.60-12.02] Plus o priză Shuko și două porturi USB-A, pe noptieră, pe birou sau în blatul din bucătărie.
+    Plus(6.60,p=0.97) o(6.76,p=0.99) priză(6.94,p=1.00) Shuko(7.22,p=0.62) și(7.50,p=0.96) două(7.68,p=0.85) porturi(7.88,p=0.99) USB(8.28,p=0.97) -A,(8.68,p=0.88) pe(9.38,p=0.99) noptieră,(9.52,p=0.94) pe(10.24,p=1.00) birou(10.38,p=0.84) sau(10.68,p=0.92) în(10.86,p=0.95) blatul(11.02,p=0.97) din(11.34,p=1.00) bucătărie.(11.46,p=0.99)

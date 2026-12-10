@@ -1,8 +1,8 @@
 [ 0.00- 1.76] Câte cabluri ai sub birou?
-    Câte(0.00,p=0.81) cabluri(0.60,p=0.93) ai(1.00,p=1.00) sub(1.14,p=0.99) birou?(1.34,p=0.90)
+    Câte(0.00,p=0.81) cabluri(0.60,p=0.90) ai(1.00,p=1.00) sub(1.14,p=0.99) birou?(1.34,p=0.90)
 [ 2.14- 4.26] Uite o priza albă încastrată direct în blat.
-    Uite(2.14,p=0.99) o(2.30,p=0.98) priza(2.44,p=0.91) albă(2.70,p=0.76) încastrată(3.00,p=0.88) direct(3.60,p=0.97) în(3.80,p=0.98) blat.(4.00,p=0.94)
-[ 4.78- 7.36] Telefonul compatibil se încarcă pe zona cii.
-    Telefonul(4.78,p=0.99) compatibil(5.32,p=0.97) se(5.80,p=1.00) încarcă(6.00,p=0.99) pe(6.42,p=1.00) zona(6.52,p=0.97) cii.(6.70,p=0.40)
+    Uite(2.14,p=0.99) o(2.30,p=0.98) priza(2.46,p=0.93) albă(2.70,p=0.77) încastrată(3.00,p=0.87) direct(3.60,p=0.98) în(3.80,p=0.99) blat.(4.00,p=0.93)
+[ 4.82- 7.36] Telefonul compatibil se încarcă pe zona cii.
+    Telefonul(4.82,p=0.99) compatibil(5.32,p=0.97) se(5.80,p=1.00) încarcă(6.02,p=0.99) pe(6.40,p=1.00) zona(6.50,p=0.97) cii.(6.70,p=0.49)
 [ 7.50-10.42] Sub capac, două prize Shuko și trei porturi USB.
-    Sub(7.50,p=0.93) capac,(7.66,p=0.96) două(8.34,p=0.94) prize(8.58,p=0.98) Shuko(8.86,p=0.68) și(9.18,p=0.92) trei(9.38,p=0.96) porturi(9.64,p=0.99) USB.(9.96,p=0.99)
+    Sub(7.50,p=0.92) capac,(7.66,p=0.95) două(8.34,p=0.94) prize(8.58,p=0.98) Shuko(8.86,p=0.71) și(9.16,p=0.93) trei(9.38,p=0.96) porturi(9.64,p=0.99) USB.(9.96,p=0.99)
