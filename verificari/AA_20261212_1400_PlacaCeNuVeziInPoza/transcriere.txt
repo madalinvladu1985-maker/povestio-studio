@@ -1,16 +1,12 @@
-[ 0.00- 2.54] Ce nu vezi în poză? Cât de late sunt plăcile?
-    Ce(0.00,p=0.94) nu(0.52,p=1.00) vezi(0.66,p=1.00) în(0.82,p=0.60) poză?(1.02,p=0.91) Cât(1.44,p=0.90) de(1.58,p=0.94) late(1.88,p=0.93) sunt(1.88,p=0.99) plăcile?(2.14,p=0.98)
-[ 3.12- 5.64] Plăci extra late, de 10 cm.
-    Plăci(3.12,p=0.97) extra(3.56,p=0.60) late,(4.00,p=0.63) de(4.64,p=0.98) 10(4.74,p=0.99) cm.(5.02,p=0.67)
-[ 6.28- 8.22] Șuvițe mai mari, la fiecare trecere.
-    Șuvițe(6.28,p=0.81) mai(6.70,p=0.99) mari,(6.92,p=1.00) la(7.28,p=1.00) fiecare(7.42,p=0.99) trecere.(7.80,p=1.00)
-[ 8.74-10.20] Ecranul arată temperatura.
-    Ecranul(8.74,p=0.90) arată(9.26,p=0.99) temperatura.(9.62,p=0.99)
-[10.72-13.44] 7 trepte, maximum 220 de grade.
-    7(10.72,p=0.94) trepte,(11.02,p=0.97) maximum(11.72,p=0.83) 220(12.02,p=0.90) de(12.84,p=0.75) grade.(13.22,p=0.98)
-[13.84-17.30] Iar în cutie, husă din catifea a două clame și un elastic.
-    Iar(13.84,p=0.99) în(14.08,p=0.90) cutie,(14.22,p=0.97) husă(15.02,p=0.86) din(15.28,p=0.99) catifea(15.44,p=0.78) a(16.02,p=0.43) două(16.14,p=0.82) clame(16.34,p=0.90) și(16.58,p=0.99) un(16.68,p=0.99) elastic.(16.84,p=0.94)
-[17.80-20.94] Lățimea nu se vede în poză. Sub brat se vede tot setul.
-    Lățimea(17.80,p=0.99) nu(18.22,p=1.00) se(18.34,p=1.00) vede(18.50,p=0.99) în(18.68,p=0.99) poză.(18.86,p=0.97) Sub(19.36,p=0.89) brat(19.62,p=0.65) se(19.88,p=0.95) vede(20.06,p=1.00) tot(20.26,p=0.99) setul.(20.46,p=0.95)
-[21.38-24.06] Alege placa cu plăci lat pe atentales.ro
-    Alege(21.38,p=0.75) placa(21.66,p=0.89) cu(21.94,p=1.00) plăci(22.16,p=0.99) lat(22.38,p=0.49) pe(22.56,p=0.51) atentales(22.76,p=0.68) .ro(23.32,p=0.98)
+[ 0.00- 2.56] Ce nu vezi în poză? Cât de late sunt plăcile?
+    Ce(0.00,p=0.93) nu(0.52,p=1.00) vezi(0.66,p=1.00) în(0.82,p=0.44) poză?(1.02,p=0.92) Cât(1.44,p=0.87) de(1.60,p=0.69) late(1.88,p=0.92) sunt(1.88,p=0.99) plăcile?(2.16,p=0.98)
+[ 3.14- 7.66] Plăcii extra late, de 10 cm, șuvițe mai mari, la fiecare trecere.
+    Plăcii(3.14,p=0.94) extra(3.58,p=0.79) late,(3.88,p=0.71) de(4.20,p=0.99) 10(4.36,p=0.99) cm,(4.66,p=0.68) șuvițe(5.66,p=0.90) mai(6.08,p=0.99) mari,(6.34,p=1.00) la(6.66,p=1.00) fiecare(6.78,p=0.99) trecere.(7.18,p=1.00)
+[ 8.18-12.88] Ecranul arată temperatura, 7 trepte, maximum 220 de grade.
+    Ecranul(8.18,p=0.89) arată(8.66,p=0.99) temperatura,(9.02,p=1.00) 7(10.12,p=0.94) trepte,(10.42,p=0.96) maximum(11.10,p=0.87) 220(11.42,p=0.93) de(12.24,p=0.69) grade.(12.62,p=0.96)
+[13.26-16.70] Iar în cutie, husă din catifea a două clame și un elastic.
+    Iar(13.26,p=0.99) în(13.50,p=0.87) cutie,(13.60,p=0.97) husă(14.42,p=0.89) din(14.66,p=0.99) catifea(14.82,p=0.72) a(15.40,p=0.70) două(15.50,p=0.87) clame(15.72,p=0.87) și(15.98,p=0.99) un(16.08,p=0.99) elastic.(16.24,p=0.95)
+[17.20-20.48] Lățimea nu se vede în poză. Sub brad se vede tot setul.
+    Lățimea(17.20,p=0.99) nu(17.62,p=1.00) se(17.72,p=1.00) vede(17.88,p=0.99) în(18.02,p=1.00) poză.(18.22,p=0.97) Sub(18.84,p=0.88) brad(19.10,p=0.84) se(19.40,p=0.85) vede(19.60,p=1.00) tot(19.78,p=1.00) setul.(20.00,p=0.97)
+[20.94-23.66] Alege placa cu set ca două pe atentă ales punct RO.
+    Alege(20.94,p=0.72) placa(21.24,p=0.93) cu(21.52,p=0.99) set(21.74,p=1.00) ca(21.94,p=0.78) două(22.10,p=0.80) pe(22.26,p=0.48) atentă(22.44,p=0.82) ales(22.90,p=0.88) punct(23.16,p=0.50) RO.(23.44,p=0.50)
