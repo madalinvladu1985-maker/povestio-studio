@@ -1,11 +1,14 @@
-# Cadouri de Crăciun — lista dată de Mădălin pe 30.11 (doar acestea se promovează la cadouri).
-# Toate sunt fără biotină în set (verificat în fișă). Linkul 10 din mesaj era o variantă a stylerului 7 în 1 (?variant=68389578703238).
+# Cadouri de Crăciun — lista lui Mădălin din 10.12 (după cod de produs). DOAR acestea se promovează la cadouri pe Atent Ales.
+# Codul (SKU) e în catalog/atentales.json → produse[].variante[].sku. Alegerea e la întâmplare, fără același produs mai devreme de 2 zile.
+# MV88-PERIROT4IN1-ROZ
 perie-rotativa-4-in-1-cu-aer-cald-1200-w
+# MV85-ONDUPLAC25-ROZ
 ondulator-triplu-profesional-bucle-lejere-tip-mermaid
+# MV86-PLAC4IN1-ROZ
 placa-si-ondulator-de-par-4-in-1-cilindru-36-mm
+# MV84-PERI14TEMP-ROZ (03.12: pozele de pe site arătau o perie de îndreptat ≠ fișa; verifică planșa înainte să-l folosești)
 perie-ondulanta-profesionala-cu-afisaj-lcd-80230-c
-ondulator-pentru-bucle-afro-cilindru-subtire
-placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou
-perie-rotunda-cu-aer-cald-1200-w-3-moduri-cu-husa
+# MV12 (alb) și MV12-Negru — aceeași pagină de produs
 styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald
-styler-si-uscator-de-par-5-in-1-efect-coanda-negru-auriu
+# MV87-PLAC45-ROZ
+placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou

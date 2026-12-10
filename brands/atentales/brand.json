@@ -207,8 +207,8 @@
     },
     "format": {
       "10:00": "v5_produs_intai",
-      "13:00": "v4_formula",
-      "18:00": "v5_produs_intai"
+      "13:00": "cadou_craciun_curiozitate",
+      "18:00": "cadou_craciun_curiozitate"
     },
     "tiktok": [
       "10:00",
@@ -222,7 +222,7 @@
     "renunta_in_ordine": [
       "13:00"
     ],
-    "nota": "Mădălin 03.12: formatul nou „produsul întâi” (v5) dimineața și seara, formatul vechi (v4, formula „butonul uitat”) între ele, ca reper. Orele după statistica Metricool (best time 04.12): Facebook are vârf la 10:00 și 12:00, TikTok la 10:00 și 18:00; Instagram a avut serile slabe. Deci 10:00 priză (v5, + TikTok) · 13:00 cadou (v4) · 18:00 cadou (v5, + TikTok la aceeași oră). Înainte (02.12): 08:00 · 13:00 · 19:00, TikTok 08:00 și 17:00."
+    "nota": "Mădălin 10.12: 1 priză dimineața (10:00, produs ales la întâmplare din casa-bucatarie-prize) + 2 cadouri de Crăciun (13:00, 18:00) ales la întâmplare din cele 7 coduri (catalog/pool_cadouri.txt), în formatul nou: hook de curiozitate/educație direct pe produs, primul cadru = poza de pe site, poze de pe site + cadre Pexels de Crăciun, 25–30 s. Formatul v4 („butonul uitat”) nu se mai folosește. TikTok 10:00 și 18:00. (03.12: 10:00 v5 · 13:00 v4 · 18:00 v5.)"
   },
   "campanie_atomkit": {
     "de": "2026-12-07",
