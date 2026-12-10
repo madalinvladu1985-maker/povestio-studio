@@ -1,0 +1,62 @@
+{
+  "id": "AA_DEMO_20261210_StylerListaCraciun",
+  "brand": "atentales",
+  "spec": "clipuri/demo/AA_DEMO_20261210_StylerListaCraciun.json",
+  "programare": {
+    "data": "2026-12-10",
+    "ora": "17:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Ai pe listă un nume fără cadou? 🎄 Alege cadoul ei pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #craciun2026 #stylerpar #atentales"
+    },
+    "instagram": {
+      "text": "Lista de Crăciun e aproape gata.\nDoar un nume n-are nimic în dreptul lui. 🎄\n\nUscător, perie de volum și ondulator, într-un singur aparat cu 7 accesorii. Vine într-un ambalaj elegant, gata de pus sub brad.\nAlege cadoul ei pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #craciun2026 #stylerpar #atentales"
+    },
+    "facebook": {
+      "text": "Un singur nume de pe lista de Crăciun n-are încă un cadou? 🎄\n🎁 Styler și uscător 7 în 1: înlocuiește uscătorul, peria de volum și ondulatorul\n🎁 2 capete de ondulare, pentru stânga și pentru dreapta\n🎁 perii pentru volum și pentru păr neted\n🎁 ambalaj elegant, gata de pus sub brad\nAlege cadoul ei pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_StylerListaCraciun\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #craciun2026 #stylerpar #atentales"
+    },
+    "threads": {
+      "text": "Voi ce nume mai aveți pe lista de Crăciun fără niciun cadou în dreptul lui? 🎄\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Cadou de Crăciun pentru ea: stylerul 7 în 1 care înlocuiește 3 aparate",
+      "descriere": "Cadou de Crăciun pentru ea: stylerul și uscătorul de păr 7 în 1 înlocuiește uscătorul, peria de volum și ondulatorul. Două capete de ondulare cu efect Coandă (stânga și dreapta), perie 2 în 1 pentru uscare și îndreptare, perie rotundă pentru volum, 1400 W, 3 trepte de temperatură și 3 viteze. Vine într-un ambalaj elegant, gata de oferit. Alege cadoul ei pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_StylerListaCraciun\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadou de Crăciun pentru ea 🎄 Styler și uscător de păr 7 în 1: uscător, perie de volum și ondulator într-un singur aparat, cu 2 capete de ondulare (stânga și dreapta), în ambalaj de cadou. Alege cadoul ei pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_StylerListaCraciun"
+    },
+    "first_comment": "Al cui nume e încă gol pe lista ta de Crăciun? 🎄"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "fapte_din_fisa": [
+      "styler și uscător 7 în 1: înlocuiește uscătorul, peria de volum și ondulatorul",
+      "funcții: uscare, netezire, îndreptare, volum, ondulare, definirea buclelor",
+      "2 capete de ondulare automată (stânga și dreapta), cu efect Coandă",
+      "perie 2 în 1 pentru uscare și îndreptare, perie rotundă pentru volum",
+      "motor 1400 W, 3 trepte de viteză, 3 trepte de temperatură, cablu 2 m",
+      "ambalaj elegant, gata de oferit cadou de Crăciun (din fișă)"
+    ]
+  },
+  "actualizat": "2026-12-10T09:57:48+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [],
+  "durata_s": 33.6,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_DEMO_20261210_StylerListaCraciun.mp4",
+    "jpg": "AA_DEMO_20261210_StylerListaCraciun.jpg",
+    "srt": "AA_DEMO_20261210_StylerListaCraciun.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-10/AA_DEMO_20261210_StylerListaCraciun.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-10/AA_DEMO_20261210_StylerListaCraciun.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-10/AA_DEMO_20261210_StylerListaCraciun.srt"
+}
