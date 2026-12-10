@@ -8,7 +8,7 @@ CLIP = {'id': 'AA_DEMO_20261210_PlacaSetCadouNumaram', 'data': '2026-12-10', 'or
  'unghi': 'hook „Hai să-ți arăt ce e în cutia asta roz” pe poza setului; numărăm cele 4 lucruri din pachet (fișa), apoi cadrele de Crăciun: împachetarea și deschiderea cadoului',
  'avatar': 'cine caută un cadou de Crăciun pentru ea (partener, fiică, soră, prietenă)',
  'stare_txt': 'curiozitate, apoi emoția cadoului de Crăciun', 'stare': 'curiozitate',
- 'registru': 'numaratoare', 'hook_tip': 'hai_sa_iti_arat', 'tinta': 380, 'voce_id': 'kZXTQfulCLOSFsxuZQHx',
+ 'registru': 'lista_rapida', 'hook_tip': 'hai_sa_iti_arat', 'tinta': 380, 'voce_id': 'kZXTQfulCLOSFsxuZQHx',
  'voce_setari': {'elevenlabs_model': 'eleven_multilingual_v2'},
  'aspect': {'titlu_cutie': True, 'pasi_y': 1120},
  'fapte': ['plăci extra-late din aluminiu, 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere',
