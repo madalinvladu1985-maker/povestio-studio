@@ -1,0 +1,240 @@
+{
+ "id": "AA_DEMO_20261210_StylerListaCraciun",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "lista de cadouri de Crăciun cu un singur nume rămas gol; cadoul pentru ea, arătat cu pozele de pe site; finalul = dimineața de Crăciun",
+ "stare_emotionala": "emoția pregătirilor de Crăciun, apoi bucuria dimineții de Crăciun",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "fapte_din_fisa": [
+   "styler și uscător 7 în 1: înlocuiește uscătorul, peria de volum și ondulatorul",
+   "funcții: uscare, netezire, îndreptare, volum, ondulare, definirea buclelor",
+   "2 capete de ondulare automată (stânga și dreapta), cu efect Coandă",
+   "perie 2 în 1 pentru uscare și îndreptare, perie rotundă pentru volum",
+   "motor 1400 W, 3 trepte de viteză, 3 trepte de temperatură, cablu 2 m",
+   "ambalaj elegant, gata de oferit cadou de Crăciun (din fișă)"
+  ]
+ },
+ "cta": {
+  "sus": "Styler și uscător 7 în 1",
+  "categorie": "Perii rotative și aparate de coafat",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "17:00"
+ },
+ "tinta_caractere_voce": 470,
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "aspect": {
+  "fundal_ai": {
+   "model": "fal-ai/flux/schnell",
+   "seed": 121025
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a festive Christmas palette of deep cranberry red, pine green, warm gold and cream, with a soft warm glow of fairy lights. There are no screens, phones and no brand logos anywhere in the image. Close view of a handwritten Christmas gift list on cream paper lying on a wooden table, the lines are illegible soft scribbles with small ticks next to most of them and one empty line at the bottom; a pen, a mug of hot cocoa, a sprig of pine, red ribbon and two small wrapped gifts beside it, warm fairy lights in the background. No people. The objects are in the lower half of the frame; the top third is a calm plain warm cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "fara_personaj": true,
+   "camera": {
+    "de": [
+     0.5,
+     0.66,
+     1.28
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.04
+    ]
+   },
+   "eticheta": "LISTA DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Un singur nume.\n*Niciun cadou.*",
+   "marime_ecran": 90,
+   "efect": "intrebari",
+   "efect_poz": [
+    720,
+    820
+   ],
+   "voce": "Lista de cadouri e aproape gata. Doar în dreptul numelui ei n-ai scris nimic.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a festive Christmas palette of deep cranberry red, pine green, warm gold and cream, with a soft warm glow of fairy lights. There are no screens, phones and no brand logos anywhere in the image. A woman of about 32 with shoulder-length dark brown wavy hair, wearing a cream knitted sweater and small gold earrings, stands in a cozy bathroom getting ready for a Christmas party in a hurry, holding a plain unbranded hair dryer in one hand and a plain round hairbrush in the other, a plain curling iron waiting on the counter, a small wreath on the door and a clock on the wall. Her whole body is visible and small in the bottom half of the image, seen from a distance; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain warm cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.46,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.54,
+     0.63,
+     1.2
+    ]
+   },
+   "eticheta": "ÎNAINTE DE PETRECERE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Trei aparate.\n*Pe rând.*",
+   "marime_ecran": 92,
+   "voce": "Dar ai văzut-o cum se pregătește de petrecerea de Crăciun? Uscător, perie, ondulator. Pe rând.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-4.webp?v=1794145782",
+    "intreaga": true
+   },
+   "eticheta": "7 ÎN 1",
+   "culoare_eticheta": "teal",
+   "ecran": "Un singur aparat,\n*7 accesorii*",
+   "marime_ecran": 90,
+   "voce": "Stylerul șapte în unu le înlocuiește pe toate trei.",
+   "subtitlu": "Stylerul 7 în 1 le înlocuiește pe toate 3.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-6.webp?v=1794145782",
+    "intreaga": true
+   },
+   "eticheta": "STÂNGA · DREAPTA",
+   "culoare_eticheta": "coral",
+   "ecran": "Bucle\n*în două direcții*",
+   "marime_ecran": 96,
+   "voce": "Are două capete de ondulare. Unul pentru stânga, unul pentru dreapta.",
+   "subtitlu": "Are 2 capete de ondulare. Unul pentru stânga, unul pentru dreapta.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-7.webp?v=1794145782",
+    "intreaga": true
+   },
+   "eticheta": "PERII SEPARATE",
+   "culoare_eticheta": "albastru",
+   "ecran": "Volum\n*sau păr neted*",
+   "marime_ecran": 96,
+   "voce": "Și perii separate, pentru volum sau pentru păr neted.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a festive Christmas palette of deep cranberry red, pine green, warm gold and cream, with a soft warm glow of fairy lights. There are no screens, phones and no brand logos anywhere in the image. A woman of about 32 with shoulder-length dark brown wavy hair, wearing a cream knitted sweater and small gold earrings, sits on a rug by a decorated Christmas tree on Christmas morning, seen from a distance, opening a plain white gift box tied with a red ribbon, smiling with joy, warm golden light, snow falling outside the window, a cup of tea beside her. Her whole body is visible and small in the bottom half of the image, seen from a distance; her head is well below the empty top third. The scene is in the lower half of the frame; the top third is a calm plain warm cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie_personaj": false,
+   "camera": {
+    "de": [
+     0.5,
+     0.62,
+     1.18
+    ],
+    "la": [
+     0.5,
+     0.64,
+     1.0
+    ]
+   },
+   "eticheta": "DIMINEAȚA DE CRĂCIUN",
+   "culoare_eticheta": "teal",
+   "ecran": "Gata de pus\n*sub brad*",
+   "marime_ecran": 92,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    880
+   ],
+   "voce": "Vine într-un ambalaj elegant, gata de pus sub brad. Iar în dreptul numelui ei ai scris, în sfârșit, ceva. La Atent Ales, cadourile sunt alese cu grijă.",
+   "pauza": 0.25,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Lista ta,\n*completă.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Styler și uscător 7 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege cadoul ei pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "7 accesorii",
+     "1400 W",
+     "ambalaj de cadou"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege cadoul ei pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "femeie ~32 de ani, păr castaniu închis ondulat până la umeri, pulover crem tricotat, cercei mici aurii",
+ "varianta": {
+  "hook_tip": "lista_cadouri",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "sarbatoare",
+  "avatar": "cel care face lista de cadouri de Crăciun și n-a găsit încă nimic pentru ea (partener, fiu/fiică, frate/soră)",
+  "unghi": "lista de cadouri de Crăciun cu un singur nume rămas gol; cadoul pentru ea, arătat cu pozele de pe site; finalul = dimineața de Crăciun",
+  "registru": "prietena"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ai pe listă un nume fără cadou? 🎄 Alege cadoul ei pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #craciun2026 #stylerpar #atentales"
+  },
+  "instagram": {
+   "text": "Lista de Crăciun e aproape gata.\nDoar un nume n-are nimic în dreptul lui. 🎄\n\nUscător, perie de volum și ondulator, într-un singur aparat cu 7 accesorii. Vine într-un ambalaj elegant, gata de pus sub brad.\nAlege cadoul ei pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #craciun2026 #stylerpar #atentales"
+  },
+  "facebook": {
+   "text": "Un singur nume de pe lista de Crăciun n-are încă un cadou? 🎄\n🎁 Styler și uscător 7 în 1: înlocuiește uscătorul, peria de volum și ondulatorul\n🎁 2 capete de ondulare, pentru stânga și pentru dreapta\n🎁 perii pentru volum și pentru păr neted\n🎁 ambalaj elegant, gata de pus sub brad\nAlege cadoul ei pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_StylerListaCraciun\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #craciun2026 #stylerpar #atentales"
+  },
+  "threads": {
+   "text": "Voi ce nume mai aveți pe lista de Crăciun fără niciun cadou în dreptul lui? 🎄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Cadou de Crăciun pentru ea: stylerul 7 în 1 care înlocuiește 3 aparate",
+   "descriere": "Cadou de Crăciun pentru ea: stylerul și uscătorul de păr 7 în 1 înlocuiește uscătorul, peria de volum și ondulatorul. Două capete de ondulare cu efect Coandă (stânga și dreapta), perie 2 în 1 pentru uscare și îndreptare, perie rotundă pentru volum, 1400 W, 3 trepte de temperatură și 3 viteze. Vine într-un ambalaj elegant, gata de oferit. Alege cadoul ei pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_StylerListaCraciun\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎄 Styler și uscător de păr 7 în 1: uscător, perie de volum și ondulator într-un singur aparat, cu 2 capete de ondulare (stânga și dreapta), în ambalaj de cadou. Alege cadoul ei pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_StylerListaCraciun"
+  },
+  "first_comment": "Al cui nume e încă gol pe lista ta de Crăciun? 🎄"
+ },
+ "titlu_scurt": "Un singur nume. Niciun cadou.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
