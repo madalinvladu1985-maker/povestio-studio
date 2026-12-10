@@ -12,3 +12,13 @@
 ## Rularea de 10:13 (07.12)
 - 11.12 20:30 · `AK_20261211_2030_AKB20_BlatulLiberDupaGatit` — ZA (albă), hook `vrei` „Vrei ca blatul să rămână liber după gătit?”; unghi: blatul liber, pop-up coborât, 3 prize 2500 W, protecție la suprasarcină + termosiguranță, wireless 15 W, orificiu 120 mm. v1 36,9 s (prea lung) → v2 27,6 s; „respins” doar pentru „ZA” transcris „Xa” (v1, același text: „ZA”) → `compara_voce.py`. Bogdan. Metricool TikTok 457356300.
 - 11.12 ATOMKIT: 3/3.
+
+## Rularea de 15:13 (10.12) — fluxul nou: cadouri de Crăciun la 14:00 și 19:00 în locul ATK14 / ATK15
+- 09:00 rămâne ATK13 (priza de dimineață, deja programată).
+- 14:00 · `AA_20261211_1400_PerieRotativaDeCe` — MV88 perie rotativă 4 în 1, hook `vrei_sa_stii` „Vrei să știi de ce peria asta se rotește singură?”, structură întrebare → răspuns, final „trimite cuiva care…”; registru `intrebari`; voce Andreea; poze 0, 6, 2 + Pexels 5765774, 6235606. 25,9 s, voce `ok` (1,0). Metricool: principala 462400625, TikTok 462400659, Pinterest 462400699.
+- 19:00 · `AA_20261211_1900_PlacaPatruCoafuri` — MV86 placă și ondulator 4 în 1, hook `uite` „Uite. Patru coafuri dintr-un singur aparat.”, structură „detaliul” (mecanismul de conversie), final = întrebare pentru comentarii; registru `prietena`; voce Corina Ioana; poze 1, 0, 4, 7 + Pexels 6032730. 25,6 s, voce `de_ascultat` (0,982; doar „creponat” transcris „creponati”). Metricool: principala 462409356, TikTok 462409388, Pinterest 462409409.
+- Linkul produsului pus în textul principal și în pin (nu colecția).
+- MV85 (ondulator triplu) sărit: din 8 poze doar 0 și 4 sunt fără promisiuni („perfecte”, „rezultate de salon”, înainte/după, „sănătos”, „sigur”, „rezultate rapide”).
+- MV86: SKU-ul spune „ROZ”, dar pozele de pe site arată aparatul negru cu auriu → culoarea nu se menționează; de semnalat lui Mădălin.
+- Workflow „verificare voce” a căzut o dată la `apt-get install ffmpeg` (infrastructură); rerulat, a trecut.
+- Pentru 12.12 (14:00, 19:00 în locul ATK17/ATK18): produse posibile MV87 placa set cadou și MV12 styler (folosite pe 10.12 → 12.12 e la 2 zile), sau MV85 doar cu pozele 0 și 4 + Pexels. Hook-uri folosite: hai_sa_iti_arat, stiai_ca, vrei_sa_stii, uite → următoarele: ghiceste, numara_cu_mine, ce_nu_vezi, doi_intr_unul.

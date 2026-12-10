@@ -39,3 +39,8 @@
   - TikTok ATOMKIT (@atentales): se stabilizează la 630–730 viz./clip indiferent de hook (AKB12 679, AKB13 671 la ~1 zi; AKB14 528 la 14 h). Facebook ATOMKIT: 158–201.
   - Anomalie de urmărit: Facebook pe postările de seară din 09.12 (Atent Ales 19:00 ATK09 = 1 viz.; ATOMKIT 20:30 AKB14 = 2 viz., la 14–15 h, deși ambele sunt PUBLISHED). Clipurile similare din 08.12 aveau ~180–210 la aceeași vârstă → probabil întârziere a statisticilor Metricool/Meta; de reverificat la 15:13/20:13 și de raportat dacă rămâne așa.
 - Nimic de produs sau de programat. Următorul ATOMKIT: AKB27 (14.12 08:30), producția pe 13.12.
+
+## Rularea de 15:13 (10.12)
+- STOP.txt: nu există. Fluxul nou (Mădălin, 10.12) aplicat.
+- **10.12 19:00 era încă ATK12 în Metricool** (cadoul `AA_20261210_1900_StylerTreiAparate` era randat, dar neînlocuit). Vocea v2 (32 s, viteza 1,1) verificată: `ok` (0,897). Înlocuit cu `updateScheduledPost`: principala → IG/FB/YT/Threads 462394876 (linkul produsului după CTA), TikTok 462394909 (19:00), Pinterest nou 462394940 (pin → pagina produsului, utm).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă); 10.12 și 11.12 complete. Erori de publicare (ultimele ~36 h, ambele branduri): niciuna.

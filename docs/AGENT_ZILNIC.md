@@ -14,6 +14,7 @@
 6. **25–30 s**: vocea ≤ ~340 de caractere, 5–6 scene + CTA. Vocile feminine lente (Cristina Amza) → `'voce_setari': {'elevenlabs_model': 'eleven_multilingual_v2', 'viteza': 1.1}`. Altă voce feminină la fiecare clip.
 7. **Textele**: accent pe Crăciun și pe cadoul pentru cei dragi; în textul principal pui **linkul produsului** (`https://atentales.ro/products/<handle>`) după CTA (Facebook/Threads/YouTube îl fac clicabil); pinul Pinterest duce tot la produs (cu utm). Fără prețuri, reduceri, stoc, superlative, promisiuni.
 8. Produse: nu repeta același produs mai devreme de 2 zile. **MV84 (perie ondulantă LCD)**: pozele de pe site arată o perie de ÎNDREPTAT cu 14 trepte (ca SKU-ul), fișa descrie o perie ondulantă 80–230 °C → NU o folosi până nu corectează Mădălin. **MV88 (perie rotativă 4 în 1)**: doar pozele 0, 2, 6 sunt fără promisiuni. **MV12**: pozele arată și o mănușă care nu e în fișă — nu o menționa.
+8b. **MV85 (ondulator triplu)**: doar pozele 0 și 4 sunt fără promisiuni (verificat 10.12). **MV86 (placa 4 în 1)**: SKU „ROZ”, dar pozele de pe site arată aparatul negru cu auriu → nu menționa culoarea; poze bune: 0, 1, 3, 4, 5, 7 (2 și 6 au promisiuni). Pune linkul produsului (`/products/<handle>`) și în pin, nu colecția (`fac_spec.py` pune colecția → înlocuiește în spec înainte de push).
 9. Priza de dimineață: formatul v5 („produsul întâi”) sau același stil de hook pe produs; fără cadre Pexels de Crăciun.
 
 
