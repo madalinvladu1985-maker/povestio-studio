@@ -18,3 +18,10 @@
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 10.12 AKB15/16/17 și 11.12 AKB18/19/20 pe TikTok + Facebook, PENDING. Programat până pe 13.12; următorul: AKB27 (14.12 08:30).
 - Erori de publicare (08.12 12:00 – 10.12 00:13): niciuna pe ambele branduri.
 - Nimic de produs sau de programat la această rulare.
+
+## Rularea de 05:13 (10.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): 10.12 ATK10/11/12 și 11.12 ATK13/14/15 (IG/FB/YT + TikTok separat) există, PENDING. 09.12: toate PUBLISHED. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 10.12 AKB15/16/17 și 11.12 AKB18/19/20 pe TikTok + Facebook, PENDING; 09.12 AKB12/13/14 PUBLISHED pe ambele.
+- Erori de publicare (09.12 – 10.12 05:13): niciuna.
+- Nimic de produs sau de programat. Următorul ATOMKIT: AKB27 (14.12 08:30), producția pe 13.12.
