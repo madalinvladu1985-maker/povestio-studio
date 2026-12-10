@@ -1,0 +1,37 @@
+{
+ "id": "AA_DEMO_20261210_StylerListaCraciun",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.936,
+ "probleme": [
+  {
+   "scris": "cadouri",
+   "auzit": "cadourii",
+   "secunda": 0.92,
+   "p_min": 0.74,
+   "blocheaza": false
+  },
+  {
+   "scris": "par neted",
+   "auzit": "pernetid",
+   "secunda": 15.98,
+   "p_min": 0.73,
+   "blocheaza": false
+  },
+  {
+   "scris": "cadoul",
+   "auzit": "cadourii",
+   "secunda": 27.08,
+   "p_min": 0.7,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "ei",
+   "secunda": 27.48,
+   "p": 0.36
+  }
+ ],
+ "verdict": "de_ascultat"
+}
