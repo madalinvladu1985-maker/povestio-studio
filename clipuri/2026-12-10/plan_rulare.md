@@ -25,3 +25,17 @@
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 10.12 AKB15/16/17 și 11.12 AKB18/19/20 pe TikTok + Facebook, PENDING; 09.12 AKB12/13/14 PUBLISHED pe ambele.
 - Erori de publicare (09.12 – 10.12 05:13): niciuna.
 - Nimic de produs sau de programat. Următorul ATOMKIT: AKB27 (14.12 08:30), producția pe 13.12.
+
+## Rularea de 10:13 (10.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): 10.12 ATK10 09:00 publicat (IG/FB/YT + TikTok), ATK11 14:00 și ATK12 19:00 PENDING; 11.12 ATK13/14/15 (IG/FB/YT + TikTok separat) PENDING. Nimic de produs (campania 07–13.12).
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 10.12 AKB15 08:30 publicat pe TikTok + Facebook, AKB16/17 PENDING; 11.12 AKB18/19/20 pe TikTok + Facebook PENDING.
+- Erori de publicare (09.12 – 10.12 10:13): niciuna pe ambele branduri.
+- Metrici înregistrate: `performanta/metrici/2026-12-10.json` (49 de măsurători: ATK01–09 pe IG/FB/TikTok la 15–73 h; ATOMKIT AKB01–14 TikTok, AKB08–14 Facebook). `studio.py analiza`: tot neconcludent; ținta 5 000: 0/6.
+- Ce arată cifrele:
+  - Instagram, campania ATK: ATK06 16 viz. (75 % skip, 2,9 s), ATK07 10 (60 %, 2,2 s), ATK08 7, ATK09 4; ATK01 rămâne cel mai bun (23). Confirmă concluzia de ieri: pe IG formatul „produsul întâi” nu prinde (placa v4 din 06.12: 119 viz., 9,3 s).
+  - Facebook Atent Ales: 211–241 viz./clip la maturitate (ATK07 225, ATK08 217), timp mediu 1–3 s — banda obișnuită.
+  - TikTok Atent Ales: 61–84 viz. (ATK09 80 la 15 h, ATK04 80 cu 5 aprecieri + 1 distribuire).
+  - TikTok ATOMKIT (@atentales): se stabilizează la 630–730 viz./clip indiferent de hook (AKB12 679, AKB13 671 la ~1 zi; AKB14 528 la 14 h). Facebook ATOMKIT: 158–201.
+  - Anomalie de urmărit: Facebook pe postările de seară din 09.12 (Atent Ales 19:00 ATK09 = 1 viz.; ATOMKIT 20:30 AKB14 = 2 viz., la 14–15 h, deși ambele sunt PUBLISHED). Clipurile similare din 08.12 aveau ~180–210 la aceeași vârstă → probabil întârziere a statisticilor Metricool/Meta; de reverificat la 15:13/20:13 și de raportat dacă rămâne așa.
+- Nimic de produs sau de programat. Următorul ATOMKIT: AKB27 (14.12 08:30), producția pe 13.12.
