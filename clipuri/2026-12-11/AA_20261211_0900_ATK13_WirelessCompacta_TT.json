@@ -163,5 +163,6 @@
   "stil": 0.35,
   "viteza": 1.0,
   "similaritate": 0.8
- }
+ },
+ "randare": 2
 }
