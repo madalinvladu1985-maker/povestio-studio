@@ -66,8 +66,8 @@
    "culoare_eticheta": "teal",
    "ecran": "100 × 45 mm,\n*șuvițe mai mari*",
    "marime_ecran": 92,
-   "voce": "O sută pe patruzeci și cinci de milimetri. Șuvițe mai mari, la fiecare trecere.",
-   "subtitlu": "100 pe 45 de milimetri. Șuvițe mai mari, la fiecare trecere.",
+   "voce": "Plăci extra-late, de zece centimetri. Șuvițe mai mari, la fiecare trecere.",
+   "subtitlu": "Plăci extra-late, de 10 centimetri. Șuvițe mai mari, la fiecare trecere.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -141,7 +141,7 @@
     540,
     1000
    ],
-   "voce": "Plăcile late nu se văd în poză. Sub brad, se vede tot setul.",
+   "voce": "Lățimea nu se vede în poză. Sub brad, se vede tot setul.",
    "pauza": 0.15,
    "decor": "hartie"
   },
