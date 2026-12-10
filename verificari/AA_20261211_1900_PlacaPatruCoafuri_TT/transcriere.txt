@@ -1,0 +1,8 @@
+[ 0.00- 2.66] Câte coafuri încap într-un singur cadou?
+    Câte(0.00,p=0.78) coafuri(0.68,p=0.99) încap(1.12,p=0.71) într(1.44,p=0.90) -un(1.72,p=1.00) singur(1.82,p=1.00) cadou?(2.20,p=0.99)
+[ 2.90- 6.14] 4. Drept, bucle, creponat și valuri retro.
+    4.(2.90,p=0.91) Drept,(3.64,p=0.90) bucle,(4.18,p=0.97) creponat(4.60,p=0.94) și(5.14,p=0.95) valuri(5.30,p=0.95) retro.(5.74,p=0.99)
+[ 6.64- 9.40] Treci de la una la alta cu mecanismul de conversie
+    Treci(6.64,p=0.94) de(6.88,p=1.00) la(7.00,p=1.00) una(7.16,p=0.99) la(7.34,p=1.00) alta(7.52,p=1.00) cu(7.72,p=1.00) mecanismul(7.96,p=0.99) de(8.58,p=1.00) conversie(8.78,p=0.97)
+[ 9.40-13.00] și aleși temperatura pe ecran, din 12 trepte.
+    și(9.40,p=0.72) aleși(9.84,p=0.82) temperatura(10.24,p=0.97) pe(10.64,p=1.00) ecran,(10.96,p=0.91) din(11.60,p=0.99) 12(11.70,p=0.95) trepte.(12.22,p=0.97)

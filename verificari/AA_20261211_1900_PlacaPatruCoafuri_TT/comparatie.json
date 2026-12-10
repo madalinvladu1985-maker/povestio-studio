@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261211_1900_PlacaPatruCoafuri_TT",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "voce_masculina": false,
+ "potrivire": 0.969,
+ "probleme": [
+  {
+   "scris": "alegi",
+   "auzit": "aleși",
+   "secunda": 9.84,
+   "p_min": 0.82,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

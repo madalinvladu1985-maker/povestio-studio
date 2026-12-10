@@ -1,0 +1,8 @@
+[ 0.00- 2.54] Blatul e liber. Unde sunt prizele?
+    Blatul(0.00,p=0.88) e(0.80,p=0.87) liber.(0.96,p=0.98) Unde(1.52,p=0.95) sunt(1.82,p=0.99) prizele?(1.96,p=0.99)
+[ 2.86- 5.22] Stau coborate in blat pana ai nevoie de ele.
+    Stau(2.86,p=0.98) coborate(3.06,p=0.98) in(3.54,p=0.80) blat(3.76,p=0.76) pana(3.94,p=0.74) ai(4.18,p=1.00) nevoie(4.40,p=1.00) de(4.74,p=1.00) ele.(4.94,p=1.00)
+[ 5.64- 6.90] O ridici si ai trei prize.
+    O(5.64,p=0.88) ridici(5.76,p=0.93) si(6.02,p=0.95) ai(6.18,p=0.97) trei(6.30,p=0.69) prize.(6.60,p=0.99)
+[ 7.30-10.00] Iar sus, telefonul compatibil se incarca wireless.
+    Iar(7.30,p=0.99) sus,(7.58,p=0.94) telefonul(8.06,p=0.99) compatibil(8.42,p=0.98) se(8.88,p=0.99) incarca(9.10,p=0.96) wireless.(9.48,p=0.89)

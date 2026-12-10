@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261211_1400_PerieRotativaDeCe_TT",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.938,
+ "probleme": [
+  {
+   "scris": "ghiceste",
+   "auzit": "Ghecește",
+   "secunda": 0.0,
+   "p_min": 0.78,
+   "blocheaza": false
+  },
+  {
+   "scris": "coafezi",
+   "auzit": "coafez",
+   "secunda": 5.66,
+   "p_min": 0.61,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

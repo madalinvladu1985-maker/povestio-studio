@@ -1,0 +1,8 @@
+[ 0.00- 2.58] Câte telefoane se încarcă la o ședință?
+    Câte(0.00,p=0.79) telefoane(0.66,p=0.80) se(1.06,p=0.99) încarcă(1.24,p=0.97) la(1.60,p=1.00) o(1.70,p=1.00) ședință?(1.86,p=0.95)
+[ 2.82- 5.02] Uite o priză încastrată direct în masă.
+    Uite(2.82,p=0.98) o(2.98,p=0.94) priză(3.16,p=0.98) încastrată(3.42,p=0.94) direct(4.00,p=0.99) în(4.24,p=0.99) masă.(4.46,p=0.99)
+[ 5.24- 7.86] Are două porturi USB-A și unul USB-C.
+    Are(5.24,p=0.98) două(5.36,p=0.84) porturi(5.58,p=0.98) USB(5.96,p=0.94) -A(6.36,p=0.90) și(6.56,p=0.96) unul(6.74,p=0.96) USB(6.98,p=0.98) -C.(7.30,p=1.00)
+[ 8.10- 9.96] Plus două prize Shuko pentru laptopuri.
+    Plus(8.10,p=0.98) două(8.24,p=0.98) prize(8.50,p=0.98) Shuko(8.78,p=0.78) pentru(9.08,p=0.95) laptopuri.(9.44,p=0.89)
