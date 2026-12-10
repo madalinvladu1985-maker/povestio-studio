@@ -91,4 +91,4 @@ if C.get("voce_setari"): spec["voce_setari"] = C["voce_setari"]
 out = f"{REPO}/clipuri/{'demo' if '_DEMO_' in cid else data}/{cid}.json"
 os.makedirs(os.path.dirname(out), exist_ok=True)
 json.dump(spec, open(out, "w"), ensure_ascii=False, indent=1)
-print(out, "voce:", sum(len(s["voce"]) for s in scene), "ig:", len(spec["platforme"]["instagram"]["text"]))
+print(out, "voce:", sum(len(s["voce"]) for s in scene), "tiktok:", len(spec["platforme"]["tiktok"]["text"]))

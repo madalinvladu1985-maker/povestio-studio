@@ -1,0 +1,169 @@
+{
+ "id": "AK_20261211_0830_AKB18_PrizaAlbaBirouAlb_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AK_20261211_0830_AKB18_PrizaAlbaBirouAlb",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "fapte_din_fisa": [
+   "finisaj alb",
+   "wireless Qi",
+   "2 Schuko + 3 USB"
+  ]
+ },
+ "cta": {
+  "sus": "Priză încastrabilă albă",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-11",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 6804656,
+    "x": 0.5,
+    "start": 2
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BIROU",
+   "culoare_eticheta": "coral",
+   "ecran": "Câte cabluri\n*ai sub birou?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Câte cabluri ai sub birou?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-pe-birou.webp?v=1796580855",
+    "intreaga": true
+   },
+   "ecran": "O priză albă,\n*în blat*",
+   "marime_ecran": 92,
+   "voce": "Uite o priză albă, încastrată direct în blat.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "eticheta": "ALBĂ",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+    "intreaga": true
+   },
+   "ecran": "Telefonul,\n*wireless*",
+   "marime_ecran": 92,
+   "voce": "Telefonul compatibil se încarcă pe zona Qi.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "eticheta": "Qi",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-sala-sedinte.webp?v=1796580855",
+    "intreaga": true
+   },
+   "ecran": "2 Schuko\n*+ 3 USB*",
+   "marime_ecran": 92,
+   "voce": "Sub capac: două prize Schuko și trei porturi USB.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "subtitlu": "Sub capac: 2 prize Schuko și 3 porturi USB.",
+   "eticheta": "SUB CAPAC",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză încastrabilă albă",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "finisaj alb",
+     "wireless Qi",
+     "2 Schuko + 3 USB"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "numara_cu_mine",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AK_20261211_0830_AKB18_PrizaAlbaBirouAlb",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Câte cabluri ai tu sub birou? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #biroualb #incarcarewireless #designinterior"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "O priză albă pentru un birou alb",
+ "format_tiktok": true,
+ "versiune_de": "AK_20261211_0830_AKB18_PrizaAlbaBirouAlb",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
