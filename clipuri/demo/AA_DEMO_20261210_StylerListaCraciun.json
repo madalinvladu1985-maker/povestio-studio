@@ -236,5 +236,6 @@
  "titlu_scurt": "Un singur nume. Niciun cadou.",
  "voce_setari": {
   "elevenlabs_model": "eleven_multilingual_v2"
- }
+ },
+ "revizie": 2
 }
