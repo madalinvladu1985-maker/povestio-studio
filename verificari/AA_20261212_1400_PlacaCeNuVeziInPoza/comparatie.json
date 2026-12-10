@@ -24,13 +24,6 @@
    "secunda": 11.42,
    "p_min": 0.93,
    "blocheaza": false
-  },
-  {
-   "scris": "atentales",
-   "auzit": "atentaales",
-   "secunda": 22.34,
-   "p_min": 0.56,
-   "blocheaza": true
   }
  ],
  "de_ascultat": [
@@ -40,5 +33,5 @@
    "p": 0.41
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
