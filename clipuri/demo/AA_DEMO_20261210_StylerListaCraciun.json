@@ -41,7 +41,7 @@
  "scene": [
   {
    "tip": "hook",
-   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a festive Christmas palette of deep cranberry red, pine green, warm gold and cream, with a soft warm glow of fairy lights. There are no screens, phones and no brand logos anywhere in the image. Close view of a handwritten Christmas gift list on cream paper lying on a wooden table, the lines are illegible soft scribbles with small ticks next to most of them and one empty line at the bottom; a pen, a mug of hot cocoa, a sprig of pine, red ribbon and two small wrapped gifts beside it, warm fairy lights in the background. No people. The objects are in the lower half of the frame; the top third is a calm plain warm cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
+   "ilustratie": "A flat vector 2D animation-style illustration with soft gradients, in a festive Christmas palette of deep cranberry red, pine green, warm gold and cream, with a soft warm glow of fairy lights. There are no screens, phones and no brand logos anywhere in the image. Close view of the floor under a decorated Christmas tree: a neat row of wrapped gift boxes with red and gold ribbons, and between them one clearly empty spot with only a loose red ribbon lying on the wooden floor; warm fairy lights, a few pine cones. The gift boxes have no tags, no cards and no labels. No people. The objects are in the lower half of the frame; the top third is a calm plain warm cream wall with nothing on it, leaving space for a title. Vertical 9:16 composition. No text, no letters, no numbers, no logos, no watermark.",
    "ilustratie_personaj": false,
    "fara_personaj": true,
    "camera": {
@@ -65,8 +65,8 @@
     720,
     820
    ],
-   "voce": "Lista de cadouri e aproape gata. Doar în dreptul numelui ei n-ai scris nimic.",
-   "pauza": 0.25,
+   "voce": "Lista de cadouri e gata. Doar în dreptul numelui ei, nimic.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -89,8 +89,8 @@
    "culoare_eticheta": "albastru",
    "ecran": "Trei aparate.\n*Pe rând.*",
    "marime_ecran": 92,
-   "voce": "Dar ai văzut-o cum se pregătește de petrecerea de Crăciun? Uscător, perie, ondulator. Pe rând.",
-   "pauza": 0.25,
+   "voce": "Dar ai văzut-o cum se pregătește de petrecere? Uscător, perie, ondulator. Pe rând.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
@@ -118,8 +118,8 @@
    "culoare_eticheta": "coral",
    "ecran": "Bucle\n*în două direcții*",
    "marime_ecran": 96,
-   "voce": "Are două capete de ondulare. Unul pentru stânga, unul pentru dreapta.",
-   "subtitlu": "Are 2 capete de ondulare. Unul pentru stânga, unul pentru dreapta.",
+   "voce": "Două capete de ondulare. Stânga și dreapta.",
+   "subtitlu": "2 capete de ondulare. Stânga și dreapta.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -133,7 +133,7 @@
    "culoare_eticheta": "albastru",
    "ecran": "Volum\n*sau păr neted*",
    "marime_ecran": 96,
-   "voce": "Și perii separate, pentru volum sau pentru păr neted.",
+   "voce": "Plus perii pentru volum sau păr neted.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -162,8 +162,8 @@
     560,
     880
    ],
-   "voce": "Vine într-un ambalaj elegant, gata de pus sub brad. Iar în dreptul numelui ei ai scris, în sfârșit, ceva. La Atent Ales, cadourile sunt alese cu grijă.",
-   "pauza": 0.25,
+   "voce": "Vine în ambalaj elegant, gata de pus sub brad. Acum, și în dreptul numelui ei e ceva. La Atent Ales, cadourile sunt alese cu grijă.",
+   "pauza": 0.15,
    "decor": "hartie"
   },
   {
