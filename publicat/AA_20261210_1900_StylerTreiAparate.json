@@ -1,0 +1,63 @@
+{
+  "id": "AA_20261210_1900_StylerTreiAparate",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-10/AA_20261210_1900_StylerTreiAparate.json",
+  "programare": {
+    "data": "2026-12-10",
+    "ora": "19:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Trei aparate într-unul? 🎄 Alege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+    },
+    "instagram": {
+      "text": "Știai că un singur aparat poate înlocui uscătorul, peria și ondulatorul? 🎄\n\n7 accesorii în aceeași cutie, bucle spre stânga sau spre dreapta și câte 3 trepte de căldură și viteză. Gata de oferit, în ambalaj elegant.\nAlege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+    },
+    "facebook": {
+      "text": "Uscătorul, peria și ondulatorul. Trei aparate, un singur cadou de Crăciun. 🎄\n✨ 7 accesorii în aceeași cutie\n✨ 2 capete de ondulare: stânga și dreapta\n✨ 3 trepte de căldură și 3 viteze, 1400 W\n✨ ambalaj elegant, gata de oferit\nAlege stylerul 7 în 1 pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1900_StylerTreiAparate\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+    },
+    "threads": {
+      "text": "Câte aparate de păr are ea pe raft? Noi am găsit unul care ține locul a trei. 🎄\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Știai că un aparat înlocuiește uscătorul, peria și ondulatorul? Cadou de Crăciun 7 în 1",
+      "descriere": "Știai că un singur aparat poate înlocui uscătorul, peria de volum și ondulatorul? Styler și uscător de păr 7 în 1: 7 accesorii, două capete de ondulare cu efect Coandă (stânga și dreapta), perie 2 în 1, perie rotundă, difuzoare și duză de netezire, motor 1400 W, 3 trepte de căldură și 3 viteze. Ambalaj elegant, gata de oferit de Crăciun. Alege stylerul 7 în 1 pe AtentAles.ro: https://atentales.ro/collections/par-perii-stylere?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1900_StylerTreiAparate\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadou de Crăciun pentru ea 🎄 Styler și uscător 7 în 1: înlocuiește uscătorul, peria și ondulatorul. 7 accesorii, bucle în două direcții, ambalaj elegant. Alege stylerul 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/collections/par-perii-stylere?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261210_1900_StylerTreiAparate"
+    },
+    "first_comment": "Câte aparate de păr are ea acum pe raft? 🎄"
+  },
+  "produs": {
+    "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+    "fapte_din_fisa": [
+      "înlocuiește uscătorul, peria de volum și ondulatorul",
+      "7 accesorii: 2 capete de ondulare (stânga și dreapta, efect Coandă), perie 2 în 1, perie rotundă, 2 difuzoare, duză de netezire",
+      "motor 1400 W, 3 trepte de viteză, 3 trepte de temperatură",
+      "ambalaj elegant, gata de oferit cadou de Crăciun"
+    ]
+  },
+  "actualizat": "2026-12-10T10:44:22+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Ultima scenă dinaintea CTA-ului nu revine la hook (reia cel puțin 3 cuvinte din hook).",
+    "3 secvențe de 5 cuvinte identice cu AA_20261130_2030_StylerScrisoare."
+  ],
+  "durata_s": 32.0,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261210_1900_StylerTreiAparate.mp4",
+    "jpg": "AA_20261210_1900_StylerTreiAparate.jpg",
+    "srt": "AA_20261210_1900_StylerTreiAparate.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-10/AA_20261210_1900_StylerTreiAparate.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-10/AA_20261210_1900_StylerTreiAparate.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-10/AA_20261210_1900_StylerTreiAparate.srt"
+}
