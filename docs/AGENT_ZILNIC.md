@@ -1,5 +1,14 @@
 # Agentul zilnic Povestio — Atent Ales
 
+## 📱 TEST TIKTOK SCURT (Mădălin, 11.12: „da”) — 11–17.12, pe AMBELE branduri, doar pe TikTok
+**De ce:** pe TikTok timpul mediu privit e 1–3 s din 25–31 s, iar vizionările complete sunt ~0 → TikTok nu duce clipurile peste grupul de test (ATOMKIT ~650–730, Atent Ales 60–110). Instagram, Facebook, YouTube, Threads și Pinterest NU se schimbă (rămâne clipul de bază).
+**La FIECARE slot care are postare TikTok** (Atent Ales: toate sloturile cu TikTok; ATOMKIT: toate 3), după ce clipul de bază e randat și verificat:
+1. Adaugi în `scripts/tiktok_scurt.py` → `TT[<id_baza>]`: hook pe un cadru Pexels în MIȘCARE (verificat pe `verificari/broll/<id>/cadre.jpg`; prize: birou/cabluri/ședință/bucătărie — 6804656, 10567193, 3255274, 3444432 bucătărie goală; cadouri: 6813255, 5745613, 34848391, 3402213), alt tip de hook decât clipul de bază, apoi 3 scene cu pozele clipului de bază (indicii din lista lui de poze), fapte doar din fișă.
+2. **12–18 s**: vocea ~150–200 de caractere; **CTA doar scris** (`cta_voce` gol, automat); textul TikTok = o întrebare scurtă, fără „Alege…”, cu „Conținut realizat cu ajutorul AI.” și max. 5 hashtaguri.
+3. `python scripts/tiktok_scurt.py <id_baza>` → `clipuri/<data>/<id_baza>_TT.json`; `python studio.py verifica <fișier>`; push, randare, cadre, voce (`cerere_voce.txt`).
+4. Metricool: pe postarea TikTok a clipului de bază (aceeași oră, același brand) faci `updateScheduledPost` cu media = MP4-ul `_TT` (`?v=`) și textul din `platforme.tiktok.text` al spec-ului `_TT`, `isAigc: true`. Fără postare TikTok nouă, fără dubluri. Dacă `_TT` nu e gata cu ≥ 30 min înainte de oră, rămâne clipul de bază și notezi în `plan_rulare.md`.
+5. La analiza de la 10:13: TikTok `_TT` vs clipurile de bază dinainte de 11.12 (vizualizări, `TKPO15` timp mediu, `TKPO13` vizionări complete, `TKPO16` For You). Pe 18.12 îi raportezi lui Mădălin rezultatul și ce propui (păstrat / renunțat).
+
 ## 🎄 FLUXUL NOU PE ATENT ALES (Mădălin, 10.12, „începi de azi, de la următorul clip”) — are prioritate față de TOT restul documentului, inclusiv campania ATOMKIT
 **Confirmat de Mădălin pe 10.12 seara: fluxul ăsta rămâne în FIECARE ZI, până la noi actualizări — dimineața o postare cu prize încorporabile, restul zilei doar cadouri de Crăciun din `catalog/pool_cadouri.txt`. Nu reveni la alt program fără o cerere nouă de la el.**
 **Ce s-a cerut:** pe Atent Ales (8391098) doar **1 clip pe zi cu prize încorporabile (dimineața, produs ales la întâmplare din `casa-bucatarie-prize`)**; **restul = cadouri de Crăciun**, alese la întâmplare DOAR dintre codurile lui Mădălin (`catalog/pool_cadouri.txt`: MV88-PERIROT4IN1-ROZ, MV85-ONDUPLAC25-ROZ, MV86-PLAC4IN1-ROZ, MV84-PERI14TEMP-ROZ, MV12, MV12-Negru, MV87-PLAC45-ROZ; SKU-ul e în `catalog/atentales.json` → `variante[].sku`). Scopul: trafic pe site, oamenii să cumpere cadouri pentru cei dragi. Brandul ATOMKIT (8595258) rămâne neschimbat (3 clipuri/zi cu prize).

@@ -44,6 +44,13 @@ TT["AA_20261211_1900_PlacaPatruCoafuri"] = dict(
      (3, "12 trepte,\n*120–230 °C*", "Și alegi temperatura pe ecran, din douăsprezece trepte.", "Și alegi temperatura pe ecran, din 12 trepte.", None)],
  cta_sus="Placă și ondulator 4 în 1", tiktok="Tu ce coafură ai alege prima? 🎄", hook_tip="numara_cu_mine")
 
+TT["AK_20261211_2030_AKB20_BlatulLiberDupaGatit"] = dict(
+ hook=dict(pexels=3444432, x=0.55, start=1, ecran="Blatul e liber.\n*Unde sunt prizele?*", voce="Blatul e liber. Unde sunt prizele?", eticheta="BUCĂTĂRIE"),
+ sc=[(1, "Coborâte\n*în blat*", "Stau coborâte în blat, până ai nevoie de ele.", None, "POP-UP"),
+     (2, "Trei prize,\n*2500 W*", "O ridici și ai trei prize.", "O ridici și ai 3 prize.", None),
+     (4, "Sus,\n*wireless 15 W*", "Iar sus, telefonul compatibil se încarcă wireless.", None, None)],
+ cta_sus="Priză pop-up ATOMKIT One ZA", tiktok="Tu unde ai ascunde prizele din bucătărie? 🔌", hook_tip="ce_nu_vezi")
+
 
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
