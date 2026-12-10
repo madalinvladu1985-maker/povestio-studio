@@ -77,6 +77,11 @@ spec = {
  "titlu_scurt": C["titlu"],
 }
 if C.get("campanie"): spec["campanie"] = C["campanie"]
+# 11.12 (Mădălin, test 7 zile): versiunea scurtă doar pentru TikTok (id …_TT): 12–18 s, mișcare în prima secundă,
+# CTA doar scris (fără voce). Înlocuiește media postării TikTok a clipului de bază (`versiune_de`).
+if C.get("format_tiktok"):
+    spec["format_tiktok"] = True; spec["versiune_de"] = C["versiune_de"]
+    spec["platforme"] = {"tiktok": spec["platforme"]["tiktok"], "first_comment": ""}
 if C.get("cadre_refolosite_motiv"): spec["cadre_refolosite_motiv"] = C["cadre_refolosite_motiv"]
 # 30.11 (Mădălin): vocile masculine pe modelul Multilingual — pronunță româna corect (Flash: „Shedința”, „Attent ALS”)
 _v = B.get("voce", {})

@@ -170,6 +170,10 @@ def verifica_text_voce(spec):
     return erori, avert
 
 
+def _baza_tt(cid):
+    return cid[:-3] if cid.endswith("_TT") else cid
+
+
 def verifica_unicitate(spec, prag=0.55):
     """Discursul nu are voie să semene cu alt clip deja scris (din orice brand din repo):
     - hook-ul (prima propoziție) identic cu al altui clip = eroare;
@@ -195,6 +199,8 @@ def verifica_unicitate(spec, prag=0.55):
             continue
         if alt.get("id") == spec.get("id") or alt.get("versiune_motor") not in (4, 5):
             continue
+        if _baza_tt(alt.get("id", "")) == _baza_tt(spec.get("id", "")):
+            continue  # versiunea scurtă TikTok (_TT) și clipul ei de bază spun voit aceleași fapte
         asc = [s for s in alt.get("scene", []) if s.get("tip") != "cta"]
         el = _cuvinte(" ".join(s.get("voce", "") for s in asc))
         if not el:

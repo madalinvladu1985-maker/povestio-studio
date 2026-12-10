@@ -164,6 +164,8 @@ def verifica_registru(spec):
     data = (spec.get("programare") or {}).get("data", "")
     if spec.get("versiune_motor") != 4 or not data or data < "2026-11-30" or spec.get("id", "").find("DEMO") >= 0:
         return erori, avert
+    if spec.get("format_tiktok"):  # 11.12: versiunea scurtă TikTok (_TT) ia registrul clipului de bază
+        return erori, avert
     reg = (spec.get("varianta") or {}).get("registru")
     if not reg:
         (erori if data >= "2026-12-01" else avert).append(
@@ -181,7 +183,7 @@ def verifica_registru(spec):
             s = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
             continue
-        if s.get("id") == spec.get("id") or s.get("brand", "atentales") != brand:
+        if s.get("id") == spec.get("id") or s.get("brand", "atentales") != brand or s.get("format_tiktok"):
             continue
         if (s.get("varianta") or {}).get("registru") == reg:
             erori.append(f"Registrul „{reg}” e deja folosit azi de {s.get('id')}. Alege altul.")

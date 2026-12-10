@@ -453,7 +453,10 @@ def randeaza(spec, brand, iesire, cache, ordine_voce=None):
     for i_sc, sc in enumerate(sc_toate):
         inainte = " ".join(x["voce"] for x in sc_toate[:i_sc])
         dupa = " ".join(x["voce"] for x in sc_toate[i_sc + 1:])
-        v, f = voce.genereaza(sc["voce"], brand, cache, ordine_voce, inainte, dupa); furn.add(f)
+        if sc.get("voce", "").strip():
+            v, f = voce.genereaza(sc["voce"], brand, cache, ordine_voce, inainte, dupa); furn.add(f)
+        else:  # 11.12 (Mădălin): versiunea TikTok are CTA doar scris, fără voce
+            v = np.zeros(0, np.int16)
         d = len(v) / sr; pauza = sc.get("pauza", 0.35)
         if aspect.get("pauza_max") is not None:  # ritm mai alert: pauze scurte între scene
             pauza = min(pauza, float(aspect["pauza_max"]))
