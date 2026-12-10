@@ -1,0 +1,37 @@
+{
+ "id": "AA_20261212_1400_PlacaCeNuVeziInPoza",
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "voce_masculina": false,
+ "potrivire": 0.908,
+ "probleme": [
+  {
+   "scris": "o suta pe patruzeci",
+   "auzit": "140",
+   "secunda": 3.1,
+   "p_min": 0.47,
+   "blocheaza": true
+  },
+  {
+   "scris": "doi sute douazeci",
+   "auzit": "220",
+   "secunda": 11.74,
+   "p_min": 0.9,
+   "blocheaza": false
+  },
+  {
+   "scris": "late",
+   "auzit": "lati",
+   "secunda": 22.58,
+   "p_min": 0.36,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "în",
+   "secunda": 0.82,
+   "p": 0.42
+  }
+ ],
+ "verdict": "respins"
+}

@@ -1,0 +1,18 @@
+[ 0.00- 2.56] Ce nu vezi în poză? Cât de late sunt plăcile?
+    Ce(0.00,p=0.94) nu(0.52,p=1.00) vezi(0.66,p=1.00) în(0.82,p=0.42) poză?(1.02,p=0.91) Cât(1.44,p=0.87) de(1.58,p=1.00) late(1.88,p=0.90) sunt(1.88,p=0.99) plăcile?(2.16,p=0.95)
+[ 3.10- 5.62] 140 și 5 de milimetri.
+    140(3.10,p=0.47) și(3.56,p=0.65) 5(4.30,p=0.56) de(4.72,p=0.56) milimetri.(4.90,p=0.87)
+[ 5.96- 7.94] Șuvițe mai mari, la fiecare trecere.
+    Șuvițe(5.96,p=0.83) mai(6.36,p=0.99) mari,(6.58,p=1.00) la(6.96,p=1.00) fiecare(7.10,p=0.99) trecere.(7.52,p=1.00)
+[ 8.44- 9.92] Ecranul arată temperatura.
+    Ecranul(8.44,p=0.90) arată(8.98,p=0.99) temperatura.(9.34,p=0.99)
+[10.44-13.18] 7 trepte, maximum 220 de grade.
+    7(10.44,p=0.93) trepte,(10.76,p=0.98) maximum(11.44,p=0.84) 220(11.74,p=0.90) de(12.56,p=0.83) grade.(12.94,p=0.98)
+[13.56-17.04] Iar în cutie, husă din catifea a două clame și un elastic.
+    Iar(13.56,p=0.99) în(13.80,p=0.88) cutie,(13.94,p=0.97) husă(14.74,p=0.87) din(15.00,p=0.98) catifea(15.14,p=0.78) a(15.74,p=0.39) două(15.86,p=0.87) clame(16.06,p=0.91) și(16.30,p=0.99) un(16.40,p=0.99) elastic.(16.56,p=0.96)
+[17.56-19.30] Plăcile late nu se văd în poză.
+    Plăcile(17.56,p=0.99) late(17.96,p=0.95) nu(18.22,p=0.99) se(18.38,p=1.00) văd(18.56,p=0.99) în(18.66,p=1.00) poză.(18.82,p=0.98)
+[19.52-21.10] Sub brad se vede tot setul.
+    Sub(19.52,p=0.73) brad(19.74,p=0.73) se(20.02,p=0.96) vede(20.20,p=0.99) tot(20.38,p=0.99) setul.(20.60,p=0.97)
+[21.56-24.22] Alege placa cu plăci lati pe atentales.ro.
+    Alege(21.56,p=0.77) placa(21.84,p=0.90) cu(22.12,p=1.00) plăci(22.36,p=0.89) lati(22.58,p=0.36) pe(22.88,p=0.96) atentales(22.98,p=0.71) .ro.(23.50,p=0.97)
