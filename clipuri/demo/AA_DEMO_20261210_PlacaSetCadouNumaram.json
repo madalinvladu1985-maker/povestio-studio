@@ -1,0 +1,221 @@
+{
+ "id": "AA_DEMO_20261210_PlacaSetCadouNumaram",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "hook „Hai să-ți arăt ce e în cutia asta roz” pe poza setului; numărăm cele 4 lucruri din pachet (fișa), apoi cadrele de Crăciun: împachetarea și deschiderea cadoului",
+ "stare_emotionala": "curiozitate, apoi emoția cadoului de Crăciun",
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "fapte_din_fisa": [
+   "plăci extra-late din aluminiu, 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere",
+   "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+   "set cadou: husă roz din catifea, 2 clame profesionale, 1 elastic de păr",
+   "roz pudrat cu accente aurii"
+  ]
+ },
+ "cta": {
+  "sus": "Placă LCD cu set cadou",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-10",
+  "ora": "17:00"
+ },
+ "tinta_caractere_voce": 380,
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Hai să-ți arăt\n*ce e în cutia roz*",
+   "marime_ecran": 88,
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    760
+   ],
+   "voce": "Hai să-ți arăt ce e în cutia asta roz. Patru lucruri, un singur cadou.",
+   "subtitlu": "Hai să-ți arăt ce e în cutia asta roz. 4 lucruri, un singur cadou.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-6.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "1 · PLACA",
+   "culoare_eticheta": "teal",
+   "ecran": "Plăci\n*extra-late*",
+   "marime_ecran": 96,
+   "voce": "Unu. Placa. Are plăci extra-late, care prind șuvițe mai mari la fiecare trecere.",
+   "subtitlu": "1. Placa. Are plăci extra-late, care prind șuvițe mai mari la fiecare trecere.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "ECRAN LCD",
+   "culoare_eticheta": "albastru",
+   "ecran": "7 trepte,\n*până la 220 °C*",
+   "marime_ecran": 96,
+   "voce": "Și un ecran pe care alegi una din șapte trepte, până la două sute douăzeci de grade.",
+   "subtitlu": "Și un ecran pe care alegi una din 7 trepte, până la 220 de grade.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 5765774,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.55,
+     1.12
+    ]
+   },
+   "eticheta": "2 · 3 · 4",
+   "culoare_eticheta": "coral",
+   "ecran": "Husă, clame\n*și elastic*",
+   "marime_ecran": 92,
+   "voce": "Și ce mai e în cutie? Doi. Husa roz din catifea. Trei. Două clame. Patru. Un elastic de păr.",
+   "subtitlu": "Și ce mai e în cutie? 2. Husa roz din catifea. 3. Două clame. 4. Un elastic de păr.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6813255,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.1
+    ]
+   },
+   "eticheta": "SUB BRAD",
+   "culoare_eticheta": "teal",
+   "ecran": "Un set întreg,\n*ales pentru Crăciun*",
+   "marime_ecran": 86,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    880
+   ],
+   "voce": "Patru lucruri, un singur cadou. Ales atent pentru Crăciun.",
+   "subtitlu": "4 lucruri, un singur cadou. Ales atent pentru Crăciun.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Patru lucruri,\n*un singur cadou.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Placă LCD cu set cadou",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege setul ei pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "plăci 100 × 45 mm",
+     "7 trepte",
+     "husă + clame + elastic"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege setul ei pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine caută un cadou de Crăciun pentru ea (partener, fiică, soră, prietenă)",
+  "unghi": "hook „Hai să-ți arăt ce e în cutia asta roz” pe poza setului; numărăm cele 4 lucruri din pachet (fișa), apoi cadrele de Crăciun: împachetarea și deschiderea cadoului",
+  "registru": "numaratoare"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ghicești ce e în cutia roz? 🎁 Alege setul ei pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "instagram": {
+   "text": "Patru lucruri. Un singur cadou de Crăciun. 🎁\n\nPlaca cu plăci extra-late și ecran LCD, husa roz din catifea, două clame și un elastic de păr, toate în același set.\nAlege setul ei pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt ce e în cutia asta roz 🎁\n1️⃣ Placa, cu plăci extra-late de 100 × 45 mm\n2️⃣ Husa roz din catifea\n3️⃣ Două clame profesionale\n4️⃣ Un elastic de păr\nPlus ecran LCD cu 7 trepte de temperatură, până la 220 °C. Un set întreg, ales pentru Crăciun. Alege setul ei pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_PlacaSetCadouNumaram\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "threads": {
+   "text": "Când faceți un cadou, preferați un set complet sau un singur produs? 🎁\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Hai să-ți arăt ce e în cutia roz: setul cadou de Crăciun pentru ea",
+   "descriere": "Ce e în cutia roz: placă de păr cu plăci extra-late din aluminiu (100 × 45 mm), ecran LCD cu 7 trepte până la 220 °C, plus husă roz din catifea, două clame profesionale și un elastic de păr. Un set cadou pentru Crăciun. Alege setul ei pe AtentAles.ro: https://atentales.ro/collections/par-placi?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_PlacaSetCadouNumaram\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎁 Placă de păr cu ecran LCD și set cadou: plăci extra-late 100 × 45 mm, 7 trepte până la 220 °C, husă din catifea, clame și elastic. Alege setul ei pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/par-placi?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_DEMO_20261210_PlacaSetCadouNumaram"
+  },
+  "first_comment": "Set complet sau un singur produs? Tu ce ai alege cadou? 🎁"
+ },
+ "titlu_scurt": "Ce e în cutia roz",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
