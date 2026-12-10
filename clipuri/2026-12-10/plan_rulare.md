@@ -44,3 +44,11 @@
 - STOP.txt: nu există. Fluxul nou (Mădălin, 10.12) aplicat.
 - **10.12 19:00 era încă ATK12 în Metricool** (cadoul `AA_20261210_1900_StylerTreiAparate` era randat, dar neînlocuit). Vocea v2 (32 s, viteza 1,1) verificată: `ok` (0,897). Înlocuit cu `updateScheduledPost`: principala → IG/FB/YT/Threads 462394876 (linkul produsului după CTA), TikTok 462394909 (19:00), Pinterest nou 462394940 (pin → pagina produsului, utm).
 - ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă); 10.12 și 11.12 complete. Erori de publicare (ultimele ~36 h, ambele branduri): niciuna.
+
+## Rularea de 20:13 (10.12)
+- STOP.txt: nu există.
+- Atent Ales (8391098): 10.12 toate 3 publicate (09:00 ATK10, 14:00 placa set cadou, 19:00 styler 7 în 1; IG/FB/YT/Threads + TikTok + Pinterest). 11.12 complet: 09:00 ATK13 (IG/FB/YT + TikTok), 14:00 peria rotativă (462400625/659/699), 19:00 placa 4 în 1 (462409356/388/409), PENDING.
+- ATOMKIT (8595258): rețele = tiktok, facebook (nicio rețea nouă). 10.12 AKB15/16 publicate, AKB17 20:30 PENDING; 11.12 AKB18/19/20 pe TikTok + Facebook, PENDING.
+- Erori de publicare (ultimele ~36 h, ambele branduri): niciuna.
+- Anomalia Facebook persistă: reelurile de seară din 09.12 au după ~25 h doar 1 viz. (Atent Ales ATK09, 19:03) și 2 viz. (ATOMKIT AKB14, 20:31), față de 191–225 la cele de dimineață/prânz din aceeași zi. Raportat lui Mădălin.
+- Nimic de produs (11.12 complet). Pentru 12.12: 14:00 și 19:00 (în locul ATK17/ATK18) la rularea de 00:13.
