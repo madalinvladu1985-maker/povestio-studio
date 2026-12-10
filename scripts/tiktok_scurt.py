@@ -25,7 +25,7 @@ TT["AA_20261211_0900_ATK13_WirelessCompacta"] = dict(
  sc=[("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176", "Wireless,\n*în mobilier*", "Uite o priză care intră în mobilier. Cu încărcare wireless.", None, "WIRELESS"),
      ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176", "1 Schuko\n*+ 2 USB-A*", "Plus o priză Schuko și două porturi USB-A.", "Plus o priză Schuko și 2 porturi USB-A.", None),
      ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-bucatarie.webp?v=1796583176", "Noptieră, birou\n*sau blat*", "Pe noptieră, pe birou sau în blatul din bucătărie.", None, None)],
- cta_sus="Priză încorporabilă cu wireless", tiktok="Unde stă încărcătorul tău acum? 🔌", hook_tip="ce_nu_vezi")
+ cta_sus="Priză încorporabilă cu wireless", poza=1, tiktok="Unde stă încărcătorul tău acum? 🔌", hook_tip="ce_nu_vezi")
 TT["AA_20261211_1400_PerieRotativaDeCe"] = dict(
  hook=dict(pexels=6813255, x=0.5, start=1, ecran="Ghicește\n*ce e în cutie*", voce="Ghicește ce se rotește singur în cutia asta.", eticheta="CADOU DE CRĂCIUN"),
  sc=[(0, "Peria rotativă\n*4 în 1*", "O perie rotativă cu aer cald.", None, None),
@@ -81,7 +81,7 @@ def compact(cid):
     return {
      "id": cid + "_TT", "data": b["programare"]["data"], "ora": b["programare"]["ora"],
      "format_tiktok": True, "versiune_de": cid,
-     "handle": b["produs"]["handle"], "poza": 0, "categorie": v.get("categorie", "casa-bucatarie-prize"),
+     "handle": b["produs"]["handle"], "poza": t.get("poza", 0), "poza_cta": t.get("poza", 0), "categorie": v.get("categorie", "casa-bucatarie-prize"),
      "categorie_titlu": b["cta"].get("categorie", ""),
      "unghi": f"TikTok scurt (test 11–17.12) pentru {cid}", "avatar": v.get("avatar", ""),
      "stare_txt": "curiozitate", "stare": "curiozitate", "registru": v.get("registru", ""), "hook_tip": t["hook_tip"],

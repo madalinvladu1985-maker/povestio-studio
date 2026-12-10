@@ -46,7 +46,7 @@ AI = "Conținut realizat cu ajutorul AI."
 corp = C["text"]  # hook + sfaturi + CTA (fără AI, fără hashtaguri)
 tags = C["hashtaguri"]
 prod = {"handle": p["handle"], "url": p["url"], "imagine_url": p["imagini"][C.get("poza", 0)],
-        "imagine_principala_url": p["imagini"][0], "fapte_din_fisa": C["fapte"]}
+        "imagine_principala_url": p["imagini"][C.get("poza_cta", 0)], "fapte_din_fisa": C["fapte"]}
 for k in ("imagine_zona", "imagine_punct"):
     if k in C: prod[k] = C[k]
 def T(retea): return C.get("texte", {}).get(retea, corp)
