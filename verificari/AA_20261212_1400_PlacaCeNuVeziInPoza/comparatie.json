@@ -2,7 +2,7 @@
  "id": "AA_20261212_1400_PlacaCeNuVeziInPoza",
  "voce_id": "RjgBjNgGkuZd49zyCxIq",
  "voce_masculina": false,
- "potrivire": 0.877,
+ "potrivire": 0.913,
  "probleme": [
   {
    "scris": "placi",
@@ -15,7 +15,7 @@
    "scris": "centimetri",
    "auzit": "cm,",
    "secunda": 4.66,
-   "p_min": 0.68,
+   "p_min": 0.66,
    "blocheaza": false
   },
   {
@@ -26,31 +26,19 @@
    "blocheaza": false
   },
   {
-   "scris": "cadou",
-   "auzit": "ca două",
-   "secunda": 21.94,
-   "p_min": 0.78,
-   "blocheaza": false
-  },
-  {
    "scris": "atentales",
-   "auzit": "atentă",
-   "secunda": 22.44,
-   "p_min": 0.82,
-   "blocheaza": false
+   "auzit": "atentaales",
+   "secunda": 22.34,
+   "p_min": 0.56,
+   "blocheaza": true
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "în",
    "secunda": 0.82,
-   "p": 0.44
-  },
-  {
-   "cuvant": "pe",
-   "secunda": 22.26,
-   "p": 0.48
+   "p": 0.41
   }
  ],
- "verdict": "de_ascultat"
+ "verdict": "respins"
 }
