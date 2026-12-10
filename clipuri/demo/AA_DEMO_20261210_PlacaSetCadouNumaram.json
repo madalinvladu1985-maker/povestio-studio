@@ -52,8 +52,8 @@
     760,
     760
    ],
-   "voce": "Hai să-ți arăt ce e în cutia asta roz. Patru lucruri, un singur cadou.",
-   "subtitlu": "Hai să-ți arăt ce e în cutia asta roz. 4 lucruri, un singur cadou.",
+   "voce": "Hai să-ți arăt ce găsești în cutia asta roz. Patru lucruri, un singur cadou.",
+   "subtitlu": "Hai să-ți arăt ce găsești în cutia asta roz. 4 lucruri, un singur cadou.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -67,8 +67,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Plăci\n*extra-late*",
    "marime_ecran": 96,
-   "voce": "Unu. Placa, cu plăci extra-late. Prind șuvițe mai mari.",
-   "subtitlu": "1. Placa, cu plăci extra-late. Prind șuvițe mai mari.",
+   "voce": "Unu. Placa, cu plăci extra-late, pentru șuvițe mai mari.",
+   "subtitlu": "1. Placa, cu plăci extra-late, pentru șuvițe mai mari.",
    "pauza": 0.1,
    "decor": "hartie"
   },
