@@ -1,0 +1,23 @@
+{
+ "id": "AA_20261211_1900_PlacaPatruCoafuri",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "voce_masculina": false,
+ "potrivire": 0.982,
+ "probleme": [
+  {
+   "scris": "creponat",
+   "auzit": "creponati",
+   "secunda": 4.4,
+   "p_min": 0.86,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "Par",
+   "secunda": 3.38,
+   "p": 0.48
+  }
+ ],
+ "verdict": "de_ascultat"
+}

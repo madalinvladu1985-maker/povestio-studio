@@ -1,0 +1,12 @@
+[ 0.00- 2.96] Uite, patru coafuri dintr-un singur aparat.
+    Uite,(0.00,p=0.96) patru(0.98,p=0.79) coafuri(1.30,p=0.99) dintr(1.70,p=0.97) -un(2.00,p=0.98) singur(2.10,p=1.00) aparat.(2.48,p=0.99)
+[ 3.38- 5.92] Par drept, bucle, creponati sau valuri retro.
+    Par(3.38,p=0.48) drept,(3.58,p=0.89) bucle,(4.06,p=0.98) creponati(4.40,p=0.86) sau(4.94,p=0.98) valuri(5.14,p=0.95) retro.(5.56,p=0.98)
+[ 6.34-11.08] Si cum treci de la una la alta, cu mecanismul de conversie, fara alt aparat.
+    Si(6.34,p=0.68) cum(6.50,p=1.00) treci(6.72,p=0.98) de(6.98,p=0.99) la(7.16,p=1.00) una(7.30,p=0.99) la(7.46,p=1.00) alta,(7.66,p=1.00) cu(8.20,p=1.00) mecanismul(8.36,p=0.97) de(8.98,p=1.00) conversie,(9.16,p=0.94) fara(10.08,p=0.99) alt(10.36,p=1.00) aparat.(10.54,p=0.99)
+[11.46-14.82] Pe ecran, alegi una din 12 trepte de temperatura.
+    Pe(11.46,p=1.00) ecran,(11.72,p=0.88) alegi(12.30,p=0.93) una(12.50,p=0.97) din(12.64,p=0.98) 12(12.86,p=0.93) trepte(13.44,p=0.99) de(14.00,p=1.00) temperatura.(14.26,p=0.98)
+[15.30-18.14] De Craciun, tu ce coafura crezi ca ar alege ea prima?
+    De(15.30,p=0.95) Craciun,(15.46,p=0.90) tu(16.10,p=0.96) ce(16.24,p=0.99) coafura(16.38,p=0.99) crezi(16.82,p=0.97) ca(17.12,p=0.66) ar(17.24,p=0.51) alege(17.42,p=0.89) ea(17.64,p=0.97) prima?(17.96,p=1.00)
+[18.78-21.84] Alege placa cu patru coafuri pe atentales.ro
+    Alege(18.78,p=0.65) placa(19.10,p=0.89) cu(19.36,p=1.00) patru(19.54,p=0.98) coafuri(19.92,p=1.00) pe(20.36,p=0.84) atentales(20.56,p=0.70) .ro(21.12,p=0.98)
