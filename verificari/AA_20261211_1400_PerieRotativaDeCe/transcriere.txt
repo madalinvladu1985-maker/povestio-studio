@@ -1,0 +1,14 @@
+[ 0.00- 3.04] Vrei să știi de ce peria asta se rotește singură?
+    Vrei(0.00,p=0.96) să(0.64,p=0.87) știi(0.86,p=0.94) de(0.96,p=0.99) ce(1.16,p=1.00) peria(1.28,p=0.92) asta(1.62,p=0.99) se(1.80,p=0.99) rotește(2.00,p=0.93) singură?(2.36,p=0.99)
+[ 3.32- 7.46] Ca să usuci și să coafezi deodată, se rotește în ambele direcții.
+    Ca(3.32,p=0.95) să(3.56,p=1.00) usuci(3.72,p=0.80) și(4.18,p=0.98) să(4.46,p=1.00) coafezi(4.66,p=0.70) deodată,(5.06,p=0.95) se(5.68,p=0.99) rotește(5.86,p=1.00) în(6.34,p=0.99) ambele(6.52,p=0.98) direcții.(6.90,p=0.99)
+[ 7.86- 9.60] Și ce schimbi? Doar accesoriul.
+    Și(7.86,p=0.93) ce(7.98,p=0.99) schimbi?(8.16,p=0.87) Doar(8.56,p=0.99) accesoriul.(8.76,p=0.94)
+[10.00-12.66] Duză perie de volum, de îndreptare sau rotundă.
+    Duză(10.00,p=0.81) perie(10.36,p=0.98) de(10.54,p=1.00) volum,(10.80,p=0.97) de(11.22,p=0.99) îndreptare(11.32,p=0.98) sau(11.80,p=0.98) rotundă.(12.00,p=0.99)
+[12.92-14.90] Vine cu săculeț, în cutie de prezentare.
+    Vine(12.92,p=0.76) cu(13.04,p=1.00) săculeț,(13.26,p=0.78) în(13.74,p=0.99) cutie(13.84,p=0.95) de(14.04,p=1.00) prezentare.(14.28,p=0.99)
+[15.28-18.62] Trimite clipul cuiva care ține peria și uscătorul în ambele mâini.
+    Trimite(15.28,p=0.94) clipul(15.56,p=0.98) cuiva(15.94,p=0.94) care(16.20,p=0.97) ține(16.44,p=0.98) peria(16.72,p=1.00) și(17.06,p=0.99) uscătorul(17.20,p=1.00) în(17.80,p=0.99) ambele(17.98,p=1.00) mâini.(18.28,p=1.00)
+[19.04-21.38] Alege peria rotativă pe atentales.ro
+    Alege(19.04,p=0.78) peria(19.30,p=0.95) rotativă(19.60,p=0.98) pe(20.10,p=0.99) atentales(20.24,p=0.71) .ro(20.72,p=0.97)
