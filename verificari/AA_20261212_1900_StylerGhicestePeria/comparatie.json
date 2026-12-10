@@ -1,0 +1,70 @@
+{
+ "id": "AA_20261212_1900_StylerGhicestePeria",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "voce_masculina": false,
+ "potrivire": 0.844,
+ "probleme": [
+  {
+   "scris": "ghiceste",
+   "auzit": "Ghecește",
+   "secunda": 0.0,
+   "p_min": 0.76,
+   "blocheaza": false
+  },
+  {
+   "scris": "indreapta",
+   "auzit": "ndreaptă,",
+   "secunda": 4.9,
+   "p_min": 0.85,
+   "blocheaza": false
+  },
+  {
+   "scris": "o mie patru sute",
+   "auzit": "1400",
+   "secunda": 10.42,
+   "p_min": 0.67,
+   "blocheaza": false
+  },
+  {
+   "scris": "accesoriile",
+   "auzit": "accesorii le",
+   "secunda": 12.72,
+   "p_min": 0.8,
+   "blocheaza": false
+  },
+  {
+   "scris": "ghicit",
+   "auzit": "ghecit",
+   "secunda": 15.16,
+   "p_min": 0.93,
+   "blocheaza": false
+  },
+  {
+   "scris": "stylerul",
+   "auzit": "Styler ul",
+   "secunda": 20.22,
+   "p_min": 0.76,
+   "blocheaza": false
+  },
+  {
+   "scris": "atentales",
+   "auzit": "8andtales",
+   "secunda": 22.06,
+   "p_min": 0.63,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "de",
+   "secunda": 11.22,
+   "p": 0.49
+  },
+  {
+   "cuvant": "vați,",
+   "secunda": 11.64,
+   "p": 0.47
+  }
+ ],
+ "verdict": "de_ascultat"
+}

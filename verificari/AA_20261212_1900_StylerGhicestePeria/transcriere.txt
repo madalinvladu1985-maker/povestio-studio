@@ -1,0 +1,12 @@
+[ 0.00- 2.46] Ghecește care perie e pentru volum.
+    Ghecește(0.00,p=0.76) care(0.92,p=0.98) perie(1.18,p=0.99) e(1.52,p=0.93) pentru(1.60,p=1.00) volum.(1.94,p=0.95)
+[ 2.88- 6.06] Cea rotundă, cea plată usucă și-ndreaptă, tot ea.
+    Cea(2.88,p=0.92) rotundă,(3.10,p=0.97) cea(3.92,p=0.98) plată(4.14,p=0.96) usucă(4.36,p=0.97) și(4.72,p=0.95) -ndreaptă,(4.90,p=0.85) tot(5.46,p=0.97) ea.(5.60,p=0.95)
+[ 6.26- 9.62] Și ce reglezi. Trei trepte de căldură și trei de viteză.
+    Și(6.26,p=0.93) ce(6.40,p=0.97) reglezi.(6.56,p=0.89) Trei(7.22,p=0.80) trepte(7.46,p=0.99) de(7.72,p=1.00) căldură(7.90,p=0.99) și(8.36,p=0.90) trei(8.54,p=0.99) de(8.80,p=0.99) viteză.(8.94,p=0.97)
+[ 9.84-14.38] Motorul are 1400 de vați, iar accesorii le stau toate în cutie.
+    Motorul(9.84,p=0.99) are(10.30,p=0.99) 1400(10.42,p=0.67) de(11.22,p=0.49) vați,(11.64,p=0.47) iar(12.48,p=0.98) accesorii(12.72,p=0.80) le(13.22,p=0.99) stau(13.40,p=0.99) toate(13.58,p=1.00) în(13.84,p=0.98) cutie.(13.98,p=0.91)
+[14.78-19.36] Tu ai ghecit care perie e pentru volum? Las-o pe ea să afle de Crăciun.
+    Tu(14.78,p=0.99) ai(14.98,p=0.94) ghecit(15.16,p=0.93) care(15.54,p=0.99) perie(15.84,p=1.00) e(16.32,p=0.98) pentru(16.48,p=1.00) volum?(16.82,p=1.00) Las(17.78,p=0.97) -o(17.92,p=0.98) pe(18.12,p=0.99) ea(18.22,p=1.00) să(18.36,p=0.95) afle(18.54,p=0.99) de(18.70,p=0.99) Crăciun.(18.92,p=0.91)
+[19.88-23.44] Alege Styler-ul cu 7 accesorii pe www.8andtales.ro
+    Alege(19.88,p=0.51) Styler(20.22,p=0.76) -ul(20.66,p=0.78) cu(20.78,p=0.87) 7(20.96,p=0.59) accesorii(21.24,p=0.98) pe(21.84,p=0.96) www(22.06,p=0.21) .8andtales(22.06,p=0.63) .ro(22.76,p=1.00)
