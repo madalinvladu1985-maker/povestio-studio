@@ -366,6 +366,9 @@ def deseneaza(L, sc, lt, D, t):
     else:
         fr = L["fundal"].copy()
     # titlu si eticheta
+    # 10.12: „titlu_instant” = hook-ul se vede complet din primul cadru (oprirea în primele 3 s, coperta)
+    if sc.get("titlu_instant"):
+        lt = lt + 2.0
     pune(fr, L.get("eticheta"), a=ease(lt / 0.2), s=0.6 + 0.4 * ease_out_back(lt / 0.4))
     for k, st in enumerate(L.get("titlu", [])):
         t0 = 0.15 + k * 0.22
@@ -383,6 +386,8 @@ def deseneaza(L, sc, lt, D, t):
             for k, st in enumerate(L.get("titlu", [])):
                 t0 = 0.15 + k * 0.22
                 pune(fr, st, a=ease((lt - t0) / 0.3), dy=30 * (1 - ease((lt - t0) / 0.4)))
+    if sc.get("titlu_instant"):
+        lt = lt - 2.0
 
     efecte(fr, sc, lt, t)
 

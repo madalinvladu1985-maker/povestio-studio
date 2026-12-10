@@ -46,6 +46,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Hai să-ți arăt\n*ce e în cutia roz*",
    "marime_ecran": 88,
+   "titlu_instant": true,
    "efect": "intrebari",
    "efect_poz": [
     760,
@@ -66,8 +67,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Plăci\n*extra-late*",
    "marime_ecran": 96,
-   "voce": "Unu. Placa. Are plăci extra-late, care prind șuvițe mai mari la fiecare trecere.",
-   "subtitlu": "1. Placa. Are plăci extra-late, care prind șuvițe mai mari la fiecare trecere.",
+   "voce": "Unu. Placa, cu plăci extra-late. Prind șuvițe mai mari.",
+   "subtitlu": "1. Placa, cu plăci extra-late. Prind șuvițe mai mari.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -81,8 +82,8 @@
    "culoare_eticheta": "albastru",
    "ecran": "7 trepte,\n*până la 220 °C*",
    "marime_ecran": 96,
-   "voce": "Și un ecran pe care alegi una din șapte trepte, până la două sute douăzeci de grade.",
-   "subtitlu": "Și un ecran pe care alegi una din 7 trepte, până la 220 de grade.",
+   "voce": "Pe ecran alegi una din șapte trepte de căldură.",
+   "subtitlu": "Pe ecran alegi una din 7 trepte de căldură.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -109,8 +110,8 @@
    "culoare_eticheta": "coral",
    "ecran": "Husă, clame\n*și elastic*",
    "marime_ecran": 92,
-   "voce": "Și ce mai e în cutie? Doi. Husa roz din catifea. Trei. Două clame. Patru. Un elastic de păr.",
-   "subtitlu": "Și ce mai e în cutie? 2. Husa roz din catifea. 3. Două clame. 4. Un elastic de păr.",
+   "voce": "Și ce mai e în cutie? Doi. Husa din catifea. Trei. Două clame. Patru. Un elastic.",
+   "subtitlu": "Și ce mai e în cutie? 2. Husa din catifea. 3. Două clame. 4. Un elastic.",
    "pauza": 0.1,
    "decor": "hartie"
   },
