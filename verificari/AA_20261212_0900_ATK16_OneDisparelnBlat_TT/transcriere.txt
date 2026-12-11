@@ -1,0 +1,8 @@
+[ 0.00- 2.58] Vezi priza de pe insula asta? Nici noi.
+    Vezi(0.00,p=0.87) priza(0.66,p=0.99) de(0.98,p=0.99) pe(1.10,p=1.00) insula(1.28,p=0.99) asta?(1.56,p=1.00) Nici(2.16,p=0.88) noi.(2.38,p=1.00)
+[ 3.02- 5.18] Iese din blat doar cand ai nevoie de ea.
+    Iese(3.02,p=0.97) din(3.24,p=1.00) blat(3.46,p=0.97) doar(3.70,p=0.98) cand(4.00,p=0.89) ai(4.10,p=0.99) nevoie(4.26,p=1.00) de(4.62,p=1.00) ea.(4.78,p=1.00)
+[ 5.40- 7.24] Sus, telefonul se incarca wireless.
+    Sus,(5.40,p=0.93) telefonul(5.88,p=1.00) se(6.18,p=0.97) incarca(6.36,p=0.96) wireless.(6.76,p=0.92)
+[ 7.74-10.76] Are 3 prize si 2 porturi USB, apoi coboara la loc.
+    Are(7.74,p=0.98) 3(7.90,p=0.73) prize(8.14,p=0.96) si(8.48,p=0.98) 2(8.62,p=0.93) porturi(8.82,p=0.99) USB,(9.22,p=0.99) apoi(9.90,p=0.97) coboara(10.06,p=0.90) la(10.40,p=1.00) loc.(10.60,p=1.00)
