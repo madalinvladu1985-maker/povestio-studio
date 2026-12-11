@@ -1,0 +1,31 @@
+{
+ "id": "AA_20261212_1400_PlacaCeNuVeziInPoza_TT",
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "voce_masculina": false,
+ "potrivire": 0.8,
+ "probleme": [
+  {
+   "scris": "numara cu mine",
+   "auzit": "Nu mă răcumine",
+   "secunda": 0.0,
+   "p_min": 0.76,
+   "blocheaza": false
+  },
+  {
+   "scris": "centimetri",
+   "auzit": "cm",
+   "secunda": 5.92,
+   "p_min": 0.63,
+   "blocheaza": false
+  },
+  {
+   "scris": "catifea clame",
+   "auzit": "catife, aclame",
+   "secunda": 8.98,
+   "p_min": 0.73,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

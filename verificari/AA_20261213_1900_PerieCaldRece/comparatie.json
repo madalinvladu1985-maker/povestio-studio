@@ -1,0 +1,31 @@
+{
+ "id": "AA_20261213_1900_PerieCaldRece",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.947,
+ "probleme": [
+  {
+   "scris": "aer",
+   "auzit": "Aier",
+   "secunda": 0.0,
+   "p_min": 0.47,
+   "blocheaza": true
+  },
+  {
+   "scris": "aerul",
+   "auzit": "aierul",
+   "secunda": 5.56,
+   "p_min": 0.67,
+   "blocheaza": false
+  },
+  {
+   "scris": "craciun ea",
+   "auzit": "Crăciunia",
+   "secunda": 17.2,
+   "p_min": 0.79,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

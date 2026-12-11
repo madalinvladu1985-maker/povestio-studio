@@ -1,0 +1,17 @@
+{
+ "id": "AK_20261212_0830_AKB21_TreiIncaperiOPriza_TT",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.952,
+ "probleme": [
+  {
+   "scris": "blenderul",
+   "auzit": "Blender ul",
+   "secunda": 3.36,
+   "p_min": 0.64,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

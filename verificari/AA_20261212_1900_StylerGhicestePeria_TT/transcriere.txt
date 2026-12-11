@@ -1,0 +1,4 @@
+[ 0.00- 6.68] Trei aparate de păr sub brad, sau unul singur, unul singur, un styler cu șapte accesorii.
+    Trei(0.00,p=0.61) aparate(0.74,p=0.98) de(1.04,p=1.00) păr(1.22,p=0.94) sub(1.38,p=0.90) brad,(1.66,p=0.82) sau(2.36,p=0.95) unul(2.52,p=0.99) singur,(2.86,p=0.99) unul(3.78,p=0.96) singur,(4.00,p=1.00) un(4.86,p=0.98) styler(5.06,p=0.89) cu(5.36,p=1.00) șapte(5.56,p=0.79) accesorii.(5.84,p=0.98)
+[ 6.92-12.50] Peria rotundă face volum, cea plată usucă și îndreaptă, și reglez trei trepte de căldură.
+    Peria(6.92,p=0.81) rotundă(7.14,p=0.92) face(7.66,p=0.99) volum,(7.90,p=0.97) cea(8.82,p=0.92) plată(9.00,p=0.96) usucă(9.26,p=0.98) și(9.60,p=0.97) îndreaptă,(9.76,p=0.88) și(10.74,p=0.99) reglez(10.84,p=0.91) trei(11.16,p=0.88) trepte(11.52,p=0.99) de(11.80,p=1.00) căldură.(11.98,p=0.99)

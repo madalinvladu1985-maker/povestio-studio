@@ -1,0 +1,8 @@
+[ 0.00- 9.06] Numără cu mine aparatele ei de păr, unul drept, doi bucle, trei creponat, patru valuri.
+    Numără(0.00,p=0.90) cu(0.78,p=0.80) mine(0.86,p=1.00) aparatele(1.10,p=0.95) ei(1.78,p=0.96) de(1.90,p=0.99) păr,(2.18,p=0.98) unul(2.82,p=0.50) drept,(3.08,p=0.98) doi(4.16,p=0.93) bucle,(4.56,p=0.88) trei(5.96,p=0.98) creponat,(6.22,p=0.93) patru(7.60,p=1.00) valuri.(8.38,p=0.98)
+[ 9.34-16.88] Și dacă ar fi unul singur, uită-l, cu tub de 30 și 6 de milimetri, temperatura ovesc pe ecran,
+    Și(9.34,p=0.93) dacă(9.52,p=0.99) ar(9.72,p=0.99) fi(9.94,p=1.00) unul(9.98,p=1.00) singur,(10.28,p=1.00) uită(11.36,p=0.82) -l,(11.66,p=1.00) cu(12.34,p=0.99) tub(12.56,p=0.98) de(12.68,p=0.99) 30(12.94,p=0.98) și(13.34,p=0.92) 6(13.64,p=0.96) de(14.06,p=0.43) milimetri,(14.30,p=0.87) temperatura(15.14,p=0.96) ovesc(15.70,p=0.92) pe(16.04,p=1.00) ecran,(16.24,p=0.84)
+[17.08-20.36] trimite clipul cuiva care încă numără aparate.
+    trimite(17.08,p=0.98) clipul(17.40,p=0.98) cuiva(17.82,p=0.93) care(18.50,p=0.81) încă(19.06,p=0.98) numără(19.36,p=0.98) aparate.(19.78,p=0.99)
+[20.84-24.18] Alege placa cu patru coafuri pe atentales.ro.
+    Alege(20.84,p=0.80) placa(21.18,p=0.89) cu(21.48,p=1.00) patru(21.68,p=0.99) coafuri(22.02,p=0.99) pe(22.52,p=0.97) atentales(22.76,p=0.58) .ro.(23.38,p=0.96)

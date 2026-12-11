@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261212_1900_StylerGhicestePeria_TT",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "voce_masculina": false,
+ "potrivire": 0.968,
+ "probleme": [
+  {
+   "scris": "reglezi",
+   "auzit": "reglez",
+   "secunda": 10.84,
+   "p_min": 0.91,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "AK_20261212_2030_AKB23_PrizaPentruReceptie_TT",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.971,
+ "probleme": [
+  {
+   "scris": "receptie",
+   "auzit": "recepții",
+   "secunda": 1.66,
+   "p_min": 0.89,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

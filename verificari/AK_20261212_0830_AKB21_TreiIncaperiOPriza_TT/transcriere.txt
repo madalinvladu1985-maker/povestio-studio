@@ -1,0 +1,8 @@
+[ 0.00- 2.68] Unde pui priza langa chiuvetă? În blat.
+    Unde(0.00,p=0.80) pui(0.62,p=0.98) priza(0.76,p=0.99) langa(1.04,p=0.99) chiuvetă?(1.32,p=0.59) În(2.22,p=0.98) blat.(2.42,p=0.97)
+[ 3.36- 6.38] Blender-ul are priza lui. Telefonul se încarcă wireless.
+    Blender(3.36,p=0.86) -ul(3.68,p=0.64) are(3.82,p=0.98) priza(4.02,p=1.00) lui.(4.32,p=1.00) Telefonul(4.84,p=0.99) se(5.34,p=1.00) încarcă(5.50,p=0.84) wireless.(5.92,p=0.95)
+[ 6.84- 8.52] Același model merge și pe birou.
+    Același(6.84,p=0.96) model(7.28,p=0.98) merge(7.48,p=0.97) și(7.76,p=0.98) pe(7.94,p=1.00) birou.(8.14,p=0.92)
+[ 8.90-12.24] Apoi tragi capacul. Rămâne o bandă neagră la nivelul blatului.
+    Apoi(8.90,p=0.99) tragi(9.14,p=0.76) capacul.(9.40,p=0.97) Rămâne(10.20,p=0.97) o(10.40,p=1.00) bandă(10.58,p=0.99) neagră(10.86,p=0.99) la(11.24,p=0.96) nivelul(11.40,p=1.00) blatului.(11.78,p=0.99)

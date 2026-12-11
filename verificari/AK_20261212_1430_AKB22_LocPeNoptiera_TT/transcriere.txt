@@ -1,0 +1,12 @@
+[ 0.00- 2.56] Câte cabluri ai pe noptieră în seara asta?
+    Câte(0.00,p=0.77) cabluri(0.60,p=0.94) ai(0.96,p=1.00) pe(1.12,p=0.99) noptieră(1.28,p=0.79) în(1.72,p=0.94) seara(1.84,p=0.92) asta?(2.06,p=1.00)
+[ 2.92- 4.66] Priza intră direct în noptieră.
+    Priza(2.92,p=0.87) intră(3.12,p=0.90) direct(3.42,p=0.99) în(3.70,p=1.00) noptieră.(3.86,p=0.97)
+[ 4.92- 6.08] Veioza pe priza Shuko.
+    Veioza(4.92,p=0.84) pe(5.24,p=0.97) priza(5.44,p=0.90) Shuko.(5.68,p=0.69)
+[ 6.40- 7.70] Ceasul pe USB-a.
+    Ceasul(6.40,p=0.99) pe(6.70,p=1.00) USB(6.82,p=0.94) -a.(7.24,p=0.88)
+[ 7.86-10.06] Iar telefonul compatibil se încarcă deasupra.
+    Iar(7.86,p=0.99) telefonul(8.04,p=1.00) compatibil(8.56,p=0.98) se(9.00,p=0.99) încarcă(9.18,p=0.99) deasupra.(9.54,p=1.00)
+[10.14-10.64] Wireless.
+    Wireless.(10.14,p=0.87)

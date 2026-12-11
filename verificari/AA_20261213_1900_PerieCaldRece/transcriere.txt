@@ -1,0 +1,8 @@
+[ 0.00- 6.86] Aier cald și aer rece, pe același mâner, două trepte de căldură ca să usuci, aierul rece pentru final.
+    Aier(0.00,p=0.47) cald(0.64,p=0.99) și(1.00,p=0.67) aer(1.12,p=0.82) rece,(1.38,p=0.98) pe(1.90,p=0.98) același(2.12,p=0.97) mâner,(2.46,p=0.80) două(3.40,p=0.92) trepte(3.62,p=0.99) de(3.92,p=1.00) căldură(4.10,p=0.99) ca(4.48,p=0.92) să(4.66,p=0.98) usuci,(4.80,p=0.82) aierul(5.56,p=0.67) rece(5.90,p=0.99) pentru(6.12,p=1.00) final.(6.46,p=1.00)
+[ 7.32-12.24] Și ce pui în capăt? Unul din patru accesorii, pentru volum, bucle sau păr drept.
+    Și(7.32,p=0.96) ce(7.46,p=0.98) pui(7.62,p=0.97) în(7.84,p=0.99) capăt?(8.02,p=0.98) Unul(8.70,p=0.99) din(8.98,p=0.99) patru(9.12,p=0.99) accesorii,(9.44,p=0.99) pentru(10.36,p=1.00) volum,(10.58,p=0.92) bucle(11.00,p=0.98) sau(11.28,p=0.98) păr(11.54,p=0.95) drept.(11.76,p=0.95)
+[12.54-20.48] Cablul are 2 metri și se rotește, iar totul stă într-un săculeț, iar de Crăciunia desface cutia, cald și rece, pe același mâner.
+    Cablul(12.54,p=0.91) are(12.92,p=0.99) 2(13.10,p=0.91) metri(13.34,p=0.85) și(13.62,p=0.98) se(13.76,p=1.00) rotește,(13.98,p=0.90) iar(14.82,p=0.99) totul(15.00,p=1.00) stă(15.34,p=0.96) într(15.50,p=0.98) -un(15.70,p=0.99) săculeț,(15.80,p=0.86) iar(16.78,p=0.99) de(17.00,p=0.97) Crăciunia(17.20,p=0.79) desface(17.68,p=0.82) cutia,(18.08,p=0.86) cald(18.92,p=0.99) și(19.16,p=1.00) rece,(19.32,p=1.00) pe(19.60,p=0.99) același(19.82,p=1.00) mâner.(20.12,p=0.99)
+[20.94-23.76] Alege peria rotativă roz pe atentales.ro
+    Alege(20.94,p=0.75) peria(21.26,p=0.94) rotativă(21.54,p=0.98) roz(22.14,p=0.88) pe(22.34,p=0.97) atentales(22.54,p=0.70) .ro(23.08,p=0.98)
