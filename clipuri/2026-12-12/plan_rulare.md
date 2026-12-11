@@ -20,3 +20,15 @@
 - Lecție Corina Capuccina: evită „late” la final de grup („lati/lat”), „cadou” după „set” („ca două”), cifrele de tip „o sută pe patruzeci și cinci”.
 - **Testul TikTok scurt (_TT) pentru 12.12 NU e făcut** (09:00 ATK16, 14:00, 19:00 pe Atent Ales; AKB21–23 pe ATOMKIT): postările TikTok au acum clipul de bază. Rularea următoare face _TT-urile (prioritar sloturile cele mai apropiate).
 - Pentru 13.12 (14:00/19:00 în locul ATK20/ATK21): produse permise MV88 peria rotativă și MV86 placa 4 în 1 (folosite 11.12) sau MV85 (doar pozele 0 și 4); nu MV87/MV12. Hook-uri folosite: hai_sa_iti_arat, stiai_ca, vrei_sa_stii, uite, ce_nu_vezi, ghiceste → următoarele: numara_cu_mine, doi_intr_unul.
+
+## Rularea de 05:13 (11.12) — testul TikTok scurt (_TT) pentru 12.12
+- Metricool: fără erori de publicare (10.12 12:00 → 11.12 06:00) pe 8391098 și 8595258. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Toate 6 postările TikTok din 12.12 au media _TT (`updateScheduledPost`, textul _TT; IG/FB/YT/Threads/Pinterest neschimbate):
+  - 08:30 ATOMKIT AKB21_TT (17,9 s, Pexels 3444433 chiuvetă, „Unde pui priza lângă chiuvetă?”, voce ok) → TikTok 463374703
+  - 09:00 Atent Ales ATK16_TT v2 (16,5 s, 3773488 bucătărie/insulă, „Vezi priza de pe insula asta? Nici noi.”, ok) → 463376365
+  - 14:00 Atent Ales placa set _TT (16,4 s, 3402213 cadou ținut în mâini, „Numără cu mine ce e în cadoul ei.”, ok) → 463374716
+  - 14:30 ATOMKIT AKB22_TT (16,4 s, 10567193, „Câte cabluri ai pe noptieră în seara asta?”, ok) → 463374726
+  - 19:00 Atent Ales styler _TT (18,1 s, 34848391 brad + cadouri, „Trei aparate de păr sub brad? Sau unul singur?”, ok) → 463374749
+  - 20:30 ATOMKIT AKB23_TT v2 (15,9 s, 6804656 cabluri, „Și sub biroul tău arată așa?”; v1 respins „recepție” → „recepții”) → 463377644
+- **ATENȚIE — ONE albă (ATK16):** pozele de pe site ale prizei ONE albă arată „6 în 1 priză cilindrică”, touchscreen, USB-A + USB-C 2,1 A, „115/250W”, „protecție stropire” și „MAI MODERN-MAI FRUMOS” — nu corespund fișei (3 prize 2500 W, 2 USB 18 W). Clipul de bază ATK16 (12.12 09:00, IG/FB/YT 455227608) e randat din campanie cu pozele 0, 3 („mai modern-mai frumos”), 2, 5. _TT folosește doar pozele 0 și 5. De raportat lui Mădălin la 20:13 (decizia lui: păstrăm ATK16 de bază sau îl înlocuim).
+- Randarea d956a6a: „Salvare manifeste” a căzut (push-ul meu în paralel) → rerandat automat de randarea următoare. Pasul „Sold credite ElevenLabs” a dat **HTTP 401 Unauthorized** (randarea vocii a mers) — soldul din `publicat/elevenlabs.json` poate fi vechi; de verificat cheia.
