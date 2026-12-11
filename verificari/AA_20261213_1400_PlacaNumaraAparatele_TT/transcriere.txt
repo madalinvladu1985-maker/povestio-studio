@@ -1,0 +1,18 @@
+[ 0.00- 1.62] Ce nu vezi in cutia asta?
+    Ce(0.00,p=0.92) nu(0.52,p=0.99) vezi(0.68,p=0.98) in(0.84,p=0.43) cutia(0.98,p=0.92) asta?(1.28,p=1.00)
+[ 2.12- 3.14] 4 coafuri,
+    4(2.12,p=0.66) coafuri,(2.44,p=0.95)
+[ 3.48- 3.96] drept,
+    drept,(3.48,p=0.90)
+[ 4.26- 4.60] bucle,
+    bucle,(4.26,p=0.98)
+[ 4.88- 6.50] creponat si valuri retro.
+    creponat(4.88,p=0.96) si(5.50,p=0.93) valuri(5.68,p=0.97) retro.(6.08,p=0.99)
+[ 6.86- 8.40] Toate dintr-un singur aparat,
+    Toate(6.86,p=0.98) dintr(7.06,p=0.98) -un(7.32,p=1.00) singur(7.42,p=1.00) aparat,(7.82,p=0.97)
+[ 8.96-10.78] cu mecanismul de conversie.
+    cu(8.96,p=1.00) mecanismul(9.12,p=0.97) de(9.76,p=1.00) conversie.(9.94,p=0.96)
+[11.06-11.84] Iar temperatura?
+    Iar(11.06,p=0.99) temperatura?(11.26,p=0.99)
+[12.40-14.52] O alesti din 12 trepte.
+    O(12.40,p=0.96) alesti(12.54,p=0.41) din(12.80,p=0.99) 12(13.06,p=0.97) trepte.(13.56,p=0.93)

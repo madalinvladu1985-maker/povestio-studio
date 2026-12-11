@@ -1,0 +1,23 @@
+{
+ "id": "AA_20261213_1400_PlacaNumaraAparatele_TT",
+ "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "voce_masculina": false,
+ "potrivire": 0.967,
+ "probleme": [
+  {
+   "scris": "alegi",
+   "auzit": "alesti",
+   "secunda": 12.54,
+   "p_min": 0.41,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "in",
+   "secunda": 0.84,
+   "p": 0.43
+  }
+ ],
+ "verdict": "respins"
+}

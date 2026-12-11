@@ -1,0 +1,6 @@
+[ 0.00- 4.38] Ziua prize, seara un capac, ziua ai trei prize direct in blat.
+    Ziua(0.00,p=0.56) prize,(0.78,p=0.90) seara(1.44,p=0.95) un(1.62,p=0.92) capac,(1.88,p=0.87) ziua(2.70,p=0.94) ai(2.92,p=0.96) trei(3.06,p=0.71) prize(3.32,p=0.99) direct(3.56,p=0.97) in(3.82,p=0.86) blat.(4.00,p=0.90)
+[ 4.82- 8.70] Pentru telefoane doua USB-A si un USB-C de 18 W.
+    Pentru(4.82,p=0.96) telefoane(5.04,p=0.88) doua(5.54,p=0.80) USB(5.82,p=0.92) -A(6.26,p=0.89) si(6.44,p=0.97) un(6.58,p=0.84) USB(6.74,p=0.99) -C(7.12,p=0.99) de(7.44,p=0.78) 18(7.64,p=0.97) W.(8.32,p=0.67)
+[ 9.22-12.26] Seara capacul coboara si masa arata din nou ordonata.
+    Seara(9.22,p=0.99) capacul(9.50,p=0.83) coboara(10.00,p=0.90) si(10.40,p=0.89) masa(10.66,p=0.99) arata(10.96,p=0.99) din(11.28,p=1.00) nou(11.52,p=0.99) ordonata.(11.64,p=0.94)

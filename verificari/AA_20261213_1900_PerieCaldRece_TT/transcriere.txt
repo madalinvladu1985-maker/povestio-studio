@@ -1,0 +1,8 @@
+[ 0.00- 3.20] Știai că operie poate usca și coafa în același timp?
+    Știai(0.00,p=0.93) că(0.68,p=0.99) operie(0.78,p=0.91) poate(1.10,p=0.98) usca(1.36,p=0.96) și(1.66,p=0.99) coafa(1.86,p=0.89) în(2.10,p=0.98) același(2.34,p=0.99) timp?(2.76,p=1.00)
+[ 3.42- 5.60] Asta e, operie rotativă cu aer cald.
+    Asta(3.42,p=0.99) e,(3.62,p=0.80) operie(3.92,p=0.94) rotativă(4.26,p=0.97) cu(4.82,p=0.79) aer(4.96,p=0.99) cald.(5.16,p=0.99)
+[ 5.88- 8.36] Se rotește singură, spre stânga sau spre dreapta.
+    Se(5.88,p=0.99) rotește(6.00,p=0.92) singură,(6.42,p=0.99) spre(7.02,p=0.99) stânga(7.14,p=0.98) sau(7.46,p=1.00) spre(7.72,p=0.97) dreapta.(7.96,p=0.99)
+[ 8.76-11.50] Are patru accesorii și un săculeț pentru depozitare.
+    Are(8.76,p=0.98) patru(8.90,p=0.87) accesorii(9.30,p=0.95) și(9.84,p=0.99) un(9.94,p=0.99) săculeț(10.08,p=0.85) pentru(10.50,p=1.00) depozitare.(10.82,p=0.92)

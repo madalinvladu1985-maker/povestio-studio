@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261213_1900_PerieCaldRece_TT",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.912,
+ "probleme": [
+  {
+   "scris": "o perie",
+   "auzit": "operie",
+   "secunda": 0.78,
+   "p_min": 0.91,
+   "blocheaza": false
+  },
+  {
+   "scris": "o perie",
+   "auzit": "operie",
+   "secunda": 3.92,
+   "p_min": 0.94,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}

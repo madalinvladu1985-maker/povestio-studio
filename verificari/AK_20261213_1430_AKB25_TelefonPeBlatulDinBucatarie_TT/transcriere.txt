@@ -1,0 +1,8 @@
+[ 0.00- 3.38] Telefonul stă pe blat și nu vezi niciun cablu.
+    Telefonul(0.00,p=0.95) stă(0.98,p=0.94) pe(1.08,p=1.00) blat(1.28,p=0.96) și(1.54,p=0.65) nu(2.10,p=1.00) vezi(2.24,p=1.00) niciun(2.46,p=0.96) cablu.(2.86,p=0.89)
+[ 3.56- 6.90] Uite cercul din stânga, acolo se încarcă telefonul compatibil.
+    Uite(3.56,p=0.99) cercul(3.80,p=0.81) din(4.12,p=1.00) stânga,(4.32,p=0.98) acolo(4.88,p=0.99) se(5.02,p=1.00) încarcă(5.20,p=0.98) telefonul(5.58,p=0.99) compatibil.(6.10,p=0.98)
+[ 7.22-10.66] Sub capac două prize Shuko pentru mixer și fierbător.
+    Sub(7.22,p=0.93) capac(7.36,p=0.88) două(7.70,p=0.78) prize(8.10,p=0.97) Shuko(8.40,p=0.77) pentru(8.84,p=0.64) mixer(9.32,p=0.94) și(9.70,p=0.98) fierbător.(9.94,p=0.98)
+[11.02-13.54] Plus două porturi USB-A și unul USB-C.
+    Plus(11.02,p=0.97) două(11.16,p=0.95) porturi(11.38,p=0.98) USB(11.76,p=0.93) -A(12.14,p=0.93) și(12.34,p=0.98) unul(12.54,p=0.98) USB(12.78,p=0.98) -C.(13.14,p=1.00)
