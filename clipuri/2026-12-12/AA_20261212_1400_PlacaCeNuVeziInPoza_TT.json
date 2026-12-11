@@ -1,0 +1,166 @@
+{
+ "id": "AA_20261212_1400_PlacaCeNuVeziInPoza_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261212_1400_PlacaCeNuVeziInPoza",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "fapte_din_fisa": [
+   "plăci din aluminiu de 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere",
+   "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+   "set cadou: husă roz din catifea, 2 clame profesionale, 1 elastic de păr",
+   "cablu de 2,5 m rotativ la 360°, blocare plăci"
+  ]
+ },
+ "cta": {
+  "sus": "Placă de păr cu set cadou",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "RjgBjNgGkuZd49zyCxIq",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3402213,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Numără ce e\n*în cadoul ei*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Numără cu mine ce e în cadoul ei.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "intreaga": true
+   },
+   "ecran": "1. Placa\n*cu ecran LCD*",
+   "marime_ecran": 92,
+   "voce": "Unu. Placa de păr cu ecran.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "1. Placa de păr cu ecran.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961",
+    "intreaga": true
+   },
+   "ecran": "Plăci late\n*de 10 cm*",
+   "marime_ecran": 92,
+   "voce": "Cu plăci late, de zece centimetri.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "Cu plăci late, de 10 centimetri.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
+    "intreaga": true
+   },
+   "ecran": "2, 3, 4: husă,\n*clame, elastic*",
+   "marime_ecran": 92,
+   "voce": "Doi, trei, patru. Husă din catifea, clame și un elastic.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "subtitlu": "2, 3, 4. Husă din catifea, clame și un elastic.",
+   "eticheta": "SET CADOU",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege setul ei de Crăciun\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Placă de păr cu set cadou",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "plăci 100 × 45 mm",
+     "7 trepte",
+     "husă + clame"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "numara_cu_mine",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine îi caută un cadou de Crăciun unei femei cu părul lung sau des",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261212_1400_PlacaCeNuVeziInPoza",
+  "registru": "soapta"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Câte lucruri ai numărat în cutie? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce nu vezi în poză",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261212_1400_PlacaCeNuVeziInPoza",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}

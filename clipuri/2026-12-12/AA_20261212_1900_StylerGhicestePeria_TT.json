@@ -1,0 +1,164 @@
+{
+ "id": "AA_20261212_1900_StylerGhicestePeria_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261212_1900_StylerGhicestePeria",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "fapte_din_fisa": [
+   "perie rotundă pentru volum; perie 2 în 1 pentru uscare și îndreptare",
+   "3 trepte de temperatură, 3 trepte de viteză",
+   "motor de 1400 W, viteza aerului 20 m/s",
+   "7 accesorii, ambalaj elegant, potrivit pentru cadou"
+  ]
+ },
+ "cta": {
+  "sus": "Styler și uscător 7 în 1",
+  "categorie": "Perii rotative și aparate de coafat",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "19:00"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 34848391,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Trei aparate\n*sub brad?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Trei aparate de păr sub brad? Sau unul singur?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-7.webp?v=1794145782",
+    "intreaga": true
+   },
+   "ecran": "Un styler,\n*7 accesorii*",
+   "marime_ecran": 92,
+   "voce": "Unul singur. Un styler cu șapte accesorii.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "Unul singur. Un styler cu 7 accesorii.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-4.webp?v=1794145782",
+    "intreaga": true
+   },
+   "ecran": "Rotundă: volum.\n*Plată: drept*",
+   "marime_ecran": 92,
+   "voce": "Peria rotundă face volum. Cea plată usucă și îndreaptă.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-8.webp?v=1794145782",
+    "intreaga": true
+   },
+   "ecran": "3 trepte\n*de căldură*",
+   "marime_ecran": 92,
+   "voce": "Și reglezi trei trepte de căldură.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "subtitlu": "Și reglezi 3 trepte de căldură.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege stylerul cu șapte accesorii\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Styler și uscător 7 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "7 accesorii",
+     "3 + 3 trepte",
+     "1400 W"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "doi_intr_unul",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine îi caută un cadou de Crăciun unei femei care își coafează singură părul acasă",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261212_1900_StylerGhicestePeria",
+  "registru": "intrebari"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Unu sau trei aparate sub brad? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ghicește care perie e pentru volum",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261212_1900_StylerGhicestePeria",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}

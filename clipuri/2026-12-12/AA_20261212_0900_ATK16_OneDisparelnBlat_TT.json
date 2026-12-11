@@ -1,0 +1,167 @@
+{
+ "id": "AA_20261212_0900_ATK16_OneDisparelnBlat_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261212_0900_ATK16_OneDisparelnBlat",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-alba",
+  "url": "https://atentales.ro/products/priza-retractabila-atomkit-one-wireless-15-w-3-prize-2-usb-ip65-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+  "fapte_din_fisa": [
+   "3 prize, 2500 W",
+   "2 USB, 18 W",
+   "wireless 15 W"
+  ]
+ },
+ "cta": {
+  "sus": "Priză retractabilă ATOMKIT One",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3773488,
+    "x": 0.3,
+    "start": 0
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BUCĂTĂRIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Vezi priza\n*de pe insulă?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Vezi priza de pe insula asta? Nici noi.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e14010e533228c55c7160fd264f5ed78.jpg?v=1795130220",
+    "intreaga": true
+   },
+   "ecran": "Iese din blat\n*când ai nevoie*",
+   "marime_ecran": 92,
+   "voce": "Iese din blat doar când ai nevoie de ea.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "eticheta": "RETRACTABILĂ",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8e7e2c665c22735e01803199ad72e684.jpg?v=1795130220",
+    "intreaga": true
+   },
+   "ecran": "3 prize\n*+ 2 USB*",
+   "marime_ecran": 92,
+   "voce": "Trei prize și două porturi USB.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "3 prize și 2 porturi USB.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0e3f3a300adc16d5578defdd2535bc8d.jpg?v=1795130220",
+    "intreaga": true
+   },
+   "ecran": "Wireless\n*15 W*",
+   "marime_ecran": 92,
+   "voce": "Sus, telefonul se încarcă wireless. Apoi coboară la loc.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză retractabilă ATOMKIT One",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 prize, 2500 W",
+     "2 USB, 18 W",
+     "wireless 15 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ce_nu_vezi",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261212_0900_ATK16_OneDisparelnBlat",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ai văzut priza din primul cadru? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #prizaretractabila #amenajare"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Cum dispare o priză în blat",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261212_0900_ATK16_OneDisparelnBlat",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

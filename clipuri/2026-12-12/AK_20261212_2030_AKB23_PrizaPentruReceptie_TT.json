@@ -1,0 +1,167 @@
+{
+ "id": "AK_20261212_2030_AKB23_PrizaPentruReceptie_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AK_20261212_2030_AKB23_PrizaPentruReceptie",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "fapte_din_fisa": [
+   "ramă din aluminiu",
+   "HDMI + LAN",
+   "protecție la supratensiune"
+  ]
+ },
+ "cta": {
+  "sus": "Priză pop-up cu HDMI și rețea",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-12",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 6804656,
+    "x": 0.5,
+    "start": 6
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "RECEPȚIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Cabluri\n*sub recepție?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Și sub biroul tău de la recepție arată așa?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-hdmi-lan-vedere-frontala.webp?v=1796575726",
+    "intreaga": true
+   },
+   "ecran": "HDMI + rețea\n*în blat*",
+   "marime_ecran": 92,
+   "voce": "Uite o priză care iese din blat. Cu HDMI și rețea.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "eticheta": "POP-UP",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766",
+    "intreaga": true
+   },
+   "ecran": "2 Schuko,\n*USB-A + USB-C*",
+   "marime_ecran": 92,
+   "voce": "Plus două prize Schuko, USB-A și USB-C.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "Plus 2 prize Schuko, USB-A și USB-C.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726",
+    "intreaga": true
+   },
+   "ecran": "Capac\n*peste prize*",
+   "marime_ecran": 92,
+   "voce": "Iar peste prize stă un capac.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză pop-up cu HDMI și rețea",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "ramă din aluminiu",
+     "HDMI + LAN",
+     "protecție la supratensiune"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ce_nu_vezi",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AK_20261212_2030_AKB23_PrizaPentruReceptie",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Cum arată cablurile sub biroul vostru? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #receptie #birou #hdmi"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "O priză pentru biroul de la recepție",
+ "format_tiktok": true,
+ "versiune_de": "AK_20261212_2030_AKB23_PrizaPentruReceptie",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
