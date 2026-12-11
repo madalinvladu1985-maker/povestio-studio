@@ -1,0 +1,49 @@
+{
+  "id": "AA_20261212_1400_PlacaCeNuVeziInPoza_TT",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-12/AA_20261212_1400_PlacaCeNuVeziInPoza_TT.json",
+  "programare": {
+    "data": "2026-12-12",
+    "ora": "14:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Câte lucruri ai numărat în cutie? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+    "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "fapte_din_fisa": [
+      "plăci din aluminiu de 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere",
+      "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+      "set cadou: husă roz din catifea, 2 clame profesionale, 1 elastic de păr",
+      "cablu de 2,5 m rotativ la 360°, blocare plăci"
+    ]
+  },
+  "actualizat": "2026-12-11T03:21:14+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 30 cuvinte (ținta v3: 55–90).",
+    "Vocea are 150 caractere, mult sub ținta slotului (190).",
+    "Nu există al doilea hook la mijloc (o întrebare scurtă care redeschide curiozitatea).",
+    "Ultima scenă dinaintea CTA-ului nu revine la hook (reia cel puțin 3 cuvinte din hook).",
+    "Cadrul Pexels 3402213 a mai fost folosit în AA_20261130_0700_PerieMama. Refolosit: Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă."
+  ],
+  "durata_s": 16.4,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261212_1400_PlacaCeNuVeziInPoza_TT.mp4",
+    "jpg": "AA_20261212_1400_PlacaCeNuVeziInPoza_TT.jpg",
+    "srt": "AA_20261212_1400_PlacaCeNuVeziInPoza_TT.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AA_20261212_1400_PlacaCeNuVeziInPoza_TT.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AA_20261212_1400_PlacaCeNuVeziInPoza_TT.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-12/AA_20261212_1400_PlacaCeNuVeziInPoza_TT.srt"
+}
