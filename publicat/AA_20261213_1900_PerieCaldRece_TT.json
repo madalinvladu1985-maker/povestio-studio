@@ -1,0 +1,49 @@
+{
+  "id": "AA_20261213_1900_PerieCaldRece_TT",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-13/AA_20261213_1900_PerieCaldRece_TT.json",
+  "programare": {
+    "data": "2026-12-13",
+    "ora": "19:00"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Tu ce i-ai pune ei sub brad? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #perierotativa #craciun2026 #atentales"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
+    "fapte_din_fisa": [
+      "2 trepte de căldură și aer rece, reglaje chiar pe mâner",
+      "4 accesorii: duză concentratoare, perie pentru îndreptare, perie pentru volum, perie rotundă pentru bucle",
+      "1200 W, rotație automată în ambele direcții",
+      "cablu de 2 m, rotativ 360°",
+      "săculeț de depozitare și cutie de prezentare, design roz pudrat cu detalii aurii"
+    ]
+  },
+  "actualizat": "2026-12-11T08:18:43+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Voiceover de 35 cuvinte (ținta v3: 55–90).",
+    "Nu există al doilea hook la mijloc (o întrebare scurtă care redeschide curiozitatea).",
+    "Ultima scenă dinaintea CTA-ului nu revine la hook (reia cel puțin 3 cuvinte din hook).",
+    "Cadrul Pexels 5745613 a mai fost folosit în AA_20261211_1900_PlacaPatruCoafuri_TT. Refolosit: Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă."
+  ],
+  "durata_s": 17.2,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261213_1900_PerieCaldRece_TT.mp4",
+    "jpg": "AA_20261213_1900_PerieCaldRece_TT.jpg",
+    "srt": "AA_20261213_1900_PerieCaldRece_TT.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_1900_PerieCaldRece_TT.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_1900_PerieCaldRece_TT.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-13/AA_20261213_1900_PerieCaldRece_TT.srt"
+}
