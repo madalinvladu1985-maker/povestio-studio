@@ -32,3 +32,9 @@
   - 20:30 ATOMKIT AKB23_TT v2 (15,9 s, 6804656 cabluri, „Și sub biroul tău arată așa?”; v1 respins „recepție” → „recepții”) → 463377644
 - **ATENȚIE — ONE albă (ATK16):** pozele de pe site ale prizei ONE albă arată „6 în 1 priză cilindrică”, touchscreen, USB-A + USB-C 2,1 A, „115/250W”, „protecție stropire” și „MAI MODERN-MAI FRUMOS” — nu corespund fișei (3 prize 2500 W, 2 USB 18 W). Clipul de bază ATK16 (12.12 09:00, IG/FB/YT 455227608) e randat din campanie cu pozele 0, 3 („mai modern-mai frumos”), 2, 5. _TT folosește doar pozele 0 și 5. De raportat lui Mădălin la 20:13 (decizia lui: păstrăm ATK16 de bază sau îl înlocuim).
 - Randarea d956a6a: „Salvare manifeste” a căzut (push-ul meu în paralel) → rerandat automat de randarea următoare. Pasul „Sold credite ElevenLabs” a dat **HTTP 401 Unauthorized** (randarea vocii a mers) — soldul din `publicat/elevenlabs.json` poate fi vechi; de verificat cheia.
+
+## Rularea de 00:13 (12.12) — doar verificare
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- 12.12 și 13.12 complete pe ambele branduri (AA 09:00 ATK + TikTok _TT, 14:00/19:00 cadouri principală + TikTok _TT + Pinterest; AK 08:30/14:30/20:30 TikTok _TT + FB).
+- Eroare: și repostarea Threads din 11.12 21:00 (464314844, placa 4 în 1) a căzut — „Media container not created by unknown cause” (a doua oară, același fișier Metricool). Încercarea a 3-a: doar Threads, 12.12 11:00, media încărcată din nou din release (MP4 GitHub `?v=1`) → 464585275. Dacă și asta cade, nu mai repostez; de raportat la 20:13.
+- Nimic de produs: producția pentru 14.12 începe la rulările din 13.12.
