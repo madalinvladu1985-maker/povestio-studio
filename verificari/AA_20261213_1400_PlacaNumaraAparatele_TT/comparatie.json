@@ -2,13 +2,20 @@
  "id": "AA_20261213_1400_PlacaNumaraAparatele_TT",
  "voce_id": "uRxQlQMA1BPSSdj5gXIK",
  "voce_masculina": false,
- "potrivire": 0.967,
+ "potrivire": 0.764,
  "probleme": [
   {
-   "scris": "alegi",
-   "auzit": "alesti",
-   "secunda": 12.54,
+   "scris": "si are",
+   "auzit": "cu mecanismul de conversie Iar temperatura? O alesti din",
+   "secunda": 8.96,
    "p_min": 0.41,
+   "blocheaza": true
+  },
+  {
+   "scris": "de temperatura",
+   "auzit": "",
+   "secunda": 13.56,
+   "p_min": 0.0,
    "blocheaza": true
   }
  ],
