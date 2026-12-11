@@ -43,3 +43,9 @@
 - Primele cadouri din fluxul nou (10.12): placa set cadou 14:00 → FB 137, TikTok 61, IG 11 (skip 3 s 80 %) la ~20 h; stylerul 19:00 → FB 108, TikTok 72, IG 0 (statistica IG încă neactualizată) la ~15 h. Deocamdată în banda obișnuită (FB ~200–240 la maturitate).
 - **Anomalie Facebook confirmată (de raportat la 20:13):** Reels-urile de seară din 09.12 au rămas aproape la zero și la ~1,5 zile: Atent Ales 19:00 ATK09 = 4 viz., ATOMKIT 20:30 AKB14 = 6; în plus ATOMKIT 10.12 08:30 AKB15 = 4 viz. la 26 h (toate PUBLISHED). Clipurile vecine au 127–225. Posibil Reel nedistribuit / restricție Meta pe acele postări.
 - TikTok ATOMKIT: 567–683 la maturitate (For You 97–99 %, timp mediu 1–3 s, vizionări complete ~0,005 %); AKB17 266 la 14 h. TikTok Atent Ales: 61–82. Primele _TT (11.12 08:30/09:00) încă fără date → comparația _TT începe la analiza din 12.12.
+
+## Rularea de 15:13 (11.12) — doar verificare
+- STOP.txt: nu există. Metricool (10.12 18:00 → 12.12): nicio eroare de publicare pe 8391098 și 8595258; postările de azi 09:00/14:00 (AA) și 08:30/14:30 (AK) sunt PUBLISHED.
+- ATOMKIT: rețele neschimbate (tiktok, facebook).
+- 12.12 complet pe ambele branduri (AA 09:00/14:00/19:00 principală + TikTok _TT + Pinterest la cadouri; AK 08:30/14:30/20:30 TikTok _TT + FB). 13.12 complet (inclusiv _TT).
+- Nimic de produs: producția pentru 14.12 începe la rulările din 13.12 (după AGENT_ZILNIC).
