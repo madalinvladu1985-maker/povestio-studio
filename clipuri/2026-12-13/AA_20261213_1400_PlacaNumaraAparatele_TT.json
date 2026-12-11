@@ -1,0 +1,166 @@
+{
+ "id": "AA_20261213_1400_PlacaNumaraAparatele_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261213_1400_PlacaNumaraAparatele",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "fapte_din_fisa": [
+   "4 stiluri: îndreptare, ondulare, creponare, valuri retro, cu mecanismul de conversie 4 în 1",
+   "tub de 36 mm, plăci din aluminiu cu glazură ceramică",
+   "12 trepte de temperatură, 120–230 °C, afișaj LED",
+   "blocarea plăcilor, oprire automată după 60 de minute, cablu rotativ 360°",
+   "livrat în cutia originală, potrivit pentru cadou"
+  ]
+ },
+ "cta": {
+  "sus": "Placă și ondulator 4 în 1",
+  "categorie": "Plăci și ondulatoare de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "14:00"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "uRxQlQMA1BPSSdj5gXIK",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 6813255,
+    "x": 0.5,
+    "start": 2
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Ce nu vezi\n*în cutia asta?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Ce nu vezi în cutia asta? Patru coafuri.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-2.webp?v=1794145870",
+    "intreaga": true
+   },
+   "ecran": "Drept, bucle,\n*creponat, valuri*",
+   "marime_ecran": 92,
+   "voce": "Drept, bucle, creponat și valuri retro.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-5.webp?v=1794145870",
+    "intreaga": true
+   },
+   "ecran": "Un singur\n*aparat*",
+   "marime_ecran": 92,
+   "voce": "Toate dintr-un singur aparat, cu mecanismul de conversie.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "eticheta": "4 ÎN 1",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-8.webp?v=1794145870",
+    "intreaga": true
+   },
+   "ecran": "12 trepte,\n*120–230 °C*",
+   "marime_ecran": 92,
+   "voce": "Iar temperatura o alegi din douăsprezece trepte.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "subtitlu": "Iar temperatura o alegi din 12 trepte.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege placa cu patru coafuri\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Placă și ondulator 4 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "4 stiluri",
+     "tub 36 mm",
+     "12 trepte"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ce_nu_vezi",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine îi caută cadou de Crăciun unei femei cu raftul din baie plin de aparate de păr",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261213_1400_PlacaNumaraAparatele",
+  "registru": "lista_rapida"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Drept sau bucle: ce i-ai alege tu? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Numără cu mine aparatele ei",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261213_1400_PlacaNumaraAparatele",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "viteza": 1.15
+ }
+}

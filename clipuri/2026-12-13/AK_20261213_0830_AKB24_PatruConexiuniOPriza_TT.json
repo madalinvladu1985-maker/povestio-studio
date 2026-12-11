@@ -1,0 +1,169 @@
+{
+ "id": "AK_20261213_0830_AKB24_PatruConexiuniOPriza_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AK_20261213_0830_AKB24_PatruConexiuniOPriza",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "fapte_din_fisa": [
+   "wireless 15 W",
+   "1 Schuko, 16 A",
+   "USB-C PD 20 W"
+  ]
+ },
+ "cta": {
+  "sus": "Priză retractabilă cu wireless",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "08:30"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3255274,
+    "x": 0.5,
+    "start": 3
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "ȘEDINȚĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "O priză.\n*Câte conexiuni?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Ghicește câte conexiuni are o singură priză.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-birou-telefon.webp?v=1796584419",
+    "intreaga": true
+   },
+   "ecran": "Unu: telefonul,\n*wireless 15 W*",
+   "marime_ecran": 92,
+   "voce": "Unu. Telefonul compatibil se încarcă wireless.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "1. Telefonul compatibil se încarcă wireless.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-sala-sedinte.webp?v=1796584419",
+    "intreaga": true
+   },
+   "ecran": "Doi: Schuko,\n*pentru laptop*",
+   "marime_ecran": 92,
+   "voce": "Doi. Priza Schuko, pentru laptop.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "2. Priza Schuko, pentru laptop.",
+   "eticheta": "16 A",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+    "intreaga": true
+   },
+   "ecran": "Trei și patru:\n*USB-A + USB-C*",
+   "marime_ecran": 92,
+   "voce": "Trei și patru. USB-A și USB-C, de douăzeci de wați.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "subtitlu": "3 și 4. USB-A și USB-C, de 20 de wați.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză retractabilă cu wireless",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "wireless 15 W",
+     "1 Schuko, 16 A",
+     "USB-C PD 20 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ghiceste",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AK_20261213_0830_AKB24_PatruConexiuniOPriza",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Câte conexiuni ai ghicit? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizaretractabila #birouacasa #setupbirou"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "O priză, patru conexiuni",
+ "format_tiktok": true,
+ "versiune_de": "AK_20261213_0830_AKB24_PatruConexiuniOPriza",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

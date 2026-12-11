@@ -1,0 +1,168 @@
+{
+ "id": "AK_20261213_2030_AKB26_PrizeleSubCapacDupaProgram_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AK_20261213_2030_AKB26_PrizeleSubCapacDupaProgram",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
+  "fapte_din_fisa": [
+   "3 prize",
+   "2 USB-A + 1 USB-C, 18 W",
+   "capac de protecție"
+  ]
+ },
+ "cta": {
+  "sus": "Priză de blat cu capac",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "20:30"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 6804656,
+    "x": 0.5,
+    "start": 9
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BIROU",
+   "culoare_eticheta": "coral",
+   "ecran": "Ziua: prize.\n*Seara: capac.*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Ziua, prize. Seara, un capac.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-birou-incarcare-telefon.webp?v=1796572460",
+    "intreaga": true
+   },
+   "ecran": "3 prize\n*în blat*",
+   "marime_ecran": 92,
+   "voce": "Ziua ai trei prize direct în blat.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "Ziua ai 3 prize direct în blat.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-vedere-frontala.webp?v=1796572460",
+    "intreaga": true
+   },
+   "ecran": "2 USB-A\n*+ 1 USB-C, 18 W*",
+   "marime_ecran": 92,
+   "voce": "Pentru telefoane, două USB-A și un USB-C, de optsprezece wați.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "Pentru telefoane, 2 USB-A și un USB-C, de 18 wați.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-inchisa-pe-birou.webp?v=1796573749",
+    "intreaga": true
+   },
+   "ecran": "Seara,\n*capacul jos*",
+   "marime_ecran": 92,
+   "voce": "Seara, capacul coboară. Și masa arată din nou ordonată.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "eticheta": "CAPAC",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză de blat cu capac",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 prize",
+     "2 USB-A + 1 USB-C, 18 W",
+     "capac de protecție"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "doi_intr_unul",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AK_20261213_2030_AKB26_PrizeleSubCapacDupaProgram",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Cum arată masa ta după program? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #organizarebirou #dupaprogram"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Prizele, sub capac după program",
+ "format_tiktok": true,
+ "versiune_de": "AK_20261213_2030_AKB26_PrizeleSubCapacDupaProgram",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

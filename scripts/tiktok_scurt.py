@@ -91,6 +91,38 @@ TT["AK_20261212_2030_AKB23_PrizaPentruReceptie"] = dict(
      (3, "Capac\n*peste prize*", "Iar peste prize stă un capac.", None, None)],
  cta_sus="Priză pop-up cu HDMI și rețea", tiktok="Cum arată cablurile sub biroul vostru? 🔌", hook_tip="ce_nu_vezi")
 
+# 13.12 (rularea 10:13 din 11.12)
+TT["AK_20261213_0830_AKB24_PatruConexiuniOPriza"] = dict(
+ hook=dict(pexels=3255274, x=0.5, start=3, ecran="O priză.\n*Câte conexiuni?*", voce="Ghicește câte conexiuni are o singură priză.", eticheta="ȘEDINȚĂ"),
+ sc=[(1, "Unu: telefonul,\n*wireless 15 W*", "Unu. Telefonul compatibil se încarcă wireless.", "1. Telefonul compatibil se încarcă wireless.", None),
+     (2, "Doi: Schuko,\n*pentru laptop*", "Doi. Priza Schuko, pentru laptop.", "2. Priza Schuko, pentru laptop.", "16 A"),
+     (0, "Trei și patru:\n*USB-A + USB-C*", "Trei și patru. USB-A și USB-C, de douăzeci de wați.", "3 și 4. USB-A și USB-C, de 20 de wați.", None)],
+ cta_sus="Priză retractabilă cu wireless", tiktok="Câte conexiuni ai ghicit? 🔌", hook_tip="ghiceste")
+TT["AA_20261213_1400_PlacaNumaraAparatele"] = dict(
+ hook=dict(pexels=6813255, x=0.5, start=2, ecran="Ce nu vezi\n*în cutia asta?*", voce="Ce nu vezi în cutia asta? Patru coafuri.", eticheta="CADOU DE CRĂCIUN"),
+ sc=[(1, "Drept, bucle,\n*creponat, valuri*", "Drept, bucle, creponat și valuri retro.", None, None),
+     (2, "Un singur\n*aparat*", "Toate dintr-un singur aparat, cu mecanismul de conversie.", None, "4 ÎN 1"),
+     (3, "12 trepte,\n*120–230 °C*", "Iar temperatura o alegi din douăsprezece trepte.", "Iar temperatura o alegi din 12 trepte.", None)],
+ cta_sus="Placă și ondulator 4 în 1", tiktok="Drept sau bucle: ce i-ai alege tu? 🎄", hook_tip="ce_nu_vezi")
+TT["AK_20261213_1430_AKB25_TelefonPeBlatulDinBucatarie"] = dict(
+ hook=dict(pexels=3444432, x=0.55, start=4, ecran="Telefonul pe blat.\n*Fără cablu?*", voce="Telefonul stă pe blat. Și nu vezi niciun cablu.", eticheta="BUCĂTĂRIE"),
+ sc=[(0, "Cercul din stânga:\n*wireless Qi*", "Uite cercul din stânga. Acolo se încarcă telefonul compatibil.", None, "Qi"),
+     (1, "Sub capac:\n*2 Schuko*", "Sub capac, două prize Schuko. Pentru mixer și fierbător.", "Sub capac, 2 prize Schuko. Pentru mixer și fierbător.", None),
+     (2, "+ 2 USB-A\n*+ 1 USB-C*", "Plus două porturi USB-A și unul USB-C.", "Plus 2 porturi USB-A și unul USB-C.", None)],
+ cta_sus="Priză de blat cu wireless Qi", tiktok="Pe ce parte a blatului ai pune-o? 🔌", hook_tip="uite")
+TT["AA_20261213_1900_PerieCaldRece"] = dict(
+ hook=dict(pexels=5745613, x=0.5, start=2, ecran="Usucă și coafează\n*deodată?*", voce="Știai că o perie poate usca și coafa în același timp?", eticheta="CADOU DE CRĂCIUN"),
+ sc=[(0, "Peria rotativă\n*cu aer cald*", "Asta e. O perie rotativă, cu aer cald.", None, None),
+     (1, "Spre stânga\n*sau spre dreapta*", "Se rotește singură, spre stânga sau spre dreapta.", None, "ROTAȚIE"),
+     (2, "4 accesorii\n*+ săculeț*", "Are patru accesorii și un săculeț pentru depozitare.", "Are 4 accesorii și un săculeț pentru depozitare.", None)],
+ cta_sus="Perie rotativă 4 în 1", tiktok="Tu ce i-ai pune ei sub brad? 🎄", hook_tip="stiai_ca")
+TT["AK_20261213_2030_AKB26_PrizeleSubCapacDupaProgram"] = dict(
+ hook=dict(pexels=6804656, x=0.5, start=9, ecran="Ziua: prize.\n*Seara: capac.*", voce="Ziua, prize. Seara, un capac.", eticheta="BIROU"),
+ sc=[(1, "3 prize\n*în blat*", "Ziua ai trei prize direct în blat.", "Ziua ai 3 prize direct în blat.", None),
+     (2, "2 USB-A\n*+ 1 USB-C, 18 W*", "Pentru telefoane, două USB-A și un USB-C, de optsprezece wați.", "Pentru telefoane, 2 USB-A și un USB-C, de 18 wați.", None),
+     (0, "Seara,\n*capacul jos*", "Seara, capacul coboară. Și masa arată din nou ordonată.", None, "CAPAC")],
+ cta_sus="Priză de blat cu capac", tiktok="Cum arată masa ta după program? 🔌", hook_tip="doi_intr_unul")
+
 
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
