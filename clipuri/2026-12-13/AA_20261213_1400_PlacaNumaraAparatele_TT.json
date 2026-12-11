@@ -86,7 +86,7 @@
    },
    "ecran": "Un singur\n*aparat*",
    "marime_ecran": 92,
-   "voce": "Toate dintr-un singur aparat, cu mecanismul de conversie.",
+   "voce": "Toate dintr-un singur aparat.",
    "pauza": 0.1,
    "culoare_eticheta": "albastru",
    "eticheta": "4 ÎN 1",
@@ -100,10 +100,10 @@
    },
    "ecran": "12 trepte,\n*120–230 °C*",
    "marime_ecran": 92,
-   "voce": "Iar temperatura o alegi din douăsprezece trepte.",
+   "voce": "Și are douăsprezece trepte de temperatură.",
    "pauza": 0.1,
    "culoare_eticheta": "coral",
-   "subtitlu": "Iar temperatura o alegi din 12 trepte.",
+   "subtitlu": "Și are 12 trepte de temperatură.",
    "decor": "hartie"
   },
   {

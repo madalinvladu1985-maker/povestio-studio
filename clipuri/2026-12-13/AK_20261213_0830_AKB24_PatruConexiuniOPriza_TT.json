@@ -59,7 +59,7 @@
    "ecran": "O priză.\n*Câte conexiuni?*",
    "marime_ecran": 92,
    "titlu_instant": true,
-   "voce": "Ghicește câte conexiuni are o singură priză.",
+   "voce": "O singură priză. Câte conexiuni are?",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -100,10 +100,10 @@
    },
    "ecran": "Trei și patru:\n*USB-A + USB-C*",
    "marime_ecran": 92,
-   "voce": "Trei și patru. USB-A și USB-C, de douăzeci de wați.",
+   "voce": "Trei și patru. USB-A și USB-C, cu Power Delivery.",
    "pauza": 0.1,
    "culoare_eticheta": "coral",
-   "subtitlu": "3 și 4. USB-A și USB-C, de 20 de wați.",
+   "subtitlu": "3 și 4. USB-A și USB-C, cu Power Delivery.",
    "decor": "hartie"
   },
   {

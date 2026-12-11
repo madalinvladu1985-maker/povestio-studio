@@ -95,21 +95,21 @@ TT["AK_20261212_2030_AKB23_PrizaPentruReceptie"] = dict(
 TT["AA_20261213_0900_ATK19_UsbAsauUsbC"] = dict(
  hook=dict(pexels=10567193, x=0.45, start=1, ecran="Mufă mică\n*sau mufă lată?*", voce="Vrei să știi ce mufă are încărcătorul tău?", eticheta="BIROU"),
  # 11.12: pozele de pe site s-au schimbat (mv73-*); fără poza 5 (cote/decupaj, nu sunt în fișă); forma modulului nu se menționează (fișa spune „rotund”, pozele arată o cutie cu clapetă)
- sc=[("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-detaliu-porturi.webp?v=1796571609", "USB-C PD\n*20 W*", "Mică și ovală? E USB-C. Aici are douăzeci de wați.", "Mică și ovală? E USB-C. Aici are 20 de wați.", "USB-C"),
-     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-incarcare-telefon-birou.webp?v=1796571609", "Lată?\n*E USB-A*", "Lată? E USB-A. Și pe ăsta îl ai aici.", None, "USB-A"),
+ sc=[("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-detaliu-porturi.webp?v=1796571609", "USB-C PD\n*20 W*", "Mică și ovală? E USB-C. Aici, cu încărcare rapidă.", None, "USB-C"),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-incarcare-telefon-birou.webp?v=1796571609", "Lată?\n*E USB-A*", "Lată? E USB-A. Îl găsești chiar lângă.", None, "USB-A"),
      ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-noptiera.webp?v=1796571609", "+ o priză\n*cu împământare*", "Plus o priză cu împământare. Pe birou sau pe noptieră.", None, None)],
  cta_sus="Priză încastrabilă cu USB-C PD", tiktok="Mică sau lată: ce mufă are încărcătorul tău? 🔌", hook_tip="vrei_sa_stii")
 TT["AK_20261213_0830_AKB24_PatruConexiuniOPriza"] = dict(
- hook=dict(pexels=3255274, x=0.5, start=3, ecran="O priză.\n*Câte conexiuni?*", voce="Ghicește câte conexiuni are o singură priză.", eticheta="ȘEDINȚĂ"),
+ hook=dict(pexels=3255274, x=0.5, start=3, ecran="O priză.\n*Câte conexiuni?*", voce="O singură priză. Câte conexiuni are?", eticheta="ȘEDINȚĂ"),
  sc=[(1, "Unu: telefonul,\n*wireless 15 W*", "Unu. Telefonul compatibil se încarcă wireless.", "1. Telefonul compatibil se încarcă wireless.", None),
      (2, "Doi: Schuko,\n*pentru laptop*", "Doi. Priza Schuko, pentru laptop.", "2. Priza Schuko, pentru laptop.", "16 A"),
-     (0, "Trei și patru:\n*USB-A + USB-C*", "Trei și patru. USB-A și USB-C, de douăzeci de wați.", "3 și 4. USB-A și USB-C, de 20 de wați.", None)],
+     (0, "Trei și patru:\n*USB-A + USB-C*", "Trei și patru. USB-A și USB-C, cu Power Delivery.", "3 și 4. USB-A și USB-C, cu Power Delivery.", None)],
  cta_sus="Priză retractabilă cu wireless", tiktok="Câte conexiuni ai ghicit? 🔌", hook_tip="ghiceste")
 TT["AA_20261213_1400_PlacaNumaraAparatele"] = dict(
  hook=dict(pexels=6813255, x=0.5, start=2, ecran="Ce nu vezi\n*în cutia asta?*", voce="Ce nu vezi în cutia asta? Patru coafuri.", eticheta="CADOU DE CRĂCIUN"),
  sc=[(1, "Drept, bucle,\n*creponat, valuri*", "Drept, bucle, creponat și valuri retro.", None, None),
-     (2, "Un singur\n*aparat*", "Toate dintr-un singur aparat, cu mecanismul de conversie.", None, "4 ÎN 1"),
-     (3, "12 trepte,\n*120–230 °C*", "Iar temperatura o alegi din douăsprezece trepte.", "Iar temperatura o alegi din 12 trepte.", None)],
+     (2, "Un singur\n*aparat*", "Toate dintr-un singur aparat.", None, "4 ÎN 1"),
+     (3, "12 trepte,\n*120–230 °C*", "Și are douăsprezece trepte de temperatură.", "Și are 12 trepte de temperatură.", None)],
  cta_sus="Placă și ondulator 4 în 1", tiktok="Drept sau bucle: ce i-ai alege tu? 🎄", hook_tip="ce_nu_vezi")
 TT["AK_20261213_1430_AKB25_TelefonPeBlatulDinBucatarie"] = dict(
  hook=dict(pexels=3444432, x=0.55, start=4, ecran="Telefonul pe blat.\n*Fără cablu?*", voce="Telefonul stă pe blat. Și nu vezi niciun cablu.", eticheta="BUCĂTĂRIE"),
