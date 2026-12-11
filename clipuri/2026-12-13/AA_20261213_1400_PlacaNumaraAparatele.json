@@ -67,8 +67,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Drept, bucle,\n*creponat, valuri*",
    "marime_ecran": 88,
-   "voce": "Unu, pentru drept. Doi, pentru bucle. Trei, creponat. Patru, valuri.",
-   "subtitlu": "1, pentru drept. 2, pentru bucle. 3, creponat. 4, valuri.",
+   "voce": "Unu, drept. Doi, bucle. Trei, creponat. Patru, valuri.",
+   "subtitlu": "1, drept. 2, bucle. 3, creponat. 4, valuri.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -82,8 +82,8 @@
    "culoare_eticheta": "albastru",
    "ecran": "Și dacă ar fi\n*unul singur?*",
    "marime_ecran": 90,
-   "voce": "Și dacă ar fi unul singur? Uite-l. Tub de treizeci și șase de milimetri, cu glazură ceramică.",
-   "subtitlu": "Și dacă ar fi unul singur? Uite-l. Tub de 36 mm, cu glazură ceramică.",
+   "voce": "Și dacă ar fi unul singur? Uite-l. Cu tub de treizeci și șase de milimetri.",
+   "subtitlu": "Și dacă ar fi unul singur? Uite-l. Cu tub de 36 mm.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -97,7 +97,7 @@
    "culoare_eticheta": "coral",
    "ecran": "Temperatura,\n*pe ecran*",
    "marime_ecran": 92,
-   "voce": "Temperatura o vezi pe ecran. Iar după o oră, se oprește singur.",
+   "voce": "Temperatura o vezi pe ecran.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -129,7 +129,7 @@
     560,
     900
    ],
-   "voce": "Trimite clipul cuiva care încă numără aparate în baie.",
+   "voce": "Trimite clipul cuiva care încă numără aparate.",
    "pauza": 0.15,
    "decor": "hartie"
   },
@@ -204,6 +204,6 @@
  "cadre_refolosite_motiv": "Fluxul de Crăciun (10.12): cadru din lista verificată în AGENT_ZILNIC (5745613 = cadou dat din mână în mână, lumini), potrivit pentru finalul „trimite cuiva”; nu e alt cadru verificat cu un cadou dăruit.",
  "voce_setari": {
   "elevenlabs_model": "eleven_multilingual_v2",
-  "viteza": 1.1
+  "viteza": 1.15
  }
 }
