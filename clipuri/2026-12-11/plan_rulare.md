@@ -49,3 +49,10 @@
 - ATOMKIT: rețele neschimbate (tiktok, facebook).
 - 12.12 complet pe ambele branduri (AA 09:00/14:00/19:00 principală + TikTok _TT + Pinterest la cadouri; AK 08:30/14:30/20:30 TikTok _TT + FB). 13.12 complet (inclusiv _TT).
 - Nimic de produs: producția pentru 14.12 începe la rulările din 13.12 (după AGENT_ZILNIC).
+
+## Rularea de 20:13 (11.12) — verificare + raportul de seară
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Eroare de publicare: 11.12 19:00 Atent Ales, placa 4 în 1 (462409356) — **Threads „Media container not created by unknown cause”** (FB/IG/YT reușite). Repostat doar pe Threads la 21:00, același media și text → 464314844.
+- 12.12 complet pe ambele branduri: AA 09:00 ATK16 (455227608 + TikTok _TT 463376365), 14:00 placa set (463152098 + TikTok _TT 463374716 + Pinterest 463152124), 19:00 styler (463142262 + TikTok _TT 463374749 + Pinterest 463142306); AK 08:30/14:30/20:30 TikTok _TT (463374703, 463374726, 463377644) + FB (458195707, 458195727, 458195742).
+- Nimic de produs (12.12 și 13.12 complete). Sold ElevenLabs estimat 44 658 (din soldul de pe 29.11 minus consum; verificarea reală dă 401), resetare 29.12.
+- Notificare trimisă lui Mădălin.
