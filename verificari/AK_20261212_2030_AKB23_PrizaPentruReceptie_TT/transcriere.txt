@@ -1,8 +1,8 @@
-[ 0.00- 2.88] Și sub biroul tău de la recepții arată așa?
-    Și(0.00,p=0.59) sub(0.52,p=0.97) biroul(0.74,p=0.81) tău(1.16,p=0.99) de(1.38,p=0.90) la(1.48,p=1.00) recepții(1.66,p=0.89) arată(2.12,p=0.93) așa?(2.44,p=0.99)
-[ 3.06- 6.30] Uite o priză care iese din blat, cu HDMI și rețea.
-    Uite(3.06,p=0.98) o(3.24,p=0.89) priză(3.42,p=0.98) care(3.66,p=0.98) iese(3.84,p=0.96) din(4.08,p=1.00) blat,(4.30,p=0.94) cu(4.82,p=1.00) HDMI(5.02,p=0.74) și(5.46,p=0.94) rețea.(5.70,p=0.88)
-[ 6.56- 9.52] Plus două prize Shuko, USB-A și USB-C.
-    Plus(6.56,p=0.98) două(6.70,p=0.90) prize(7.00,p=0.99) Shuko,(7.28,p=0.70) USB(8.06,p=0.84) -A(8.32,p=0.90) și(8.50,p=0.98) USB(8.60,p=1.00) -C.(9.06,p=1.00)
-[ 9.70-11.04] Iar peste prize stă un capac.
-    Iar(9.70,p=0.97) peste(9.90,p=1.00) prize(10.14,p=0.84) stă(10.48,p=0.98) un(10.56,p=0.99) capac.(10.78,p=0.88)
+[ 0.00- 1.96] Și sub biro-ul tău arată așa?
+    Și(0.00,p=0.51) sub(0.50,p=0.96) biro(0.74,p=0.49) -ul(0.92,p=0.94) tău(1.06,p=1.00) arată(1.20,p=0.95) așa?(1.50,p=0.99)
+[ 2.14- 5.36] Uite o priză care iese din blat, cu HDMI și rețea.
+    Uite(2.14,p=0.98) o(2.30,p=0.88) priză(2.48,p=0.98) care(2.72,p=0.97) iese(2.90,p=0.96) din(3.16,p=1.00) blat,(3.36,p=0.95) cu(3.88,p=0.99) HDMI(4.08,p=0.63) și(4.50,p=0.93) rețea.(4.78,p=0.88)
+[ 5.62- 8.64] Plus două prize Shuko, USB-A și USB-C.
+    Plus(5.62,p=0.97) două(5.78,p=0.94) prize(6.08,p=0.99) Shuko,(6.36,p=0.68) USB(7.12,p=0.86) -A(7.36,p=0.86) și(7.56,p=0.98) USB(7.68,p=1.00) -C.(8.06,p=0.99)
+[ 8.78-10.10] Iar peste prize stă un capac.
+    Iar(8.78,p=0.97) peste(8.98,p=1.00) prize(9.22,p=0.90) stă(9.54,p=0.98) un(9.66,p=0.99) capac.(9.86,p=0.87)

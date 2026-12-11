@@ -2,36 +2,30 @@
  "id": "AA_20261213_1400_PlacaNumaraAparatele",
  "voce_id": "uRxQlQMA1BPSSdj5gXIK",
  "voce_masculina": false,
- "potrivire": 0.931,
+ "potrivire": 0.909,
  "probleme": [
   {
-   "scris": "unu",
-   "auzit": "unul",
-   "secunda": 2.82,
-   "p_min": 0.5,
-   "blocheaza": true
+   "scris": "drept",
+   "auzit": "trept,",
+   "secunda": 3.18,
+   "p_min": 0.92,
+   "blocheaza": false
   },
   {
-   "scris": "uite",
-   "auzit": "uită",
-   "secunda": 11.36,
-   "p_min": 0.82,
+   "scris": "treizeci si sase",
+   "auzit": "36",
+   "secunda": 12.7,
+   "p_min": 0.84,
    "blocheaza": false
   },
   {
    "scris": "o vezi",
    "auzit": "ovesc",
-   "secunda": 15.7,
+   "secunda": 15.4,
    "p_min": 0.92,
    "blocheaza": false
   }
  ],
- "de_ascultat": [
-  {
-   "cuvant": "de",
-   "secunda": 14.06,
-   "p": 0.43
-  }
- ],
- "verdict": "respins"
+ "de_ascultat": [],
+ "verdict": "ok"
 }
