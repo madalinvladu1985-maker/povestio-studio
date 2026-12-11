@@ -66,7 +66,7 @@
   {
    "tip": "explica",
    "imagine": {
-    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_e14010e533228c55c7160fd264f5ed78.jpg?v=1795130220",
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
     "intreaga": true
    },
    "ecran": "Iese din blat\n*când ai nevoie*",
@@ -80,28 +80,28 @@
   {
    "tip": "explica",
    "imagine": {
-    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8e7e2c665c22735e01803199ad72e684.jpg?v=1795130220",
-    "intreaga": true
-   },
-   "ecran": "3 prize\n*+ 2 USB*",
-   "marime_ecran": 92,
-   "voce": "Trei prize și două porturi USB.",
-   "pauza": 0.1,
-   "culoare_eticheta": "albastru",
-   "subtitlu": "3 prize și 2 porturi USB.",
-   "decor": "hartie"
-  },
-  {
-   "tip": "explica",
-   "imagine": {
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0e3f3a300adc16d5578defdd2535bc8d.jpg?v=1795130220",
     "intreaga": true
    },
    "ecran": "Wireless\n*15 W*",
    "marime_ecran": 92,
-   "voce": "Sus, telefonul se încarcă wireless. Apoi coboară la loc.",
+   "voce": "Sus, telefonul se încarcă wireless.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219",
+    "intreaga": true
+   },
+   "ecran": "3 prize\n*+ 2 USB*",
+   "marime_ecran": 92,
+   "voce": "Are trei prize și două porturi USB. Apoi coboară la loc.",
    "pauza": 0.1,
    "culoare_eticheta": "coral",
+   "subtitlu": "Are 3 prize și 2 porturi USB. Apoi coboară la loc.",
    "decor": "hartie"
   },
   {

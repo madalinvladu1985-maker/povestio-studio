@@ -61,9 +61,10 @@ TT["AK_20261212_0830_AKB21_TreiIncaperiOPriza"] = dict(
  cta_sus="Priză încorporabilă cu wireless Qi", tiktok="Tu unde ai pune priza în bucătărie? 🔌", hook_tip="ghiceste")
 TT["AA_20261212_0900_ATK16_OneDisparelnBlat"] = dict(
  hook=dict(pexels=3773488, x=0.3, start=0, ecran="Vezi priza\n*de pe insulă?*", voce="Vezi priza de pe insula asta? Nici noi.", eticheta="BUCĂTĂRIE"),
- sc=[(1, "Iese din blat\n*când ai nevoie*", "Iese din blat doar când ai nevoie de ea.", None, "RETRACTABILĂ"),
-     (2, "3 prize\n*+ 2 USB*", "Trei prize și două porturi USB.", "3 prize și 2 porturi USB.", None),
-     (3, "Wireless\n*15 W*", "Sus, telefonul se încarcă wireless. Apoi coboară la loc.", None, None)],
+ # 11.12: pozele ONE albă de pe site arată „6 în 1”, touchscreen, USB-C, 115/250W și „mai modern-mai frumos” (≠ fișă) → doar pozele 0 și 5
+ sc=[("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219", "Iese din blat\n*când ai nevoie*", "Iese din blat doar când ai nevoie de ea.", None, "RETRACTABILĂ"),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_0e3f3a300adc16d5578defdd2535bc8d.jpg?v=1795130220", "Wireless\n*15 W*", "Sus, telefonul se încarcă wireless.", None, None),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_da76c84e99e41a0e858e19c1ebc0fb39.jpg?v=1795130219", "3 prize\n*+ 2 USB*", "Are trei prize și două porturi USB. Apoi coboară la loc.", "Are 3 prize și 2 porturi USB. Apoi coboară la loc.", None)],
  cta_sus="Priză retractabilă ATOMKIT One", tiktok="Ai văzut priza din primul cadru? 🔌", hook_tip="ce_nu_vezi")
 TT["AA_20261212_1400_PlacaCeNuVeziInPoza"] = dict(
  hook=dict(pexels=3402213, x=0.5, start=1, ecran="Numără ce e\n*în cadoul ei*", voce="Numără cu mine ce e în cadoul ei.", eticheta="CADOU DE CRĂCIUN"),
