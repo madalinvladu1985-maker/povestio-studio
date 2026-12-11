@@ -36,3 +36,10 @@
 - Cadre Pexels noi verificate: 3444432 (insulă de bucătărie goală, panoramare), 3444433 (chiuvetă/bucătărie), 3773488 (bucătărie, doar 3 cadre).
 - ATK13: pozele produsului W1 de pe site s-au schimbat (rem10-v3-*); clipul de bază ATK13 (IG/FB/YT 09:00) e randat cu pozele vechi.
 - Pentru 12.12: fiecare slot TikTok primește _TT la rulările următoare (AGENT_ZILNIC).
+
+## Rularea de 10:13 (11.12) — analiza zilnică
+- STOP.txt: nu există. Erori de publicare (10.12 18:00 → 11.12 10:30): niciuna pe 8391098 și 8595258. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Metrici înregistrate: `performanta/metrici/2026-12-11.json` (45 de măsurători: Atent Ales 08–10.12 pe TikTok/IG/FB; ATOMKIT AKB09–17 pe TikTok/FB). `studio.py analiza`: tot neconcludent; ținta 5 000: 0/6.
+- Primele cadouri din fluxul nou (10.12): placa set cadou 14:00 → FB 137, TikTok 61, IG 11 (skip 3 s 80 %) la ~20 h; stylerul 19:00 → FB 108, TikTok 72, IG 0 (statistica IG încă neactualizată) la ~15 h. Deocamdată în banda obișnuită (FB ~200–240 la maturitate).
+- **Anomalie Facebook confirmată (de raportat la 20:13):** Reels-urile de seară din 09.12 au rămas aproape la zero și la ~1,5 zile: Atent Ales 19:00 ATK09 = 4 viz., ATOMKIT 20:30 AKB14 = 6; în plus ATOMKIT 10.12 08:30 AKB15 = 4 viz. la 26 h (toate PUBLISHED). Clipurile vecine au 127–225. Posibil Reel nedistribuit / restricție Meta pe acele postări.
+- TikTok ATOMKIT: 567–683 la maturitate (For You 97–99 %, timp mediu 1–3 s, vizionări complete ~0,005 %); AKB17 266 la 14 h. TikTok Atent Ales: 61–82. Primele _TT (11.12 08:30/09:00) încă fără date → comparația _TT începe la analiza din 12.12.
