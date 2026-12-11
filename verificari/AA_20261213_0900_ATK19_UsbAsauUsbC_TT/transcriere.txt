@@ -1,14 +1,12 @@
-[ 0.00- 2.78] Vrei să știi ce mufă are încărcătorul tău?
-    Vrei(0.00,p=0.94) să(0.62,p=0.81) știi(0.84,p=0.96) ce(1.02,p=1.00) mufă(1.18,p=0.85) are(1.44,p=0.97) încărcătorul(1.60,p=0.99) tău?(2.34,p=0.99)
-[ 2.90- 4.78] Mică și ovală? E USB-C.
-    Mică(2.90,p=0.97) și(3.16,p=0.97) ovală?(3.32,p=0.98) E(3.90,p=0.96) USB(4.04,p=0.62) -C.(4.38,p=0.91)
-[ 5.04- 6.30] Aici are 20 de Watt.
-    Aici(5.04,p=0.98) are(5.20,p=0.99) 20(5.38,p=0.95) de(5.86,p=0.49) Watt.(6.06,p=0.41)
-[ 6.74- 8.30] Lată? E USB-A.
-    Lată?(6.74,p=0.97) E(7.46,p=0.99) USB(7.64,p=0.99) -A.(8.00,p=0.98)
-[ 8.48- 9.62] Și păsta îl ai aici.
-    Și(8.48,p=0.94) păsta(8.58,p=0.78) îl(8.82,p=0.84) ai(8.94,p=0.99) aici.(9.06,p=1.00)
-[ 9.88-11.36] Plus o priză cu împământare.
-    Plus(9.88,p=0.98) o(10.00,p=0.96) priză(10.20,p=0.98) cu(10.46,p=1.00) împământare.(10.62,p=0.96)
-[11.70-13.04] Pe birou sau pe noptieră.
-    Pe(11.70,p=0.99) birou(11.84,p=0.81) sau(12.18,p=0.99) pe(12.32,p=0.97) noptieră.(12.52,p=0.85)
+[ 0.00- 2.74] Vrei să știi ce mufă are încărcătorul tău?
+    Vrei(0.00,p=0.94) să(0.62,p=0.84) știi(0.84,p=0.96) ce(1.02,p=1.00) mufă(1.18,p=0.82) are(1.46,p=0.98) încărcătorul(1.58,p=0.99) tău?(2.34,p=0.99)
+[ 2.94- 4.64] Mică și ovală? E USB-C.
+    Mică(2.94,p=0.97) și(3.18,p=0.93) ovală?(3.34,p=0.97) E(3.84,p=0.79) USB(3.96,p=0.39) -C.(4.22,p=0.94)
+[ 4.86- 6.30] Aici cu încărcare rapidă.
+    Aici(4.86,p=0.85) cu(5.06,p=0.60) încărcare(5.24,p=1.00) rapidă.(5.66,p=0.99)
+[ 6.68- 9.38] Lată? E USB-A. Îl găsești chiar lângă.
+    Lată?(6.68,p=0.97) E(7.12,p=0.99) USB(7.26,p=0.99) -A.(7.62,p=0.99) Îl(8.06,p=0.98) găsești(8.22,p=0.99) chiar(8.54,p=1.00) lângă.(8.76,p=0.99)
+[ 9.60-11.10] Plus o priză cu împământare.
+    Plus(9.60,p=0.97) o(9.76,p=0.99) priză(9.96,p=0.98) cu(10.22,p=1.00) împământare.(10.38,p=0.94)
+[11.46-12.80] Pe birou sau pe noptieră.
+    Pe(11.46,p=0.98) birou(11.60,p=0.85) sau(11.94,p=0.98) pe(12.08,p=0.97) noptieră.(12.28,p=0.94)
