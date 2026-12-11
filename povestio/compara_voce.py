@@ -53,7 +53,8 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "ci": "qi", "chi": "qi", "cii": "qi",
          "suco": "schuko",
          "xa": "za",   # 07.12: „One ZA” transcris „One Xa” (v1 cu același text: „ZA”) — transcriere
-         "vati": "wati"}   # 07.12: „wați” se rostește „vați” (ortografie)   # 07.12: „Schuko” transcris „șuco”   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
+         "vati": "wati",
+         "aier": "aer", "aierul": "aerul"}   # 11.12: „aer” rostit cu glidă [a.jer], Whisper scrie „aier” (ortografie)   # 07.12: „wați” se rostește „vați” (ortografie)   # 07.12: „Schuko” transcris „șuco”   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
 
 
 def _cuvinte(text: str):

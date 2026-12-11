@@ -85,7 +85,7 @@ TT["AA_20261212_1900_StylerGhicestePeria"] = dict(
      (2, "3 trepte\n*de căldură*", "Și reglezi trei trepte de căldură.", "Și reglezi 3 trepte de căldură.", None)],
  cta_sus="Styler și uscător 7 în 1", tiktok="Unu sau trei aparate sub brad? 🎄", hook_tip="doi_intr_unul")
 TT["AK_20261212_2030_AKB23_PrizaPentruReceptie"] = dict(
- hook=dict(pexels=6804656, x=0.5, start=6, ecran="Cabluri\n*sub recepție?*", voce="Și sub biroul tău de la recepție arată așa?", eticheta="RECEPȚIE"),
+ hook=dict(pexels=6804656, x=0.5, start=6, ecran="Cabluri\n*sub recepție?*", voce="Și sub biroul tău arată așa?", eticheta="RECEPȚIE"),
  sc=[(1, "HDMI + rețea\n*în blat*", "Uite o priză care iese din blat. Cu HDMI și rețea.", None, "POP-UP"),
      (2, "2 Schuko,\n*USB-A + USB-C*", "Plus două prize Schuko, USB-A și USB-C.", "Plus 2 prize Schuko, USB-A și USB-C.", None),
      (3, "Capac\n*peste prize*", "Iar peste prize stă un capac.", None, None)],

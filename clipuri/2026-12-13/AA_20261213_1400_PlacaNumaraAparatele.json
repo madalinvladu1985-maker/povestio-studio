@@ -67,8 +67,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Drept, bucle,\n*creponat, valuri*",
    "marime_ecran": 88,
-   "voce": "Unu, drept. Doi, bucle. Trei, creponat. Patru, valuri.",
-   "subtitlu": "1, drept. 2, bucle. 3, creponat. 4, valuri.",
+   "voce": "Unul, drept. Doi, bucle. Trei, creponat. Patru, valuri.",
+   "subtitlu": "Unul, drept. 2, bucle. 3, creponat. 4, valuri.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -82,8 +82,8 @@
    "culoare_eticheta": "albastru",
    "ecran": "Și dacă ar fi\n*unul singur?*",
    "marime_ecran": 90,
-   "voce": "Și dacă ar fi unul singur? Uite-l. Cu tub de treizeci și șase de milimetri.",
-   "subtitlu": "Și dacă ar fi unul singur? Uite-l. Cu tub de 36 mm.",
+   "voce": "Și dacă ar fi unul singur? Iată-l. Cu tub de treizeci și șase de milimetri.",
+   "subtitlu": "Și dacă ar fi unul singur? Iată-l. Cu tub de 36 mm.",
    "pauza": 0.1,
    "decor": "hartie"
   },
