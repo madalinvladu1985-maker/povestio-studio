@@ -1,0 +1,168 @@
+{
+ "id": "AA_20261213_0900_ATK19_UsbAsauUsbC_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261213_0900_ATK19_UsbAsauUsbC",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-1-priza-usb-c-pd-20-w-si-usb-a-design-etans-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-atomkit-usb-c-20w-neagra-fundal-alb.webp?v=1796571609",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-atomkit-usb-c-20w-neagra-fundal-alb.webp?v=1796571609",
+  "fapte_din_fisa": [
+   "USB-A",
+   "USB-C",
+   "USB-C PD 20 W"
+  ]
+ },
+ "cta": {
+  "sus": "Priză încastrabilă cu USB-C PD",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-13",
+  "ora": "09:00"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 10567193,
+    "x": 0.45,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BIROU",
+   "culoare_eticheta": "coral",
+   "ecran": "Mufă mică\n*sau mufă lată?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Vrei să știi ce mufă are încărcătorul tău?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-detaliu-porturi.webp?v=1796571609",
+    "intreaga": true
+   },
+   "ecran": "USB-C PD\n*20 W*",
+   "marime_ecran": 92,
+   "voce": "Mică și ovală? E USB-C. Aici are douăzeci de wați.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "Mică și ovală? E USB-C. Aici are 20 de wați.",
+   "eticheta": "USB-C",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-incarcare-telefon-birou.webp?v=1796571609",
+    "intreaga": true
+   },
+   "ecran": "Lată?\n*E USB-A*",
+   "marime_ecran": 92,
+   "voce": "Lată? E USB-A. Și pe ăsta îl ai aici.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "eticheta": "USB-A",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-noptiera.webp?v=1796571609",
+    "intreaga": true
+   },
+   "ecran": "+ o priză\n*cu împământare*",
+   "marime_ecran": 92,
+   "voce": "Plus o priză cu împământare. Pe birou sau pe noptieră.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză încastrabilă cu USB-C PD",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "USB-A",
+     "USB-C",
+     "USB-C PD 20 W"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei_sa_stii",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria sau biroul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261213_0900_ATK19_UsbAsauUsbC",
+  "registru": "campanie_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Mică sau lată: ce mufă are încărcătorul tău? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #usbc #sfaturi #birou"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "USB-A sau USB-C pe o priză?",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261213_0900_ATK19_UsbAsauUsbC",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

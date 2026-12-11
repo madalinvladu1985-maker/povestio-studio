@@ -92,6 +92,13 @@ TT["AK_20261212_2030_AKB23_PrizaPentruReceptie"] = dict(
  cta_sus="Priză pop-up cu HDMI și rețea", tiktok="Cum arată cablurile sub biroul vostru? 🔌", hook_tip="ce_nu_vezi")
 
 # 13.12 (rularea 10:13 din 11.12)
+TT["AA_20261213_0900_ATK19_UsbAsauUsbC"] = dict(
+ hook=dict(pexels=10567193, x=0.45, start=1, ecran="Mufă mică\n*sau mufă lată?*", voce="Vrei să știi ce mufă are încărcătorul tău?", eticheta="BIROU"),
+ # 11.12: pozele de pe site s-au schimbat (mv73-*); fără poza 5 (cote/decupaj, nu sunt în fișă); forma modulului nu se menționează (fișa spune „rotund”, pozele arată o cutie cu clapetă)
+ sc=[("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-detaliu-porturi.webp?v=1796571609", "USB-C PD\n*20 W*", "Mică și ovală? E USB-C. Aici are douăzeci de wați.", "Mică și ovală? E USB-C. Aici are 20 de wați.", "USB-C"),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-incarcare-telefon-birou.webp?v=1796571609", "Lată?\n*E USB-A*", "Lată? E USB-A. Și pe ăsta îl ai aici.", None, "USB-A"),
+     ("https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-noptiera.webp?v=1796571609", "+ o priză\n*cu împământare*", "Plus o priză cu împământare. Pe birou sau pe noptieră.", None, None)],
+ cta_sus="Priză încastrabilă cu USB-C PD", tiktok="Mică sau lată: ce mufă are încărcătorul tău? 🔌", hook_tip="vrei_sa_stii")
 TT["AK_20261213_0830_AKB24_PatruConexiuniOPriza"] = dict(
  hook=dict(pexels=3255274, x=0.5, start=3, ecran="O priză.\n*Câte conexiuni?*", voce="Ghicește câte conexiuni are o singură priză.", eticheta="ȘEDINȚĂ"),
  sc=[(1, "Unu: telefonul,\n*wireless 15 W*", "Unu. Telefonul compatibil se încarcă wireless.", "1. Telefonul compatibil se încarcă wireless.", None),
