@@ -51,3 +51,10 @@
 - **Test TikTok scurt (_TT), primele date (11.12, 15–24 h):** ATOMKIT _TT 622 / 649 / 325 (la 15 h) vs clipurile de bază 569–684; timp mediu 2–3 s (bază 1–2 s); vizionări complete 0,009–0,02 % (bază 0,003–0,016 %); For You 99–100 %. Atent Ales _TT 61 / 72 / 63 vs bază 62–85. Deocamdată fără creștere de vizualizări, doar timp mediu puțin mai bun pe ATOMKIT; testul continuă până pe 17.12.
 - Cadouri 11.12 pe Facebook: peria rotativă 191, placa 4 în 1 201 la ~17–22 h (peste cadourile din 10.12: 114/141). Instagram rămâne foarte slab (1–12 viz., skip 3 s 67–100 %).
 - **Anomalie Facebook, încă un caz:** Atent Ales 11.12 09:00 (ATK13, priza wireless compactă) = 2 viz. la 27 h, PUBLISHED. Lista: ATK09 (09.12 19:00) 5, AKB14 (09.12 20:30) 6, AKB15 (10.12 08:30) 4, ATK13 (11.12 09:00) 2. De raportat la 20:13.
+
+## Rularea de 15:13 (12.12) — doar verificare
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Publicate azi fără erori: AA 09:00 (ATK16 IG/FB/YT + TikTok _TT), 14:00 placa set (IG/FB/YT/Threads, TikTok _TT, Pinterest); AK 08:30 și 14:30 (TikTok _TT + FB). Pending corect: AA 19:00 (principala, TikTok _TT, Pinterest), AK 20:30 (TikTok _TT + FB).
+- 13.12 complet pe ambele branduri (AA 09:00/14:00/19:00, AK 08:30/14:30/20:30, toate TikTok-urile cu _TT).
+- **A treia încercare Threads pentru placa 4 în 1 (464585275, 11:00) a căzut din nou** — „Media container not created by unknown cause”. Nu mai repostez; de raportat la 20:13.
+- Nimic de produs: producția pentru 14.12 începe la rulările din 13.12.
