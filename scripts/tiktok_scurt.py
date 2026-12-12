@@ -130,6 +130,21 @@ TT["AK_20261213_2030_AKB26_PrizeleSubCapacDupaProgram"] = dict(
      (0, "Seara,\n*capacul jos*", "Seara, capacul coboară. Și masa arată din nou ordonată.", None, "CAPAC")],
  cta_sus="Priză de blat cu capac", tiktok="Cum arată masa ta după program? 🔌", hook_tip="doi_intr_unul")
 
+# 14.12 (rularea 00:13 din 13.12) — programul nou: Atent Ales 08:00 priză + 17:53 cadou, ambele cu TikTok
+TT["AA_20261214_0800_PrizaButonulNuEDecor"] = dict(
+ hook=dict(pexels=3444432, x=0.55, start=2, ecran="Câte aparate\n*oprești cu un buton?*", voce="Câte aparate oprești cu un singur buton?", eticheta="BUCĂTĂRIE"),
+ sc=[(1, "2 Schuko\n*+ 3 USB*", "Pe priza asta, cinci. Două prize și trei porturi USB.", "Pe priza asta, 5. 2 prize și 3 porturi USB.", None),
+     (3, "Încastrată\n*în blat*", "Stă încastrată în blat. Pe insulă sau pe birou.", None, None),
+     (0, "O apăsare,\n*alimentarea oprită*", "O apăsare pe buton și alimentarea se oprește.", None, "ON/OFF")],
+ cta_sus="Priză de blat cu buton ON/OFF", tiktok="Tu câte ștechere scoți seara din priză? 🔌", hook_tip="numara_cu_mine")
+TT["AA_20261214_1753_OndulatorDeCeTreiTuburi"] = dict(
+ hook=dict(pexels=3402213, x=0.5, start=1, ecran="Ghicește la ce\n*folosesc trei tuburi*", voce="Ghicește la ce folosesc trei tuburi.", eticheta="CADOU DE CRĂCIUN"),
+ # pozele bune ale ondulatorului triplu sunt doar 0 și 4 (în clipul de bază: indicii 0 și 1)
+ sc=[(0, "Valuri ample,\n*o șuviță mare*", "La valuri ample. Prind o șuviță mare, deodată.", None, "3 × 25 MM"),
+     (1, "5 trepte\n*pe ecran*", "Temperatura se alege pe ecran, din cinci trepte.", "Temperatura se alege pe ecran, din 5 trepte.", None),
+     (0, "Husă roz\n*în cutie*", "Și în cutie vine cu o husă roz.", None, None)],
+ cta_sus="Ondulator triplu", tiktok="Ai ghicit pentru ce sunt cele trei tuburi? 🎄", hook_tip="ghiceste")
+
 
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
