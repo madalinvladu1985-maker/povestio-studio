@@ -1,0 +1,20 @@
+[ 0.00- 2.08] Vrei să știi de ce are trei tuburi?
+    Vrei(0.00,p=0.90) să(0.58,p=0.93) știi(0.82,p=0.95) de(0.94,p=0.98) ce(1.10,p=1.00) are(1.18,p=0.98) trei(1.36,p=0.77) tuburi?(1.70,p=1.00)
+[ 2.58- 3.42] Ascultă-mă!
+    Ascultă(2.58,p=0.88) -mă!(3.18,p=0.99)
+[ 3.74- 6.80] Ea vrea valuri mari și lejere, ca în vacanță.
+    Ea(3.74,p=0.92) vrea(3.92,p=0.98) valuri(4.06,p=0.96) mari(4.48,p=1.00) și(4.72,p=0.97) lejere,(5.06,p=0.95) ca(5.70,p=0.97) în(5.86,p=0.82) vacanță.(5.98,p=0.98)
+[ 7.04- 8.74] Temperatura și o alege pe ecran.
+    Temperatura(7.04,p=0.97) și(7.56,p=0.99) o(7.70,p=0.64) alege(7.84,p=0.82) pe(8.08,p=1.00) ecran.(8.30,p=0.89)
+[ 9.04-11.34] Cinci trepte și cele trei tuburi...
+    Cinci(9.04,p=0.82) trepte(9.36,p=0.99) și(9.82,p=0.55) cele(9.98,p=0.99) trei(10.22,p=0.98) tuburi...(10.58,p=0.79)
+[11.34-12.10] Crede-mă!
+    Crede(11.34,p=0.88) -mă!(11.80,p=1.00)
+[12.20-16.32] Trei tuburi de 20 și cinci de milimetri printr-o șuviță mare, deodată.
+    Trei(12.20,p=0.95) tuburi(12.44,p=1.00) de(12.70,p=0.99) 20(12.88,p=0.87) și(13.24,p=0.89) cinci(13.50,p=0.80) de(13.82,p=1.00) milimetri(14.02,p=0.87) printr(14.44,p=0.20) -o(14.74,p=0.75) șuviță(14.82,p=0.91) mare,(15.20,p=1.00) deodată.(15.66,p=0.98)
+[16.64-18.34] În cutie are și-o husă roz.
+    În(16.64,p=1.00) cutie(16.86,p=0.95) are(17.34,p=0.61) și(17.52,p=0.99) -o(17.66,p=0.69) husă(17.78,p=0.94) roz.(18.08,p=0.98)
+[18.78-19.98] Tu doar îl pui sub brad.
+    Tu(18.78,p=0.98) doar(18.88,p=1.00) îl(19.08,p=0.98) pui(19.24,p=0.99) sub(19.32,p=0.97) brad.(19.58,p=0.92)
+[20.52-23.76] Alege undulatorul triplu pe atent ales.ro.
+    Alege(20.52,p=0.67) undulatorul(20.82,p=0.79) triplu(21.52,p=0.96) pe(21.86,p=0.93) atent(21.98,p=0.82) ales(22.46,p=0.81) .ro.(23.02,p=0.56)
