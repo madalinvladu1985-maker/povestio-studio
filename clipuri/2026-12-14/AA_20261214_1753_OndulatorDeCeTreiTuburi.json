@@ -1,0 +1,234 @@
+{
+ "id": "AA_20261214_1753_OndulatorDeCeTreiTuburi",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "întrebare→răspuns: de ce are trei tuburi? (3 tuburi de 25 mm prind o porțiune mare din șuviță deodată, pentru valuri ample); temperatura pe ecran în 5 trepte; husa roz din cutie; final sub brad",
+ "stare_emotionala": "confidență caldă, apoi liniștea de sub brad",
+ "produs": {
+  "handle": "ondulator-triplu-profesional-bucle-lejere-tip-mermaid",
+  "url": "https://atentales.ro/products/ondulator-triplu-profesional-bucle-lejere-tip-mermaid",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+  "fapte_din_fisa": [
+   "3 tuburi de 25 mm care modelează simultan o porțiune mai mare din șuviță, pentru valuri ample (beach waves / mermaid)",
+   "afișaj digital LED, 5 trepte de temperatură (130–210 °C)",
+   "tuburi din aluminiu cu înveliș ceramic, încălzire PTC",
+   "cablu de 1,8 m rotativ la 360°, oprire automată după 60 de minute",
+   "în pachet: husă roz de depozitare și cutie de prezentare; roz pudrat cu detalii auriu-șampanie"
+  ]
+ },
+ "cta": {
+  "sus": "Ondulator triplu",
+  "categorie": "Aparate de coafat",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/aparate-coafat"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "17:53"
+ },
+ "tinta_caractere_voce": 330,
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+    "intreaga": true
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "De ce are\n*trei tuburi?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    760
+   ],
+   "voce": "Vrei să știi de ce are trei tuburi?",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 5765774,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.1
+    ]
+   },
+   "eticheta": "ASCULTĂ-MĂ",
+   "culoare_eticheta": "teal",
+   "ecran": "ea vrea valuri\n*mari și lejere*",
+   "marime_ecran": 92,
+   "voce": "Ascultă-mă. Ea vrea valuri mari și lejere. Ca în vacanță.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-5.webp?v=1794145785",
+    "intreaga": true
+   },
+   "eticheta": "5 TREPTE",
+   "culoare_eticheta": "albastru",
+   "ecran": "temperatura,\n*pe ecran*",
+   "marime_ecran": 92,
+   "voce": "Temperatura și-o alege pe ecran. Cinci trepte. Și cele trei tuburi?",
+   "subtitlu": "Temperatura și-o alege pe ecran. 5 trepte. Și cele 3 tuburi?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 34848391,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.62,
+     1.1
+    ]
+   },
+   "eticheta": "3 × 25 MM",
+   "culoare_eticheta": "coral",
+   "ecran": "o șuviță mare,\n*deodată*",
+   "marime_ecran": 92,
+   "voce": "Crede-mă. Trei tuburi de douăzeci și cinci de milimetri prind o șuviță mare, deodată.",
+   "subtitlu": "Crede-mă. 3 tuburi de 25 mm prind o șuviță mare, deodată.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6235606,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.57,
+     1.1
+    ]
+   },
+   "eticheta": "SUB BRAD",
+   "culoare_eticheta": "teal",
+   "ecran": "cu husă roz,\n*gata de pus sub brad*",
+   "marime_ecran": 88,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "În cutie are și o husă roz. Tu doar îl pui sub brad.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Trei tuburi,\n*valuri ample.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Ondulator triplu",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege ondulatorul triplu pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "3 tuburi de 25 mm",
+     "5 trepte, ecran LED",
+     "husă roz inclusă"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege ondulatorul triplu pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "vrei_sa_stii",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "aparate-coafat",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "prietena sau sora care îi caută un cadou de Crăciun celei care vrea valuri lejere",
+  "unghi": "întrebare→răspuns: de ce are trei tuburi? (3 tuburi de 25 mm prind o porțiune mare din șuviță deodată, pentru valuri ample); temperatura pe ecran în 5 trepte; husa roz din cutie; final sub brad",
+  "registru": "prietena"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Tu știai de ce are trei tuburi? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #ondulator #craciun2026 #atentales"
+  },
+  "instagram": {
+   "text": "ascultă-mă 👀 dacă ea vrea valuri mari și lejere, uite de ce contează cele trei tuburi: fiecare are 25 mm și împreună prind o porțiune mare din șuviță, deodată. temperatura și-o alege pe ecran, în 5 trepte, iar în cutie vine și o husă roz.\nAlege ondulatorul triplu pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #ondulator #craciun2026 #atentales"
+  },
+  "facebook": {
+   "text": "Întrebare: de ce are ondulatorul ăsta trei tuburi? 🎄\nRăspuns: cele 3 tuburi de 25 mm modelează simultan o porțiune mai mare din șuviță, pentru valuri ample, de tip beach waves.\nÎn plus: afișaj LED cu 5 trepte de temperatură (130–210 °C), tuburi cu înveliș ceramic, cablu rotativ de 1,8 m și oprire automată după 60 de minute. În cutie: husă roz de depozitare.\nUn cadou de Crăciun pentru ea, gata de pus sub brad.\nAlege ondulatorul triplu pe AtentAles.ro: https://atentales.ro/products/ondulator-triplu-profesional-bucle-lejere-tip-mermaid?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261214_1753_OndulatorDeCeTreiTuburi\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #ondulator #craciun2026 #atentales"
+  },
+  "threads": {
+   "text": "Între noi: voi ați ști să-i alegeți un aparat de păr cadou? Eu am aflat azi de ce unele ondulatoare au trei tuburi. 🎄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce are trei tuburi? Ondulator triplu pentru valuri ample, cadou de Crăciun pentru ea",
+   "descriere": "De ce are trei tuburi? Ondulator triplu cu 3 tuburi de 25 mm pentru valuri ample (beach waves / mermaid), afișaj digital LED cu 5 trepte de temperatură (130–210 °C), tuburi din aluminiu cu înveliș ceramic, încălzire PTC, cablu rotativ de 1,8 m, oprire automată după 60 de minute. În pachet: husă roz de depozitare și cutie de prezentare. Un cadou de Crăciun pentru ea. Alege ondulatorul triplu pe AtentAles.ro: https://atentales.ro/products/ondulator-triplu-profesional-bucle-lejere-tip-mermaid?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261214_1753_OndulatorDeCeTreiTuburi\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎄 Ondulator triplu: 3 tuburi de 25 mm pentru valuri ample, afișaj LED cu 5 trepte, husă roz și cutie de prezentare. Alege ondulatorul triplu pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/ondulator-triplu-profesional-bucle-lejere-tip-mermaid?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261214_1753_OndulatorDeCeTreiTuburi"
+  },
+  "first_comment": "Etichetează prietena care caută cadoul ăsta 🎄"
+ },
+ "titlu_scurt": "De ce are trei tuburi?",
+ "cadre_refolosite_motiv": "Fluxul de Crăciun (10.12): cadre din lista verificată în AGENT_ZILNIC (5765774 = cutie cu panglică, 34848391 = brad cu cadouri, 6235606 = cadou pus sub brad), potrivite pentru finalul „sub brad”; nu există alte cadre de Crăciun verificate.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
