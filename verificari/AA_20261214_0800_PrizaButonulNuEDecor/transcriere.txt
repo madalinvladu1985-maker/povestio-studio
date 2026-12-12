@@ -1,20 +1,22 @@
 [ 0.00- 2.74] Butonul ăsta mic nu e de decor. Ce face?
-    Butonul(0.00,p=0.84) ăsta(0.74,p=0.91) mic(1.04,p=0.98) nu(1.22,p=0.98) e(1.46,p=0.91) de(1.60,p=1.00) decor.(1.86,p=0.99) Ce(2.32,p=0.99) face?(2.46,p=0.99)
-[ 3.24- 4.84] Întâi, ce e în jurul lui?
-    Întâi,(3.24,p=0.95) ce(3.90,p=0.99) e(4.02,p=0.73) în(4.16,p=0.98) jurul(4.30,p=0.99) lui?(4.60,p=0.99)
-[ 5.14- 8.64] Două prise Shuko și trei porturi USB pe același panou.
-    Două(5.14,p=0.88) prise(5.40,p=0.69) Shuko(5.68,p=0.74) și(6.02,p=0.95) trei(6.30,p=0.91) porturi(6.58,p=0.99) USB(6.90,p=0.99) pe(7.30,p=0.82) același(7.78,p=0.98) panou.(8.22,p=0.97)
-[ 8.92-10.88] Laptopul și monitorul pe prize.
-    Laptopul(8.92,p=0.98) și(9.46,p=0.99) monitorul(9.62,p=1.00) pe(10.22,p=0.96) prize.(10.46,p=0.91)
-[11.08-12.82] Telefonul pe USB-C.
-    Telefonul(11.08,p=0.99) pe(11.64,p=1.00) USB(11.86,p=0.97) -C.(12.44,p=0.87)
-[13.04-13.84] Iar butonul?
-    Iar(13.04,p=0.99) butonul?(13.26,p=0.96)
-[14.16-15.92] E ca întrerupătorul de la lumină.
-    E(14.16,p=0.94) ca(14.34,p=1.00) întrerupătorul(14.56,p=0.87) de(15.30,p=1.00) la(15.42,p=1.00) lumină.(15.56,p=0.97)
-[16.18-18.28] O apăsare și alimentarea se oprește.
-    O(16.18,p=0.99) apăsare(16.34,p=1.00) și(16.80,p=0.99) alimentarea(16.96,p=0.99) se(17.54,p=0.99) oprește.(17.74,p=0.98)
-[18.56-23.00] Doza de încastrare vine în cutie pentru montaj chemiu în electrician autorizat.
-    Doza(18.56,p=0.97) de(18.88,p=1.00) încastrare(19.06,p=0.86) vine(19.56,p=0.99) în(19.76,p=0.99) cutie(19.96,p=0.97) pentru(20.32,p=0.96) montaj(20.60,p=0.99) chemiu(21.08,p=0.66) în(21.40,p=0.74) electrician(21.54,p=0.95) autorizat.(22.12,p=0.99)
-[23.38-26.26] Alege priza cu buton pe atentales.ro
-    Alege(23.38,p=0.82) priza(23.72,p=0.98) cu(24.02,p=1.00) buton(24.22,p=0.99) pe(24.54,p=0.99) atentales(24.88,p=0.64) .ro(25.56,p=0.95)
+    Butonul(0.00,p=0.85) ăsta(0.74,p=0.92) mic(1.04,p=0.98) nu(1.22,p=0.97) e(1.46,p=0.94) de(1.60,p=1.00) decor.(1.84,p=0.99) Ce(2.32,p=0.99) face?(2.46,p=0.99)
+[ 3.24- 4.90] Întâi, ce e în jurul lui?
+    Întâi,(3.24,p=0.95) ce(3.92,p=0.97) e(4.00,p=0.73) în(4.16,p=0.99) jurul(4.34,p=0.99) lui?(4.64,p=0.99)
+[ 5.10- 8.72] 3 porturi USB și 2 prize Shuko, pe același panou.
+    3(5.10,p=0.63) porturi(5.30,p=0.99) USB(5.74,p=0.98) și(6.10,p=0.96) 2(6.36,p=0.77) prize(6.66,p=0.94) Shuko,(6.96,p=0.76) pe(7.56,p=0.99) același(7.82,p=0.98) panou.(8.28,p=0.98)
+[ 8.96-10.92] Laptopul și monitorul pe prize.
+    Laptopul(8.96,p=0.98) și(9.50,p=0.98) monitorul(9.66,p=1.00) pe(10.26,p=0.79) prize.(10.50,p=0.98)
+[11.14-12.90] Telefonul pe USB-C.
+    Telefonul(11.14,p=0.99) pe(11.68,p=1.00) USB(11.90,p=0.97) -C.(12.48,p=0.89)
+[13.14-13.90] Iar butonul?
+    Iar(13.14,p=0.99) butonul?(13.30,p=0.96)
+[14.20-16.00] E ca între rupătorul de la lumină.
+    E(14.20,p=0.95) ca(14.36,p=1.00) între(14.62,p=0.80) rupătorul(14.80,p=0.89) de(15.36,p=1.00) la(15.46,p=1.00) lumină.(15.60,p=0.97)
+[16.24-18.28] O apăsare și alimentarea se oprește.
+    O(16.24,p=0.99) apăsare(16.38,p=1.00) și(16.84,p=0.99) alimentarea(17.00,p=0.99) se(17.58,p=0.99) oprește.(17.80,p=0.98)
+[18.62-20.28] Doza de încastrare vine în cutie.
+    Doza(18.62,p=0.97) de(18.90,p=1.00) încastrare(19.08,p=0.88) vine(19.58,p=0.98) în(19.78,p=1.00) cutie.(19.98,p=0.97)
+[20.42-22.98] Montajul îl face un electrician autorizat.
+    Montajul(20.42,p=1.00) îl(20.98,p=0.99) face(21.18,p=0.99) un(21.36,p=0.99) electrician(21.56,p=0.96) autorizat.(22.14,p=1.00)
+[23.42-26.30] Alege priza cu buton pe atentales.ro
+    Alege(23.42,p=0.82) priza(23.76,p=0.99) cu(24.06,p=1.00) buton(24.26,p=0.99) pe(24.58,p=0.98) atentales(24.92,p=0.62) .ro(25.60,p=0.95)
