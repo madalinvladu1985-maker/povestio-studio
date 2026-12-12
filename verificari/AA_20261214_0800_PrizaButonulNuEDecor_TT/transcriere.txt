@@ -1,0 +1,4 @@
+[ 0.00- 9.68] Câte aparate oprești cu un singur buton, pe priza asta 5, 2 prize și 3 porturi USB, stă încastrată în blat, pe insulă sau pe birou.
+    Câte(0.00,p=0.89) aparate(0.66,p=0.95) oprești(1.08,p=0.96) cu(1.48,p=1.00) un(1.70,p=1.00) singur(1.88,p=0.99) buton,(2.22,p=0.96) pe(3.10,p=0.98) priza(3.24,p=0.98) asta(3.52,p=0.99) 5,(3.78,p=0.85) 2(4.62,p=0.71) prize(4.82,p=0.94) și(5.16,p=0.96) 3(5.38,p=0.99) porturi(5.62,p=0.99) USB,(6.02,p=0.99) stă(6.88,p=0.99) încastrată(7.02,p=0.90) în(7.60,p=0.99) blat,(7.74,p=0.96) pe(8.26,p=1.00) insulă(8.42,p=0.98) sau(8.90,p=0.98) pe(9.08,p=1.00) birou.(9.32,p=0.96)
+[ 9.98-12.56] O apăsare pe buton și alimentarea se oprește.
+    O(9.98,p=0.98) apăsare(10.14,p=1.00) pe(10.60,p=1.00) buton(10.74,p=0.98) și(11.12,p=0.99) alimentarea(11.28,p=0.99) se(11.86,p=0.99) oprește.(12.08,p=0.99)
