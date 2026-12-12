@@ -2,23 +2,8 @@
  "id": "AA_20261214_1753_OndulatorDeCeTreiTuburi",
  "voce_id": "3z9q8Y7plHbvhDZehEII",
  "voce_masculina": false,
- "potrivire": 0.947,
- "probleme": [
-  {
-   "scris": "prind",
-   "auzit": "printr",
-   "secunda": 14.44,
-   "p_min": 0.2,
-   "blocheaza": true
-  },
-  {
-   "scris": "ondulatorul",
-   "auzit": "undulatorul",
-   "secunda": 20.82,
-   "p_min": 0.79,
-   "blocheaza": false
-  }
- ],
+ "potrivire": 0.977,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }
