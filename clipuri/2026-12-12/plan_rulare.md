@@ -38,3 +38,8 @@
 - 12.12 și 13.12 complete pe ambele branduri (AA 09:00 ATK + TikTok _TT, 14:00/19:00 cadouri principală + TikTok _TT + Pinterest; AK 08:30/14:30/20:30 TikTok _TT + FB).
 - Eroare: și repostarea Threads din 11.12 21:00 (464314844, placa 4 în 1) a căzut — „Media container not created by unknown cause” (a doua oară, același fișier Metricool). Încercarea a 3-a: doar Threads, 12.12 11:00, media încărcată din nou din release (MP4 GitHub `?v=1`) → 464585275. Dacă și asta cade, nu mai repostez; de raportat la 20:13.
 - Nimic de produs: producția pentru 14.12 începe la rulările din 13.12.
+
+## Rularea de 05:13 (12.12) — doar verificare
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- 12.12 și 13.12 complete pe ambele branduri; nicio eroare nouă de publicare (doar cele două Threads deja știute ale plăcii 4 în 1; repostarea 464585275 e programată azi la 11:00).
+- Nimic de produs: mâine (13.12) e complet; producția pentru 14.12 începe la rulările din 13.12.
