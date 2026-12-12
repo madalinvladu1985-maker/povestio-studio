@@ -1,0 +1,165 @@
+{
+ "id": "AA_20261214_1753_OndulatorDeCeTreiTuburi_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261214_1753_OndulatorDeCeTreiTuburi",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "ondulator-triplu-profesional-bucle-lejere-tip-mermaid",
+  "url": "https://atentales.ro/products/ondulator-triplu-profesional-bucle-lejere-tip-mermaid",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+  "fapte_din_fisa": [
+   "3 tuburi de 25 mm care modelează simultan o porțiune mai mare din șuviță, pentru valuri ample (beach waves / mermaid)",
+   "afișaj digital LED, 5 trepte de temperatură (130–210 °C)",
+   "tuburi din aluminiu cu înveliș ceramic, încălzire PTC",
+   "cablu de 1,8 m rotativ la 360°, oprire automată după 60 de minute",
+   "în pachet: husă roz de depozitare și cutie de prezentare; roz pudrat cu detalii auriu-șampanie"
+  ]
+ },
+ "cta": {
+  "sus": "Ondulator triplu",
+  "categorie": "Aparate de coafat",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/aparate-coafat"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "17:53"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3402213,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Ghicește la ce\n*folosesc trei tuburi*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Ghicește la ce folosesc trei tuburi.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+    "intreaga": true
+   },
+   "ecran": "Valuri ample,\n*o șuviță mare*",
+   "marime_ecran": 92,
+   "voce": "La valuri ample. Prind o șuviță mare, deodată.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "eticheta": "3 × 25 MM",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-5.webp?v=1794145785",
+    "intreaga": true
+   },
+   "ecran": "5 trepte\n*pe ecran*",
+   "marime_ecran": 92,
+   "voce": "Temperatura se alege pe ecran, din cinci trepte.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "Temperatura se alege pe ecran, din 5 trepte.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-ondulator-triplu-profesional-vlateo-bucle-lejere-t-1.webp?v=1794145785",
+    "intreaga": true
+   },
+   "ecran": "Husă roz\n*în cutie*",
+   "marime_ecran": 92,
+   "voce": "Și în cutie vine cu o husă roz.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege ondulatorul triplu\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Ondulator triplu",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 tuburi de 25 mm",
+     "5 trepte, ecran LED",
+     "husă roz inclusă"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ghiceste",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "aparate-coafat",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "prietena sau sora care îi caută un cadou de Crăciun celei care vrea valuri lejere",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261214_1753_OndulatorDeCeTreiTuburi",
+  "registru": "prietena"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ai ghicit pentru ce sunt cele trei tuburi? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #ondulator #craciun2026 #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "De ce are trei tuburi?",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261214_1753_OndulatorDeCeTreiTuburi",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
