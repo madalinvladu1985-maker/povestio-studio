@@ -1,0 +1,4 @@
+[ 0.00- 6.60] Chicește la ce folosesc trei tuburi, la valuri ample, modelează o șuviță mare, deodată.
+    Chicește(0.00,p=0.81) la(0.86,p=0.99) ce(1.04,p=1.00) folosesc(1.16,p=0.96) trei(1.74,p=0.65) tuburi,(2.08,p=0.99) la(2.92,p=0.99) valuri(3.10,p=0.94) ample,(3.54,p=0.72) modelează(4.08,p=0.98) o(4.56,p=0.98) șuviță(4.68,p=0.94) mare,(5.12,p=1.00) deodată.(5.66,p=0.98)
+[ 6.76-11.68] Temperatura se alege pe ecran, din 5 drepte, și în cutie vine cu o husă roz.
+    Temperatura(6.76,p=0.96) se(7.28,p=0.99) alege(7.54,p=0.90) pe(7.80,p=1.00) ecran,(8.04,p=0.91) din(8.66,p=1.00) 5(8.80,p=0.69) drepte,(9.14,p=0.95) și(10.10,p=0.97) în(10.20,p=0.71) cutie(10.34,p=0.96) vine(10.60,p=0.97) cu(10.82,p=0.99) o(11.02,p=0.99) husă(11.12,p=0.90) roz.(11.40,p=0.97)

@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261214_1753_OndulatorDeCeTreiTuburi_TT",
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "voce_masculina": false,
+ "potrivire": 0.933,
+ "probleme": [
+  {
+   "scris": "ghiceste",
+   "auzit": "Chicește",
+   "secunda": 0.0,
+   "p_min": 0.81,
+   "blocheaza": false
+  },
+  {
+   "scris": "trepte",
+   "auzit": "drepte,",
+   "secunda": 9.14,
+   "p_min": 0.95,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "ok"
+}
