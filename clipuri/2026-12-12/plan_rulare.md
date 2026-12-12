@@ -58,3 +58,10 @@
 - 13.12 complet pe ambele branduri (AA 09:00/14:00/19:00, AK 08:30/14:30/20:30, toate TikTok-urile cu _TT).
 - **A treia încercare Threads pentru placa 4 în 1 (464585275, 11:00) a căzut din nou** — „Media container not created by unknown cause”. Nu mai repostez; de raportat la 20:13.
 - Nimic de produs: producția pentru 14.12 începe la rulările din 13.12.
+
+## Rularea de 20:13 (12.12) — verificare + raportul de seară
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Azi publicate fără erori noi: AA 19:00 (IG/FB/YT/Threads, TikTok _TT, Pinterest). AK 20:30 (TikTok _TT + FB) pending corect.
+- 13.12 complet: Atent Ales 09:00 ATK19 (IG/FB/YT 455226519 + TikTok _TT 463580803), 14:00 placa 4 în 1 (463377604, TikTok _TT 463580838, Pin 463377628), 19:00 peria rotativă (463376620, TikTok _TT 463580931, Pin 463376650); ATOMKIT AKB24/25/26 la 08:30/14:30/20:30 (TikTok _TT + FB).
+- Nimic de produs: producția pentru 14.12 (program nou: AA 08:00 priză + 17:53 cadou; AK 08:20 + 17:22) începe la rulările din 13.12.
+- Raport trimis lui Mădălin (sold ElevenLabs estimat 44 658, cheia API dă 401; Threads placa 4 în 1 căzut de 3 ori; poze ONE albă / priză încastrabilă neagră ≠ fișă; anomalia Facebook; linkul colecției „Cadouri de Crăciun”).
