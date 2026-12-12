@@ -130,6 +130,13 @@ def tinte_zi(zi: date | str):
     if n > MIN_CLIPURI and _zi_incompleta(zi - timedelta(days=1)):
         n -= 1; motiv = "ieri n-au ieșit toate clipurile (limita Claude) - o zi mai ușoară"
     sloturi = SLOTURI_PE_NUMAR[n]
+    # 12.12 (Mădălin): din 14.12 orele sunt variabile (dimineața 08:00–08:59, seara 17:00–17:59, alta în fiecare zi)
+    ora_reala = {}
+    if (_PROG or {}).get("variabil"):
+        from povestio.ore_zilnice import ore as _ore
+        o = _ore(zi, PREFIX)
+        if o:
+            ora_reala = o
     clipuri_ramase = zile * n
     medie = ramase * (1 - REZERVA) / clipuri_ramase          # credite / clip
     r_zi = random.Random(f"zi-{zi.isoformat()}")
@@ -140,7 +147,7 @@ def tinte_zi(zi: date | str):
         f = r.uniform(0.90, 1.10)
         baza = min(medie / CREDIT_PE_CARACTER, MEDIE_OPTIMA_CAR)
         car = int(max(MIN_CAR, min(MAX_CAR, baza * f_zi * f)))
-        out.append({"ora": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "tiktok": s in (_PROG or {}).get("tiktok", SLOTURI), "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
+        out.append({"ora": ora_reala.get(s, s), "slot": s, "tip": TIPURI_SLOT.get(s, "prize" if s in SLOTURI_PRIZE else "cadou"), "tiktok": s in (_PROG or {}).get("tiktok", SLOTURI), "caractere_voce": car, "credite": round(car * CREDIT_PE_CARACTER),
                     "secunde_voce_aprox": round(car / CARACTERE_PE_SECUNDA)})
     return {"zi": zi.isoformat(), "numar_clipuri": n, "motiv_numar": motiv, "sursa_sold": sursa, "credite_ramase": ramase, "resetare": reset.isoformat(),
             "clipuri_ramase": clipuri_ramase, "medie_credite_pe_clip": round(medie), "sloturi": out,

@@ -11,6 +11,9 @@ s = json.load(open(next(Path("clipuri").glob(f"*/{cid}.json")))); m = json.load(
 ora = sys.argv[3] if len(sys.argv) > 3 else s["programare"]["ora"]
 prog = json.load(open("brands/atentales/brand.json")).get("program", {})
 cu_tiktok = ora in prog.get("tiktok", [ora])
+if prog.get("variabil") and data >= prog.get("de_la", "9999"):
+    # 12.12 (Mădălin): din 14.12 ore variabile (povestio/ore_zilnice.py); TikTok la ambele clipuri, la aceeași oră
+    cu_tiktok = True
 pl = s["platforme"]; dt = f"{data}T{ora}:00"
 tags = [t.lstrip('#') for t in pl["instagram"]["text"].split() if t.startswith('#')]
 url = m["video_url"] + f"?v={v}"

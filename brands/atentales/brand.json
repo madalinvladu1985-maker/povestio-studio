@@ -195,34 +195,61 @@
     }
   },
   "program": {
+    "variabil": true,
+    "de_la": "2026-12-14",
     "sloturi": [
-      "10:00",
-      "13:00",
-      "18:00"
+      "dimineata",
+      "seara"
     ],
+    "ferestre": {
+      "dimineata": "08:00–08:59",
+      "seara": "17:00–17:59"
+    },
     "tipuri": {
-      "10:00": "prize",
-      "13:00": "cadou",
-      "18:00": "cadou"
+      "dimineata": "prize",
+      "seara": "cadou"
     },
     "format": {
-      "10:00": "v5_produs_intai",
-      "13:00": "cadou_craciun_curiozitate",
-      "18:00": "cadou_craciun_curiozitate"
+      "dimineata": "v5_produs_intai",
+      "seara": "cadou_craciun_curiozitate"
     },
     "tiktok": [
-      "10:00",
-      "18:00"
+      "dimineata",
+      "seara"
     ],
-    "ora_tiktok": {
-      "10:00": "10:00",
-      "18:00": "18:00"
-    },
     "minim": 2,
-    "renunta_in_ordine": [
-      "13:00"
-    ],
-    "nota": "Mădălin 10.12: 1 priză dimineața (10:00, produs ales la întâmplare din casa-bucatarie-prize) + 2 cadouri de Crăciun (13:00, 18:00) ales la întâmplare din cele 7 coduri (catalog/pool_cadouri.txt), în formatul nou: hook de curiozitate/educație direct pe produs, primul cadru = poza de pe site, poze de pe site + cadre Pexels de Crăciun, 25–30 s. Formatul v4 („butonul uitat”) nu se mai folosește. TikTok 10:00 și 18:00. (03.12: 10:00 v5 · 13:00 v4 · 18:00 v5.)"
+    "renunta_in_ordine": [],
+    "nota": "Mădălin 12.12: din 14.12, pe Atent Ales și pe ATOMKIT câte 2 clipuri/zi: dimineața între 08:00 și 08:59, seara între 17:00 și 17:59, la altă oră în fiecare zi. Orele exacte: povestio/ore_zilnice.py (python -m povestio.ore_zilnice <data>). Atent Ales: dimineața priză, seara cadou de Crăciun. TikTok la ambele.",
+    "anterior_10_12": {
+      "sloturi": [
+        "10:00",
+        "13:00",
+        "18:00"
+      ],
+      "tipuri": {
+        "10:00": "prize",
+        "13:00": "cadou",
+        "18:00": "cadou"
+      },
+      "format": {
+        "10:00": "v5_produs_intai",
+        "13:00": "cadou_craciun_curiozitate",
+        "18:00": "cadou_craciun_curiozitate"
+      },
+      "tiktok": [
+        "10:00",
+        "18:00"
+      ],
+      "ora_tiktok": {
+        "10:00": "10:00",
+        "18:00": "18:00"
+      },
+      "minim": 2,
+      "renunta_in_ordine": [
+        "13:00"
+      ],
+      "nota": "Mădălin 10.12: 1 priză dimineața (10:00, produs ales la întâmplare din casa-bucatarie-prize) + 2 cadouri de Crăciun (13:00, 18:00) ales la întâmplare din cele 7 coduri (catalog/pool_cadouri.txt), în formatul nou: hook de curiozitate/educație direct pe produs, primul cadru = poza de pe site, poze de pe site + cadre Pexels de Crăciun, 25–30 s. Formatul v4 („butonul uitat”) nu se mai folosește. TikTok 10:00 și 18:00. (03.12: 10:00 v5 · 13:00 v4 · 18:00 v5.)"
+    }
   },
   "campanie_atomkit": {
     "de": "2026-12-07",

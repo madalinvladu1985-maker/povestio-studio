@@ -22,7 +22,8 @@ OK = dict(_OK, QR=[0, 1, 3, 4, 5, 6],  # 07.12: poze noi pe site (rem18-*.webp);
           QIA=[0, 1, 3, 4, 5, 7],
           CAPAC3=[0, 1, 2, 3, 6, 7])  # 08.12: poze noi pe site (mv68-*); 4 = „capac rabatabil … ferite de praf”, 5 = cote 270×70 / 45 mm (nu sunt în fișă) → NU  # 07.12: poze noi (rem114-*); 2 = „15W” (fișa nu dă puterea Qi), 6 = „6 în 1” → NU; 7 = 265×90×60 + decupaj 235×75 (în fișă)  # 06.12: pozele ONE de pe site au fost înlocuite (02-…6-in-1, 05-…control-tactil = NU); 0 produs, 3 home office, 4 masă conferințe
 PAUZA = 0.45
-# nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”)
+# nr → (data, ora); următoarele se adaugă zilnic (vezi docs/AGENT_ZILNIC.md → „Brandul ATOMKIT”).
+# Din 14.12 (Mădălin, 12.12): 2 clipuri/zi, ora reală din `python -m povestio.ore_zilnice <data>` → câmpul „atomkit”.
 SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         3: ("2026-12-06", "08:30"), 4: ("2026-12-06", "14:30"), 5: ("2026-12-06", "20:30"),
         6: ("2026-12-07", "08:30"), 7: ("2026-12-07", "14:30"), 8: ("2026-12-07", "20:30"),
