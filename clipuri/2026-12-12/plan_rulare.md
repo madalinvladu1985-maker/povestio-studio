@@ -43,3 +43,11 @@
 - STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - 12.12 și 13.12 complete pe ambele branduri; nicio eroare nouă de publicare (doar cele două Threads deja știute ale plăcii 4 în 1; repostarea 464585275 e programată azi la 11:00).
 - Nimic de produs: mâine (13.12) e complet; producția pentru 14.12 începe la rulările din 13.12.
+
+## Rularea de 10:13 (12.12) — analiza zilnică
+- STOP.txt: nu există. Erori de publicare (11.12 → 12.12 10:20): niciuna nouă pe 8391098 și 8595258 (doar Threads-urile știute ale plăcii 4 în 1; repostarea 464585275 e programată azi la 11:00). ATOMKIT: rețele neschimbate (tiktok, facebook).
+- 13.12 complet pe ambele branduri; nimic de produs (producția pentru 14.12 începe la rulările din 13.12).
+- Metrici înregistrate: `performanta/metrici/2026-12-12.json` (45 de măsurători: Atent Ales 09–11.12 TikTok/IG/FB; ATOMKIT AKB12–20 TikTok/FB). `studio.py analiza`: tot neconcludent; ținta 5 000: 0/6.
+- **Test TikTok scurt (_TT), primele date (11.12, 15–24 h):** ATOMKIT _TT 622 / 649 / 325 (la 15 h) vs clipurile de bază 569–684; timp mediu 2–3 s (bază 1–2 s); vizionări complete 0,009–0,02 % (bază 0,003–0,016 %); For You 99–100 %. Atent Ales _TT 61 / 72 / 63 vs bază 62–85. Deocamdată fără creștere de vizualizări, doar timp mediu puțin mai bun pe ATOMKIT; testul continuă până pe 17.12.
+- Cadouri 11.12 pe Facebook: peria rotativă 191, placa 4 în 1 201 la ~17–22 h (peste cadourile din 10.12: 114/141). Instagram rămâne foarte slab (1–12 viz., skip 3 s 67–100 %).
+- **Anomalie Facebook, încă un caz:** Atent Ales 11.12 09:00 (ATK13, priza wireless compactă) = 2 viz. la 27 h, PUBLISHED. Lista: ATK09 (09.12 19:00) 5, AKB14 (09.12 20:30) 6, AKB15 (10.12 08:30) 4, ATK13 (11.12 09:00) 2. De raportat la 20:13.
