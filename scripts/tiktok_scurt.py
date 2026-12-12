@@ -140,7 +140,7 @@ TT["AA_20261214_0800_PrizaButonulNuEDecor"] = dict(
 TT["AA_20261214_1753_OndulatorDeCeTreiTuburi"] = dict(
  hook=dict(pexels=3402213, x=0.5, start=1, ecran="Ghicește la ce\n*folosesc trei tuburi*", voce="Ghicește la ce folosesc trei tuburi.", eticheta="CADOU DE CRĂCIUN"),
  # pozele bune ale ondulatorului triplu sunt doar 0 și 4 (în clipul de bază: indicii 0 și 1)
- sc=[(0, "Valuri ample,\n*o șuviță mare*", "La valuri ample. Prind o șuviță mare, deodată.", None, "3 × 25 MM"),
+ sc=[(0, "Valuri ample,\n*o șuviță mare*", "La valuri ample. Modelează o șuviță mare, deodată.", None, "3 × 25 MM"),
      (1, "5 trepte\n*pe ecran*", "Temperatura se alege pe ecran, din cinci trepte.", "Temperatura se alege pe ecran, din 5 trepte.", None),
      (0, "Husă roz\n*în cutie*", "Și în cutie vine cu o husă roz.", None, None)],
  cta_sus="Ondulator triplu", tiktok="Ai ghicit pentru ce sunt cele trei tuburi? 🎄", hook_tip="ghiceste")
