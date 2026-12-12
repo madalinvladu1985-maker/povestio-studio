@@ -1,0 +1,148 @@
+{
+ "id": "AA_20261214_0800_PrizaButonulNuEDecor",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "detaliul ascuns: butonul mic de lângă prize; 5 ieșiri într-un panou, birou și insulă, butonul ca întrerupătorul de la lumină, doza inclusă",
+ "stare_emotionala": "curiozitate, apoi claritate",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "fapte_din_fisa": [
+   "priză încorporabilă în blat: 2 prize Schuko (până la 2400 W), 2 porturi USB-A (5 V / 2 A) și 1 port USB-C",
+   "buton ON/OFF pentru întreruperea alimentării",
+   "doză de încastrare inclusă, cablu de 1,8 m cu ștecher european; montajul electric: un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "08:00"
+ },
+ "tinta_caractere_voce": 345,
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Butonul ăsta\n*nu e de decor.*",
+   "cercuri": [
+    [
+     0.735,
+     0.21,
+     0.06,
+     0.06
+    ]
+   ],
+   "voce": "Butonul ăsta mic nu e de decor. Ce face?",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*5 ieșiri*\nîntr-un panou",
+   "eticheta": "2 Schuko + 3 USB",
+   "voce": "Întâi, ce e în jurul lui. Două prize Schuko și trei porturi USB, pe același panou.",
+   "subtitlu": "Întâi, ce e în jurul lui. 2 prize Schuko și 3 porturi USB, pe același panou.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Laptopul pe priză.\n*Telefonul pe USB-C.*",
+   "voce": "Laptopul și monitorul pe prize. Telefonul pe USB-C.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-birou-acasa.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Ca întrerupătorul\n*de la lumină*",
+   "eticheta": "Buton ON/OFF",
+   "voce": "Iar butonul? E ca întrerupătorul de la lumină. O apăsare și alimentarea se oprește.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-insula-bucatarie.webp?v=1796574560"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*Doză inclusă*\ncablu de 1,8 m",
+   "eticheta": "În cutie",
+   "voce": "Doza de încastrare vine în cutie. Pentru montaj, chemi un electrician autorizat.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-continut-pachet.webp?v=1796574600"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324"
+   },
+   "ecran": "Prize în blat.\n*Un buton pentru toate.*",
+   "voce": "Alege priza cu buton pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "2 prize Schuko",
+     "2 USB-A + USB-C",
+     "buton ON/OFF"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "nu_e_de_decor",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "nevoie_de_ordine",
+  "avatar": "omul care lucrează de acasă și își amenajează biroul sau insula din bucătărie",
+  "unghi": "detaliul ascuns: butonul mic de lângă prize; 5 ieșiri într-un panou, birou și insulă, butonul ca întrerupătorul de la lumină, doza inclusă",
+  "registru": "specialist"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Butonul mic de lângă prize: tu ai ghicit ce face? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #atentales"
+  },
+  "instagram": {
+   "text": "Nu e de decor. 🔌\n\nButonul mic de lângă prize e un ON/OFF: o apăsare și alimentarea se oprește, ca la întrerupătorul de la lumină. În jurul lui, în același panou: 2 prize Schuko și 3 porturi USB (2 USB-A și 1 USB-C).\nSalvează clipul pentru când îți amenajezi biroul sau insula.\nAlege priza cu buton pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #atentales"
+  },
+  "facebook": {
+   "text": "Butonul ăsta mic nu e de decor. Ce face? 🔌\n1. În jurul lui: 2 prize Schuko și 3 porturi USB, într-un singur panou.\n2. Laptopul și monitorul pe prize, telefonul pe USB-C.\n3. Butonul ON/OFF întrerupe alimentarea dintr-o apăsare, ca întrerupătorul de la lumină.\nDoza de încastrare e în cutie; legarea o face un electrician autorizat.\nAlege priza cu buton pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261214_0800_PrizaButonulNuEDecor\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #atentales"
+  },
+  "threads": {
+   "text": "Câți dintre voi scot ștecherele din priză seara, unul câte unul? Am găsit o priză de blat la care un singur buton întrerupe alimentarea. 🔌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Butonul ăsta nu e de decor: priză în blat cu ON/OFF, 2 prize și 3 USB",
+   "descriere": "Priză încorporabilă în blat ATOMKIT cu buton ON/OFF: 2 prize Schuko (până la 2400 W), 2 porturi USB-A (5 V / 2 A) și 1 port USB-C. Butonul întrerupe alimentarea dintr-o apăsare. Doză de încastrare inclusă, cablu de 1,8 m. Pentru birou, insula din bucătărie sau masa de lucru. Alege priza cu buton pe AtentAles.ro: https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261214_0800_PrizaButonulNuEDecor\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priză încorporabilă în blat cu buton ON/OFF: 2 prize Schuko, 2 USB-A și 1 USB-C într-un panou 🔌 Pentru birou sau insula din bucătărie. Alege priza cu buton pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261214_0800_PrizaButonulNuEDecor"
+  },
+  "first_comment": "Tu ai ghicit ce face butonul înainte de final? 🔌"
+ },
+ "titlu_scurt": "Butonul ăsta nu e de decor",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
