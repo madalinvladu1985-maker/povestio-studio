@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261214_0800_PrizaButonulNuEDecor",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "voce_masculina": true,
+ "potrivire": 0.955,
+ "probleme": [
+  {
+   "scris": "prize",
+   "auzit": "prise",
+   "secunda": 5.4,
+   "p_min": 0.69,
+   "blocheaza": true
+  },
+  {
+   "scris": "chemi un",
+   "auzit": "chemiu în",
+   "secunda": 21.08,
+   "p_min": 0.66,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
