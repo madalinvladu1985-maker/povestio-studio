@@ -1,0 +1,163 @@
+{
+ "id": "AA_20261214_0800_PrizaButonulNuEDecor_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261214_0800_PrizaButonulNuEDecor",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+  "fapte_din_fisa": [
+   "priză încorporabilă în blat: 2 prize Schuko (până la 2400 W), 2 porturi USB-A (5 V / 2 A) și 1 port USB-C",
+   "buton ON/OFF pentru întreruperea alimentării",
+   "doză de încastrare inclusă, cablu de 1,8 m cu ștecher european; montajul electric: un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Priză de blat cu buton ON/OFF",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "08:00"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3444432,
+    "x": 0.55,
+    "start": 2
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BUCĂTĂRIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Câte aparate\n*oprești cu un buton?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Câte aparate oprești cu un singur buton?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560",
+    "intreaga": true
+   },
+   "ecran": "2 Schuko\n*+ 3 USB*",
+   "marime_ecran": 92,
+   "voce": "Pe priza asta, cinci. Două prize și trei porturi USB.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "Pe priza asta, 5. 2 prize și 3 porturi USB.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-insula-bucatarie.webp?v=1796574560",
+    "intreaga": true
+   },
+   "ecran": "Încastrată\n*în blat*",
+   "marime_ecran": 92,
+   "voce": "Stă încastrată în blat. Pe insulă sau pe birou.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
+    "intreaga": true
+   },
+   "ecran": "O apăsare,\n*alimentarea oprită*",
+   "marime_ecran": 92,
+   "voce": "O apăsare pe buton și alimentarea se oprește.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "eticheta": "ON/OFF",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege priza cu buton\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză de blat cu buton ON/OFF",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "2 prize Schuko",
+     "2 USB-A + USB-C",
+     "buton ON/OFF"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "numara_cu_mine",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "omul care lucrează de acasă și își amenajează biroul sau insula din bucătărie",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261214_0800_PrizaButonulNuEDecor",
+  "registru": "specialist"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Tu câte ștechere scoți seara din priză? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birouacasa #bucatarie #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Butonul ăsta nu e de decor",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261214_0800_PrizaButonulNuEDecor",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
