@@ -1,0 +1,14 @@
+[ 0.00- 2.34] Pe biroul ăsta e o priză. O vezi?
+    Pe(0.00,p=0.92) biroul(0.34,p=0.95) ăsta(0.70,p=0.96) e(1.02,p=0.75) o(1.16,p=1.00) priză.(1.36,p=0.97) O(2.02,p=0.99) vezi?(2.06,p=1.00)
+[ 2.78- 5.66] Pe scurt, ridici capacul. Apar trei prize.
+    Pe(2.78,p=0.98) scurt,(2.98,p=0.99) ridici(3.58,p=0.90) capacul.(3.78,p=0.98) Apar(4.72,p=0.65) trei(4.92,p=0.84) prize.(5.28,p=0.98)
+[ 5.96-10.48] Lângă ele, două porturi USB-A și unul USB-C.
+    Lângă(5.96,p=0.83) ele,(6.28,p=0.99) două(7.10,p=0.92) porturi(7.28,p=0.99) USB(7.76,p=0.96) -A(8.10,p=0.93) și(8.60,p=0.91) unul(8.90,p=0.99) USB(9.32,p=0.94) -C.(9.78,p=1.00)
+[10.72-12.20] Pentru telefon și laptop.
+    Pentru(10.72,p=0.98) telefon(11.08,p=1.00) și(11.52,p=0.99) laptop.(11.76,p=0.99)
+[12.84-17.54] Se montează în blat. La birou, în bucătărie sau pe masa de conferință.
+    Se(12.84,p=1.00) montează(12.98,p=0.89) în(13.50,p=0.99) blat.(13.64,p=0.94) La(14.36,p=1.00) birou,(14.50,p=0.92) în(15.14,p=0.99) bucătărie(15.24,p=1.00) sau(15.78,p=0.93) pe(16.00,p=1.00) masa(16.20,p=0.87) de(16.44,p=1.00) conferință.(16.74,p=0.99)
+[17.88-22.06] Concluzia. Cobori capacul și priza dispare iar.
+    Concluzia.(17.88,p=0.93) Cobori(19.00,p=0.99) capacul(19.28,p=1.00) și(20.12,p=0.95) priza(20.58,p=0.98) dispare(21.02,p=0.95) iar.(21.58,p=0.97)
+[22.44-24.90] Alege priza cu capac pe atentales.ro
+    Alege(22.44,p=0.77) priza(22.76,p=0.96) cu(23.02,p=0.99) capac(23.22,p=0.99) pe(23.48,p=0.99) atentales(23.72,p=0.66) .ro(24.22,p=0.98)
