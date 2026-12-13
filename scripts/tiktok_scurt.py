@@ -175,6 +175,22 @@ TT["AA_20261215_1721_StylerBucleCuAer"] = dict(
      (1, "7 piese,\n*o cutie*", "Șapte piese, în aceeași cutie.", "7 piese, în aceeași cutie.", None)],
  cta_sus="Styler și uscător 7 în 1", tiktok="Bucle, volum sau păr drept: ea ce alege? 🎄", hook_tip="intrebare")
 
+# 15.12 (rularea 15:13 din 13.12) — ATOMKIT 08:35 + 17:55
+TT["AK_20261215_0835_AKB29_CeInseamnaQi"] = dict(
+ hook=dict(pexels=3255274, x=0.5, start=2, ecran="Telefoanele de pe masă,\n*fără cablu?*", voce="Telefoanele de pe masă se pot încărca fără cablu?", eticheta="ȘEDINȚĂ"),
+ # baza: poze = [QI0, QI6, QI2, QI3, QI4, QI5]
+ sc=[(1, "Da,\n*pe zona Qi*", "Da. Pe zona Qi a prizei, dacă telefonul e compatibil.", None, "Qi"),
+     (3, "Sub capac:\n*2 Schuko*", "Sub capacul glisant, două prize Schuko.", "Sub capacul glisant, 2 prize Schuko.", None),
+     (5, "+ USB-C\n*+ 2 USB-A*", "Plus USB-C și două USB-A, la nivelul blatului.", "Plus USB-C și 2 USB-A, la nivelul blatului.", None)],
+ cta_sus="Priză de blat cu Qi", tiktok="Câte telefoane are masa voastră de ședință? 🔌", hook_tip="intrebare")
+TT["AK_20261215_1755_AKB30_PatruAparateDeodata"] = dict(
+ hook=dict(pexels=10567193, x=0.45, start=2, ecran="Unde lași\n*telefonul seara?*", voce="Unde îți lași telefonul seara?", eticheta="ACASĂ"),
+ # baza: poze = [W1-3, W1-1, W1-3, W1-4, W1-5, W1-1]
+ sc=[(3, "Pe noptieră,\n*wireless*", "Pe noptieră. Telefonul compatibil se încarcă wireless.", None, "wireless"),
+     (2, "Ceasul și tableta:\n*2 USB-A*", "Ceasul și tableta merg pe două porturi USB-A.", "Ceasul și tableta merg pe 2 porturi USB-A.", None),
+     (1, "Veioza:\n*priza Schuko*", "Iar veioza, pe priza Schuko.", None, "16 A")],
+ cta_sus="Priză încorporabilă cu wireless", poza=1, tiktok="Unde stă telefonul tău noaptea? 🔌", hook_tip="ce_nu_vezi")
+
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
 
