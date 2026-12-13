@@ -303,7 +303,7 @@ C[30] = dict(p="W1", slug="PatruAparateDeodata", hook="hai_sa_iti_arat", titlu="
      ("W1", 4, "deschis", "Patru:\n*telefonul, fără cablu*", "Patru. Telefonul compatibil îl lași pe zona wireless.", None, "wireless"),
      ("W1", 5, "inchis", "Lemn, PAL\n*sau MDF*", "Se prinde cu șuruburi în lemn, PAL sau MDF.", None, None),
      ("W1", 1, "inchis", "16 A,\n*protecție pentru copii*", "Curentul nominal e de șaisprezece amperi. Și are protecție pentru copii.", "Curentul nominal e de 16 A. Și are protecție pentru copii.", "16 A")],
- fapte=["1 Schuko + 2 USB-A + wireless", "lemn, PAL, MDF", "protecție pentru copii"],
+ fapte=["Schuko + 2 USB-A", "wireless", "protecție copii"],
  tags="#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare")
 
 def compact(nr):
