@@ -56,10 +56,10 @@
    },
    "eticheta": "BIROU",
    "culoare_eticheta": "coral",
-   "ecran": "Măsori\n*sau ghicești?*",
+   "ecran": "O priză în blat?\n*Întâi, măsurile*",
    "marime_ecran": 92,
    "titlu_instant": true,
-   "voce": "Comanzi o priză de blat. Măsori sau ghicești?",
+   "voce": "Vrei o priză în blat? Întâi iei măsurile.",
    "pauza": 0.1,
    "decor": "hartie"
   },

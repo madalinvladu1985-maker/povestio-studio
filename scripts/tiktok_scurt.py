@@ -153,7 +153,7 @@ TT["AK_20261214_0820_AKB27_CeTrebuieLaMontaj"] = dict(
      (2, "Deasupra:\n*wireless 15 W*", "Iar deasupra, telefonul se încarcă wireless.", None, "15 W")],
  cta_sus="Priză pop-up One Z", tiktok="Tu ai fi ghicit 120 mm? 🔌", hook_tip="ghiceste")
 TT["AK_20261214_1722_AKB28_MasoriBlatulInainte"] = dict(
- hook=dict(pexels=6804656, x=0.5, start=3, ecran="Măsori\n*sau ghicești?*", voce="Comanzi o priză de blat. Măsori sau ghicești?", eticheta="BIROU"),
+ hook=dict(pexels=6804656, x=0.5, start=3, ecran="O priză în blat?\n*Întâi, măsurile*", voce="Vrei o priză în blat? Întâi iei măsurile.", eticheta="BIROU"),
  sc=[(1, "Decupaj:\n*235 × 75 mm*", "Pe blat tai un dreptunghi. Măsurile sunt pe ecran.", None, "decupaj"),
      (3, "Sub blat:\n*6 cm*", "Sub blat, corpul coboară șase centimetri.", "Sub blat, corpul coboară 6 cm.", "60 mm"),
      (5, "Montată:\n*Qi + 2 Schuko + 3 USB*", "Apoi ai wireless Qi, două prize și trei porturi USB.", "Apoi ai wireless Qi, 2 prize și 3 porturi USB.", None)],
