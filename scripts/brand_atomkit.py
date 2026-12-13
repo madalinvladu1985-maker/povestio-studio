@@ -36,7 +36,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         24: ("2026-12-13", "08:30"), 25: ("2026-12-13", "14:30"),
         26: ("2026-12-13", "20:30"),
         27: ("2026-12-14", "08:20"), 28: ("2026-12-14", "17:22"),
-        29: ("2026-12-15", "08:35"), 30: ("2026-12-15", "17:55")}  # 19 adăugat după manifestul lui 18
+        29: ("2026-12-15", "08:35"), 30: ("2026-12-15", "17:55"),
+        31: ("2026-12-16", "08:24"), 32: ("2026-12-16", "17:10")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -305,6 +306,25 @@ C[30] = dict(p="W1", slug="PatruAparateDeodata", hook="hai_sa_iti_arat", titlu="
      ("W1", 1, "inchis", "16 A,\n*protecție pentru copii*", "Curentul nominal e de șaisprezece amperi. Și are protecție pentru copii.", "Curentul nominal e de 16 A. Și are protecție pentru copii.", "16 A")],
  fapte=["Schuko + 2 USB-A", "wireless", "protecție copii"],
  tags="#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare")
+
+C[31] = dict(p="ONOFF", slug="CinciConexiuniInsula", hook="stiai_ca", titlu="Cinci conexiuni pe insula din bucătărie",
+ sc=[("ONOFF", 3, "deschis", "Cinci conexiuni\n*într-o ramă?*", "Știai că pe insula din bucătărie încap cinci conexiuni într-o ramă?", None, None),
+     ("ONOFF", 1, "deschis", "Unu și doi:\n*prize Schuko*", "Unu și doi. Două prize Schuko, pentru mixer și fierbător.", "Unu și doi. 2 prize Schuko, pentru mixer și fierbător.", "2400 W"),
+     ("ONOFF", 2, "inchis", "Trei și patru:\n*2 porturi USB-A*", "Trei și patru. Două porturi USB-A, pentru telefon.", "Trei și patru. 2 porturi USB-A, pentru telefon.", "5 V / 2 A"),
+     ("ONOFF", 0, "deschis", "Cinci:\n*un port USB-C*", "Cinci. Un port USB-C. Iar butonul ON OFF întrerupe alimentarea.", "Cinci. Un port USB-C. Iar butonul ON/OFF întrerupe alimentarea.", "ON/OFF"),
+     ("ONOFF", 4, "inchis", "Plastic negru,\n*aprox. 600 g*", "Corpul, din plastic, are cam șase sute de grame.", "Corpul, din plastic, are aprox. 600 g.", None),
+     ("ONOFF", 7, "deschis", "Doză inclusă,\n*electrician autorizat*", "Doza pentru montaj e în cutie. Pentru legarea la rețea, recomandăm un electrician autorizat.", None, "Doză inclusă")],
+ fapte=["2 Schuko + 3 USB", "buton ON/OFF", "doză inclusă"],
+ tags="#prizaincorporabila #atomkit #insulabucatarie #bucatarie #amenajare")
+C[32] = dict(p="HDMI", slug="OpenSpaceFaraCabluri", hook="vrei", titlu="Open space fără cabluri pe birouri",
+ sc=[("HDMI", 2, "deschis", "Open space\n*fără cabluri pe birou?*", "Vrei ca birourile din open space să rămână fără cabluri pe ele?", None, None),
+     ("HDMI", 0, "deschis", "Apare doar\n*când ai nevoie*", "Apare lin și se deschide la patruzeci și cinci de grade.", "Apare lin și se deschide la 45 de grade.", "45°"),
+     ("HDMI", 5, "inchis", "Curent, USB,\n*LAN și HDMI*", "Fiecare coleg are două prize Schuko, USB, rețea și HDMI.", "Fiecare coleg are 2 prize Schuko, USB, rețea și HDMI.", None),
+     ("HDMI", 6, "deschis", "Lemn, MDF\n*sau granit*", "Se fixează cu șuruburi, în blat din lemn, MDF sau granit.", None, "șablon inclus"),
+     ("HDMI", 3, "inchis", "Protecție\n*la supratensiune*", "Are protecție la supratensiune și cablu de un metru și optzeci.", "Are protecție la supratensiune și cablu de 1,8 m.", "1,8 m"),
+     ("HDMI", 4, "deschis", "Seara,\n*dispare în blat*", "Seara o închizi. Și dispare complet în blat.", None, None)],
+ fapte=["HDMI + LAN", "deschidere la 45°", "protecție la supratensiune"],
+ tags="#prizaincorporabila #atomkit #openspace #birou #hdmi")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]
