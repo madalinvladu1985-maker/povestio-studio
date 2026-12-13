@@ -24,7 +24,7 @@ CLIP = {'motor': 5, 'id': 'AA_20261215_0856_PrizaAlbaSubCapac', 'data': '2026-12
    'voce': 'Plus un port USB-A și unul USB-C. Cinci ieșiri, într-un singur cilindru.',
    'subtitlu': 'Plus un port USB-A și unul USB-C. 5 ieșiri, într-un singur cilindru.'},
   {'tip': 'fapt', 'poza': 6, 'fond': 'deschis', 'ecran': 'Apeși. *Urcă.*\nTermini. *Coboară.*', 'eticheta': 'Pop-up',
-   'voce': 'Apeși și urcă. Când ai terminat, coboară la loc.'}],
+   'voce': 'O apăsare și urcă. Când ai terminat, coboară la loc.'}],
  'cta': {'poza': 0, 'ecran': 'Închisă sau deschisă.\n*Blatul rămâne liber.*', 'voce': 'Alege priza albă care urcă pe AtentAles.ro.',
          'fapte': ['3 prize', 'USB-A + USB-C', 'wireless 15 W'], 'buton': 'Alege-o pe AtentAles.ro'},
  'text': 'Pe capac se încarcă telefonul. Sub capac: 3 prize, un USB-A și un USB-C. 🔌\nAlege priza albă care urcă pe AtentAles.ro.',
