@@ -1,0 +1,164 @@
+{
+ "id": "AA_20261215_0856_PrizaAlbaSubCapac_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261215_0856_PrizaAlbaSubCapac",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+  "fapte_din_fisa": [
+   "priză pop-up încastrabilă 5 în 1: 3 prize (până la 2500 W), 1 port USB-A (2,4 A / 12 W), 1 port USB-C",
+   "încărcare wireless de 15 W pentru dispozitivele compatibile",
+   "sistem pop-up: coboară complet în blat când nu e folosită; finisaj alb",
+   "montaj într-un orificiu de 120 mm, fixare cu șuruburi; legarea la rețea: un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Priză pop-up albă 5 în 1",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-15",
+  "ora": "08:56"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3444432,
+    "x": 0.55,
+    "start": 2
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BUCĂTĂRIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Câte prize\n*vezi aici?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Câte prize vezi pe blatul ăsta?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b910e057333a5b5d7f0bef898189a1e.jpg?v=1795130130",
+    "intreaga": true
+   },
+   "ecran": "Niciuna.\n*Stau sub capac.*",
+   "marime_ecran": 92,
+   "voce": "Niciuna. Stau sub un capac alb, în blat.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130",
+    "intreaga": true
+   },
+   "ecran": "Apeși:\n*3 prize*",
+   "marime_ecran": 92,
+   "voce": "Apeși și urcă. Trei prize, plus USB-A și USB-C.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "Apeși și urcă. 3 prize, plus USB-A și USB-C.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
+    "intreaga": true
+   },
+   "ecran": "Pe capac,\n*wireless*",
+   "marime_ecran": 92,
+   "voce": "Iar pe capac se încarcă telefonul.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "eticheta": "15 W",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege priza albă pop-up\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză pop-up albă 5 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "3 prize",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ce_nu_vezi",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează o bucătărie sau un birou luminos și vrea blatul liber",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261215_0856_PrizaAlbaSubCapac",
+  "registru": "contrast"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Câte prize ai văzut din prima? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #bucatarie #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce e sub capacul alb?",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261215_0856_PrizaAlbaSubCapac",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}

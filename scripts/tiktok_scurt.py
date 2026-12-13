@@ -160,6 +160,21 @@ TT["AK_20261214_1722_AKB28_MasoriBlatulInainte"] = dict(
  cta_sus="Priză încastrabilă albă cu Qi", tiktok="Tu măsori de două ori sau tai o dată? 🔌", hook_tip="intrebare")
 
 
+TT["AA_20261215_0856_PrizaAlbaSubCapac"] = dict(
+ hook=dict(pexels=3444432, x=0.55, start=2, ecran="Câte prize\n*vezi aici?*", voce="Câte prize vezi pe blatul ăsta?", eticheta="BUCĂTĂRIE"),
+ # baza v5: poze = [cat0, cat1, cat3, cat2, cat6] (ZA, planșa verificată 15.12)
+ sc=[(1, "Niciuna.\n*Stau sub capac.*", "Niciuna. Stau sub un capac alb, în blat.", None, None),
+     (2, "Apeși:\n*3 prize*", "Apeși și urcă. Trei prize, plus USB-A și USB-C.", "Apeși și urcă. 3 prize, plus USB-A și USB-C.", None),
+     (0, "Pe capac,\n*wireless*", "Iar pe capac se încarcă telefonul.", None, "15 W")],
+ cta_sus="Priză pop-up albă 5 în 1", tiktok="Câte prize ai văzut din prima? 🔌", hook_tip="ce_nu_vezi")
+TT["AA_20261215_1721_StylerBucleCuAer"] = dict(
+ hook=dict(pexels=34848391, x=0.5, start=1, ecran="Bucle, volum,\n*păr drept?*", voce="Ce pui sub brad pentru bucle, volum și păr drept?", eticheta="CADOU DE CRĂCIUN"),
+ # baza: poze = [cat5 bucle cu aer, cat3 accesorii, cat6 volum/netezire]
+ sc=[(0, "Bucle\n*cu aer*", "Bucle cu aer. Două capete, spre stânga și spre dreapta.", None, None),
+     (2, "Volum sau\n*păr drept*", "O perie rotundă pentru volum. Una plată pentru păr drept.", None, None),
+     (1, "7 piese,\n*o cutie*", "Șapte piese, în aceeași cutie.", "7 piese, în aceeași cutie.", None)],
+ cta_sus="Styler și uscător 7 în 1", tiktok="Bucle, volum sau păr drept: ea ce alege? 🎄", hook_tip="intrebare")
+
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
 
