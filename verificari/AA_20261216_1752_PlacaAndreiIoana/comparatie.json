@@ -2,34 +2,20 @@
  "id": "AA_20261216_1752_PlacaAndreiIoana",
  "voce_id": "Qweusd8gxjdsP8dWKMSG",
  "voce_masculina": false,
- "potrivire": 0.913,
+ "potrivire": 0.943,
  "probleme": [
-  {
-   "scris": "placile",
-   "auzit": "Plecile",
-   "secunda": 5.78,
-   "p_min": 0.75,
-   "blocheaza": false
-  },
   {
    "scris": "doi sute douazeci",
    "auzit": "220",
-   "secunda": 11.36,
+   "secunda": 11.48,
    "p_min": 0.98,
    "blocheaza": false
   },
   {
    "scris": "douazeci si patru",
    "auzit": "24,",
-   "secunda": 17.1,
-   "p_min": 0.58,
-   "blocheaza": false
-  },
-  {
-   "scris": "placi",
-   "auzit": "pleci",
-   "secunda": 23.12,
-   "p_min": 0.75,
+   "secunda": 17.26,
+   "p_min": 0.65,
    "blocheaza": false
   }
  ],
@@ -37,12 +23,12 @@
   {
    "cuvant": "și",
    "secunda": 4.94,
-   "p": 0.38
+   "p": 0.4
   },
   {
-   "cuvant": "i",
-   "secunda": 21.02,
-   "p": 0.27
+   "cuvant": "2",
+   "secunda": 15.34,
+   "p": 0.37
   }
  ],
  "verdict": "de_ascultat"

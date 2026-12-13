@@ -1,16 +1,12 @@
 [ 0.00- 3.40] Andrei a ales placa asta pentru Ioana. Uite de ce!
-    Andrei(0.00,p=0.89) a(0.76,p=1.00) ales(1.04,p=0.99) placa(1.24,p=0.93) asta(1.56,p=0.99) pentru(1.78,p=1.00) Ioana.(2.10,p=0.96) Uite(2.72,p=0.98) de(2.92,p=0.89) ce!(3.16,p=1.00)
-[ 3.78- 5.40] Ioana are parul lung și des.
-    Ioana(3.78,p=0.99) are(4.12,p=0.99) parul(4.36,p=0.71) lung(4.78,p=0.96) și(4.94,p=0.38) des.(5.18,p=0.99)
-[ 5.78- 8.78] Plecile au 10 cm, prind șuvițe mai mari.
-    Plecile(5.78,p=0.75) au(6.16,p=0.99) 10(6.46,p=0.99) cm,(6.78,p=0.56) prind(7.64,p=0.61) șuvițe(7.82,p=0.89) mai(8.28,p=1.00) mari.(8.56,p=1.00)
-[ 9.12-12.84] Pe ecran, 7 trepte, până la 220 de grade.
-    Pe(9.12,p=0.99) ecran,(9.30,p=0.90) 7(9.94,p=0.75) trepte,(10.20,p=0.99) până(10.84,p=0.97) la(10.98,p=1.00) 220(11.36,p=0.98) de(12.10,p=0.82) grade.(12.58,p=0.97)
-[13.16-16.56] Și restul cutiei, husă din catifea, două clame, un elastic.
-    Și(13.16,p=0.93) restul(13.28,p=0.99) cutiei,(13.68,p=0.97) husă(14.26,p=0.94) din(14.52,p=0.99) catifea,(14.68,p=0.84) două(15.20,p=0.75) clame,(15.52,p=0.90) un(15.94,p=0.99) elastic.(16.10,p=0.95)
-[16.90-20.52] Pe 24, Ioana află de ce a ales-o Andrei.
-    Pe(16.90,p=0.98) 24,(17.10,p=0.58) Ioana(18.30,p=0.99) află(18.88,p=0.99) de(19.16,p=1.00) ce(19.46,p=1.00) a(19.62,p=1.00) ales(19.80,p=0.99) -o(20.04,p=0.98) Andrei.(20.12,p=0.97)
-[20.72-21.74] Tu ce i-ai fi ales?
-    Tu(20.72,p=0.95) ce(20.92,p=0.97) i(21.02,p=0.27) -ai(21.16,p=0.98) fi(21.24,p=0.98) ales?(21.40,p=1.00)
-[22.18-25.40] Alege placa cu pleci late pe atentales.ro
-    Alege(22.18,p=0.68) placa(22.56,p=0.87) cu(22.90,p=0.99) pleci(23.12,p=0.75) late(23.42,p=0.88) pe(23.62,p=0.94) atentales(23.92,p=0.68) .ro(24.68,p=0.99)
+    Andrei(0.00,p=0.90) a(0.74,p=1.00) ales(1.02,p=0.99) placa(1.24,p=0.94) asta(1.54,p=0.99) pentru(1.78,p=1.00) Ioana.(2.10,p=0.97) Uite(2.72,p=0.98) de(2.92,p=0.92) ce!(3.16,p=1.00)
+[ 3.78- 8.88] Ioana are parul lung și des. Placa e lungă de 10 cm, prinde șuvițe mai mari.
+    Ioana(3.78,p=0.99) are(4.10,p=0.99) parul(4.36,p=0.77) lung(4.76,p=0.96) și(4.94,p=0.40) des.(5.18,p=0.98) Placa(5.74,p=0.98) e(5.98,p=0.93) lungă(6.08,p=0.99) de(6.34,p=0.99) 10(6.50,p=0.99) cm,(6.80,p=0.55) prinde(7.74,p=0.98) șuvițe(7.94,p=0.86) mai(8.38,p=0.99) mari.(8.68,p=1.00)
+[ 9.28-12.96] Pe ecran, 7 trepte, până la 220 de grade.
+    Pe(9.28,p=0.99) ecran,(9.44,p=0.92) 7(10.08,p=0.66) trepte,(10.34,p=0.98) până(10.96,p=0.96) la(11.12,p=1.00) 220(11.48,p=0.98) de(12.24,p=0.86) grade.(12.72,p=0.98)
+[13.30-16.70] Și restul cutiei, husă din catifea 2 clame, un elastic.
+    Și(13.30,p=0.92) restul(13.44,p=0.99) cutiei,(13.82,p=0.98) husă(14.34,p=0.95) din(14.66,p=0.99) catifea(14.82,p=0.86) 2(15.34,p=0.37) clame,(15.54,p=0.86) un(16.10,p=0.96) elastic.(16.22,p=0.96)
+[17.06-21.32] Pe 24, Ioana află de ce a ales-o Andrei. Tu ce ai fi ales?
+    Pe(17.06,p=0.97) 24,(17.26,p=0.65) Ioana(18.36,p=0.99) află(18.82,p=0.99) de(19.20,p=0.98) ce(19.46,p=1.00) a(19.52,p=1.00) ales(19.66,p=0.99) -o(19.86,p=0.99) Andrei.(19.92,p=0.97) Tu(20.50,p=0.91) ce(20.58,p=0.96) ai(20.72,p=0.93) fi(20.86,p=0.97) ales?(20.96,p=1.00)
+[21.70-24.56] Alege placa cu set cadou pe atentales.ro
+    Alege(21.70,p=0.74) placa(22.06,p=0.93) cu(22.40,p=0.99) set(22.58,p=0.94) cadou(22.80,p=0.96) pe(23.12,p=0.94) atentales(23.38,p=0.74) .ro(23.94,p=0.99)
