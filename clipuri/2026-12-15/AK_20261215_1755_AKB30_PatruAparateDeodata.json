@@ -1,0 +1,162 @@
+{
+ "id": "AK_20261215_1755_AKB30_PatruAparateDeodata",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #30: Patru aparate, de pe o singură priză",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-3-in-1-telefon-wireless-15w.webp?v=1796583176",
+  "fapte_din_fisa": [
+   "1 Schuko + 2 USB-A + wireless",
+   "lemn, PAL, MDF",
+   "protecție pentru copii"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-15",
+  "ora": "17:55"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Câte aparate\n*deodată?*",
+   "voce": "Hai să-ți arăt câte aparate pui deodată pe priza asta.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-bucatarie.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Unu:\n*priza Schuko*",
+   "voce": "Unu. Priza Schuko, pentru fierbătorul de pe blat.",
+   "pauza": 0.45,
+   "eticheta": "Schuko",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Doi și trei:\n*2 porturi USB-A*",
+   "voce": "Doi și trei. Două porturi USB-A, pentru tabletă și ceasul inteligent.",
+   "pauza": 0.45,
+   "subtitlu": "Doi și trei. 2 porturi USB-A, pentru tabletă și ceasul inteligent.",
+   "eticheta": "2 × USB-A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-bucatarie.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Patru:\n*telefonul, fără cablu*",
+   "voce": "Patru. Telefonul compatibil îl lași pe zona wireless.",
+   "pauza": 0.45,
+   "eticheta": "wireless",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Lemn, PAL\n*sau MDF*",
+   "voce": "Se prinde cu șuruburi în lemn, PAL sau MDF.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-sala-sedinte.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "16 A,\n*protecție pentru copii*",
+   "voce": "Curentul nominal e de șaisprezece amperi. Și are protecție pentru copii.",
+   "pauza": 0.45,
+   "subtitlu": "Curentul nominal e de 16 A. Și are protecție pentru copii.",
+   "eticheta": "16 A",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "1 Schuko + 2 USB-A + wireless",
+     "lemn, PAL, MDF",
+     "protecție pentru copii"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_iti_arat",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #30: Patru aparate, de pe o singură priză",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să-ți arăt câte aparate pui deodată pe priza asta. 🔌\n1 Schuko + 2 USB-A + wireless · lemn, PAL, MDF · protecție pentru copii\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare"
+  },
+  "instagram": {
+   "text": "Hai să-ți arăt câte aparate pui deodată pe priza asta. 🔌\n✅ 1 Schuko + 2 USB-A + wireless\n✅ lemn, PAL, MDF\n✅ protecție pentru copii\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare"
+  },
+  "facebook": {
+   "text": "Hai să-ți arăt câte aparate pui deodată pe priza asta. 🔌\n✅ 1 Schuko + 2 USB-A + wireless\n✅ lemn, PAL, MDF\n✅ protecție pentru copii\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261215_1755_AKB30_PatruAparateDeodata\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare"
+  },
+  "threads": {
+   "text": "Hai să-ți arăt câte aparate pui deodată pe priza asta. 🔌\n✅ 1 Schuko + 2 USB-A + wireless\n✅ lemn, PAL, MDF\n✅ protecție pentru copii\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Patru aparate, de pe o singură priză | ATOMKIT",
+   "descriere": "Hai să-ți arăt câte aparate pui deodată pe priza asta. 🔌\n✅ 1 Schuko + 2 USB-A + wireless\n✅ lemn, PAL, MDF\n✅ protecție pentru copii\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261215_1755_AKB30_PatruAparateDeodata\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Patru aparate, de pe o singură priză. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261215_1755_AKB30_PatruAparateDeodata"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Patru aparate, de pe o singură priză",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
