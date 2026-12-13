@@ -323,7 +323,7 @@ C[32] = dict(p="HDMI", slug="OpenSpaceFaraCabluri", hook="vrei", titlu="Open spa
      ("HDMI", 6, "deschis", "Lemn, MDF\n*sau granit*", "Se fixează cu șuruburi, în blat din lemn, MDF sau granit.", None, "șablon inclus"),
      ("HDMI", 3, "inchis", "Protecție\n*la supratensiune*", "Are protecție la supratensiune și cablu de un metru și optzeci.", "Are protecție la supratensiune și cablu de 1,8 m.", "1,8 m"),
      ("HDMI", 4, "deschis", "Seara,\n*dispare în blat*", "Seara o închizi. Și dispare complet în blat.", None, None)],
- fapte=["HDMI + LAN", "deschidere la 45°", "protecție la supratensiune"],
+ fapte=["HDMI + LAN", "2 Schuko", "deschidere 45°"],
  tags="#prizaincorporabila #atomkit #openspace #birou #hdmi")
 
 def compact(nr):
