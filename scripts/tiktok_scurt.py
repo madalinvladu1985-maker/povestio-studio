@@ -207,6 +207,22 @@ TT["AA_20261216_1752_PlacaAndreiIoana"] = dict(
      (3, "Se închide.\n*Intră în husă.*", "Se închide cu un buton. Și intră în husa din catifea.", None, "set cadou")],
  cta_sus="Placă de păr cu set cadou", tiktok="Cui i-ai lua cutia asta de Crăciun? 🎄", hook_tip="intrebare")
 
+# 16.12 (rularea 00:13 din 14.12) — ATOMKIT 08:24 + 17:10
+TT["AK_20261216_0824_AKB31_CinciConexiuniInsula"] = dict(
+ hook=dict(pexels=3444432, x=0.5, start=2, ecran="Câte aparate\n*ai pe blat?*", voce="Câte aparate ai pe blatul din bucătărie?", eticheta="BUCĂTĂRIE"),
+ # baza: poze = [ONOFF3, ONOFF1, ONOFF2, ONOFF0, ONOFF4, ONOFF7]
+ sc=[(1, "Două prize\n*Schuko*", "Mixerul și fierbătorul merg pe două prize Schuko.", "Mixerul și fierbătorul merg pe 2 prize Schuko.", "2400 W"),
+     (2, "+ 2 USB-A\n*+ 1 USB-C*", "Telefonul și tableta, pe porturile USB.", None, None),
+     (3, "Un buton\n*ON/OFF*", "Iar butonul ON OFF întrerupe alimentarea.", "Iar butonul ON/OFF întrerupe alimentarea.", "ON/OFF")],
+ cta_sus="Priză de blat cu buton ON/OFF", tiktok="Câte aparate stau pe blatul tău? 🔌", hook_tip="intrebare")
+TT["AK_20261216_1710_AKB32_OpenSpaceFaraCabluri"] = dict(
+ hook=dict(pexels=3255274, x=0.5, start=2, ecran="Laptop la monitor,\n*în open space?*", voce="Cum legi laptopul la monitor, în open space?", eticheta="OPEN SPACE"),
+ # baza: poze = [HDMI2, HDMI0, HDMI5, HDMI6, HDMI3, HDMI4]
+ sc=[(1, "Din blat:\n*port HDMI*", "Direct din blat. Priza pop-up are port HDMI.", None, "HDMI"),
+     (2, "+ LAN\n*+ 2 Schuko*", "Plus port de rețea și două prize Schuko.", "Plus port de rețea și 2 prize Schuko.", None),
+     (5, "Seara,\n*dispare în blat*", "Seara o închizi și dispare în blat.", None, None)],
+ cta_sus="Priză pop-up cu HDMI și LAN", tiktok="Voi ce cabluri aveți pe birou la serviciu? 🔌", hook_tip="intrebare")
+
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
 
