@@ -3,15 +3,7 @@
  "voce_id": "sGcPNcpR5PikknzyXcy7",
  "voce_masculina": true,
  "potrivire": 0.984,
- "probleme": [
-  {
-   "scris": "apesi",
-   "auzit": "Apești",
-   "secunda": 17.02,
-   "p_min": 0.7,
-   "blocheaza": true
-  }
- ],
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }

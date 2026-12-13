@@ -1,10 +1,10 @@
-[ 0.00- 5.70] Pe capacul ăsta se încarcă telefonul, dar dedesubt, închisă, e doar un cerc alb în blat.
-    Pe(0.00,p=0.78) capacul(0.34,p=0.99) ăsta(0.86,p=0.73) se(1.04,p=0.98) încarcă(1.22,p=0.92) telefonul,(1.60,p=1.00) dar(2.38,p=0.98) dedesubt,(2.50,p=0.84) închisă,(3.60,p=0.98) e(4.30,p=0.92) doar(4.42,p=1.00) un(4.58,p=0.98) cerc(4.76,p=0.82) alb(4.94,p=1.00) în(5.28,p=0.88) blat.(5.52,p=0.95)
-[ 6.00- 7.60] Telefonul se încarcă fără fir.
-    Telefonul(6.00,p=0.98) se(6.48,p=1.00) încarcă(6.66,p=1.00) fără(6.96,p=1.00) fir.(7.30,p=0.64)
-[ 8.20-16.74] Deschisă, apar 3 prize pentru aparatele de pe blat, plus un port USB-A și unul USB-C, 5 ieșiri, într-un singur cilindru.
-    Deschisă,(8.20,p=1.00) apar(8.90,p=0.96) 3(9.08,p=0.60) prize(9.34,p=0.95) pentru(9.82,p=0.61) aparatele(10.16,p=0.96) de(10.68,p=1.00) pe(10.78,p=1.00) blat,(10.96,p=0.99) plus(11.84,p=0.97) un(12.00,p=0.97) port(12.24,p=0.99) USB(12.46,p=0.98) -A(12.86,p=0.81) și(13.20,p=0.69) unul(13.36,p=0.94) USB(13.62,p=0.98) -C,(14.00,p=1.00) 5(14.54,p=0.91) ieșiri,(14.74,p=0.99) într(15.48,p=0.99) -un(15.56,p=1.00) singur(15.66,p=0.99) cilindru.(16.02,p=0.97)
-[17.02-19.70] Apești și urcă. Când ai terminat, coboară la loc.
-    Apești(17.02,p=0.70) și(17.36,p=0.97) urcă.(17.48,p=0.96) Când(17.98,p=0.99) ai(18.10,p=0.99) terminat,(18.26,p=0.99) coboară(18.98,p=0.99) la(19.30,p=1.00) loc.(19.46,p=1.00)
-[20.24-23.12] Alege priza albă care urcă pe atentales.ro
-    Alege(20.24,p=0.73) priza(20.54,p=0.99) albă(20.90,p=1.00) care(21.26,p=0.78) urcă(21.44,p=1.00) pe(21.76,p=0.99) atentales(21.94,p=0.53) .ro(22.44,p=0.94)
+[ 0.00- 5.68] Pe capacul ăsta se încarcă telefonul, dar dedesubt, închisă, e doar un cerc alb în blat.
+    Pe(0.00,p=0.81) capacul(0.34,p=0.99) ăsta(0.88,p=0.72) se(1.04,p=0.98) încarcă(1.24,p=0.92) telefonul,(1.60,p=1.00) dar(2.38,p=0.98) dedesubt,(2.50,p=0.84) închisă,(3.60,p=0.98) e(4.30,p=0.93) doar(4.44,p=1.00) un(4.58,p=0.98) cerc(4.76,p=0.87) alb(4.94,p=1.00) în(5.28,p=0.90) blat.(5.50,p=0.95)
+[ 6.02- 7.56] Telefonul se încarcă fără fir.
+    Telefonul(6.02,p=0.98) se(6.48,p=1.00) încarcă(6.66,p=1.00) fără(6.98,p=1.00) fir.(7.28,p=0.70)
+[ 8.20-16.70] Deschisă, apar trei prize pentru aparatele de pe blat, plus un port USB-A și unul USB-C, cinci ieșiri, într-un singur cilindru.
+    Deschisă,(8.20,p=1.00) apar(8.90,p=0.94) trei(9.08,p=0.72) prize(9.46,p=0.95) pentru(9.80,p=0.62) aparatele(10.14,p=0.97) de(10.68,p=1.00) pe(10.78,p=1.00) blat,(10.96,p=0.99) plus(11.80,p=0.98) un(12.00,p=0.99) port(12.24,p=0.99) USB(12.46,p=0.98) -A(12.86,p=0.79) și(13.20,p=0.77) unul(13.34,p=0.93) USB(13.62,p=0.98) -C,(14.00,p=1.00) cinci(14.54,p=0.71) ieșiri,(14.80,p=0.98) într(15.44,p=0.99) -un(15.56,p=1.00) singur(15.66,p=0.99) cilindru.(16.04,p=0.98)
+[16.96-20.34] O apăsare și urcă. Când ai terminat, coboară la loc.
+    O(16.96,p=0.97) apăsare(17.08,p=0.98) și(17.70,p=0.94) urcă.(17.94,p=0.99) Când(18.56,p=0.99) ai(18.72,p=0.99) terminat,(18.86,p=0.99) coboară(19.62,p=0.98) la(19.92,p=1.00) loc.(20.08,p=1.00)
+[20.86-23.70] Alege priza albă care urcă pe attentales.ro
+    Alege(20.86,p=0.77) priza(21.14,p=0.99) albă(21.50,p=1.00) care(21.86,p=0.89) urcă(22.04,p=1.00) pe(22.36,p=0.99) attentales(22.56,p=0.51) .ro(23.06,p=0.99)
