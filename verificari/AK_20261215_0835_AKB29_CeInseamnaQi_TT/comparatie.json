@@ -1,0 +1,24 @@
+{
+ "id": "AK_20261215_0835_AKB29_CeInseamnaQi_TT",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.928,
+ "probleme": [
+  {
+   "scris": "cablu",
+   "auzit": "cablul?",
+   "secunda": 2.46,
+   "p_min": 0.67,
+   "blocheaza": true
+  },
+  {
+   "scris": "qi a",
+   "auzit": "cia",
+   "secunda": 4.26,
+   "p_min": 0.59,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
