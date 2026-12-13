@@ -167,7 +167,7 @@ def compara(id_: str):
         if scris and spus and "".join(scris) == "".join(x[0] for x in spus):
             grav = False
         # 06.12: la finalul fișierului (după logo, în liniște) Whisper inventează „Vă mulțumim pentru vizionare.” — nimic rostit
-        if not scris and spus and {x[0] for x in spus} <= {"va", "multumim", "pentru", "vizionare"}:
+        if not scris and spus and {x[0] for x in spus} <= {"va", "multumim", "multumesc", "frumos", "pentru", "vizionare"}:  # 13.12: și „Vă mulțumesc frumos pentru vizionare!”
             grav = False
         probleme.append({"scris": " ".join(asteptat[i1:i2]), "auzit": " ".join(x[3] for x in spus),
                          "secunda": spus[0][1] if spus else (auzit[j1 - 1][1] if j1 else 0), "p_min": round(p_min, 2),
