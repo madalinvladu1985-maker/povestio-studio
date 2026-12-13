@@ -191,6 +191,22 @@ TT["AK_20261215_1755_AKB30_PatruAparateDeodata"] = dict(
      (1, "Lampa:\n*priza Schuko*", "Iar lampa merge pe priza Schuko.", None, "16 A")],
  cta_sus="Priză încorporabilă cu wireless", poza=1, tiktok="Unde stă telefonul tău noaptea? 🔌", hook_tip="ce_nu_vezi")
 
+# 16.12 (rularea 20:13 din 13.12) — Atent Ales 08:46 + 17:52
+TT["AA_20261216_0846_PrizaOVeziPeBirou"] = dict(
+ hook=dict(pexels=6804656, x=0.5, start=2, ecran="Câte cabluri\n*ai pe birou?*", voce="Câte cabluri ai pe birou chiar acum?", eticheta="BIROU"),
+ # baza v5: poze = [cat7, cat1, cat3, cat2, cat6] (CAPAC3, planșa mv68 verificată 13.12)
+ sc=[(0, "Aici, priza\n*stă sub capac*", "Aici, priza stă sub un capac, în blat.", None, None),
+     (1, "Ridici capacul:\n*3 prize*", "Ridici capacul. Trei prize.", "Ridici capacul. 3 prize.", None),
+     (2, "+ 2 USB-A\n*+ 1 USB-C*", "Plus două porturi USB-A și unul USB-C.", "Plus 2 porturi USB-A și 1 USB-C.", "18 W")],
+ cta_sus="Priză în blat cu capac", tiktok="Câte cabluri vezi tu acum pe birou? 🔌", hook_tip="intrebare")
+TT["AA_20261216_1752_PlacaAndreiIoana"] = dict(
+ hook=dict(pexels=6813255, x=0.5, start=1, ecran="Ghicește ce e\n*în cutia roz*", voce="Ghicește ce e în cutia asta roz.", eticheta="CADOU DE CRĂCIUN"),
+ # baza: poze = [cat0 set, cat3 detalii, cat6 afișaj, cat0 set]
+ sc=[(0, "O placă\n*cu plăci late*", "O placă de păr cu plăci late, de zece centimetri.", "O placă de păr cu plăci late, de 10 centimetri.", "100 × 45 mm"),
+     (2, "*7 trepte*\npe ecran", "Pe ecran, șapte trepte de temperatură.", "Pe ecran, 7 trepte de temperatură.", None),
+     (3, "+ husă, clame\n*și elastic*", "Și o husă din catifea, cu clame și un elastic.", None, None)],
+ cta_sus="Placă de păr cu set cadou", tiktok="Ai ghicit ce era în cutia roz? 🎄", hook_tip="ghiceste")
+
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
 
