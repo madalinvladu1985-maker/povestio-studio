@@ -18,7 +18,7 @@ from pathlib import Path
 
 RAD = Path(__file__).resolve().parent.parent
 # cuvinte pe care Whisper le scrie altfel decât textul, fără să fie greșeli de pronunție
-IGNORA = {"atentales", "atent", "attent", "ales", "attentales", "atentaales",   # 11.12: „AtentAles” transcris „atentaales” (ortografie)
+IGNORA = {"atentales", "atentalez", "atent", "attent", "ales", "attentales", "atentaales",   # 11.12: „AtentAles” transcris „atentaales” (ortografie)
           "www", "ro", "punct", "usb", "a", "c", "kit", "atom", "atomkit"}
 
 
