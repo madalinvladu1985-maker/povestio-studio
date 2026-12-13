@@ -179,7 +179,7 @@ TT["AA_20261215_1721_StylerBucleCuAer"] = dict(
 TT["AK_20261215_0835_AKB29_CeInseamnaQi"] = dict(
  hook=dict(pexels=3255274, x=0.5, start=2, ecran="Telefoanele de pe masă,\n*fără fir?*", voce="Telefoanele de pe masă se pot încărca fără fir?", eticheta="ȘEDINȚĂ"),
  # baza: poze = [QI0, QI6, QI2, QI3, QI4, QI5]
- sc=[(1, "Da,\n*pe zona Qi*", "Da. Pe zona Qi, dacă telefonul e compatibil.", None, "Qi"),
+ sc=[(1, "Da,\n*pe zona Qi*", "Da. Pe zona wireless, dacă telefonul e compatibil.", None, "Qi"),
      (3, "Sub capac:\n*2 Schuko*", "Sub capacul glisant, două prize Schuko.", "Sub capacul glisant, 2 prize Schuko.", None),
      (5, "+ USB-C\n*+ 2 USB-A*", "Plus USB-C și două USB-A, la nivelul blatului.", "Plus USB-C și 2 USB-A, la nivelul blatului.", None)],
  cta_sus="Priză de blat cu Qi", tiktok="Câte telefoane are masa voastră de ședință? 🔌", hook_tip="intrebare")
