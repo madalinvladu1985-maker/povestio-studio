@@ -1,6 +1,6 @@
-[ 0.00- 3.22] Telefoanele de pe masă se pot încărca fără cablul?
-    Telefoanele(0.00,p=0.93) de(0.96,p=1.00) pe(1.06,p=1.00) masă(1.22,p=0.98) se(1.44,p=0.98) pot(1.62,p=0.99) încărca(1.74,p=1.00) fără(2.18,p=1.00) cablul?(2.46,p=0.67)
-[ 3.30- 6.76] Da. Pe zona cia prizei, dacă telefonul e compatibil.
-    Da.(3.30,p=0.95) Pe(3.88,p=0.99) zona(4.06,p=0.80) cia(4.26,p=0.59) prizei,(4.62,p=0.90) dacă(5.14,p=1.00) telefonul(5.28,p=1.00) e(5.80,p=0.90) compatibil.(5.92,p=0.98)
-[ 7.20-12.76] Sub capacul glisant două prize Shuko, plus USB-C și două USB-A, la nivelul blatului.
-    Sub(7.20,p=0.93) capacul(7.34,p=0.97) glisant(7.84,p=0.93) două(8.28,p=0.74) prize(8.62,p=0.99) Shuko,(8.90,p=0.73) plus(9.78,p=0.98) USB(9.96,p=0.82) -C(10.36,p=0.93) și(10.56,p=0.98) două(10.80,p=0.98) USB(11.06,p=1.00) -A,(11.46,p=0.98) la(11.82,p=1.00) nivelul(11.92,p=1.00) blatului.(12.30,p=0.95)
+[ 0.00- 2.68] Telefoanele de pe masă se pot încărca fără fir?
+    Telefoanele(0.00,p=0.93) de(0.94,p=1.00) pe(1.04,p=1.00) masă(1.20,p=0.99) se(1.46,p=0.97) pot(1.64,p=0.99) încărca(1.78,p=1.00) fără(2.22,p=1.00) fir?(2.54,p=0.71)
+[ 3.20- 5.88] Da. Pe zona cei dacă telefonul e compatibil.
+    Da.(3.20,p=0.94) Pe(3.80,p=0.99) zona(3.94,p=0.89) cei(4.14,p=0.45) dacă(4.42,p=0.90) telefonul(4.62,p=1.00) e(5.10,p=0.90) compatibil.(5.22,p=0.98)
+[ 6.40-11.98] Sub capacul glisant două prize Shuko, plus USB-C și două USB-A la nivelul blatului.
+    Sub(6.40,p=0.87) capacul(6.54,p=0.96) glisant(7.04,p=0.95) două(7.50,p=0.81) prize(7.84,p=0.95) Shuko,(8.10,p=0.73) plus(8.98,p=0.98) USB(9.18,p=0.78) -C(9.56,p=0.92) și(9.76,p=0.98) două(10.00,p=0.98) USB(10.26,p=1.00) -A(10.66,p=0.99) la(10.86,p=0.65) nivelul(11.10,p=1.00) blatului.(11.52,p=0.97)
