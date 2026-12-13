@@ -1,0 +1,8 @@
+[ 0.00- 2.88] Comandzi o priza de blat. Măsuri sau ghicești?
+    Comandzi(0.00,p=0.75) o(0.84,p=0.98) priza(0.94,p=0.96) de(1.16,p=1.00) blat.(1.36,p=0.98) Măsuri(1.72,p=0.72) sau(2.08,p=1.00) ghicești?(2.26,p=0.93)
+[ 3.20- 5.96] Pe blat tai un dreptunghi. Măsurile sunt pe ecran.
+    Pe(3.20,p=1.00) blat(3.36,p=1.00) tai(3.58,p=0.73) un(3.78,p=0.97) dreptunghi.(4.00,p=0.97) Măsurile(4.66,p=0.91) sunt(5.04,p=1.00) pe(5.24,p=1.00) ecran.(5.50,p=0.88)
+[ 6.32- 8.68] Sub blat, corpul coboară 6 centimetri.
+    Sub(6.32,p=0.94) blat,(6.56,p=0.99) corpul(7.04,p=0.99) coboară(7.28,p=0.99) 6(7.68,p=0.92) centimetri.(7.94,p=0.65)
+[ 9.02-12.14] Apoi ai Wireless Qi, două prize și trei porturi USB.
+    Apoi(9.02,p=0.99) ai(9.34,p=0.97) Wireless(9.48,p=0.78) Qi,(9.92,p=0.80) două(10.46,p=0.92) prize(10.62,p=0.95) și(10.90,p=0.98) trei(11.08,p=0.97) porturi(11.34,p=0.99) USB.(11.66,p=0.96)
