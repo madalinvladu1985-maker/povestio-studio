@@ -318,7 +318,7 @@ C[31] = dict(p="ONOFF", slug="CinciConexiuniInsula", hook="stiai_ca", titlu="Cin
  tags="#prizaincorporabila #atomkit #insulabucatarie #bucatarie #amenajare")
 C[32] = dict(p="HDMI", slug="OpenSpaceFaraCabluri", hook="vrei", titlu="Open space fără cabluri pe birouri",
  sc=[("HDMI", 2, "deschis", "Open space\n*fără cabluri pe birou?*", "Vrei ca birourile din open space să rămână fără cabluri pe ele?", None, None),
-     ("HDMI", 0, "deschis", "Apare doar\n*când ai nevoie*", "Apare lin și se deschide la patruzeci și cinci de grade.", "Apare lin și se deschide la 45 de grade.", "45°"),
+     ("HDMI", 0, "deschis", "Apare doar\n*când ai nevoie*", "Se ridică silențios și se deschide la patruzeci și cinci de grade.", "Se ridică silențios și se deschide la 45 de grade.", "45°"),
      ("HDMI", 5, "inchis", "Curent, USB,\n*LAN și HDMI*", "Fiecare coleg are două prize Schuko, USB, rețea și HDMI.", "Fiecare coleg are 2 prize Schuko, USB, rețea și HDMI.", None),
      ("HDMI", 6, "deschis", "Lemn, MDF\n*sau granit*", "Se fixează cu șuruburi, în blat din lemn, MDF sau granit.", None, "șablon inclus"),
      ("HDMI", 3, "inchis", "Protecție\n*la supratensiune*", "Are protecție la supratensiune și cablu de un metru și optzeci.", "Are protecție la supratensiune și cablu de 1,8 m.", "1,8 m"),
