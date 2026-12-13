@@ -1,18 +1,20 @@
-[ 0.00- 3.10] Hai să vedem ce-ți trebuie ca să montez priza asta în blat.
-    Hai(0.00,p=0.75) să(0.36,p=0.95) vedem(0.50,p=1.00) ce(0.80,p=0.98) -ți(0.98,p=0.72) trebuie(1.10,p=1.00) ca(1.38,p=0.96) să(1.56,p=0.99) montez(1.74,p=0.73) priza(2.06,p=0.97) asta(2.40,p=1.00) în(2.60,p=0.98) blat.(2.82,p=0.95)
-[ 4.02- 6.96] Întâi, un orificiu rotund de 120 mm.
-    Întâi,(4.02,p=0.93) un(4.34,p=0.98) orificiu(4.46,p=0.99) rotund(4.86,p=0.99) de(5.24,p=0.99) 120(5.46,p=0.96) mm.(6.22,p=0.49)
-[ 7.82-11.08] Se prinde în orificiu cu șuruburi, după instrucțiunile din pachet.
-    Se(7.82,p=0.99) prinde(7.92,p=0.99) în(8.20,p=0.99) orificiu(8.36,p=0.99) cu(8.80,p=0.99) șuruburi,(8.94,p=0.99) după(9.62,p=1.00) instrucțiunile(9.80,p=0.98) din(10.44,p=1.00) pachet.(10.66,p=0.94)
-[12.12-16.04] Materialul, aluminiu și ABS, iar cablul măsoară 1,5 m.
-    Materialul,(12.12,p=0.96) aluminiu(12.74,p=0.82) și(13.20,p=0.95) ABS,(13.34,p=0.86) iar(14.26,p=0.99) cablul(14.52,p=0.96) măsoară(14.88,p=0.97) 1(15.30,p=0.67) ,5(15.50,p=0.76) m.(16.04,p=0.51)
-[17.18-21.62] Odată montată, primești 3 prize, USB-A, USB-C și încărcare fără fir.
-    Odată(17.18,p=0.97) montată,(17.64,p=0.99) primești(18.24,p=0.94) 3(18.54,p=0.72) prize,(18.78,p=0.99) USB(19.42,p=0.65) -A,(19.68,p=0.92) USB(19.88,p=1.00) -C(20.32,p=1.00) și(20.44,p=0.97) încărcare(20.62,p=0.99) fără(21.14,p=0.98) fir.(21.46,p=0.69)
-[22.54-23.82] Conectarea la curent?
-    Conectarea(22.54,p=0.96) la(22.98,p=1.00) curent?(23.18,p=0.92)
-[24.02-26.48] Pentru ea, recomandăm un electrician autorizat.
-    Pentru(24.02,p=0.99) ea,(24.38,p=1.00) recomandăm(24.74,p=0.98) un(25.20,p=0.99) electrician(25.38,p=0.90) autorizat.(25.82,p=1.00)
-[27.32-29.98] Descoperă gama AtomKit pe www.atentales.ro
-    Descoperă(27.32,p=0.92) gama(27.80,p=0.72) AtomKit(28.06,p=0.73) pe(28.56,p=0.97) www(28.82,p=0.45) .atentales(29.10,p=0.77) .ro(29.32,p=0.97)
-[30.00-30.58] Vă mulțumesc frumos pentru vizionare!
-    Vă(30.00,p=0.21) mulțumesc(30.00,p=0.81) frumos(30.14,p=0.75) pentru(30.30,p=0.25) vizionare!(30.32,p=0.77)
+[ 0.00- 2.66] Hai să vedem ce-s trebuie la montajul prizei în blat.
+    Hai(0.00,p=0.73) să(0.34,p=0.96) vedem(0.48,p=1.00) ce(0.74,p=0.98) -s(0.90,p=0.64) trebuie(1.02,p=0.97) la(1.24,p=1.00) montajul(1.38,p=1.00) prizei(1.90,p=0.93) în(2.28,p=0.99) blat.(2.40,p=0.91)
+[ 3.56- 6.52] Întâi, un orificiu rotund de 120 mm.
+    Întâi,(3.56,p=0.94) un(3.88,p=0.97) orificiu(4.00,p=0.99) rotund(4.40,p=0.99) de(4.78,p=0.99) 120(4.96,p=0.95) mm.(5.78,p=0.59)
+[ 7.34-10.56] Se prinde în orificiu cu șuruburi, după instrucțiunile din pachet.
+    Se(7.34,p=0.99) prinde(7.46,p=0.99) în(7.74,p=0.99) orificiu(7.92,p=0.99) cu(8.32,p=0.99) șuruburi,(8.48,p=0.99) după(9.14,p=1.00) instrucțiunile(9.32,p=0.98) din(9.98,p=1.00) pachet.(10.18,p=0.93)
+[11.62-15.62] Materialul, aluminiu și ABS, iar cablul măsoară 1,5 m.
+    Materialul,(11.62,p=0.97) aluminiu(12.28,p=0.83) și(12.74,p=0.96) ABS,(12.88,p=0.86) iar(13.76,p=0.99) cablul(14.04,p=0.94) măsoară(14.40,p=0.98) 1(14.80,p=0.63) ,5(15.04,p=0.78) m.(15.62,p=0.46)
+[16.76-18.72] Odată montată, primești 3 prize,
+    Odată(16.76,p=0.97) montată,(17.18,p=1.00) primești(17.72,p=0.95) 3(18.08,p=0.77) prize,(18.32,p=1.00)
+[18.94-21.16] USB-A, USB-C și încărcare fără fir.
+    USB(18.94,p=0.54) -A,(19.22,p=0.90) USB(19.44,p=1.00) -C(19.84,p=1.00) și(19.98,p=0.96) încărcare(20.18,p=0.99) fără(20.66,p=0.99) fir.(20.98,p=0.67)
+[22.08-23.32] Conectarea la curent?
+    Conectarea(22.08,p=0.95) la(22.52,p=1.00) curent?(22.72,p=0.93)
+[23.56-26.10] Pentru ea, recomandăm un electrician autorizat.
+    Pentru(23.56,p=0.99) ea,(23.90,p=0.99) recomandăm(24.28,p=0.98) un(24.72,p=0.99) electrician(24.92,p=0.91) autorizat.(25.36,p=1.00)
+[26.86-29.48] Descoperă gama AtomKit pe www.atentales.ro.
+    Descoperă(26.86,p=0.90) gama(27.34,p=0.69) AtomKit(27.60,p=0.75) pe(28.10,p=0.98) www(28.38,p=0.50) .atentales(28.62,p=0.77) .ro.(28.84,p=0.98)
+[30.00-30.20] Vă mulțumim pentru vizionare.
+    Vă(30.00,p=0.18) mulțumim(30.00,p=0.81) pentru(30.00,p=0.35) vizionare.(30.00,p=0.81)
