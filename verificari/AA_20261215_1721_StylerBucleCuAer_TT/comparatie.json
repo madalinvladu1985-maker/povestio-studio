@@ -2,37 +2,16 @@
  "id": "AA_20261215_1721_StylerBucleCuAer_TT",
  "voce_id": "QtObtrglHRaER8xlDZsr",
  "voce_masculina": false,
- "potrivire": 0.857,
+ "potrivire": 0.971,
  "probleme": [
-  {
-   "scris": "ce pui",
-   "auzit": "Cepu i",
-   "secunda": 0.0,
-   "p_min": 0.55,
-   "blocheaza": true
-  },
-  {
-   "scris": "brad",
-   "auzit": "brat",
-   "secunda": 0.96,
-   "p_min": 0.47,
-   "blocheaza": true
-  },
   {
    "scris": "perie",
    "auzit": "peri",
-   "secunda": 7.14,
-   "p_min": 0.79,
-   "blocheaza": false
-  },
-  {
-   "scris": "piese",
-   "auzit": "pieste",
-   "secunda": 10.84,
-   "p_min": 0.81,
+   "secunda": 7.08,
+   "p_min": 0.82,
    "blocheaza": false
   }
  ],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }

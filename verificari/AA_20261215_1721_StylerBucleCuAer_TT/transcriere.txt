@@ -1,8 +1,8 @@
-[ 0.00- 3.14] Cepu-i sub brat pentru bucle, volum si par drept.
-    Cepu(0.00,p=0.55) -i(0.70,p=0.95) sub(0.74,p=0.93) brat(0.96,p=0.47) pentru(1.14,p=0.98) bucle,(1.50,p=0.95) volum(1.92,p=0.91) si(2.20,p=0.75) par(2.36,p=0.82) drept.(2.56,p=0.99)
-[ 3.44- 6.68] Bucle cu aer, doua capete spre stanga si spre dreapta.
-    Bucle(3.44,p=0.86) cu(3.70,p=1.00) aer,(3.90,p=0.96) doua(4.38,p=0.88) capete(4.62,p=0.99) spre(5.02,p=0.73) stanga(5.26,p=0.98) si(5.58,p=0.97) spre(5.88,p=0.99) dreapta.(6.08,p=1.00)
-[ 7.06-10.08] O peri rotunda pentru volum, una plata pentru par drept.
-    O(7.06,p=0.80) peri(7.14,p=0.79) rotunda(7.32,p=0.99) pentru(7.72,p=1.00) volum,(8.02,p=0.99) una(8.62,p=0.98) plata(8.78,p=0.58) pentru(9.08,p=1.00) par(9.42,p=0.99) drept.(9.64,p=0.99)
-[10.48-12.04] Sapte pieste in aceeasi cutie.
-    Sapte(10.48,p=0.67) pieste(10.84,p=0.81) in(11.14,p=0.73) aceeasi(11.40,p=0.85) cutie.(11.70,p=0.98)
+[ 0.00- 2.96] Bucle, volum sau păr drept, toate într-un cadou.
+    Bucle,(0.00,p=0.80) volum(0.86,p=0.89) sau(1.08,p=0.98) păr(1.28,p=0.90) drept,(1.52,p=0.94) toate(2.00,p=0.99) într(2.18,p=0.95) -un(2.38,p=1.00) cadou.(2.50,p=0.98)
+[ 3.34- 6.64] Bucle cu aer, două capete spre stânga și spre dreapta.
+    Bucle(3.34,p=0.97) cu(3.66,p=1.00) aer,(3.84,p=0.97) două(4.32,p=0.81) capete(4.58,p=0.99) spre(4.98,p=0.69) stânga(5.24,p=0.98) și(5.52,p=0.98) spre(5.82,p=0.98) dreapta.(6.02,p=0.99)
+[ 7.00-10.06] O peri rotundă pentru volum, una plată pentru păr drept.
+    O(7.00,p=0.85) peri(7.08,p=0.82) rotundă(7.28,p=0.93) pentru(7.72,p=1.00) volum,(7.98,p=0.99) una(8.58,p=0.97) plată(8.76,p=0.91) pentru(9.14,p=1.00) păr(9.36,p=0.99) drept.(9.62,p=0.99)
+[10.44-11.98] 7 piese în aceeași cutie.
+    7(10.44,p=0.57) piese(10.72,p=0.89) în(11.12,p=0.87) aceeași(11.36,p=0.97) cutie.(11.70,p=0.95)
