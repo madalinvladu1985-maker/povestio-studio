@@ -1,0 +1,38 @@
+{
+ "id": "AA_20261215_1721_StylerBucleCuAer",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "voce_masculina": false,
+ "potrivire": 0.921,
+ "probleme": [
+  {
+   "scris": "iti",
+   "auzit": "s",
+   "secunda": 4.3,
+   "p_min": 0.36,
+   "blocheaza": true
+  },
+  {
+   "scris": "indreapta ea",
+   "auzit": "ndreaptă Ia",
+   "secunda": 16.24,
+   "p_min": 0.66,
+   "blocheaza": false
+  },
+  {
+   "scris": "in unu",
+   "auzit": "9",
+   "secunda": 22.34,
+   "p_min": 0.56,
+   "blocheaza": true
+  },
+  {
+   "scris": "atentales",
+   "auzit": "atentalez",
+   "secunda": 22.74,
+   "p_min": 0.59,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
