@@ -1,8 +1,4 @@
-[ 0.00- 1.92] Unde îți lași telefonul seara?
-    Unde(0.00,p=0.78) îți(0.66,p=0.79) lași(0.86,p=0.82) telefonul(1.14,p=1.00) seara?(1.52,p=0.90)
-[ 2.34- 5.34] Pe noptier, telefonul compatibil se încarcă wireless.
-    Pe(2.34,p=0.99) noptier,(2.48,p=0.90) telefonul(3.30,p=0.99) compatibil(3.74,p=0.97) se(4.22,p=0.99) încarcă(4.46,p=0.99) wireless.(4.84,p=0.93)
-[ 5.90- 8.64] Ceasul și tableta merg pe două porturi USB-A,
-    Ceasul(5.90,p=0.96) și(6.18,p=0.98) tableta(6.32,p=0.80) merg(6.74,p=0.99) pe(7.00,p=1.00) două(7.18,p=0.90) porturi(7.36,p=0.99) USB(7.76,p=0.88) -A,(8.20,p=0.92)
-[ 8.80-10.14] iar Veoza pe priza Shuko.
-    iar(8.80,p=0.98) Veoza(8.96,p=0.65) pe(9.32,p=0.79) priza(9.54,p=0.99) Shuko.(9.76,p=0.63)
+[ 0.00- 5.26] Unde îți lași telefonul seara? Lângă pat, telefonul compatibil se încarcă wireless.
+    Unde(0.00,p=0.78) îți(0.64,p=0.78) lași(0.86,p=0.85) telefonul(1.14,p=1.00) seara?(1.54,p=0.91) Lângă(2.36,p=0.91) pat,(2.62,p=0.97) telefonul(3.26,p=0.99) compatibil(3.66,p=0.97) se(4.10,p=0.99) încarcă(4.32,p=0.99) wireless.(4.74,p=0.92)
+[ 5.86-10.28] Ceasul și tableta merg pe două porturi USB-A, iar lampa merge pe priza Shuko.
+    Ceasul(5.86,p=0.96) și(6.14,p=0.97) tableta(6.26,p=0.84) merg(6.72,p=0.99) pe(6.96,p=1.00) două(7.12,p=0.93) porturi(7.32,p=0.98) USB(7.72,p=0.90) -A,(8.16,p=0.90) iar(8.78,p=0.98) lampa(8.92,p=0.99) merge(9.18,p=0.98) pe(9.40,p=1.00) priza(9.62,p=0.99) Shuko.(9.86,p=0.68)

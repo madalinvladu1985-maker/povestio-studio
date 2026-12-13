@@ -2,23 +2,8 @@
  "id": "AK_20261215_1755_AKB30_PatruAparateDeodata_TT",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.923,
- "probleme": [
-  {
-   "scris": "noptiera",
-   "auzit": "noptier,",
-   "secunda": 2.48,
-   "p_min": 0.9,
-   "blocheaza": true
-  },
-  {
-   "scris": "veioza",
-   "auzit": "Veoza",
-   "secunda": 8.96,
-   "p_min": 0.65,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 1.0,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }
