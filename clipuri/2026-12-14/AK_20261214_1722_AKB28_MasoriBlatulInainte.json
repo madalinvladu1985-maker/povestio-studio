@@ -1,0 +1,164 @@
+{
+ "id": "AK_20261214_1722_AKB28_MasoriBlatulInainte",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #28: Măsori blatul înainte să comanzi priza",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "fapte_din_fisa": [
+   "decupaj 235 × 75 mm",
+   "cablu 1,8 m",
+   "Qi + 2 Schuko + 3 USB"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "17:22"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Măsori blatul\n*înainte să comanzi*",
+   "voce": "Uite cum măsori blatul înainte să comanzi priza.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-bucatarie.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Decupaj:\n*235 × 75 mm*",
+   "voce": "Decupajul are două sute treizeci și cinci pe șaptezeci și cinci de milimetri.",
+   "pauza": 0.45,
+   "subtitlu": "Decupajul are 235 × 75 mm.",
+   "eticheta": "decupaj",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-dimensiuni-decupaj.webp?v=1796580856"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Rama:\n*265 × 90 mm*",
+   "voce": "Rama de deasupra e mai mare: douăzeci și șase și jumătate pe nouă centimetri.",
+   "pauza": 0.45,
+   "subtitlu": "Rama de deasupra e mai mare: 26,5 × 9 cm.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-dimensiuni-decupaj.webp?v=1796580856"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Sub blat:\n*6 cm*",
+   "voce": "Sub blat, corpul coboară șase centimetri.",
+   "pauza": 0.45,
+   "subtitlu": "Sub blat, corpul coboară 6 cm.",
+   "eticheta": "60 mm",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-vedere-frontala.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Cablu de 1,8 m,\n*șuruburi în pachet*",
+   "voce": "Cablul are un metru și optzeci. Iar șuruburile de montaj vin în pachet.",
+   "pauza": 0.45,
+   "subtitlu": "Cablul are 1,8 m. Iar șuruburile de montaj vin în pachet.",
+   "eticheta": "1,8 m",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-sala-sedinte.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Montată:\n*Qi + 2 Schuko + 3 USB*",
+   "voce": "Gata montată, ai wireless Qi, două prize Schuko și trei porturi USB, sub capac.",
+   "pauza": 0.45,
+   "subtitlu": "Gata montată, ai wireless Qi, 2 prize Schuko și 3 porturi USB, sub capac.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-pe-birou.webp?v=1796580855"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "decupaj 235 × 75 mm",
+     "cablu 1,8 m",
+     "Qi + 2 Schuko + 3 USB"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite_cum",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #28: Măsori blatul înainte să comanzi priza",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Uite cum măsori blatul înainte să comanzi priza. 🔌\ndecupaj 235 × 75 mm · cablu 1,8 m · Qi + 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #bucatariealba #incarcarewireless"
+  },
+  "instagram": {
+   "text": "Uite cum măsori blatul înainte să comanzi priza. 🔌\n✅ decupaj 235 × 75 mm\n✅ cablu 1,8 m\n✅ Qi + 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #bucatariealba #incarcarewireless"
+  },
+  "facebook": {
+   "text": "Uite cum măsori blatul înainte să comanzi priza. 🔌\n✅ decupaj 235 × 75 mm\n✅ cablu 1,8 m\n✅ Qi + 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261214_1722_AKB28_MasoriBlatulInainte\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #montaj #bucatariealba #incarcarewireless"
+  },
+  "threads": {
+   "text": "Uite cum măsori blatul înainte să comanzi priza. 🔌\n✅ decupaj 235 × 75 mm\n✅ cablu 1,8 m\n✅ Qi + 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Măsori blatul înainte să comanzi priza | ATOMKIT",
+   "descriere": "Uite cum măsori blatul înainte să comanzi priza. 🔌\n✅ decupaj 235 × 75 mm\n✅ cablu 1,8 m\n✅ Qi + 2 Schuko + 3 USB\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261214_1722_AKB28_MasoriBlatulInainte\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Măsori blatul înainte să comanzi priza. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261214_1722_AKB28_MasoriBlatulInainte"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Măsori blatul înainte să comanzi priza",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
