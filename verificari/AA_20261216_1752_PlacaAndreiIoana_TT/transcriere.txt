@@ -1,0 +1,4 @@
+[ 0.00- 6.30] Are părul lung și des, atunci cutia asta e pentru ea, o placă extralată pentru șuvițe mari.
+    Are(0.00,p=0.92) părul(0.60,p=0.90) lung(0.98,p=0.97) și(1.20,p=0.93) des,(1.46,p=0.99) atunci(2.02,p=1.00) cutia(2.26,p=0.94) asta(2.64,p=0.99) e(2.86,p=0.95) pentru(3.04,p=1.00) ea,(3.36,p=0.99) o(3.96,p=0.99) placă(4.16,p=0.97) extralată(4.54,p=0.81) pentru(5.28,p=0.65) șuvițe(5.56,p=0.87) mari.(6.10,p=1.00)
+[ 6.74-12.84] Cablul are 2.5 m și se rotește. Se închide cu un buton și intră în husa din catifea.
+    Cablul(6.74,p=0.92) are(7.08,p=0.99) 2(7.30,p=0.91) .5(7.56,p=0.67) m(8.10,p=0.43) și(8.10,p=0.96) se(8.64,p=1.00) rotește.(8.86,p=0.87) Se(9.72,p=1.00) închide(9.84,p=0.98) cu(10.14,p=1.00) un(10.30,p=1.00) buton(10.46,p=0.94) și(10.84,p=0.88) intră(11.24,p=0.87) în(11.56,p=0.99) husa(11.74,p=0.87) din(12.12,p=1.00) catifea.(12.26,p=0.94)

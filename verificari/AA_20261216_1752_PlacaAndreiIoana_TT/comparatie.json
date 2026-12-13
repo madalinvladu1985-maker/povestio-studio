@@ -1,0 +1,24 @@
+{
+ "id": "AA_20261216_1752_PlacaAndreiIoana_TT",
+ "voce_id": "Qweusd8gxjdsP8dWKMSG",
+ "voce_masculina": false,
+ "potrivire": 0.892,
+ "probleme": [
+  {
+   "scris": "extra lata",
+   "auzit": "extralată",
+   "secunda": 4.54,
+   "p_min": 0.81,
+   "blocheaza": false
+  },
+  {
+   "scris": "metri si jumatate",
+   "auzit": "5 m",
+   "secunda": 7.56,
+   "p_min": 0.43,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
