@@ -1,0 +1,25 @@
+{
+ "id": "AK_20261215_0835_AKB29_CeInseamnaQi",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.993,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "Qi",
+   "secunda": 1.44,
+   "p": 0.12
+  },
+  {
+   "cuvant": "W",
+   "secunda": 17.36,
+   "p": 0.37
+  },
+  {
+   "cuvant": "W",
+   "secunda": 17.36,
+   "p": 0.37
+  }
+ ],
+ "verdict": "de_ascultat"
+}

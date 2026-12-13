@@ -1,0 +1,20 @@
+[ 0.00- 2.52] Avem o priză pe care scrie Qi. Ce înseamnă?
+    Avem(0.00,p=0.91) o(0.44,p=1.00) priză(0.62,p=0.85) pe(0.80,p=1.00) care(0.98,p=1.00) scrie(1.14,p=0.89) Qi.(1.44,p=0.12) Ce(1.82,p=0.98) înseamnă?(2.04,p=0.99)
+[ 3.34- 5.34] Qi e standardul de încărcare fără fir.
+    Qi(3.34,p=0.99) e(3.50,p=0.81) standardul(3.66,p=0.96) de(4.22,p=1.00) încărcare(4.34,p=1.00) fără(4.82,p=0.98) fir.(5.14,p=0.71)
+[ 5.60- 8.42] Telefonul compatibil se încarcă pe zona marcată.
+    Telefonul(5.60,p=0.98) compatibil(6.12,p=0.98) se(6.56,p=0.99) încarcă(6.78,p=0.99) pe(7.14,p=1.00) zona(7.28,p=0.95) marcată.(7.46,p=0.91)
+[ 8.90-10.76] Capacul glisant acoperă prizele.
+    Capacul(8.90,p=0.98) glisant(9.36,p=0.90) acoperă(9.78,p=0.99) prizele.(10.22,p=0.99)
+[10.96-12.56] Zona wireless rămâne liberă.
+    Zona(10.96,p=0.93) wireless(11.22,p=0.76) rămâne(11.62,p=0.99) liberă.(12.02,p=1.00)
+[13.30-15.42] Tragi capacul și apar două prize Shuko.
+    Tragi(13.30,p=0.74) capacul(13.58,p=0.96) și(14.04,p=0.98) apar(14.20,p=0.98) două(14.40,p=0.90) prize(14.76,p=1.00) Shuko.(15.04,p=0.73)
+[15.64-17.68] În total, 2400 W.
+    În(15.64,p=0.98) total,(15.78,p=1.00) 2400(16.48,p=0.86) W.(17.36,p=0.37)
+[18.54-21.58] Plus un port USB-C și două porturi USB-A.
+    Plus(18.54,p=0.96) un(18.80,p=0.98) port(18.96,p=1.00) USB(19.18,p=0.98) -C(19.56,p=0.89) și(19.74,p=0.99) două(19.94,p=0.97) porturi(20.14,p=0.98) USB(20.54,p=0.99) -A.(20.94,p=0.98)
+[21.82-25.24] Totul stă la nivelul blatului, fără prelungitor pe masă.
+    Totul(21.82,p=1.00) stă(22.24,p=0.98) la(22.34,p=1.00) nivelul(22.48,p=1.00) blatului,(22.90,p=0.97) fără(23.50,p=1.00) prelungitor(23.78,p=0.89) pe(24.32,p=0.94) masă.(24.54,p=1.00)
+[25.66-28.30] Descoperă gamma AtomKit pe www.atentales.ro.
+    Descoperă(25.66,p=0.87) gamma(26.14,p=0.63) AtomKit(26.36,p=0.83) pe(26.90,p=0.97) www(27.16,p=0.51) .atentales(27.44,p=0.70) .ro.(27.62,p=0.98)
