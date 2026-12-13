@@ -218,8 +218,8 @@ TT["AK_20261216_0824_AKB31_CinciConexiuniInsula"] = dict(
 TT["AK_20261216_1710_AKB32_OpenSpaceFaraCabluri"] = dict(
  hook=dict(pexels=3255274, x=0.5, start=2, ecran="Laptop la monitor,\n*în open space?*", voce="Cum legi laptopul la monitor, în open space?", eticheta="OPEN SPACE"),
  # baza: poze = [HDMI2, HDMI0, HDMI5, HDMI6, HDMI3, HDMI4]
- sc=[(1, "Din blat:\n*port HDMI*", "Direct din blat. Priza pop-up are port HDMI.", None, "HDMI"),
-     (2, "+ LAN\n*+ 2 Schuko*", "Plus port de rețea și două prize Schuko.", "Plus port de rețea și 2 prize Schuko.", None),
+ sc=[(1, "Din blat:\n*port HDMI*", "Direct din blat. Priza are port HDMI.", None, "HDMI"),
+     (2, "+ LAN\n*+ 2 Schuko*", "Plus internet prin cablu și două prize Schuko.", "Plus internet prin cablu și 2 prize Schuko.", None),
      (5, "Seara,\n*dispare în blat*", "Seara o închizi și dispare în blat.", None, None)],
  cta_sus="Priză pop-up cu HDMI și LAN", tiktok="Voi ce cabluri aveți pe birou la serviciu? 🔌", hook_tip="intrebare")
 
