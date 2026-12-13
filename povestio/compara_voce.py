@@ -38,7 +38,7 @@ NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "
 MULTI = {"2500": ["doi", "mii", "cinci", "sute"], "2400": ["doi", "mii", "patru", "sute"], "125": ["o", "suta", "douazeci", "si", "cinci"],
          "120": ["o", "suta", "douazeci"], "225": ["doi", "sute", "douazeci", "si", "cinci"], "106": ["o", "suta", "sase"],
          "235": ["doi", "sute", "treizeci", "si", "cinci"], "75": ["saptezeci", "si", "cinci"], "1500": ["o", "mie", "cinci", "sute"], "600": ["sase", "sute"]}
-UNIT = {"w": ["de", "wati"], "mm": ["de", "milimetri"], "v": ["de", "volti"], "a": ["de", "amperi"], "g": ["de", "grame"]}   # 07.12: „2A”, „16A”, „600 g” (transcriere)
+UNIT = {"cm": ["de", "centimetri"], "w": ["de", "wati"], "mm": ["de", "milimetri"], "v": ["de", "volti"], "a": ["de", "amperi"], "g": ["de", "grame"]}   # 07.12: „2A”, „16A”, „600 g” (transcriere)
 
 
 # forme scrise diferit pentru același număr (Whisper scrie „2” pentru „două”)
@@ -54,6 +54,7 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "suco": "schuko",
          "xa": "za",   # 07.12: „One ZA” transcris „One Xa” (v1 cu același text: „ZA”) — transcriere
          "vati": "wati",
+         "x": "pe",   # 13.12: „235 pe 75” — Whisper scrie „x” (ortografie)
          "aier": "aer", "aierul": "aerul"}   # 11.12: „aer” rostit cu glidă [a.jer], Whisper scrie „aier” (ortografie)   # 07.12: „wați” se rostește „vați” (ortografie)   # 07.12: „Schuko” transcris „șuco”   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
 
 
@@ -77,6 +78,10 @@ def _transcriere(cale: Path):
     for l in cale.read_text(encoding="utf-8").splitlines():
         if not l.startswith("    "):
             continue
+        # 13.12: Whisper desparte „230” și „,5” în cuvinte diferite → le lipește înapoi („230,5”), cu încrederea minimă
+        for _ in range(2):
+            l = re.sub(r"(\d*0(?:,\d)?)\(([\d.]+),p=([\d.]+)\) ,(\d)\([\d.]+,p=([\d.]+)\)",
+                       lambda g: f"{g.group(1)},{g.group(4)}({g.group(2)},p={min(float(g.group(3)), float(g.group(5)))})", l)
         for m in re.finditer(r"(\S+)\(([\d.]+),p=([\d.]+)\)", l):
             for bucata in re.split(r"[\-.]+", m.group(1)):
                 n = _norm(bucata)
@@ -86,7 +91,16 @@ def _transcriere(cale: Path):
                 if n in ("niciun", "nicio"):   # textul e normalizat la „nici un” / „nici o”
                     out.extend([("nici", float(m.group(2)), float(m.group(3)), bucata), (n[4:], float(m.group(2)), float(m.group(3)), bucata)])
                     continue
-                mw = re.fullmatch(r"(\d+)(w|mm|v|a|g)?", n)
+                # 13.12: „două sute treizeci și cinci pe șaptezeci și cinci” → Whisper „230,5 x 70,5”; „douăzeci și șase și jumătate” → „20,6,5”
+                # (zecile + „,” + unitățile, opțional „,5” = „și jumătate”) — transcriere, nu pronunție
+                mz = re.fullmatch(r"(\d*0),(\d)(,5)?", bucata.strip(",;:!?"))
+                if mz and mz.group(2) != "0":
+                    tot = int(mz.group(1)) + int(mz.group(2)); z, u = str(tot - tot % 10), str(tot % 10)
+                    nr = MULTI.get(str(tot)) or ([NUMERE[z], "si", NUMERE[u]] if tot < 100 and z in NUMERE and u in NUMERE else None)
+                    if nr:
+                        out.extend((w_, float(m.group(2)), float(m.group(3)), str(tot)) for w_ in nr + (["si", "jumatate"] if mz.group(3) else []))
+                        continue
+                mw = re.fullmatch(r"(\d+)(w|mm|v|a|g|cm)?", n)
                 if mw and (mw.group(1) in MULTI or (mw.group(2) and mw.group(1) in NUMERE)):
                     # Whisper scrie cifre + unitate („2500W”, „120 mm”) pentru numere rostite în cuvinte — transcriere, nu pronunție
                     t, p_ = float(m.group(2)), float(m.group(3))

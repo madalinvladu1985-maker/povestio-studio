@@ -2,64 +2,8 @@
  "id": "AK_20261214_1722_AKB28_MasoriBlatulInainte",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.836,
+ "potrivire": 0.967,
  "probleme": [
-  {
-   "scris": "doi sute treizeci si",
-   "auzit": "230",
-   "secunda": 4.3,
-   "p_min": 0.89,
-   "blocheaza": true
-  },
-  {
-   "scris": "pe",
-   "auzit": "x",
-   "secunda": 5.74,
-   "p_min": 0.17,
-   "blocheaza": true
-  },
-  {
-   "scris": "si",
-   "auzit": "",
-   "secunda": 5.86,
-   "p_min": 0.0,
-   "blocheaza": true
-  },
-  {
-   "scris": "de",
-   "auzit": "",
-   "secunda": 6.38,
-   "p_min": 0.0,
-   "blocheaza": true
-  },
-  {
-   "scris": "si",
-   "auzit": "",
-   "secunda": 10.22,
-   "p_min": 0.0,
-   "blocheaza": true
-  },
-  {
-   "scris": "si jumatate pe",
-   "auzit": ",5 x",
-   "secunda": 11.32,
-   "p_min": 0.61,
-   "blocheaza": true
-  },
-  {
-   "scris": "centimetri",
-   "auzit": "cm",
-   "secunda": 12.36,
-   "p_min": 0.94,
-   "blocheaza": true
-  },
-  {
-   "scris": "centimetri",
-   "auzit": "cm",
-   "secunda": 15.32,
-   "p_min": 0.97,
-   "blocheaza": true
-  },
   {
    "scris": "",
    "auzit": "Vă mulțumim pentru vizionare!",
@@ -69,6 +13,11 @@
   }
  ],
  "de_ascultat": [
+  {
+   "cuvant": "x",
+   "secunda": 5.74,
+   "p": 0.17
+  },
   {
    "cuvant": "Qi,",
    "secunda": 23.0,
@@ -80,5 +29,5 @@
    "p": 0.23
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
