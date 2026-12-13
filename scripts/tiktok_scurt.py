@@ -200,12 +200,12 @@ TT["AA_20261216_0846_PrizaOVeziPeBirou"] = dict(
      (2, "+ 2 USB-A\n*+ 1 USB-C*", "Plus două porturi USB-A și unul USB-C.", "Plus 2 porturi USB-A și 1 USB-C.", "18 W")],
  cta_sus="Priză în blat cu capac", tiktok="Câte cabluri vezi tu acum pe birou? 🔌", hook_tip="intrebare")
 TT["AA_20261216_1752_PlacaAndreiIoana"] = dict(
- hook=dict(pexels=6813255, x=0.5, start=1, ecran="Ghicește ce e\n*în cutia roz*", voce="Ghicește ce e în cutia asta roz.", eticheta="CADOU DE CRĂCIUN"),
+ hook=dict(pexels=3402213, x=0.5, start=1, ecran="Are părul\n*lung și des?*", voce="Are părul lung și des? Atunci cutia asta e pentru ea.", eticheta="CADOU DE CRĂCIUN"),
  # baza: poze = [cat0 set, cat3 detalii, cat6 afișaj, cat0 set]
- sc=[(0, "O placă\n*cu plăci late*", "O placă de păr cu plăci late, de zece centimetri.", "O placă de păr cu plăci late, de 10 centimetri.", "100 × 45 mm"),
-     (2, "*7 trepte*\npe ecran", "Pe ecran, șapte trepte de temperatură.", "Pe ecran, 7 trepte de temperatură.", None),
-     (3, "+ husă, clame\n*și elastic*", "Și o husă din catifea, cu clame și un elastic.", None, None)],
- cta_sus="Placă de păr cu set cadou", tiktok="Ai ghicit ce era în cutia roz? 🎄", hook_tip="ghiceste")
+ sc=[(1, "Extra-lată:\n*100 × 45 mm*", "O placă extra-lată, pentru șuvițe mari.", None, "aluminiu"),
+     (2, "Cablu de 2,5 m,\n*rotativ*", "Cablul are doi metri și jumătate și se rotește.", "Cablul are 2,5 metri și se rotește.", None),
+     (3, "Se închide.\n*Intră în husă.*", "Se închide cu un buton. Și intră în husa din catifea.", None, "set cadou")],
+ cta_sus="Placă de păr cu set cadou", tiktok="Cui i-ai lua cutia asta de Crăciun? 🎄", hook_tip="intrebare")
 
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
