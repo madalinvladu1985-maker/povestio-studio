@@ -59,7 +59,7 @@
    "ecran": "Cât de mare\n*e gaura?*",
    "marime_ecran": 92,
    "titlu_instant": true,
-   "voce": "Ghicește cât de mare e gaura pentru priza asta.",
+   "voce": "Cât de mare crezi că e gaura pentru priza asta?",
    "pauza": 0.1,
    "decor": "hartie"
   },

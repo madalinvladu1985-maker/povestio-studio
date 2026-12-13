@@ -147,7 +147,7 @@ TT["AA_20261214_1753_OndulatorDeCeTreiTuburi"] = dict(
 
 # 14.12 (rularea 05:13 din 13.12) — ATOMKIT 08:20 + 17:22
 TT["AK_20261214_0820_AKB27_CeTrebuieLaMontaj"] = dict(
- hook=dict(pexels=3444432, x=0.55, start=6, ecran="Cât de mare\n*e gaura?*", voce="Ghicește cât de mare e gaura pentru priza asta.", eticheta="BUCĂTĂRIE"),
+ hook=dict(pexels=3444432, x=0.55, start=6, ecran="Cât de mare\n*e gaura?*", voce="Cât de mare crezi că e gaura pentru priza asta?", eticheta="BUCĂTĂRIE"),
  sc=[(1, "120 mm,\n*un cerc*", "O sută douăzeci de milimetri. Atât.", "120 mm. Atât.", "120 mm"),
      (0, "Urcă din blat:\n*3 prize + USB*", "Din ea urcă trei prize, USB-A și USB-C.", "Din ea urcă 3 prize, USB-A și USB-C.", None),
      (2, "Deasupra:\n*wireless 15 W*", "Iar deasupra, telefonul se încarcă wireless.", None, "15 W")],
