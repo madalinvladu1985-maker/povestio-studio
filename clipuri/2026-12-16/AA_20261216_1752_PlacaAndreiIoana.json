@@ -1,0 +1,235 @@
+{
+ "id": "AA_20261216_1752_PlacaAndreiIoana",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mini-poveste: Andrei îi alege Ioanei placa pentru că are părul lung și des → plăcile extra-late de 100 × 45 mm, 7 trepte pe ecranul LCD până la 220 °C; în cutie husă din catifea, 2 clame și un elastic; final sub brad, „tu ce i-ai fi ales?”",
+ "stare_emotionala": "căldura unei povești de cuplu, apoi curiozitatea comentariului",
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "fapte_din_fisa": [
+   "plăci din aluminiu extra-late de 100 × 45 mm, pentru șuvițe mai mari la fiecare trecere; potrivită pentru păr lung sau des",
+   "afișaj LCD cu 7 trepte de temperatură, până la 220 °C",
+   "set cadou: husă roz din catifea, 2 clame profesionale, 1 elastic de păr",
+   "cablu de 2,5 m rotativ la 360°, buton de blocare a plăcilor"
+  ]
+ },
+ "cta": {
+  "sus": "Placă de păr cu ecran LCD și set cadou",
+  "categorie": "Plăci de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-placi"
+ },
+ "programare": {
+  "data": "2026-12-16",
+  "ora": "17:52"
+ },
+ "tinta_caractere_voce": 340,
+ "voce_id": "Qweusd8gxjdsP8dWKMSG",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "De ce a ales-o\n*Andrei?*",
+   "marime_ecran": 96,
+   "titlu_instant": true,
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    760
+   ],
+   "voce": "Andrei a ales placa asta pentru Ioana. Uite de ce.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 5765774,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.1
+    ]
+   },
+   "eticheta": "20 DECEMBRIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Ioana are\n*părul lung și des*",
+   "marime_ecran": 92,
+   "voce": "Ioana are părul lung și des.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "100 × 45 MM",
+   "culoare_eticheta": "teal",
+   "ecran": "Plăci\n*extra-late*",
+   "marime_ecran": 92,
+   "voce": "Plăcile au zece centimetri. Prind șuvițe mai mari.",
+   "subtitlu": "Plăcile au 10 centimetri. Prind șuvițe mai mari.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "ECRAN LCD",
+   "culoare_eticheta": "albastru",
+   "ecran": "*7 trepte*\npână la 220 °C",
+   "marime_ecran": 92,
+   "voce": "Pe ecran, șapte trepte. Până la două sute douăzeci de grade.",
+   "subtitlu": "Pe ecran, 7 trepte. Până la 220 de grade.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+    "intreaga": true
+   },
+   "eticheta": "ȘI RESTUL?",
+   "culoare_eticheta": "teal",
+   "ecran": "Husă, 2 clame\n*și un elastic*",
+   "marime_ecran": 92,
+   "voce": "Și restul cutiei? Husă din catifea, două clame, un elastic.",
+   "subtitlu": "Și restul cutiei? Husă din catifea, 2 clame, un elastic.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6235606,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.57,
+     1.1
+    ]
+   },
+   "eticheta": "24 DECEMBRIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Sub brad.\n*Tu ce i-ai fi ales?*",
+   "marime_ecran": 88,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Pe douăzeci și patru, Ioana află de ce a ales-o Andrei. Tu ce i-ai fi ales?",
+   "subtitlu": "Pe 24, Ioana află de ce a ales-o Andrei. Tu ce i-ai fi ales?",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Plăci late.\n*Set gata de dăruit.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Placă de păr cu ecran LCD și set cadou",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege placa cu plăci late pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "plăci 100 × 45 mm",
+     "7 trepte LCD",
+     "husă + clame"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "uite",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-placi",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "soțul care îi caută soției un cadou de Crăciun și știe că are părul lung",
+  "unghi": "mini-poveste: Andrei îi alege Ioanei placa pentru că are părul lung și des → plăcile extra-late de 100 × 45 mm, 7 trepte pe ecranul LCD până la 220 °C; în cutie husă din catifea, 2 clame și un elastic; final sub brad, „tu ce i-ai fi ales?”",
+  "registru": "poveste"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Tu ce i-ai fi pus ei sub brad? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "instagram": {
+   "text": "Andrei știa un singur lucru sigur: Ioana are părul lung și des. 🎄\nAșa că a ales plăcile extra-late, de 100 × 45 mm.\nRestul l-a găsit în cutie: ecran LCD cu 7 trepte, husă din catifea, două clame și un elastic.\nTu ce i-ai fi ales?\nAlege placa cu plăci late pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "facebook": {
+   "text": "De ce a ales Andrei placa asta pentru Ioana? 🎄\n1. Ioana are părul lung și des, iar plăcile sunt extra-late: 100 × 45 mm.\n2. Pe ecranul LCD își alege una din 7 trepte, până la 220 °C.\n3. Vine ca set cadou: husă roz din catifea, două clame profesionale și un elastic.\nTu ce i-ai fi pus sub brad?\nAlege placa cu plăci late pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261216_1752_PlacaAndreiIoana\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "threads": {
+   "text": "Andrei a cumpărat cadoul de Crăciun pe 20 decembrie, după un singur indiciu: „are părul lung și des”. A ales bine? 🎄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce a ales-o Andrei? Placă de păr cu plăci late și set cadou, cadou de Crăciun pentru ea",
+   "descriere": "Andrei a ales placa asta pentru Ioana. Uite de ce: placă de păr profesională cu plăci din aluminiu extra-late de 100 × 45 mm, ecran LCD cu 7 trepte de temperatură (până la 220 °C), încălzire PTC, oprire automată după 60 de minute și cablu rotativ de 2,5 m. Set cadou cu husă roz din catifea, 2 clame profesionale și un elastic de păr. Cadou de Crăciun pentru ea. Alege placa cu plăci late pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261216_1752_PlacaAndreiIoana\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎄 Placă de păr cu plăci extra-late de 100 × 45 mm, ecran LCD cu 7 trepte și set cadou: husă din catifea, 2 clame și un elastic. Alege placa cu plăci late pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261216_1752_PlacaAndreiIoana"
+  },
+  "first_comment": "Cum se termină povestea la tine: ce i-ai fi ales? 🎄"
+ },
+ "titlu_scurt": "De ce a ales-o Andrei?",
+ "cadre_refolosite_motiv": "Fluxul de Crăciun (10.12): cadre din lista verificată în AGENT_ZILNIC (5765774 = cutie cu panglică, văzută de sus; 6235606 = cadou pus sub brad), potrivite pentru momentul în care Andrei pregătește cadoul și pentru finalul de sub brad.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
