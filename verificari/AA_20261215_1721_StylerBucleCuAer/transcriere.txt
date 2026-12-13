@@ -1,22 +1,20 @@
 [ 0.00- 2.44] Știai că buclele se pot face și cu aer?
-    Știai(0.00,p=0.85) că(0.64,p=0.99) buclele(0.80,p=0.99) se(1.22,p=0.98) pot(1.38,p=0.98) face(1.54,p=1.00) și(1.82,p=0.99) cu(2.08,p=1.00) aer?(2.28,p=0.96)
-[ 2.96- 5.58] Se spune că pentru bucle-s trebuie încă un aparat.
-    Se(2.96,p=0.99) spune(3.24,p=0.99) că(3.48,p=0.99) pentru(3.64,p=0.98) bucle(4.00,p=0.96) -s(4.30,p=0.36) trebuie(4.40,p=0.98) încă(4.68,p=0.98) un(4.94,p=0.99) aparat.(5.18,p=0.97)
-[ 5.78- 6.48] De fapt, nu.
-    De(5.78,p=0.90) fapt,(5.94,p=1.00) nu.(6.22,p=0.95)
-[ 7.00- 9.60] Stylerul ăsta are două capete de ondulare cu aer.
-    Stylerul(7.00,p=0.81) ăsta(7.50,p=0.99) are(7.70,p=0.99) două(7.90,p=0.84) capete(8.22,p=0.98) de(8.60,p=1.00) ondulare(8.74,p=0.86) cu(9.14,p=1.00) aer.(9.38,p=1.00)
-[ 9.96-12.14] Unul spre stânga, unul spre dreapta.
-    Unul(9.96,p=0.99) spre(10.22,p=0.99) stânga,(10.44,p=0.99) unul(11.10,p=1.00) spre(11.36,p=1.00) dreapta.(11.58,p=0.99)
-[12.56-13.42] Și restul?
-    Și(12.56,p=0.96) restul?(12.72,p=0.98)
-[13.52-14.94] Peria rotundă face volum.
-    Peria(13.52,p=0.73) rotundă(13.78,p=0.96) face(14.24,p=0.98) volum.(14.48,p=0.96)
-[15.22-16.84] Cea plată usucă și-ndreaptă.
-    Cea(15.22,p=0.86) plată(15.44,p=0.96) usucă(15.68,p=0.95) și(16.06,p=0.99) -ndreaptă.(16.24,p=0.82)
-[17.24-18.26] Ia desface cutia.
-    Ia(17.24,p=0.66) desface(17.42,p=0.71) cutia.(17.82,p=0.94)
-[18.48-20.66] Tu știi deja că buclele se pot face și cu aer.
-    Tu(18.48,p=0.98) știi(18.66,p=0.99) deja(18.82,p=0.99) că(19.04,p=1.00) buclele(19.20,p=0.99) se(19.60,p=0.99) pot(19.74,p=1.00) face(19.90,p=1.00) și(20.12,p=0.99) cu(20.34,p=1.00) aer.(20.50,p=1.00)
-[21.28-23.96] Alege Stylerul 7-9 pe atentalez.ro.
-    Alege(21.28,p=0.72) Stylerul(21.60,p=0.83) 7(22.04,p=0.89) -9(22.34,p=0.56) pe(22.56,p=0.87) atentalez(22.74,p=0.59) .ro.(23.40,p=0.98)
+    Știai(0.00,p=0.84) că(0.64,p=0.99) buclele(0.80,p=0.99) se(1.22,p=0.99) pot(1.38,p=0.98) face(1.54,p=1.00) și(1.82,p=0.99) cu(2.08,p=1.00) aer?(2.26,p=0.98)
+[ 2.92- 5.80] Se spune că pentru bucle e nevoie de încă un aparat.
+    Se(2.92,p=0.99) spune(3.26,p=0.99) că(3.50,p=0.99) pentru(3.64,p=0.98) bucle(4.00,p=1.00) e(4.28,p=0.94) nevoie(4.40,p=0.99) de(4.78,p=0.99) încă(4.96,p=0.99) un(5.14,p=0.99) aparat.(5.38,p=0.97)
+[ 6.12- 6.90] De fapt, nu.
+    De(6.12,p=0.95) fapt,(6.28,p=1.00) nu.(6.62,p=0.95)
+[ 7.36- 9.96] Stylerul ăsta are două capete de ondulare cu aer.
+    Stylerul(7.36,p=0.84) ăsta(7.84,p=0.98) are(8.06,p=0.99) două(8.28,p=0.83) capete(8.62,p=0.97) de(8.96,p=1.00) ondulare(9.10,p=0.77) cu(9.50,p=1.00) aer.(9.78,p=1.00)
+[10.34-12.54] Unul spre stânga, unul spre dreapta.
+    Unul(10.34,p=1.00) spre(10.58,p=0.99) stânga,(10.80,p=0.98) unul(11.46,p=1.00) spre(11.72,p=1.00) dreapta.(11.96,p=0.99)
+[12.92-13.80] Și restul?
+    Și(12.92,p=0.95) restul?(13.10,p=0.98)
+[13.88-17.22] Peria rotundă face volum, cea plată usucă și-ndreaptă.
+    Peria(13.88,p=0.67) rotundă(14.16,p=0.97) face(14.62,p=0.99) volum,(14.86,p=0.96) cea(15.60,p=0.87) plată(15.82,p=0.96) usucă(16.06,p=0.96) și(16.44,p=0.99) -ndreaptă.(16.60,p=0.84)
+[17.62-18.62] Ea desface cutia.
+    Ea(17.62,p=0.50) desface(17.82,p=0.84) cutia.(18.20,p=0.92)
+[18.86-21.06] Tu știi deja că buclele se pot face și cu aer.
+    Tu(18.86,p=0.98) știi(19.04,p=0.99) deja(19.20,p=0.99) că(19.44,p=1.00) buclele(19.58,p=0.99) se(19.98,p=0.99) pot(20.12,p=0.99) face(20.26,p=1.00) și(20.50,p=0.99) cu(20.74,p=1.00) aer.(20.88,p=1.00)
+[21.66-24.60] Alege Stylerul cu 7 piese pe atentales.ro
+    Alege(21.66,p=0.78) Stylerul(21.96,p=0.89) cu(22.48,p=0.95) 7(22.62,p=0.63) piese(22.92,p=0.96) pe(23.22,p=0.89) atentales(23.40,p=0.63) .ro(23.94,p=0.93)
