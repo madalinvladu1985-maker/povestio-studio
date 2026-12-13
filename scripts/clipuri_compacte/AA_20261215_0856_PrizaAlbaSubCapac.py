@@ -1,0 +1,41 @@
+# 15.12 08:56 prize (+TikTok) — programul nou din 14.12, format v5 („produsul întâi”). Registru `contrast` (două momente în oglindă:
+# „Închisă: …” / „Deschisă: …”), hook `doi_intr_unul` („Pe capac se încarcă telefonul. Dar ce e sub el?”), răspunsul în scena 3.
+# Produs: priza pop-up 5 în 1 ATOMKIT One ZA, albă (ZA). Poze OK (planșă verificată 15.12): 0, 1, 2, 3, 6
+# (4 = „USB-C PD 20W” / „QC 3.0”, 5 = „protecție copii”, „protecție aprindere”, 7 = „încărcare WiFi” — nu sunt în fișă).
+CLIP = {'motor': 5, 'id': 'AA_20261215_0856_PrizaAlbaSubCapac', 'data': '2026-12-15', 'ora': '08:56',
+ 'handle': 'priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba', 'poza': 0,
+ 'categorie': 'casa-bucatarie-prize', 'categorie_titlu': 'Prize încorporabile',
+ 'unghi': 'contrast închisă / deschisă: capacul alb cu încărcare wireless de 15 W, dedesubt 3 prize și USB-A + USB-C; apeși și urcă, coboară la loc în blat; orificiu de 120 mm',
+ 'avatar': 'cine își amenajează o bucătărie sau un birou luminos și vrea blatul liber',
+ 'stare_txt': 'curiozitate, apoi ordine', 'stare': 'nevoie_de_ordine',
+ 'registru': 'contrast', 'hook_tip': 'doi_intr_unul', 'tinta': 340, 'voce_id': 'sGcPNcpR5PikknzyXcy7',
+ 'fapte': ['priză pop-up încastrabilă 5 în 1: 3 prize (până la 2500 W), 1 port USB-A (2,4 A / 12 W), 1 port USB-C',
+           'încărcare wireless de 15 W pentru dispozitivele compatibile',
+           'sistem pop-up: coboară complet în blat când nu e folosită; finisaj alb',
+           'montaj într-un orificiu de 120 mm, fixare cu șuruburi; legarea la rețea: un electrician autorizat'],
+ 'scene': [
+  {'tip': 'hook', 'poza': 0, 'fond': 'deschis', 'ecran': 'Pe capac, *telefonul.*\nSub capac?',
+   'voce': 'Pe capacul ăsta se încarcă telefonul. Dar dedesubt?'},
+  {'tip': 'fapt', 'poza': 1, 'fond': 'deschis', 'ecran': '*Închisă:*\nun cerc alb în blat', 'eticheta': 'Wireless 15 W',
+   'voce': 'Închisă, e doar un cerc alb în blat. Telefonul se încarcă fără fir.'},
+  {'tip': 'fapt', 'poza': 3, 'fond': 'deschis', 'ecran': '*Deschisă:*\ntrei prize', 'eticheta': 'până la 2500 W',
+   'voce': 'Deschisă, apar trei prize. Pentru aparatele de pe blat.'},
+  {'tip': 'fapt', 'poza': 2, 'fond': 'inchis', 'ecran': '*USB-A și USB-C*\npentru încărcătoare', 'eticheta': '5 în 1',
+   'voce': 'Plus un port USB-A și unul USB-C. Cinci ieșiri, într-un singur cilindru.',
+   'subtitlu': 'Plus un port USB-A și unul USB-C. 5 ieșiri, într-un singur cilindru.'},
+  {'tip': 'fapt', 'poza': 6, 'fond': 'deschis', 'ecran': 'Apeși. *Urcă.*\nTermini. *Coboară.*', 'eticheta': 'Pop-up',
+   'voce': 'Apeși și urcă. Când ai terminat, coboară la loc.'}],
+ 'cta': {'poza': 0, 'ecran': 'Închisă sau deschisă.\n*Blatul rămâne liber.*', 'voce': 'Alege priza albă pop-up pe AtentAles.ro.',
+         'fapte': ['3 prize', 'USB-A + USB-C', 'wireless 15 W'], 'buton': 'Alege-o pe AtentAles.ro'},
+ 'text': 'Pe capac se încarcă telefonul. Sub capac: 3 prize, un USB-A și un USB-C. 🔌\nAlege priza albă pop-up pe AtentAles.ro.',
+ 'texte': {
+  'tiktok': 'Ce crezi că e sub capacul alb? 🔌',
+  'instagram': 'Închisă: un cerc alb în blat, pe care se încarcă telefonul fără fir. 🔌\nDeschisă: 3 prize, un port USB-A și unul USB-C.\n\nO apăsare și urcă. Când termini, coboară la loc și blatul rămâne liber. Pentru bucătării și birouri luminoase.\nAlege priza albă pop-up pe AtentAles.ro.',
+  'facebook': 'Pe capacul ăsta alb se încarcă telefonul. Dar ce e sub el? 🔌\n1. Închisă: un cerc alb în blat, cu încărcare wireless de 15 W.\n2. Deschisă: 3 prize, până la 2500 W.\n3. Plus un port USB-A și unul USB-C.\nApeși și urcă; când termini, coboară complet în blat. Se montează într-un orificiu de 120 mm, iar legarea o face un electrician autorizat.\nAlege priza albă pop-up pe AtentAles.ro:',
+  'threads': 'Voi ce preferați pe blat: prize la vedere sau prize care coboară sub un capac? 🔌',
+  'youtube': 'Priză pop-up încastrabilă 5 în 1 ATOMKIT One ZA, albă: 3 prize (până la 2500 W), port USB-A (2,4 A / 12 W), port USB-C și încărcare wireless de 15 W pe capac. Apeși și urcă; când nu o folosești, coboară complet în blat. Montaj într-un orificiu de 120 mm, fixare cu șuruburi, cablu de 1,5 m. Pentru insula din bucătărie, birou sau masa de conferință. Alege priza albă pop-up pe AtentAles.ro:'},
+ 'hashtaguri': '#prizaincorporabila #atomkit #prizapopup #bucatarie #atentales',
+ 'text_pin': 'Priză pop-up albă 5 în 1: încărcare wireless pe capac, iar dedesubt 3 prize, USB-A și USB-C 🔌 Coboară complet în blat. Alege priza albă pop-up pe AtentAles.ro.',
+ 'titlu': 'Ce e sub capacul alb?',
+ 'titlu_yt': 'Ce e sub capacul alb? Priză pop-up 5 în 1: wireless, 3 prize, USB-A și USB-C',
+ 'comentariu': 'Tu ai ghicit ce e sub capac înainte să se deschidă? 🔌'}
