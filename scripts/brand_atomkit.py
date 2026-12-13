@@ -308,12 +308,12 @@ C[30] = dict(p="W1", slug="PatruAparateDeodata", hook="hai_sa_iti_arat", titlu="
  tags="#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare")
 
 C[31] = dict(p="ONOFF", slug="CinciConexiuniInsula", hook="stiai_ca", titlu="Cinci conexiuni pe insula din bucătărie",
- sc=[("ONOFF", 3, "deschis", "Cinci conexiuni\n*într-o ramă?*", "Știai că pe insula din bucătărie încap cinci conexiuni într-o ramă?", None, None),
-     ("ONOFF", 1, "deschis", "Unu și doi:\n*prize Schuko*", "Unu și doi. Două prize Schuko, pentru mixer și fierbător.", "Unu și doi. 2 prize Schuko, pentru mixer și fierbător.", "2400 W"),
+ sc=[("ONOFF", 3, "deschis", "Cinci conexiuni\n*pe insulă?*", "Știai că pe insula din bucătărie încap cinci conexiuni?", None, None),
+     ("ONOFF", 1, "deschis", "Unu și doi:\n*prize Schuko*", "Unu și doi. Prize Schuko, pentru mixer și fierbător.", None, "2400 W"),
      ("ONOFF", 2, "inchis", "Trei și patru:\n*2 porturi USB-A*", "Trei și patru. Două porturi USB-A, pentru telefon.", "Trei și patru. 2 porturi USB-A, pentru telefon.", "5 V / 2 A"),
      ("ONOFF", 0, "deschis", "Cinci:\n*un port USB-C*", "Cinci. Un port USB-C. Iar butonul ON OFF întrerupe alimentarea.", "Cinci. Un port USB-C. Iar butonul ON/OFF întrerupe alimentarea.", "ON/OFF"),
-     ("ONOFF", 4, "inchis", "Plastic negru,\n*aprox. 600 g*", "Corpul, din plastic, are cam șase sute de grame.", "Corpul, din plastic, are aprox. 600 g.", None),
-     ("ONOFF", 7, "deschis", "Doză inclusă,\n*electrician autorizat*", "Doza pentru montaj e în cutie. Pentru legarea la rețea, recomandăm un electrician autorizat.", None, "Doză inclusă")],
+     ("ONOFF", 4, "inchis", "Plastic negru,\n*aprox. 600 g*", "Corp din plastic, cam șase sute de grame.", "Corp din plastic, aprox. 600 g.", None),
+     ("ONOFF", 7, "deschis", "Doză inclusă,\n*electrician autorizat*", "Doza e în cutie. Pentru legarea la rețea, recomandăm un electrician autorizat.", None, "Doză inclusă")],
  fapte=["2 Schuko + 3 USB", "buton ON/OFF", "doză inclusă"],
  tags="#prizaincorporabila #atomkit #insulabucatarie #bucatarie #amenajare")
 C[32] = dict(p="HDMI", slug="OpenSpaceFaraCabluri", hook="vrei", titlu="Open space fără cabluri pe birouri",
