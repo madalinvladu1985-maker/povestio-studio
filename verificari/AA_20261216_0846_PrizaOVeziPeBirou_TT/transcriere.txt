@@ -1,0 +1,6 @@
+[ 0.00- 2.46] Câte cabluri ai pe birou, chiar acum?
+    Câte(0.00,p=0.81) cabluri(0.62,p=0.88) ai(1.06,p=1.00) pe(1.24,p=1.00) birou,(1.44,p=0.96) chiar(1.92,p=1.00) acum?(2.04,p=1.00)
+[ 2.86- 5.08] Aici priza sta sub un capac in blat.
+    Aici(2.86,p=0.98) priza(3.14,p=0.95) sta(3.58,p=0.82) sub(3.72,p=0.99) un(3.96,p=0.98) capac(4.18,p=0.93) in(4.48,p=0.63) blat.(4.78,p=0.95)
+[ 5.64-11.16] Ridici capacul, trei prize, plus doua porturi USB-A si unul USB-C.
+    Ridici(5.64,p=0.98) capacul,(5.90,p=0.99) trei(6.88,p=0.71) prize,(7.14,p=0.99) plus(8.00,p=0.97) doua(8.12,p=0.91) porturi(8.40,p=0.99) USB(8.86,p=0.99) -A(9.22,p=0.82) si(9.62,p=0.98) unul(9.82,p=0.98) USB(10.18,p=0.92) -C.(10.70,p=1.00)
