@@ -2,51 +2,44 @@
  "id": "AK_20261216_1710_AKB32_OpenSpaceFaraCabluri",
  "voce_id": "NKQBjfoAhInP7Bjx6P7l",
  "voce_masculina": true,
- "potrivire": 0.935,
+ "potrivire": 0.95,
  "probleme": [
   {
    "scris": "open space",
    "auzit": "OpenSpace",
    "secunda": 1.3,
-   "p_min": 0.67,
+   "p_min": 0.68,
    "blocheaza": false
-  },
-  {
-   "scris": "lin",
-   "auzit": "lini",
-   "secunda": 4.62,
-   "p_min": 0.67,
-   "blocheaza": true
   },
   {
    "scris": "supratensiune",
    "auzit": "supra tensiune",
-   "secunda": 17.38,
-   "p_min": 0.68,
+   "secunda": 17.62,
+   "p_min": 0.61,
    "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
    "cuvant": ",8",
-   "secunda": 18.8,
-   "p": 0.36
+   "secunda": 19.04,
+   "p": 0.39
   },
   {
    "cuvant": ",8",
-   "secunda": 18.8,
-   "p": 0.36
+   "secunda": 19.04,
+   "p": 0.39
   },
   {
    "cuvant": ",8",
-   "secunda": 18.8,
-   "p": 0.36
+   "secunda": 19.04,
+   "p": 0.39
   },
   {
    "cuvant": ",8",
-   "secunda": 18.8,
-   "p": 0.36
+   "secunda": 19.04,
+   "p": 0.39
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }
