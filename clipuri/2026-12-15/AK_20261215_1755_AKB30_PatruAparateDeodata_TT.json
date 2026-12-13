@@ -69,9 +69,9 @@
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-noptiera-telefon.webp?v=1796583176",
     "intreaga": true
    },
-   "ecran": "Pe noptieră,\n*wireless*",
+   "ecran": "Lângă pat,\n*wireless*",
    "marime_ecran": 92,
-   "voce": "Pe noptieră. Telefonul compatibil se încarcă wireless.",
+   "voce": "Lângă pat. Telefonul compatibil se încarcă wireless.",
    "pauza": 0.1,
    "culoare_eticheta": "teal",
    "eticheta": "wireless",
@@ -97,9 +97,9 @@
     "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-v3-priza-vedere-sus-studio.webp?v=1796583176",
     "intreaga": true
    },
-   "ecran": "Veioza:\n*priza Schuko*",
+   "ecran": "Lampa:\n*priza Schuko*",
    "marime_ecran": 92,
-   "voce": "Iar veioza, pe priza Schuko.",
+   "voce": "Iar lampa merge pe priza Schuko.",
    "pauza": 0.1,
    "culoare_eticheta": "coral",
    "eticheta": "16 A",

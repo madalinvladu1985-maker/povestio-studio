@@ -186,9 +186,9 @@ TT["AK_20261215_0835_AKB29_CeInseamnaQi"] = dict(
 TT["AK_20261215_1755_AKB30_PatruAparateDeodata"] = dict(
  hook=dict(pexels=10567193, x=0.45, start=2, ecran="Unde lași\n*telefonul seara?*", voce="Unde îți lași telefonul seara?", eticheta="ACASĂ"),
  # baza: poze = [W1-3, W1-1, W1-3, W1-4, W1-5, W1-1]
- sc=[(3, "Pe noptieră,\n*wireless*", "Pe noptieră. Telefonul compatibil se încarcă wireless.", None, "wireless"),
+ sc=[(3, "Lângă pat,\n*wireless*", "Lângă pat. Telefonul compatibil se încarcă wireless.", None, "wireless"),
      (2, "Ceasul și tableta:\n*2 USB-A*", "Ceasul și tableta merg pe două porturi USB-A.", "Ceasul și tableta merg pe 2 porturi USB-A.", None),
-     (1, "Veioza:\n*priza Schuko*", "Iar veioza, pe priza Schuko.", None, "16 A")],
+     (1, "Lampa:\n*priza Schuko*", "Iar lampa merge pe priza Schuko.", None, "16 A")],
  cta_sus="Priză încorporabilă cu wireless", poza=1, tiktok="Unde stă telefonul tău noaptea? 🔌", hook_tip="ce_nu_vezi")
 
 def baza(cid):
