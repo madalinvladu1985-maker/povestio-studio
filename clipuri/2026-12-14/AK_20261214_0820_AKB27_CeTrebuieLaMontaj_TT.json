@@ -1,0 +1,169 @@
+{
+ "id": "AK_20261214_0820_AKB27_CeTrebuieLaMontaj_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AK_20261214_0820_AKB27_CeTrebuieLaMontaj",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "orificiu 120 mm",
+   "fixare cu șuruburi",
+   "3 prize + USB + wireless"
+  ]
+ },
+ "cta": {
+  "sus": "Priză pop-up One Z",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "08:20"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 3444432,
+    "x": 0.55,
+    "start": 6
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "BUCĂTĂRIE",
+   "culoare_eticheta": "coral",
+   "ecran": "Cât de mare\n*e gaura?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Ghicește cât de mare e gaura pentru priza asta.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129",
+    "intreaga": true
+   },
+   "ecran": "120 mm,\n*un cerc*",
+   "marime_ecran": 92,
+   "voce": "O sută douăzeci de milimetri. Atât.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "subtitlu": "120 mm. Atât.",
+   "eticheta": "120 mm",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+    "intreaga": true
+   },
+   "ecran": "Urcă din blat:\n*3 prize + USB*",
+   "marime_ecran": 92,
+   "voce": "Din ea urcă trei prize, USB-A și USB-C.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "subtitlu": "Din ea urcă 3 prize, USB-A și USB-C.",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129",
+    "intreaga": true
+   },
+   "ecran": "Deasupra:\n*wireless 15 W*",
+   "marime_ecran": 92,
+   "voce": "Iar deasupra, telefonul se încarcă wireless.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "eticheta": "15 W",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză pop-up One Z",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "orificiu 120 mm",
+     "fixare cu șuruburi",
+     "3 prize + USB + wireless"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ghiceste",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AK_20261214_0820_AKB27_CeTrebuieLaMontaj",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Tu ai fi ghicit 120 mm? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #montaj #blatbucatarie"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "De ce ai nevoie la montajul în blat",
+ "format_tiktok": true,
+ "versiune_de": "AK_20261214_0820_AKB27_CeTrebuieLaMontaj",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}

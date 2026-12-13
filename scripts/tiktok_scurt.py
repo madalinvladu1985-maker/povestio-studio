@@ -145,6 +145,20 @@ TT["AA_20261214_1753_OndulatorDeCeTreiTuburi"] = dict(
      (0, "Husă roz\n*în cutie*", "Și în cutie vine cu o husă roz.", None, None)],
  cta_sus="Ondulator triplu", tiktok="Ai ghicit pentru ce sunt cele trei tuburi? 🎄", hook_tip="ghiceste")
 
+# 14.12 (rularea 05:13 din 13.12) — ATOMKIT 08:20 + 17:22
+TT["AK_20261214_0820_AKB27_CeTrebuieLaMontaj"] = dict(
+ hook=dict(pexels=3444432, x=0.55, start=6, ecran="Cât de mare\n*e gaura?*", voce="Ghicește cât de mare e gaura pentru priza asta.", eticheta="BUCĂTĂRIE"),
+ sc=[(1, "120 mm,\n*un cerc*", "O sută douăzeci de milimetri. Atât.", "120 mm. Atât.", "120 mm"),
+     (0, "Urcă din blat:\n*3 prize + USB*", "Din ea urcă trei prize, USB-A și USB-C.", "Din ea urcă 3 prize, USB-A și USB-C.", None),
+     (2, "Deasupra:\n*wireless 15 W*", "Iar deasupra, telefonul se încarcă wireless.", None, "15 W")],
+ cta_sus="Priză pop-up One Z", tiktok="Tu ai fi ghicit 120 mm? 🔌", hook_tip="ghiceste")
+TT["AK_20261214_1722_AKB28_MasoriBlatulInainte"] = dict(
+ hook=dict(pexels=6804656, x=0.5, start=3, ecran="Măsori\n*sau ghicești?*", voce="Comanzi o priză de blat. Măsori sau ghicești?", eticheta="BIROU"),
+ sc=[(1, "Decupaj:\n*235 × 75 mm*", "Pe blat tai un dreptunghi. Măsurile sunt pe ecran.", None, "decupaj"),
+     (3, "Sub blat:\n*6 cm*", "Sub blat, corpul coboară șase centimetri.", "Sub blat, corpul coboară 6 cm.", "60 mm"),
+     (5, "Montată:\n*Qi + 2 Schuko + 3 USB*", "Apoi ai wireless Qi, două prize și trei porturi USB.", "Apoi ai wireless Qi, 2 prize și 3 porturi USB.", None)],
+ cta_sus="Priză încastrabilă albă cu Qi", tiktok="Tu măsori de două ori sau tai o dată? 🔌", hook_tip="intrebare")
+
 
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
