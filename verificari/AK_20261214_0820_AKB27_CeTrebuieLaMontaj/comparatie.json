@@ -1,0 +1,35 @@
+{
+ "id": "AK_20261214_0820_AKB27_CeTrebuieLaMontaj",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.947,
+ "probleme": [
+  {
+   "scris": "montezi",
+   "auzit": "montez",
+   "secunda": 1.74,
+   "p_min": 0.73,
+   "blocheaza": true
+  },
+  {
+   "scris": "",
+   "auzit": "Vă mulțumesc frumos pentru vizionare!",
+   "secunda": 30.0,
+   "p_min": 0.21,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "mm",
+   "secunda": 6.22,
+   "p": 0.49
+  },
+  {
+   "cuvant": "mm",
+   "secunda": 6.22,
+   "p": 0.49
+  }
+ ],
+ "verdict": "respins"
+}
