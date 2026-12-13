@@ -1,0 +1,14 @@
+[ 0.00- 3.16] Hai să-ți arăt câte aparate pui deodată pe priza asta.
+    Hai(0.00,p=0.90) să(0.40,p=0.96) -ți(0.56,p=0.84) arăt(0.66,p=0.99) câte(0.94,p=0.97) aparate(1.20,p=0.95) pui(1.72,p=0.98) deodată(1.92,p=0.96) pe(2.28,p=0.99) priza(2.50,p=0.98) asta.(2.74,p=0.99)
+[ 4.00- 6.72] 1. Priza Shuko pentru fierbătorul de pe blat.
+    1.(4.00,p=0.59) Priza(4.58,p=0.94) Shuko(4.94,p=0.61) pentru(5.24,p=0.67) fierbătorul(5.58,p=0.99) de(6.22,p=1.00) pe(6.32,p=1.00) blat.(6.46,p=0.95)
+[ 7.64-12.32] 2 și 3. Două porturi USB-A pentru tabletă și ceasul inteligent.
+    2(7.64,p=1.00) și(7.76,p=0.82) 3.(7.92,p=1.00) Două(8.98,p=0.88) porturi(9.14,p=0.99) USB(9.58,p=0.90) -A(10.12,p=0.91) pentru(10.36,p=0.99) tabletă(10.68,p=0.98) și(11.16,p=0.99) ceasul(11.28,p=1.00) inteligent.(11.72,p=0.93)
+[13.08-16.52] 4. Telefonul compatibil îl lași pe zona wireless.
+    4.(13.08,p=1.00) Telefonul(14.14,p=0.98) compatibil(14.66,p=0.98) îl(15.18,p=0.99) lași(15.34,p=0.96) pe(15.54,p=1.00) zona(15.70,p=0.96) wireless.(15.94,p=0.63)
+[17.38-20.00] Se prinde cu șuruburi în lemn, PAL sau MDF.
+    Se(17.38,p=0.99) prinde(17.54,p=0.99) cu(17.78,p=1.00) șuruburi(17.94,p=0.99) în(18.40,p=0.99) lemn,(18.56,p=0.99) PAL(18.92,p=0.80) sau(19.10,p=0.97) MDF.(19.32,p=0.93)
+[20.66-24.96] Curentul nominal e de 16 amperi și are protecție pentru copii.
+    Curentul(20.66,p=0.93) nominal(21.10,p=1.00) e(21.44,p=0.87) de(21.58,p=1.00) 16(21.76,p=1.00) amperi(22.42,p=0.79) și(23.10,p=0.91) are(23.30,p=0.99) protecție(23.54,p=0.98) pentru(23.96,p=1.00) copii.(24.26,p=1.00)
+[25.30-27.88] Descoperă gamma AtomKit pe www.atentales.ro
+    Descoperă(25.30,p=0.90) gamma(25.76,p=0.59) AtomKit(25.98,p=0.76) pe(26.54,p=0.99) www(26.80,p=0.51) .atentales(27.04,p=0.82) .ro(27.28,p=0.98)
