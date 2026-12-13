@@ -131,6 +131,13 @@ def _transcriere(cale: Path):
                 t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])
                 out[i:i + 3] = [(w_, t, p_, out[i + 1][3]) for w_ in ["un", "metru", "si", cuv]]
                 break
+    # 13.12: „doi metri și jumătate” → Whisper „2.5 m” (punctul desparte în „2”, „5”, „m”) — transcriere, nu pronunție
+    for i in range(len(out) - 2):
+        a = _norm(out[i][3])
+        if a in NUMERE and a not in ("0", "1") and [_norm(x[3]) for x in out[i + 1:i + 3]] in (["5", "m"], ["5", "metri"]):
+            t, p_ = out[i][1], min(x[2] for x in out[i:i + 3])
+            out[i:i + 3] = [(w_, t, p_, out[i + 1][3]) for w_ in [NUMERE[a], "metri", "si", "jumatate"]]
+            break
     return out
 
 
