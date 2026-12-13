@@ -7,3 +7,12 @@ Orele (`ore_zilnice`): Atent Ales 08:56 priză + 17:21 cadou; ATOMKIT 08:35 (AKB
 - Voci: Cristi Romana evită „pop-up” la final și „Apeși”; Andreea evită „îți trebuie” și „șapte în unu”. `compara_voce.py`: „atentalez”, „Niciuna” = „Nici una”.
 - ATOMKIT 15.12: produsele Atent Ales din 15.12 sunt ZA și stylerul → pentru AKB29/AKB30 evită ZA.
 - Rămâne: ATOMKIT 15.12 — AKB29 08:35 (hook `avem`) și AKB30 17:55 (`hai_sa_iti_arat`), la rularea de 15:13.
+
+## Rularea de 15:13 (13.12) — ATOMKIT 15.12 complet
+- STOP.txt: nu există. Erori de publicare: niciuna nouă (doar Threads-ul știut al plăcii 4 în 1, 464585275). ATOMKIT: rețele neschimbate (tiktok, facebook).
+- ONE (retractabila neagră): planșa s-a schimbat din nou (4 = „touchscreen”, 5 = „majoritatea telefoanelor”, 7 = „USB-A/USB-C 2.1A”, 1 = „6 în 1”, 6 = IP65) → doar pozele 0 și 3 corespund fișei → nefolosit.
+- 08:35 · `AK_20261215_0835_AKB29_CeInseamnaQi` — priza de blat QI (neagră, capac glisant), hook `avem` „Avem o priză pe care scrie Qi. Ce înseamnă?”, poze 0, 6, 2, 3, 4, 5; 29,0 s; voce ok (0,993). Metricool: Facebook Reel 466224688; TikTok 466241814 direct cu _TT v3 (17,9 s, Pexels 3255274, hook `intrebare` „Telefoanele de pe masă se pot încărca fără fir?”; v1 respins „cablu”/„Qi a”, v2 respins „Qi” → „cei”, v3 „zona wireless” ok 1,0).
+- 17:55 · `AK_20261215_1755_AKB30_PatruAparateDeodata` — priza W1 (wireless + 1 Schuko + 2 USB-A), hook `hai_sa_iti_arat` „Hai să-ți arăt câte aparate pui deodată pe priza asta.”, numărătoare 1–4, poze 3, 1, 3, 4, 5, 1 (CTA pe 1). v1: faptele din CTA ieșeau din zona sigură → fapte scurtate, v2 28,4 s, voce ok (0,992). Randarea v1: clipul a ajuns în release, dar push-ul manifestului a eșuat (conflict cu workflow-ul de voce) → manifest refăcut manual. Metricool: Facebook Reel 466240532; TikTok 466245157 direct cu _TT v2 (15,9 s, Pexels 10567193, hook `ce_nu_vezi` „Unde îți lași telefonul seara?”; v1 respins „noptieră”, „veioza” → „Lângă pat”, „lampa”).
+- Workflow-ul de randare: pasul `sold_elevenlabs.py` dă HTTP 401 (cheia nu are acces la /v1/user/subscription) → soldul ElevenLabs nu se mai citește automat; de raportat la 20:13.
+- Voce Bogdan: evită și „cablu” la final de întrebare, „Qi” în mijlocul propoziției, „noptieră”, „veioza”.
+- Următorul: AKB31 (16.12).
