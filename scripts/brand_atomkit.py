@@ -267,8 +267,8 @@ C[26] = dict(p="CAPAC3", slug="PrizeleSubCapacDupaProgram", hook="vrei", titlu="
  fapte=["3 prize", "2 USB-A + 1 USB-C, 18 W", "capac de protecție"],
  tags="#prizaincorporabila #atomkit #birou #organizarebirou #dupaprogram")
 
-C[27] = dict(p="Z", slug="CeTrebuieLaMontaj", hook="hai_sa_vedem", titlu="Ce-ți trebuie la montajul în blat",
- sc=[("Z", 0, "deschis", "Ce-ți trebuie\n*la montaj?*", "Hai să vedem ce-ți trebuie la montajul prizei în blat.", None, None),
+C[27] = dict(p="Z", slug="CeTrebuieLaMontaj", hook="hai_sa_vedem", titlu="De ce ai nevoie la montajul în blat",
+ sc=[("Z", 0, "deschis", "De ce ai nevoie\n*la montaj?*", "Hai să vedem de ce ai nevoie la montajul prizei în blat.", None, None),
      ("Z", 7, "inchis", "Un orificiu\n*de 120 mm*", "Întâi, un orificiu rotund de o sută douăzeci de milimetri.", "Întâi, un orificiu rotund de 120 mm.", "120 mm"),
      ("Z", 6, "deschis", "Se prinde\n*cu șuruburi*", "Se prinde în orificiu cu șuruburi, după instrucțiunile din pachet.", None, None),
      ("Z", 4, "inchis", "Aluminiu și ABS,\n*cablu de 1,5 m*", "Materialul: aluminiu și ABS. Iar cablul măsoară un metru și jumătate.", "Materialul: aluminiu și ABS. Iar cablul măsoară 1,5 m.", "1,5 m"),
