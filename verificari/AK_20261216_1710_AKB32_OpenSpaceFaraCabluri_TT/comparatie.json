@@ -1,0 +1,35 @@
+{
+ "id": "AK_20261216_1710_AKB32_OpenSpaceFaraCabluri_TT",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 0.954,
+ "probleme": [
+  {
+   "scris": "",
+   "auzit": "up",
+   "secunda": 4.84,
+   "p_min": 0.74,
+   "blocheaza": true
+  },
+  {
+   "scris": "retea",
+   "auzit": "rețear",
+   "secunda": 7.0,
+   "p_min": 0.79,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "open",
+   "secunda": 2.1,
+   "p": 0.42
+  },
+  {
+   "cuvant": "are",
+   "secunda": 5.0,
+   "p": 0.39
+  }
+ ],
+ "verdict": "respins"
+}
