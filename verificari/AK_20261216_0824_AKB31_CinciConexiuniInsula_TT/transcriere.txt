@@ -1,0 +1,4 @@
+[ 0.00- 5.82] Câte aparate ai pe blatul din bucătărie? Mixerul și fierbătorul merg pe două prize Shuko.
+    Câte(0.00,p=0.63) aparate(0.64,p=0.97) ai(1.06,p=0.99) pe(1.18,p=1.00) blatul(1.34,p=0.96) din(1.70,p=1.00) bucătărie?(1.84,p=0.99) Mixerul(2.96,p=0.99) și(3.44,p=0.94) fierbătorul(3.58,p=0.99) merg(4.30,p=0.97) pe(4.56,p=1.00) două(4.76,p=0.93) prize(5.04,p=0.96) Shuko.(5.30,p=0.65)
+[ 6.24-11.08] Telefonul și tableta pe porturile USB, iar butonul ON-OFF întrerupe alimentarea.
+    Telefonul(6.24,p=0.99) și(6.72,p=0.99) tableta(6.88,p=0.84) pe(7.32,p=0.86) porturile(7.46,p=0.98) USB,(7.98,p=0.99) iar(9.08,p=0.99) butonul(9.22,p=0.94) ON(9.62,p=0.59) -OFF(9.80,p=0.54) întrerupe(9.96,p=0.95) alimentarea.(10.46,p=0.97)
