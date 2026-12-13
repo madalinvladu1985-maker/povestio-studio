@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261215_0856_PrizaAlbaSubCapac_TT",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "voce_masculina": true,
+ "potrivire": 0.954,
+ "probleme": [
+  {
+   "scris": "niciuna",
+   "auzit": "Nici una",
+   "secunda": 2.54,
+   "p_min": 0.68,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}

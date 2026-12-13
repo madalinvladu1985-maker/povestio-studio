@@ -1,0 +1,10 @@
+[ 0.00- 2.12] Câte prize vezi pe blatul ăsta?
+    Câte(0.00,p=0.80) prize(0.62,p=0.97) vezi(0.92,p=0.93) pe(1.12,p=1.00) blatul(1.28,p=0.98) ăsta?(1.70,p=0.73)
+[ 2.54- 5.00] Nici una. Stau sub un capac alb, în blat.
+    Nici(2.54,p=0.68) una.(2.78,p=0.78) Stau(3.26,p=0.98) sub(3.38,p=0.98) un(3.58,p=0.99) capac(3.76,p=0.97) alb,(4.00,p=1.00) în(4.54,p=0.86) blat.(4.68,p=0.98)
+[ 5.38- 6.48] O apăsare și urcă.
+    O(5.38,p=0.91) apăsare(5.50,p=0.96) și(5.90,p=0.97) urcă.(6.10,p=0.98)
+[ 6.60- 8.98] Trei prize, plus USB-A și USB-C.
+    Trei(6.60,p=0.67) prize,(6.90,p=0.99) plus(7.38,p=0.95) USB(7.56,p=0.75) -A(7.88,p=0.90) și(8.04,p=0.92) USB(8.16,p=1.00) -C.(8.60,p=1.00)
+[ 9.26-11.02] Iar pe capac se încarcă telefonul.
+    Iar(9.26,p=0.98) pe(9.42,p=0.99) capac(9.62,p=0.99) se(9.82,p=0.99) încarcă(10.02,p=0.96) telefonul.(10.40,p=1.00)
