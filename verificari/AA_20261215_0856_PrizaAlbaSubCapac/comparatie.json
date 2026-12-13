@@ -2,13 +2,13 @@
  "id": "AA_20261215_0856_PrizaAlbaSubCapac",
  "voce_id": "sGcPNcpR5PikknzyXcy7",
  "voce_masculina": true,
- "potrivire": 0.976,
+ "potrivire": 0.984,
  "probleme": [
   {
-   "scris": "",
-   "auzit": "up",
-   "secunda": 21.56,
-   "p_min": 0.84,
+   "scris": "apesi",
+   "auzit": "Apești",
+   "secunda": 17.02,
+   "p_min": 0.7,
    "blocheaza": true
   }
  ],
