@@ -168,7 +168,7 @@ TT["AA_20261215_0856_PrizaAlbaSubCapac"] = dict(
      (0, "Pe capac,\n*wireless*", "Iar pe capac se încarcă telefonul.", None, "15 W")],
  cta_sus="Priză pop-up albă 5 în 1", tiktok="Câte prize ai văzut din prima? 🔌", hook_tip="ce_nu_vezi")
 TT["AA_20261215_1721_StylerBucleCuAer"] = dict(
- hook=dict(pexels=34848391, x=0.5, start=1, ecran="Bucle, volum,\n*păr drept?*", voce="Ce pui sub brad pentru bucle, volum și păr drept?", eticheta="CADOU DE CRĂCIUN"),
+ hook=dict(pexels=34848391, x=0.5, start=1, ecran="Bucle, volum,\n*păr drept?*", voce="Bucle, volum sau păr drept? Toate într-un cadou.", eticheta="CADOU DE CRĂCIUN"),
  # baza: poze = [cat5 bucle cu aer, cat3 accesorii, cat6 volum/netezire]
  sc=[(0, "Bucle\n*cu aer*", "Bucle cu aer. Două capete, spre stânga și spre dreapta.", None, None),
      (2, "Volum sau\n*păr drept*", "O perie rotundă pentru volum. Una plată pentru păr drept.", None, None),
