@@ -1,8 +1,8 @@
-[ 0.00- 2.72] Ghecește cât de mare e gaura pentru priza asta.
-    Ghecește(0.00,p=0.76) cât(0.88,p=0.97) de(1.06,p=1.00) mare(1.26,p=1.00) e(1.38,p=0.93) gaura(1.56,p=0.77) pentru(1.82,p=1.00) priza(2.16,p=0.99) asta.(2.42,p=0.99)
-[ 3.56- 5.40] 120 mm, atât.
-    120(3.56,p=0.85) mm,(4.10,p=0.47) atât.(4.88,p=0.99)
-[ 5.66- 8.52] Din ea urcă 3 prize, USB-A și USB-C.
-    Din(5.66,p=0.95) ea(5.82,p=0.98) urcă(6.08,p=0.98) 3(6.32,p=0.71) prize,(6.52,p=0.96) USB(7.16,p=0.72) -A(7.34,p=0.92) și(7.54,p=0.80) USB(7.66,p=1.00) -C.(8.04,p=1.00)
-[ 8.80-10.88] Iar deasupra telefonul se încarcă wireless.
-    Iar(8.80,p=0.99) deasupra(8.98,p=0.99) telefonul(9.42,p=0.84) se(9.90,p=0.99) încarcă(10.08,p=0.99) wireless.(10.46,p=0.90)
+[ 0.00- 2.82] Cât de mare crezi că e gaură pentru priza asta?
+    Cât(0.00,p=0.79) de(0.64,p=1.00) mare(0.86,p=1.00) crezi(1.02,p=0.91) că(1.30,p=0.94) e(1.38,p=0.93) gaură(1.56,p=0.46) pentru(1.90,p=0.99) priza(2.22,p=0.97) asta?(2.54,p=0.99)
+[ 3.38- 5.44] 120 de milimetri, atât.
+    120(3.38,p=0.95) de(3.96,p=0.23) milimetri,(4.38,p=0.90) atât.(5.00,p=0.98)
+[ 5.76- 8.62] Din ea urcă 3 prize, USB-A și USB-C,
+    Din(5.76,p=0.98) ea(5.90,p=0.97) urcă(6.16,p=0.99) 3(6.44,p=0.63) prize,(6.62,p=0.98) USB(7.24,p=0.65) -A(7.44,p=0.90) și(7.62,p=0.87) USB(7.76,p=1.00) -C,(8.16,p=1.00)
+[ 8.88-10.98] iar deasupra telefonul se încarcă wireless.
+    iar(8.88,p=0.98) deasupra(9.08,p=1.00) telefonul(9.50,p=0.93) se(10.00,p=0.98) încarcă(10.18,p=0.99) wireless.(10.56,p=0.92)

@@ -1,0 +1,20 @@
+{
+ "id": "AK_20261214_0820_AKB27_CeTrebuieLaMontaj_TT",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "voce_masculina": true,
+ "potrivire": 1.0,
+ "probleme": [],
+ "de_ascultat": [
+  {
+   "cuvant": "gaură",
+   "secunda": 1.56,
+   "p": 0.46
+  },
+  {
+   "cuvant": "de",
+   "secunda": 3.96,
+   "p": 0.23
+  }
+ ],
+ "verdict": "de_ascultat"
+}
