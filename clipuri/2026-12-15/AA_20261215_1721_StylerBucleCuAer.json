@@ -1,0 +1,218 @@
+{
+ "id": "AA_20261215_1721_StylerBucleCuAer",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "mit→adevăr: „pentru bucle îți trebuie un ondulator separat” → stylerul are 2 capete de ondulare cu aer (stânga și dreapta, efect Coandă); apoi peria rotundă de volum și peria 2 în 1; 7 piese pe un mâner; final: ea desface cadoul",
+ "stare_emotionala": "surpriza adevărului, apoi bucuria desfacerii cadoului",
+ "produs": {
+  "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-1.webp?v=1794145782",
+  "fapte_din_fisa": [
+   "2 capete de ondulare automată (stânga și dreapta), cu efect Coandă",
+   "perie rotundă pentru volum; perie 2 în 1 pentru uscare și îndreptare; difuzor pentru bucle, difuzor standard, duză de netezire",
+   "3 trepte de temperatură, 3 trepte de viteză, motor de 1400 W",
+   "ambalaj elegant, potrivit pentru cadou"
+  ]
+ },
+ "cta": {
+  "sus": "Styler și uscător 7 în 1",
+  "categorie": "Perii rotative și aparate de coafat",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-15",
+  "ora": "17:21"
+ },
+ "tinta_caractere_voce": 340,
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-6.webp?v=1794145782",
+    "intreaga": true
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Bucle\n*doar cu aer?*",
+   "marime_ecran": 96,
+   "titlu_instant": true,
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    760
+   ],
+   "voce": "Știai că buclele se pot face și cu aer?",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 5745613,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.1
+    ]
+   },
+   "eticheta": "SE SPUNE",
+   "culoare_eticheta": "coral",
+   "ecran": "Pentru bucle,\n*încă un aparat?*",
+   "marime_ecran": 92,
+   "voce": "Se spune că pentru bucle îți trebuie încă un aparat. De fapt, nu.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-4.webp?v=1794145782",
+    "intreaga": true
+   },
+   "eticheta": "DE FAPT",
+   "culoare_eticheta": "teal",
+   "ecran": "Două capete,\n*stânga și dreapta*",
+   "marime_ecran": 92,
+   "voce": "Stylerul ăsta are două capete de ondulare cu aer. Unul spre stânga. Unul spre dreapta.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-styler-si-uscator-de-par-7-in-1-vlateo-perie-cu-ae-7.webp?v=1794145782",
+    "intreaga": true
+   },
+   "eticheta": "ȘI RESTUL?",
+   "culoare_eticheta": "albastru",
+   "ecran": "Volum sau\n*păr drept*",
+   "marime_ecran": 92,
+   "voce": "Și restul? Peria rotundă face volum. Cea plată usucă și îndreaptă.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6813255,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.57,
+     1.1
+    ]
+   },
+   "eticheta": "DE CRĂCIUN",
+   "culoare_eticheta": "teal",
+   "ecran": "Ea desface cutia.\n*Tu știi secretul.*",
+   "marime_ecran": 88,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Ea desface cutia. Tu știi deja că buclele se pot face și cu aer.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Bucle, volum, păr drept.\n*Un singur cadou.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Styler și uscător 7 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege stylerul șapte în unu pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "2 capete de bucle",
+     "perie de volum",
+     "3 + 3 trepte"
+    ],
+    "buton": "Alege-l pe AtentAles.ro"
+   },
+   "subtitlu": "Alege stylerul 7 în 1 pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "stiai_ca",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "soțul sau fiul care îi caută un cadou de Crăciun unei femei care își face bucle acasă",
+  "unghi": "mit→adevăr: „pentru bucle îți trebuie un ondulator separat” → stylerul are 2 capete de ondulare cu aer (stânga și dreapta, efect Coandă); apoi peria rotundă de volum și peria 2 în 1; 7 piese pe un mâner; final: ea desface cadoul",
+  "registru": "mit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Tu știai că buclele se pot face cu aer? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+  },
+  "instagram": {
+   "text": "Se spune: pentru bucle îți trebuie încă un aparat. 🎄\nDe fapt: stylerul 7 în 1 are două capete de ondulare cu aer, unul spre stânga și unul spre dreapta.\nSe mai spune: volumul cere altă perie.\nDe fapt: peria rotundă e deja în cutie, lângă peria 2 în 1 pentru uscat și îndreptat.\nUn cadou de Crăciun pe care îl desface o dată și îl folosește în fiecare dimineață.\nAlege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+  },
+  "facebook": {
+   "text": "Știai că buclele se pot face și cu aer? 🎄\n1. Două capete de ondulare cu aer (efect Coandă): unul spre stânga, unul spre dreapta.\n2. Perie rotundă pentru volum.\n3. Perie 2 în 1 pentru uscat și îndreptat, plus difuzor pentru bucle, difuzor standard și duză de netezire.\nMotor de 1400 W, 3 trepte de căldură și 3 de viteză, într-un ambalaj gata de pus sub brad.\nAlege stylerul 7 în 1 pe AtentAles.ro: https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261215_1721_StylerBucleCuAer\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #stylerpar #craciun2026 #atentales"
+  },
+  "threads": {
+   "text": "Mit de Crăciun: pentru bucle ai nevoie de încă un aparat. Ce ziceți, adevărat sau fals? Răspunsul e în clip. 🎄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Bucle doar cu aer? Styler 7 în 1 cu două capete de ondulare, cadou de Crăciun pentru ea",
+   "descriere": "Știai că buclele se pot face și cu aer? Styler și uscător de păr 7 în 1: două capete de ondulare automată cu efect Coandă (stânga și dreapta), perie rotundă pentru volum, perie 2 în 1 pentru uscare și îndreptare, difuzor pentru bucle, difuzor standard și duză de netezire. Motor de 1400 W, aer de 20 m/s, 3 trepte de temperatură și 3 de viteză. Ambalaj elegant, cadou de Crăciun pentru ea. Alege stylerul 7 în 1 pe AtentAles.ro: https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261215_1721_StylerBucleCuAer\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎄 Styler și uscător 7 în 1: două capete de ondulare cu aer (stânga și dreapta), perie rotundă pentru volum, perie 2 în 1 pentru uscat și îndreptat. Alege stylerul 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261215_1721_StylerBucleCuAer"
+  },
+  "first_comment": "Adevărat sau fals: pentru bucle îți trebuie încă un aparat? 🎄"
+ },
+ "titlu_scurt": "Bucle doar cu aer?",
+ "cadre_refolosite_motiv": "Fluxul de Crăciun (10.12): cadre din lista verificată în AGENT_ZILNIC (5745613 = cadou dat din mână în mână, 6813255 = mâini care desfac un cadou), potrivite pentru „se spune” și pentru finalul cu desfacerea cadoului; nu există alte cadre de Crăciun verificate.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
