@@ -29,3 +29,10 @@
   - 20:30 ATOMKIT AKB26_TT (18,0 s, 6804656, „Ziua, prize. Seara, un capac.”, ok) → 463580959
 - Lecție: la rerandare trebuie scos manifestul din `publicat/` (batch randează doar spec-urile fără manifest) și pornit workflow-ul (`workflow_dispatch`) dacă push-ul nu atinge `clipuri/**.json`. Voci: evită „wați” (→ „Watt”), „Ghicește” (Bogdan), „pe ăsta”, „alegi” (Cristina Amza).
 - 13.12 complet pe ambele branduri (inclusiv _TT). Următoarea producție: 14.12 (Atent Ales 10:00 priză · 13:00 cadou · 18:00 cadou, TikTok 10:00/18:00; ATOMKIT AKB27–29 08:30/14:30/20:30), la rulările din 12–13.12.
+
+## Rularea de 10:13 (13.12) — analiza zilnică + Atent Ales 15.12
+- STOP.txt: nu există. Erori de publicare (12.12 → 13.12 10:40): niciuna nouă pe 8391098 și 8595258 (doar Threads-ul știut al plăcii 4 în 1, 464585275, nerepostat). ATOMKIT: rețele neschimbate (tiktok, facebook). Postările de azi 08:30 (AK) și 09:00 (AA) sunt PUBLISHED.
+- Repo: istoria de pe origin/main a fost rescrisă (clona locală nu avea bază comună) → resetat pe origin/main.
+- Metrici înregistrate: `performanta/metrici/2026-12-13.json` (45: Atent Ales 10–12.12 TikTok/FB/IG; ATOMKIT AKB15–23 TikTok/FB). `studio.py analiza`: tot neconcludent; ținta 5 000: 0/6.
+- **Test _TT, ziua 3:** ATOMKIT _TT 628–701 la maturitate (12.12: 701 / 672 / 316 la 13 h) vs clipurile de bază din 10.12: 570–615 → ~+10 %; timp mediu 2–3 s (bază 2 s), vizionări complete 0,011–0,024 % (bază 0,003–0,016 %), For You 98–99 %. Atent Ales _TT 61–72 vs bază 62–73 → fără diferență.
+- Facebook: cadourile 12.12 115 (styler) și 87 (placa) la 15–20 h; priza ATK16 237. Nicio postare nouă blocată la ~0 (anomalia nu s-a repetat). Instagram tot slab: 4–23 viz., skip 3 s 54–100 %.

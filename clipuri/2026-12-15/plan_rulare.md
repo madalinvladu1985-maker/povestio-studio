@@ -1,0 +1,9 @@
+# Plan rulare 15.12 — programul nou (2 clipuri/zi pe fiecare brand)
+Orele (`ore_zilnice`): Atent Ales 08:56 priză + 17:21 cadou; ATOMKIT 08:35 (AKB29) + 17:55 (AKB30).
+
+## Rularea de 10:13 (13.12) — Atent Ales 15.12 complet
+- 08:56 · `AA_20261215_0856_PrizaAlbaSubCapac` — priza pop-up One ZA albă, v5, registru `contrast` („Închisă: … / Deschisă: …”), hook `doi_intr_unul` „Pe capacul ăsta se încarcă telefonul. Dar dedesubt?”; voce Cristi Romana; poze 0, 1, 3, 2, 6 (planșa ZA: 4, 5, 7 au texte care nu sunt în fișă). v1 respins (CTA „pop-up” rostit „pop-up-up”) → v2 respins („Apeși” → „Apești”) → v3 ok (0,984), 24,3 s. Metricool: principala 466010067 (IG/FB/YT/Threads, link produs), Pinterest 466010078, TikTok 466010092 cu _TT v3 direct (16,7 s, Pexels 3444432, hook `ce_nu_vezi` „Câte prize vezi pe blatul ăsta?”, voce ok după corectarea transcrierii „Nici una”).
+- 17:21 · `AA_20261215_1721_StylerBucleCuAer` — styler 7 în 1 (MV12), registru `mit`, hook `stiai_ca` „Știai că buclele se pot face și cu aer?”, structură mit→adevăr, buclă „Și restul?”, final = ea desface cadoul; voce Andreea; poze catalog 5, 3, 6 (4 = „pietricele/bandă decorativă”, nu e în fișă) + Pexels 5745613, 6813255. v1 respins („îți” → „s”, „șapte în unu” → „9”) → v2 ok (0,986), 28,5 s. Metricool: principala 466010321 (link produs), Pinterest 466010336, TikTok 466011873 cu _TT v2 direct (17,8 s, Pexels 34848391, hook `intrebare`; v1 respins „Ce pui sub brad” → „Cepu i … brat”).
+- Voci: Cristi Romana evită „pop-up” la final și „Apeși”; Andreea evită „îți trebuie” și „șapte în unu”. `compara_voce.py`: „atentalez”, „Niciuna” = „Nici una”.
+- ATOMKIT 15.12: produsele Atent Ales din 15.12 sunt ZA și stylerul → pentru AKB29/AKB30 evită ZA.
+- Rămâne: ATOMKIT 15.12 — AKB29 08:35 (hook `avem`) și AKB30 17:55 (`hai_sa_iti_arat`), la rularea de 15:13.
