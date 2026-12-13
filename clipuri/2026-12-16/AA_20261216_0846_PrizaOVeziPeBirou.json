@@ -1,0 +1,142 @@
+{
+ "id": "AA_20261216_0846_PrizaOVeziPeBirou",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "ce nu vezi: priza închisă stă la nivelul biroului; ridici capacul → 3 prize (16 A), 2 USB-A + 1 USB-C cu încărcare rapidă de 18 W; birou, bucătărie, masă de conferință; cobori capacul și dispare iar; protecție pentru copii",
+ "stare_emotionala": "curiozitate, apoi ordine",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
+  "fapte_din_fisa": [
+   "3 prize standard, curent nominal 16 A",
+   "2 porturi USB-A și 1 port USB-C, încărcare rapidă de 18 W",
+   "capac de protecție, protecție pentru copii, montaj discret în blat, fixare cu șuruburi",
+   "pentru birouri, săli de conferință, bucătării și mese de lucru; conectarea: un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-16",
+  "ora": "08:46"
+ },
+ "tinta_caractere_voce": 320,
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Pe birou e o priză.\n*O vezi?*",
+   "voce": "Pe biroul ăsta e o priză. O vezi?",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-inchisa-pe-birou.webp?v=1796573749"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*Pe scurt:*\nridici capacul",
+   "eticheta": "3 prize · 16 A",
+   "voce": "Pe scurt. Ridici capacul. Apar trei prize.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-vedere-frontala.webp?v=1796572460"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*2 USB-A + 1 USB-C*\nlângă prize",
+   "eticheta": "încărcare rapidă 18 W",
+   "voce": "Lângă ele, două porturi USB-A și unul USB-C. Pentru telefon și laptop.",
+   "subtitlu": "Lângă ele, 2 porturi USB-A și 1 USB-C. Pentru telefon și laptop.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-birou-incarcare-telefon.webp?v=1796572460"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Birou, bucătărie,\n*masă de conferință*",
+   "eticheta": "montaj în blat",
+   "voce": "Se montează în blat. La birou, în bucătărie sau pe masa de conferință.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-insula-bucatarie.webp?v=1796572459"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "*Concluzia:*\ncapacul jos, priza dispare",
+   "eticheta": "protecție pentru copii",
+   "voce": "Concluzia. Cobori capacul și priza dispare iar.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-continut-pachet.webp?v=1796572459"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460"
+   },
+   "ecran": "Totul sub capac.\n*Masa rămâne liberă.*",
+   "voce": "Alege priza cu capac pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "3 prize",
+     "2 USB-A + 1 USB-C",
+     "18 W"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ce_nu_vezi",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "nevoie_de_ordine",
+  "avatar": "administratorul de birou care vrea mesele fără prelungitoare la vedere",
+  "unghi": "ce nu vezi: priza închisă stă la nivelul biroului; ridici capacul → 3 prize (16 A), 2 USB-A + 1 USB-C cu încărcare rapidă de 18 W; birou, bucătărie, masă de conferință; cobori capacul și dispare iar; protecție pentru copii",
+  "registru": "sef_practic"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Ai văzut priza din primul cadru? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #organizarebirou #atentales"
+  },
+  "instagram": {
+   "text": "Problema: prelungitorul care stă pe birou toată ziua. 🔌\nSoluția: o priză montată în blat, sub un capac.\nCe primești: 3 prize, 2 porturi USB-A și 1 port USB-C cu încărcare rapidă de 18 W, plus protecție pentru copii.\nConcluzia: cobori capacul și masa rămâne liberă.\nAlege priza cu capac pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #organizarebirou #atentales"
+  },
+  "facebook": {
+   "text": "Pe biroul ăsta e o priză. Ai văzut-o? 🔌\nRidici capacul și ai:\n• 3 prize (16 A)\n• 2 porturi USB-A și 1 port USB-C, încărcare rapidă de 18 W\n• protecție pentru copii\nSe montează încastrat în blat, cu șuruburi. Pentru birou, bucătărie sau sala de conferință; conectarea o face un electrician autorizat.\nAlege priza cu capac pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261216_0846_PrizaOVeziPeBirou\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #birou #organizarebirou #atentales"
+  },
+  "threads": {
+   "text": "Întrebare pentru cine amenajează birouri: prizele le lăsați la vedere sau le ascundeți sub capac? 🔌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Pe birou e o priză. O vezi? Priză în blat cu capac: 3 prize, USB-A și USB-C 18 W",
+   "descriere": "Priză încorporabilă în blat ATOMKIT, neagră: 3 prize standard (16 A), 2 porturi USB-A și 1 port USB-C cu încărcare rapidă de 18 W, capac de protecție și protecție pentru copii. Montaj încastrat în blat, fixare cu șuruburi. Potrivită pentru birouri, săli de conferință, bucătării și mese de lucru. Alege priza cu capac pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261216_0846_PrizaOVeziPeBirou\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Priză încorporabilă în blat cu capac: 3 prize, 2 USB-A și 1 USB-C cu încărcare rapidă de 18 W 🔌 Pentru birou, bucătărie sau sala de conferință. Alege priza cu capac pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261216_0846_PrizaOVeziPeBirou"
+  },
+  "first_comment": "Cine se ocupă la voi de prizele din sala de conferință? 🔌"
+ },
+ "titlu_scurt": "Pe birou e o priză. O vezi?",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
