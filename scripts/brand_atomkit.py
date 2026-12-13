@@ -35,7 +35,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         22: ("2026-12-12", "14:30"), 23: ("2026-12-12", "20:30"),
         24: ("2026-12-13", "08:30"), 25: ("2026-12-13", "14:30"),
         26: ("2026-12-13", "20:30"),
-        27: ("2026-12-14", "08:20"), 28: ("2026-12-14", "17:22")}  # 19 adăugat după manifestul lui 18
+        27: ("2026-12-14", "08:20"), 28: ("2026-12-14", "17:22"),
+        29: ("2026-12-15", "08:35"), 30: ("2026-12-15", "17:55")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -285,6 +286,25 @@ C[28] = dict(p="QIA", slug="MasoriBlatulInainte", hook="uite_cum", titlu="Măsor
      ("QIA", 3, "deschis", "Montată:\n*Qi + 2 Schuko + 3 USB*", "Gata montată, ai wireless Qi, două prize Schuko și trei porturi USB, sub capac.", "Gata montată, ai wireless Qi, 2 prize Schuko și 3 porturi USB, sub capac.", None)],
  fapte=["decupaj 235 × 75 mm", "cablu 1,8 m", "Qi + 2 Schuko + 3 USB"],
  tags="#prizaincorporabila #atomkit #montaj #bucatariealba #incarcarewireless")
+# 13.12 (15:13): planșa ONE s-a schimbat din nou (4 = „touchscreen”, 5 = „majoritatea telefoanelor”, 7 = „2.1A”) → ONE are doar 0 și 3 bune; nu-l folosi până nu are 3 poze bune.
+C[29] = dict(p="QI", slug="CeInseamnaQi", hook="avem", titlu="Ce înseamnă Qi pe o priză de blat",
+ sc=[("QI", 0, "deschis", "Ce înseamnă\n*Qi?*", "Avem o priză pe care scrie Qi. Ce înseamnă?", None, None),
+     ("QI", 6, "deschis", "Qi = încărcare\n*fără fir*", "Qi e standardul de încărcare fără fir. Telefonul compatibil se încarcă pe zona marcată.", None, "Qi"),
+     ("QI", 2, "inchis", "Prizele sub capac,\n*zona Qi liberă*", "Capacul glisant acoperă prizele. Zona wireless rămâne liberă.", None, "glisant"),
+     ("QI", 3, "deschis", "Tragi capacul:\n*2 Schuko*", "Tragi capacul și apar două prize Schuko. În total, două mii patru sute de wați.", "Tragi capacul și apar 2 prize Schuko. În total, 2400 W.", "2400 W"),
+     ("QI", 4, "inchis", "+ USB-C\n*+ 2 USB-A*", "Plus un port USB-C și două porturi USB-A.", "Plus un port USB-C și 2 porturi USB-A.", None),
+     ("QI", 5, "deschis", "Fără prelungitor\n*pe masă*", "Totul stă la nivelul blatului. Fără prelungitor pe masă.", None, None)],
+ fapte=["standard Qi", "USB-C + 2 USB-A", "la nivelul blatului"],
+ tags="#prizaincorporabila #atomkit #incarcarewireless #qi #blatbucatarie")
+C[30] = dict(p="W1", slug="PatruAparateDeodata", hook="hai_sa_iti_arat", titlu="Patru aparate, de pe o singură priză", p0=1,
+ sc=[("W1", 3, "deschis", "Câte aparate\n*deodată?*", "Hai să-ți arăt câte aparate pui deodată pe priza asta.", None, None),
+     ("W1", 1, "deschis", "Unu:\n*priza Schuko*", "Unu. Priza Schuko, pentru fierbătorul de pe blat.", None, "Schuko"),
+     ("W1", 3, "inchis", "Doi și trei:\n*2 porturi USB-A*", "Doi și trei. Două porturi USB-A, pentru tabletă și ceasul inteligent.", "Doi și trei. 2 porturi USB-A, pentru tabletă și ceasul inteligent.", "2 × USB-A"),
+     ("W1", 4, "deschis", "Patru:\n*telefonul, fără cablu*", "Patru. Telefonul compatibil îl lași pe zona wireless.", None, "wireless"),
+     ("W1", 5, "inchis", "Lemn, PAL\n*sau MDF*", "Se prinde cu șuruburi în lemn, PAL sau MDF.", None, None),
+     ("W1", 1, "inchis", "16 A,\n*protecție pentru copii*", "Curentul nominal e de șaisprezece amperi. Și are protecție pentru copii.", "Curentul nominal e de 16 A. Și are protecție pentru copii.", "16 A")],
+ fapte=["1 Schuko + 2 USB-A + wireless", "lemn, PAL, MDF", "protecție pentru copii"],
+ tags="#prizaincorporabila #atomkit #bucatarie #incarcarewireless #organizare")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]

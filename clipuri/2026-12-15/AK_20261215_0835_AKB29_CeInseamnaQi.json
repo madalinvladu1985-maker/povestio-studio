@@ -1,0 +1,161 @@
+{
+ "id": "AK_20261215_0835_AKB29_CeInseamnaQi",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #29: Ce înseamnă Qi pe o priză de blat",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220",
+  "fapte_din_fisa": [
+   "standard Qi",
+   "USB-C + 2 USB-A",
+   "la nivelul blatului"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-15",
+  "ora": "08:35"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce înseamnă\n*Qi?*",
+   "voce": "Avem o priză pe care scrie Qi. Ce înseamnă?",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Qi = încărcare\n*fără fir*",
+   "voce": "Qi e standardul de încărcare fără fir. Telefonul compatibil se încarcă pe zona marcată.",
+   "pauza": 0.45,
+   "eticheta": "Qi",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-prize-usb-capac.webp?v=1796578151"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Prizele sub capac,\n*zona Qi liberă*",
+   "voce": "Capacul glisant acoperă prizele. Zona wireless rămâne liberă.",
+   "pauza": 0.45,
+   "eticheta": "glisant",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Tragi capacul:\n*2 Schuko*",
+   "voce": "Tragi capacul și apar două prize Schuko. În total, două mii patru sute de wați.",
+   "pauza": 0.45,
+   "subtitlu": "Tragi capacul și apar 2 prize Schuko. În total, 2400 W.",
+   "eticheta": "2400 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "+ USB-C\n*+ 2 USB-A*",
+   "voce": "Plus un port USB-C și două porturi USB-A.",
+   "pauza": 0.45,
+   "subtitlu": "Plus un port USB-C și 2 porturi USB-A.",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Fără prelungitor\n*pe masă*",
+   "voce": "Totul stă la nivelul blatului. Fără prelungitor pe masă.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-masa-sedinte.webp?v=1796578109"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_8ef76258d17780a99bfbd11799be0396.jpg?v=1795130220"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "standard Qi",
+     "USB-C + 2 USB-A",
+     "la nivelul blatului"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "avem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #29: Ce înseamnă Qi pe o priză de blat",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Avem o priză pe care scrie Qi. Ce înseamnă? 🔌\nstandard Qi · USB-C + 2 USB-A · la nivelul blatului\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #qi #blatbucatarie"
+  },
+  "instagram": {
+   "text": "Avem o priză pe care scrie Qi. Ce înseamnă? 🔌\n✅ standard Qi\n✅ USB-C + 2 USB-A\n✅ la nivelul blatului\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #qi #blatbucatarie"
+  },
+  "facebook": {
+   "text": "Avem o priză pe care scrie Qi. Ce înseamnă? 🔌\n✅ standard Qi\n✅ USB-C + 2 USB-A\n✅ la nivelul blatului\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261215_0835_AKB29_CeInseamnaQi\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #incarcarewireless #qi #blatbucatarie"
+  },
+  "threads": {
+   "text": "Avem o priză pe care scrie Qi. Ce înseamnă? 🔌\n✅ standard Qi\n✅ USB-C + 2 USB-A\n✅ la nivelul blatului\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce înseamnă Qi pe o priză de blat | ATOMKIT",
+   "descriere": "Avem o priză pe care scrie Qi. Ce înseamnă? 🔌\n✅ standard Qi\n✅ USB-C + 2 USB-A\n✅ la nivelul blatului\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261215_0835_AKB29_CeInseamnaQi\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce înseamnă Qi pe o priză de blat. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261215_0835_AKB29_CeInseamnaQi"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce înseamnă Qi pe o priză de blat",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
