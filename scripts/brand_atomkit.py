@@ -34,7 +34,8 @@ SLOT = {1: ("2026-12-05", "16:45"), 2: ("2026-12-05", "20:30"),
         20: ("2026-12-11", "20:30"), 21: ("2026-12-12", "08:30"),
         22: ("2026-12-12", "14:30"), 23: ("2026-12-12", "20:30"),
         24: ("2026-12-13", "08:30"), 25: ("2026-12-13", "14:30"),
-        26: ("2026-12-13", "20:30")}  # 19 adăugat după manifestul lui 18
+        26: ("2026-12-13", "20:30"),
+        27: ("2026-12-14", "08:20"), 28: ("2026-12-14", "17:22")}  # 19 adăugat după manifestul lui 18
 
 C = {}
 C[1] = dict(p="QR", slug="WirelessSiCapac", hook="stiai_ca", titlu="Wireless și capac, în aceeași priză",
@@ -265,6 +266,25 @@ C[26] = dict(p="CAPAC3", slug="PrizeleSubCapacDupaProgram", hook="vrei", titlu="
      ("CAPAC3", 6, "deschis", "În cutie:\n*priza + manualul*", "În cutie găsești priza și manualul de instalare.", None, None)],
  fapte=["3 prize", "2 USB-A + 1 USB-C, 18 W", "capac de protecție"],
  tags="#prizaincorporabila #atomkit #birou #organizarebirou #dupaprogram")
+
+C[27] = dict(p="Z", slug="CeTrebuieLaMontaj", hook="hai_sa_vedem", titlu="Ce-ți trebuie ca s-o montezi în blat",
+ sc=[("Z", 0, "deschis", "Ce-ți trebuie\n*ca s-o montezi?*", "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat.", None, None),
+     ("Z", 7, "inchis", "Un orificiu\n*de 120 mm*", "Întâi, un orificiu rotund de o sută douăzeci de milimetri.", "Întâi, un orificiu rotund de 120 mm.", "120 mm"),
+     ("Z", 6, "deschis", "Se prinde\n*cu șuruburi*", "Se prinde în orificiu cu șuruburi, după instrucțiunile din pachet.", None, None),
+     ("Z", 4, "inchis", "Aluminiu și ABS,\n*cablu de 1,5 m*", "Materialul: aluminiu și ABS. Iar cablul măsoară un metru și jumătate.", "Materialul: aluminiu și ABS. Iar cablul măsoară 1,5 m.", "1,5 m"),
+     ("Z", 0, "inchis", "3 prize, USB-A, USB-C\n*+ wireless 15 W*", "Odată montată, primești trei prize, USB-A, USB-C și încărcare fără fir.", "Odată montată, primești 3 prize, USB-A, USB-C și încărcare fără fir.", "15 W"),
+     ("Z", 7, "deschis", "Conectarea la curent:\n*electrician autorizat*", "Conectarea la curent? Pentru ea, recomandăm un electrician autorizat.", None, None)],
+ fapte=["orificiu 120 mm", "fixare cu șuruburi", "3 prize + USB + wireless"],
+ tags="#prizaincorporabila #atomkit #prizapopup #montaj #blatbucatarie")
+C[28] = dict(p="QIA", slug="MasoriBlatulInainte", hook="uite_cum", titlu="Măsori blatul înainte să comanzi priza",
+ sc=[("QIA", 4, "deschis", "Măsori blatul\n*înainte să comanzi*", "Uite cum măsori blatul înainte să comanzi priza.", None, None),
+     ("QIA", 7, "deschis", "Decupaj:\n*235 × 75 mm*", "Decupajul are două sute treizeci și cinci pe șaptezeci și cinci de milimetri.", "Decupajul are 235 × 75 mm.", "decupaj"),
+     ("QIA", 7, "inchis", "Rama:\n*265 × 90 mm*", "Rama de deasupra e mai mare: douăzeci și șase și jumătate pe nouă centimetri.", "Rama de deasupra e mai mare: 26,5 × 9 cm.", None),
+     ("QIA", 1, "deschis", "Sub blat:\n*6 cm*", "Sub blat, corpul coboară șase centimetri.", "Sub blat, corpul coboară 6 cm.", "60 mm"),
+     ("QIA", 5, "inchis", "Cablu de 1,8 m,\n*șuruburi în pachet*", "Cablul are un metru și optzeci. Iar șuruburile de montaj vin în pachet.", "Cablul are 1,8 m. Iar șuruburile de montaj vin în pachet.", "1,8 m"),
+     ("QIA", 3, "deschis", "Montată:\n*Qi + 2 Schuko + 3 USB*", "Gata montată, ai wireless Qi, două prize Schuko și trei porturi USB, sub capac.", "Gata montată, ai wireless Qi, 2 prize Schuko și 3 porturi USB, sub capac.", None)],
+ fapte=["decupaj 235 × 75 mm", "cablu 1,8 m", "Qi + 2 Schuko + 3 USB"],
+ tags="#prizaincorporabila #atomkit #montaj #bucatariealba #incarcarewireless")
 
 def compact(nr):
     c = C[nr]; data, ora = SLOT[nr]

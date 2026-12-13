@@ -1,0 +1,162 @@
+{
+ "id": "AK_20261214_0820_AKB27_CeTrebuieLaMontaj",
+ "brand": "atentales",
+ "versiune_motor": 5,
+ "unghi_marketing": "brandul ATOMKIT #27: Ce-ți trebuie ca s-o montezi în blat",
+ "stare_emotionala": "curiozitate, apoi încredere",
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-z-3-prize-usb-a-usb-c-wireless-15-w-negru-mat",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129",
+  "fapte_din_fisa": [
+   "orificiu 120 mm",
+   "fixare cu șuruburi",
+   "3 prize + USB + wireless"
+  ]
+ },
+ "cta": {
+  "sus": "",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-14",
+  "ora": "08:20"
+ },
+ "tinta_caractere_voce": 560,
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "aspect": {},
+ "scene": [
+  {
+   "tip": "hook",
+   "fond": "deschis",
+   "ecran": "Ce-ți trebuie\n*ca s-o montezi?*",
+   "voce": "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Un orificiu\n*de 120 mm*",
+   "voce": "Întâi, un orificiu rotund de o sută douăzeci de milimetri.",
+   "pauza": 0.45,
+   "subtitlu": "Întâi, un orificiu rotund de 120 mm.",
+   "eticheta": "120 mm",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Se prinde\n*cu șuruburi*",
+   "voce": "Se prinde în orificiu cu șuruburi, după instrucțiunile din pachet.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7d618089910b1f247cf7e64d2556db83.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "Aluminiu și ABS,\n*cablu de 1,5 m*",
+   "voce": "Materialul: aluminiu și ABS. Iar cablul măsoară un metru și jumătate.",
+   "pauza": 0.45,
+   "subtitlu": "Materialul: aluminiu și ABS. Iar cablul măsoară 1,5 m.",
+   "eticheta": "1,5 m",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_29dca8ef66bd03d0b0d29097bdd1a8ba.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "inchis",
+   "ecran": "3 prize, USB-A, USB-C\n*+ wireless 15 W*",
+   "voce": "Odată montată, primești trei prize, USB-A, USB-C și încărcare fără fir.",
+   "pauza": 0.45,
+   "subtitlu": "Odată montată, primești 3 prize, USB-A, USB-C și încărcare fără fir.",
+   "eticheta": "15 W",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "fapt",
+   "fond": "deschis",
+   "ecran": "Conectarea la curent:\n*electrician autorizat*",
+   "voce": "Conectarea la curent? Pentru ea, recomandăm un electrician autorizat.",
+   "pauza": 0.45,
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_674e9f72651f084a189597067ef94a28.jpg?v=1795130129"
+   }
+  },
+  {
+   "tip": "cta",
+   "fond": "deschis",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7bc09667f54d9e2ca2ff76a8b41ef0d3.jpg?v=1795130129"
+   },
+   "ecran": "Descoperă gama ATOMKIT\npe *atentales.ro*",
+   "voce": "Descoperă gama ATOMKIT pe AtentAles.ro.",
+   "studio": {
+    "fapte": [
+     "orificiu 120 mm",
+     "fixare cu șuruburi",
+     "3 prize + USB + wireless"
+    ],
+    "buton": "atentales.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "poze de pe site",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "hai_sa_vedem",
+  "text": "v6_produs_intai",
+  "deschidere": "produs_primul_cadru",
+  "mix_scene": "poze_site",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "produs_intai",
+  "stare": "curiozitate",
+  "avatar": "cine își amenajează bucătăria, biroul sau livingul",
+  "unghi": "brandul ATOMKIT #27: Ce-ți trebuie ca s-o montezi în blat",
+  "registru": "brand_atomkit"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat. 🔌\norificiu 120 mm · fixare cu șuruburi · 3 prize + USB + wireless\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #montaj #blatbucatarie"
+  },
+  "instagram": {
+   "text": "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat. 🔌\n✅ orificiu 120 mm\n✅ fixare cu șuruburi\n✅ 3 prize + USB + wireless\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #montaj #blatbucatarie"
+  },
+  "facebook": {
+   "text": "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat. 🔌\n✅ orificiu 120 mm\n✅ fixare cu șuruburi\n✅ 3 prize + USB + wireless\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261214_0820_AKB27_CeTrebuieLaMontaj\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #prizapopup #montaj #blatbucatarie"
+  },
+  "threads": {
+   "text": "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat. 🔌\n✅ orificiu 120 mm\n✅ fixare cu șuruburi\n✅ 3 prize + USB + wireless\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ce-ți trebuie ca s-o montezi în blat | ATOMKIT",
+   "descriere": "Hai să vedem ce-ți trebuie ca să montezi priza asta în blat. 🔌\n✅ orificiu 120 mm\n✅ fixare cu șuruburi\n✅ 3 prize + USB + wireless\nDescoperă gama ATOMKIT pe atentales.ro. https://atentales.ro/collections/casa-bucatarie-prize?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261214_0820_AKB27_CeTrebuieLaMontaj\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Ce-ți trebuie ca s-o montezi în blat. Descoperă gama ATOMKIT pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/collections/casa-bucatarie-prize?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261214_0820_AKB27_CeTrebuieLaMontaj"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Ce-ți trebuie ca s-o montezi în blat",
+ "campanie": "atomkit_brand",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2",
+  "stabilitate": 0.45,
+  "stil": 0.35,
+  "viteza": 1.0,
+  "similaritate": 0.8
+ }
+}
