@@ -236,7 +236,7 @@ TT["AA_20261217_1735_PlacaGhicesteRaftul"] = dict(
  # baza: poze = [fișier 1 aparat + cutie, 4 creponat, 6 valuri, 8 afișaj LED]
  sc=[(1, "Creponat\n*și valuri retro*", "Face creponat și valuri retro.", None, "4 în 1"),
      (2, "Bucle pe tubul\n*de 36 mm*", "Buclele, pe tubul de treizeci și șase de milimetri.", "Buclele, pe tubul de 36 de milimetri.", None),
-     (3, "Și drept,\n*12 trepte*", "Și drept, cu douăsprezece trepte pe ecran.", "Și drept, cu 12 trepte pe ecran.", "afișaj LED")],
+     (3, "Și drept,\n*temperatura pe ecran*", "Și drept. Temperatura o vezi pe ecran.", None, "12 trepte")],
  cta_sus="Placă și ondulator 4 în 1", tiktok="Un aparat sau patru: tu ce i-ai pune sub brad? 🎄", hook_tip="intrebare")
 
 def baza(cid):
