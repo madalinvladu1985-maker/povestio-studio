@@ -1,0 +1,42 @@
+name: Povestio - test credite ElevenLabs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.error, datetime
+          from pathlib import Path
+          k = os.environ["ELEVENLABS_API_KEY"]
+          text = "Test scurt de credite pentru vocea Povestio, fără publicare."  # ~60 de caractere
+          req = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/gbLy9ep70G3JW53cTzFC?output_format=mp3_22050_32",
+              data=json.dumps({"text": text, "model_id": "eleven_multilingual_v2"}).encode(),
+              headers={"xi-api-key": k, "Content-Type": "application/json"})
+          rez = {"data": datetime.datetime.utcnow().isoformat() + "Z", "caractere": len(text)}
+          try:
+              r = urllib.request.urlopen(req, timeout=60); r.read()
+              rez.update(ok=True, status=r.status)
+          except urllib.error.HTTPError as e:
+              rez.update(ok=False, status=e.code, mesaj=e.read().decode()[:400])
+          print(rez)
+          Path("verificari").mkdir(exist_ok=True)
+          Path("verificari/test_elevenlabs.json").write_text(json.dumps(rez, ensure_ascii=False, indent=1))
+          PY
+      - run: |
+          git config user.name "Povestio Bot"
+          git config user.email "povestio-bot@users.noreply.github.com"
+          git add verificari/test_elevenlabs.json
+          git diff --cached --quiet || git commit -m "Povestio: test credite ElevenLabs"
+          git pull --rebase --autostash
+          git push
