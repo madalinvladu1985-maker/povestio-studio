@@ -2,16 +2,8 @@
  "id": "AA_20261217_0816_PrizaPatruFunctiiSedinta",
  "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
  "voce_masculina": true,
- "potrivire": 0.973,
- "probleme": [
-  {
-   "scris": "a patra",
-   "auzit": "A4,",
-   "secunda": 11.94,
-   "p_min": 0.75,
-   "blocheaza": true
-  }
- ],
+ "potrivire": 1.0,
+ "probleme": [],
  "de_ascultat": [],
- "verdict": "respins"
+ "verdict": "ok"
 }

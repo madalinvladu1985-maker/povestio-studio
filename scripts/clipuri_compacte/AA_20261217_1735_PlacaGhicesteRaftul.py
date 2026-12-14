@@ -27,7 +27,7 @@ CLIP = {'id': 'AA_20261217_1735_PlacaGhicesteRaftul', 'data': '2026-12-17', 'ora
    'pauza': 0.2},
   {'tip': 'explica', 'video': {'pexels': 34848391, 'x': 0.5, 'start': 1},
    'camera': {'de': [0.5, 0.5, 1.0], 'la': [0.5, 0.52, 1.1]},
-   'eticheta': 'INDICIU 😅', 'culoare_eticheta': 'teal', 'ecran': 'Raftul din baie,\n*un mic magazin*', 'marime_ecran': 90,
+   'eticheta': 'INDICIU', 'culoare_eticheta': 'teal', 'ecran': 'Raftul din baie,\n*un mic magazin*', 'marime_ecran': 90,
    'voce': 'Indiciu. Raftul ei din baie arată deja ca un mic magazin.',
    'pauza': 0.15},
   {'tip': 'explica', 'imagine': {'url': P + '4' + V, 'intreaga': True},

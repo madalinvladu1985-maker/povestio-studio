@@ -118,6 +118,12 @@ def _transcriere(cale: Path):
                         u = u[1:]   # „cincisprezece wați”, fără „de”
                     out.extend((w_, float(m.group(2)), float(m.group(3)), bucata) for w_ in u)
                     continue
+                mo = re.fullmatch(r"a([2-6])", n)
+                if mo:   # 14.12: „a patra” (ordinal) transcris „A4” — transcriere, nu pronunție
+                    t, p_ = float(m.group(2)), float(m.group(3))
+                    ordv = {"2": "doi", "3": "treia", "4": "patra", "5": "cincea", "6": "sasea"}[mo.group(1)]
+                    out.extend([("a", t, p_, bucata), (ordv, t, p_, bucata)])
+                    continue
                 if n:
                     cuv = ECHIV.get(NUMERE.get(n, n), NUMERE.get(n, n))
                     out.append((cuv, float(m.group(2)), float(m.group(3)), bucata))
