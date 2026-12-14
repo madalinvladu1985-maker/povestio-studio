@@ -2,50 +2,64 @@
  "id": "AA_20261217_1735_PlacaGhicesteRaftul",
  "voce_id": "gbLy9ep70G3JW53cTzFC",
  "voce_masculina": false,
- "potrivire": 0.928,
+ "potrivire": 0.884,
  "probleme": [
   {
-   "scris": "ghiceste",
+   "scris": "",
    "auzit": "Ghecește",
    "secunda": 0.0,
-   "p_min": 0.8,
+   "p_min": 0.78,
    "blocheaza": false
+  },
+  {
+   "scris": "crezi ca",
+   "auzit": "",
+   "secunda": 1.82,
+   "p_min": 0.0,
+   "blocheaza": true
   },
   {
    "scris": "indiciu",
    "auzit": "Indiciul",
    "secunda": 3.6,
-   "p_min": 0.84,
+   "p_min": 0.82,
    "blocheaza": false
   },
   {
-   "scris": "trepte",
-   "auzit": "drepte",
-   "secunda": 17.06,
-   "p_min": 0.85,
+   "scris": "",
+   "auzit": "cu 12 drepte de",
+   "secunda": 16.26,
+   "p_min": 0.87,
    "blocheaza": false
+  },
+  {
+   "scris": "are doisprezece trepte",
+   "auzit": "",
+   "secunda": 17.82,
+   "p_min": 0.0,
+   "blocheaza": true
   },
   {
    "scris": "raft",
    "auzit": "raf",
    "secunda": 19.46,
-   "p_min": 0.83,
+   "p_min": 0.79,
    "blocheaza": false
   },
   {
-   "scris": "ghicit",
+   "scris": "zis",
    "auzit": "ghecit?",
    "secunda": 21.84,
-   "p_min": 0.91,
+   "p_min": 0.89,
    "blocheaza": false
   }
  ],
  "de_ascultat": [
   {
    "cuvant": "de",
-   "secunda": 14.32,
-   "p": 0.44
+   "secunda": 14.34,
+   "p": 0.48
   }
  ],
- "verdict": "de_ascultat"
+ "verdict": "respins"
 }
