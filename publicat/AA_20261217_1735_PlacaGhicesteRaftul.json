@@ -1,0 +1,49 @@
+{
+  "id": "AA_20261217_1735_PlacaGhicesteRaftul",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-17/AA_20261217_1735_PlacaGhicesteRaftul.json",
+  "programare": {
+    "data": "2026-12-17",
+    "ora": "17:35"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Câte aparate ai ghicit în cutie? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+    },
+    "instagram": {
+      "text": "Raftul ei din baie arată ca un mic magazin? 😅🎄\nCadoul ăsta face loc: un singur aparat pentru drept, bucle, creponat și valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte de temperatură pe afișajul LED, livrat în cutia originală.\nAlege placa pentru 4 coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+    },
+    "facebook": {
+      "text": "Ghicitoarea de Crăciun 🎄 Câte aparate de păr sunt în cutia asta?\nRăspuns: unul.\nPlaca și ondulatorul 4 în 1 face drept, bucle, creponat și valuri retro, cu mecanismul de conversie. Are tub de 36 mm cu glazură ceramică, 12 trepte între 120 și 230 °C pe afișajul LED, blocarea plăcilor și oprire automată după 60 de minute. Vine în cutia originală, gata de pus sub brad.\nTu câte ai ghicit?\nAlege placa pentru 4 coafuri pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261217_1735_PlacaGhicesteRaftul\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+    },
+    "threads": {
+      "text": "Recunoașteți: la voi în baie câte aparate de păr stau pe raft? Noi am găsit patru coafuri într-o singură cutie. 😅🎄\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Ghicește câte aparate de păr sunt în cutie. Placă 4 în 1, cadou de Crăciun pentru ea",
+      "descriere": "Ghicește câte aparate de păr sunt în cutie. Răspunsul: unul. Placă și ondulator de păr 4 în 1 cu mecanism de conversie: îndreptare, ondulare, creponare și valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte de temperatură între 120 și 230 °C, afișaj LED, blocarea plăcilor, oprire automată după 60 de minute, cablu rotativ la 360°. Livrat în cutia originală, potrivit pentru un cadou de Crăciun pentru ea. Alege placa pentru 4 coafuri pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261217_1735_PlacaGhicesteRaftul\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Cadou de Crăciun pentru ea 🎄 Un singur aparat pentru drept, bucle, creponat și valuri retro: placă și ondulator 4 în 1, tub de 36 mm, 12 trepte pe afișajul LED. Alege placa pentru 4 coafuri pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261217_1735_PlacaGhicesteRaftul"
+    },
+    "first_comment": "Recunoaște: câte aparate de păr stau la tine pe raft? 😅🎄"
+  },
+  "produs": {
+    "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "fapte_din_fisa": [
+      "4 stiluri: îndreptare, ondulare, creponare, valuri retro, cu mecanismul de conversie 4 în 1",
+      "tub de 36 mm, plăci din aluminiu cu glazură ceramică",
+      "12 trepte de temperatură, 120–230 °C, afișaj LED",
+      "livrat în cutia originală, potrivit pentru cadou"
+    ]
+  },
+  "actualizat": "2026-12-14T03:29:57+00:00",
+  "status": "eroare_randare",
+  "erori": [
+    "Niciun furnizor de voce nu a mers: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 10 credits remaining, while 56 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"4442f134ee9cf49db3273bad50688f98\"}} | AZURE_SPEECH_KEY lipsește"
+  ]
+}
