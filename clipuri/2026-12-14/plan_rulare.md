@@ -28,3 +28,10 @@ Orele (`ore_zilnice`): Atent Ales 08:00 priză + 17:53 cadou; ATOMKIT 08:20 + 17
 - ElevenLabs: `test_elevenlabs.yml` la 15:14 → tot „quota_exceeded: 0 credits remaining” (cota 90 000). Nu s-au scris spec-uri. Neproduse: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și toată ziua de 18.12.
 - Erori de publicare: repostarea de la 12:40 (467257861) a trecut pe Facebook și Instagram, dar Threads a căzut din nou („Media container not created”) → nerepostat a treia oară (ca la peria rotativă); de raportat la 20:13. Restul postărilor de azi (17:22, 17:53): în așteptare, normal.
 - Mădălin anunțat prin notificare că producția e blocată.
+
+## Rularea de 20:13 (14.12) — producție tot blocată (ElevenLabs 0 credite); raport trimis
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- ElevenLabs: `test_elevenlabs.yml` la 20:14 → tot „quota_exceeded: 0 credits remaining” (cota 90 000). Nu s-au scris spec-uri.
+- Metricool: 15.12 complet pe ambele branduri (Atent Ales 08:56 + 17:21: principala, Pinterest, TikTok _TT; ATOMKIT 08:35 + 17:55: FB Reel + TikTok _TT). Postările de azi 17:22 (ATOMKIT) și 17:53 (Atent Ales) publicate pe toate rețelele. Erori noi: niciuna (rămâne Threads 08:00 / 12:40, nerepostat).
+- 16.12 complet pe ambele branduri; 17.12: Atent Ales complet, ATOMKIT AKB33/AKB34 neproduse; 18.12+: nimic.
+- Notificare de seară trimisă lui Mădălin.
