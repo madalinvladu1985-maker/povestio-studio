@@ -1,0 +1,51 @@
+{
+ "id": "AA_20261217_1735_PlacaGhicesteRaftul",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "voce_masculina": false,
+ "potrivire": 0.928,
+ "probleme": [
+  {
+   "scris": "ghiceste",
+   "auzit": "Ghecește",
+   "secunda": 0.0,
+   "p_min": 0.8,
+   "blocheaza": false
+  },
+  {
+   "scris": "indiciu",
+   "auzit": "Indiciul",
+   "secunda": 3.6,
+   "p_min": 0.84,
+   "blocheaza": false
+  },
+  {
+   "scris": "trepte",
+   "auzit": "drepte",
+   "secunda": 17.06,
+   "p_min": 0.85,
+   "blocheaza": false
+  },
+  {
+   "scris": "raft",
+   "auzit": "raf",
+   "secunda": 19.46,
+   "p_min": 0.83,
+   "blocheaza": false
+  },
+  {
+   "scris": "ghicit",
+   "auzit": "ghecit?",
+   "secunda": 21.84,
+   "p_min": 0.91,
+   "blocheaza": false
+  }
+ ],
+ "de_ascultat": [
+  {
+   "cuvant": "de",
+   "secunda": 14.32,
+   "p": 0.44
+  }
+ ],
+ "verdict": "de_ascultat"
+}

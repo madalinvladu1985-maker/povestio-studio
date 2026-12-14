@@ -1,0 +1,8 @@
+[ 0.00- 2.94] Câte încărcătoare stau pe masa de ședință?
+    Câte(0.00,p=0.86) încărcătoare(0.66,p=0.99) stau(1.32,p=0.99) pe(1.62,p=1.00) masa(1.78,p=0.83) de(2.04,p=1.00) ședință?(2.26,p=0.96)
+[ 3.20- 5.34] Aici priza stă în masă și se ridică.
+    Aici(3.20,p=0.99) priza(3.46,p=0.95) stă(3.86,p=0.98) în(4.00,p=0.99) masă(4.22,p=0.99) și(4.48,p=0.96) se(4.62,p=1.00) ridică.(4.80,p=0.91)
+[ 5.62- 8.22] Are un port USB-A și unul USB-C.
+    Are(5.62,p=0.98) un(5.70,p=0.99) port(5.96,p=0.99) USB(6.16,p=0.93) -A(6.56,p=0.90) și(6.84,p=0.95) unul(7.06,p=0.96) USB(7.30,p=0.98) -C.(7.78,p=1.00)
+[ 8.46-10.72] Iar telefonul se încarcă fără fir, pe cerc.
+    Iar(8.46,p=0.98) telefonul(8.62,p=1.00) se(9.10,p=0.99) încarcă(9.26,p=0.99) fără(9.64,p=0.97) fir,(9.92,p=0.65) pe(10.30,p=1.00) cerc.(10.44,p=0.88)
