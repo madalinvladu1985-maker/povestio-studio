@@ -4,6 +4,7 @@
 - Randarea din 14.12 05:29 a căzut cu „quota_exceeded: 10 credits remaining” (cota 90 000). `studio.py buget` arată încă ~40 000 (estimare greșită; soldul real nu se mai citește din 15.12, `sold_elevenlabs.py` → 401).
 - Până nu revin creditele (Mădălin reîncarcă sau se resetează abonamentul): NU scrie spec-uri noi (fiecare push reîncearcă randarea și cade). Verifică întâi cu un singur spec sau în logul ultimei randări (`gh api …/actions/jobs/<id>/logs`, caută „quota_exceeded”). Clipurile deja programate rămân.
 - Atent Ales 17.12 e complet (v2 la 17:35, fără _TT). ATOMKIT 17.12 (AKB33, AKB34) și zilele următoare: neproduse.
+- **Verificarea ieftină a creditelor:** `gh api -X POST repos/madalinvladu1985-maker/povestio-studio/actions/workflows/test_elevenlabs.yml/dispatches -f ref=main`, apoi `git pull` și citește `verificari/test_elevenlabs.json` (`ok: true` = creditele au revenit; costă ~60 de credite). 14.12 10:13: încă 0 credite.
 
 ## 🕗 PROGRAMUL NOU DIN 14.12 (Mădălin, 12.12) — are prioritate față de TOT restul documentului (orele și numărul de clipuri)
 **Ce s-a cerut:** pe **Atent Ales** și pe **ATOMKIT**, câte **2 clipuri pe zi**: **dimineața între 08:00 și 08:59** și **seara între 17:00 și 17:59**, la **altă oră în fiecare zi**. Se aplică de la prima zi fără nimic programat: **14.12.2026**. 12.12 și 13.12 rămân cum sunt deja programate.

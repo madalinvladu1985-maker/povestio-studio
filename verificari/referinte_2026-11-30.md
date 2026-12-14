@@ -79,3 +79,19 @@ Ce a mers (aplică de acum):
 2. Pe Instagram câștigă clipul cu buclă narativă și ~40 s; clipul scurt „produsul întâi” e sărit în primele 3 s. Din 14.12: v4 rămâne la cadouri; v5 doar unde Mădălin decide altfel.
 3. Stiluri de descriere: pe IG `lista_emoji` cu „Mit / Fals” și „Piesa uitată” (135 și 119 viz.) > `salveaza` (30) și `numar` (16–55). Pe TikTok, `intrebare_deschisa` scurtă rămâne regula (toate 80–107; nicio diferență între stiluri).
 4. Facebook: postarea v4 de 06.12 13:00 a dat eroare („The video was not uploaded”) — de verificat statusul FB după fiecare publicare.
+
+## Actualizarea de luni, 14.12 (Metricool 11–13.12, la 14–74 h)
+| Ce | Rezultat |
+|---|---|
+| TikTok ATOMKIT (contul @atentales, _TT 15–19 s, text-întrebare) | 631–709 viz. (AKB26 402 la 14 h); timp mediu 2–3 s; ~98–100 % din For You |
+| TikTok Atent Ales (contul @atent.ales, _TT 16–18 s) | 61–78 viz., fără diferență între hook-uri sau texte |
+| Facebook Atent Ales | priză ATK „Hai să-ți arăt cum dispare o priză în blat.” 240, „Hai să vedem diferența USB-A / USB-C” 233; cadouri 100–202 |
+| Facebook ATOMKIT | 136–197 viz.; cel mai bun „Știai că la o priză de blat contează și ce scrie la USB?” 193 și „Hai să-ți arăt o priză cu 4 conexiuni” 190 |
+| Instagram Atent Ales | 4–30 viz., skip 3 s 62–100 %; cel mai bun „100 × 45 mm.” (30 viz., 3,3 s) |
+
+Ce reiese (aplică de acum):
+1. **Pe TikTok diferența vine din cont, nu din hook:** același tip de clip are de ~9 ori mai multe vizualizări pe @atentales (ATOMKIT) decât pe @atent.ales. Hook-ul și stilul textului nu mișcă cifrele pe niciunul dintre conturi → pe TikTok păstrează `intrebare_deschisa` scurtă; nu e locul unde testăm stiluri.
+2. **Facebook: descrierea care explică („Hai să-ți arăt / Hai să vedem …” + 3 rânduri ✅) a dat cele mai multe vizualizări (233–240)**; deschiderile cu o cifră seacă („100 × 45 mm.”) sau cu o alegere scurtă („Rotundă sau plată?”) au dat cele mai puține (100–125). → Pe Facebook dă mai des stilul `lista_emoji` cu prima frază „Hai să…/Știai că…”.
+3. **Instagram: invers — „100 × 45 mm.” (stil `numar`) a fost cel mai bun**, dar volumul e prea mic (≤ 30) ca să fie concluzie; păstrează rotația.
+4. **Postări Facebook „căzute”:** 11.12 09:00 ATK13 (2 viz.) și 13.12 14:30 AKB25 ATOMKIT (3 viz.) — restul zilei 136–240. Probabil distribuție/încărcare eșuată pe FB; verifică statusul postării FB după publicare.
+5. Timpul mediu rămâne 1–4 s pe toate rețelele → primele 2 secunde (hook vizual + text pe ecran) contează mai mult decât descrierea.

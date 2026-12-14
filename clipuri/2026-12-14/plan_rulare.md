@@ -16,3 +16,9 @@ Orele (`ore_zilnice`): Atent Ales 08:00 priză + 17:53 cadou; ATOMKIT 08:20 + 17
 - Voce Bogdan: evită „montezi”, „ce-ți trebuie”, „Ghicește”, „comanzi”, „măsori” la început de clip.
 - Durata clipurilor de bază: 30,6 și 30,7 s (puțin peste 30 s; vocea ~430 de caractere → data viitoare ≤ ~400).
 - Rămâne: 15.12 — Atent Ales 08:56 priză + 17:21 cadou; ATOMKIT AKB29 08:35 + AKB30 17:55 (rularea de 10:13 / 15:13).
+
+## Rularea de 10:13 (14.12) — producție tot blocată (ElevenLabs 0 credite)
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- ElevenLabs: testat cu workflow-ul nou `test_elevenlabs.yml` (o cerere de 60 de caractere, fără randare) → „quota_exceeded: 0 credits remaining” (cota 90 000). Nu s-au scris spec-uri. ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și 18.12 rămân neproduse.
+- Erori de publicare: postarea principală de azi 08:00 (465668787, priza cu buton ON/OFF) a căzut pe Facebook („Length of the file has changed”), Instagram („unknown error”) și Threads („Media container not created”); YouTube publicat. → Repostată pe FB + IG + Threads azi la 12:40 (467257861), cu MP4-ul din release (`?v=2`). TikTok și Pinterest de la 08:00: publicate.
+- Analiza (11–13.12, ambele branduri, 45 de măsurători) înregistrată în `performanta/metrici/2026-12-14.json`; referința actualizată (luni): `verificari/referinte_2026-11-30.md` → „Actualizarea de luni, 14.12”.
