@@ -52,7 +52,7 @@
     760,
     760
    ],
-   "voce": "Câte aparate de păr crezi că sunt în cutia asta?",
+   "voce": "Ghicește câte aparate de păr sunt în cutia asta.",
    "pauza": 0.2,
    "decor": "hartie"
   },
@@ -122,8 +122,8 @@
    "culoare_eticheta": "teal",
    "ecran": "Și drept.\n*12 trepte pe ecran.*",
    "marime_ecran": 90,
-   "voce": "Și drept. Temperatura are douăsprezece trepte, pe ecran.",
-   "subtitlu": "Și drept. Temperatura are 12 trepte, pe ecran.",
+   "voce": "Și drept. Cu douăsprezece trepte de temperatură pe ecran.",
+   "subtitlu": "Și drept. Cu 12 trepte de temperatură pe ecran.",
    "pauza": 0.1,
    "decor": "hartie"
   },
@@ -148,14 +148,14 @@
    },
    "eticheta": "COMENTEAZĂ",
    "culoare_eticheta": "coral",
-   "ecran": "Tu câte\n*ai zis?*",
+   "ecran": "Tu câte\n*ai ghicit?*",
    "marime_ecran": 92,
    "efect": "sclipiri",
    "efect_poz": [
     560,
     900
    ],
-   "voce": "Pe raft se face loc. Tu câte aparate de păr ai zis?",
+   "voce": "Pe raft se face loc. Tu câte aparate de păr ai ghicit?",
    "pauza": 0.15,
    "decor": "hartie"
   },

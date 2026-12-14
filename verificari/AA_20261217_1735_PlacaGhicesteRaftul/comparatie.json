@@ -2,21 +2,14 @@
  "id": "AA_20261217_1735_PlacaGhicesteRaftul",
  "voce_id": "gbLy9ep70G3JW53cTzFC",
  "voce_masculina": false,
- "potrivire": 0.884,
+ "potrivire": 0.928,
  "probleme": [
   {
-   "scris": "",
+   "scris": "ghiceste",
    "auzit": "Ghecește",
    "secunda": 0.0,
    "p_min": 0.78,
    "blocheaza": false
-  },
-  {
-   "scris": "crezi ca",
-   "auzit": "",
-   "secunda": 1.82,
-   "p_min": 0.0,
-   "blocheaza": true
   },
   {
    "scris": "indiciu",
@@ -26,18 +19,11 @@
    "blocheaza": false
   },
   {
-   "scris": "",
-   "auzit": "cu 12 drepte de",
-   "secunda": 16.26,
+   "scris": "trepte",
+   "auzit": "drepte",
+   "secunda": 17.08,
    "p_min": 0.87,
    "blocheaza": false
-  },
-  {
-   "scris": "are doisprezece trepte",
-   "auzit": "",
-   "secunda": 17.82,
-   "p_min": 0.0,
-   "blocheaza": true
   },
   {
    "scris": "raft",
@@ -47,7 +33,7 @@
    "blocheaza": false
   },
   {
-   "scris": "zis",
+   "scris": "ghicit",
    "auzit": "ghecit?",
    "secunda": 21.84,
    "p_min": 0.89,
@@ -61,5 +47,5 @@
    "p": 0.48
   }
  ],
- "verdict": "respins"
+ "verdict": "de_ascultat"
 }

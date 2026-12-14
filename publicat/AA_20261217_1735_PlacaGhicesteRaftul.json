@@ -41,9 +41,23 @@
       "livrat în cutia originală, potrivit pentru cadou"
     ]
   },
-  "actualizat": "2026-12-14T03:31:00+00:00",
-  "status": "eroare_randare",
-  "erori": [
-    "Niciun furnizor de voce nu a mers: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 2 credits remaining, while 51 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"92dcd0f45efdf5199ea693765c772264\"}} | AZURE_SPEECH_KEY lipsește"
-  ]
+  "actualizat": "2026-12-14T03:25:48+00:00",
+  "status": "gata_de_programat",
+  "avertismente": [
+    "Cadrul Pexels 6813255 a mai fost folosit în AA_20261215_1721_StylerBucleCuAer. Refolosit: Fluxul de Crăciun (10.12): cadre din lista verificată în AGENT_ZILNIC (34848391 = brad cu cadouri, pentru „indiciul” de acasă; 6813255 = mâini care desfac un cadou, pentru final); căutările noi de pe Pexels nu sunt verificabile din această rulare fără un ciclu suplimentar de randare.",
+    "Cadrul Pexels 34848391 a mai fost folosit în AA_20261215_1721_StylerBucleCuAer_TT. Refolosit: Fluxul de Crăciun (10.12): cadre din lista verificată în AGENT_ZILNIC (34848391 = brad cu cadouri, pentru „indiciul” de acasă; 6813255 = mâini care desfac un cadou, pentru final); căutările noi de pe Pexels nu sunt verificabile din această rulare fără un ciclu suplimentar de randare."
+  ],
+  "durata_s": 29.7,
+  "voce": [
+    "elevenlabs"
+  ],
+  "tema": "v4_planse",
+  "fisiere": {
+    "mp4": "AA_20261217_1735_PlacaGhicesteRaftul.mp4",
+    "jpg": "AA_20261217_1735_PlacaGhicesteRaftul.jpg",
+    "srt": "AA_20261217_1735_PlacaGhicesteRaftul.srt"
+  },
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-17/AA_20261217_1735_PlacaGhicesteRaftul.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-17/AA_20261217_1735_PlacaGhicesteRaftul.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-17/AA_20261217_1735_PlacaGhicesteRaftul.srt"
 }
