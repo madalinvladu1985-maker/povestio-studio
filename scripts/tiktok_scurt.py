@@ -223,6 +223,22 @@ TT["AK_20261216_1710_AKB32_OpenSpaceFaraCabluri"] = dict(
      (5, "Seara,\n*dispare în blat*", "Seara o închizi și dispare în blat.", None, None)],
  cta_sus="Priză pop-up cu HDMI și LAN", tiktok="Voi ce cabluri aveți pe birou la serviciu? 🔌", hook_tip="intrebare")
 
+# 17.12 (rularea 05:13 din 14.12) — Atent Ales 08:16 + 17:35
+TT["AA_20261217_0816_PrizaPatruFunctiiSedinta"] = dict(
+ hook=dict(pexels=10567193, x=0.5, start=2, ecran="Câte încărcătoare\n*stau pe masă?*", voce="Câte încărcătoare stau pe masa de ședință?", eticheta="ȘEDINȚĂ"),
+ # baza v5: poze = [ARG1 închisă, ARG5 ședință, ARG0, ARG2 birou, ARG1]
+ sc=[(1, "Priza stă în masă.\n*Și se ridică.*", "Aici, priza stă în masă și se ridică.", None, "16 A"),
+     (2, "USB-A\n*+ USB-C*", "Are un port USB-A și unul USB-C.", None, "USB-C PD 20 W"),
+     (3, "Telefonul,\n*fără fir*", "Iar telefonul se încarcă fără fir, pe cerc.", None, "wireless 15 W")],
+ cta_sus="Priză retractabilă în mobilier", tiktok="Câte cabluri ai lăsa pe masa de ședință? 🔌", hook_tip="intrebare")
+TT["AA_20261217_1735_PlacaGhicesteRaftul"] = dict(
+ hook=dict(pexels=5745613, x=0.5, start=2, ecran="Are pe raft\n*patru aparate?*", voce="Are pe raft patru aparate de păr? Uite cutia care face loc.", eticheta="CADOU DE CRĂCIUN"),
+ # baza: poze = [fișier 1 aparat + cutie, 4 creponat, 6 valuri, 8 afișaj LED]
+ sc=[(1, "Creponat\n*și valuri retro*", "Face creponat și valuri retro.", None, "4 în 1"),
+     (2, "Bucle pe tubul\n*de 36 mm*", "Buclele, pe tubul de treizeci și șase de milimetri.", "Buclele, pe tubul de 36 de milimetri.", None),
+     (3, "Și drept,\n*12 trepte*", "Și drept, cu douăsprezece trepte pe ecran.", "Și drept, cu 12 trepte pe ecran.", "afișaj LED")],
+ cta_sus="Placă și ondulator 4 în 1", tiktok="Un aparat sau patru: tu ce i-ai pune sub brad? 🎄", hook_tip="intrebare")
+
 def baza(cid):
     return json.load(open(next(REPO.glob(f"clipuri/*/{cid}.json"))))
 

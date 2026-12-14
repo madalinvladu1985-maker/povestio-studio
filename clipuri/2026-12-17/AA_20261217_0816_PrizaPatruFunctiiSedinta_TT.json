@@ -1,0 +1,166 @@
+{
+ "id": "AA_20261217_0816_PrizaPatruFunctiiSedinta_TT",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "TikTok scurt (test 11–17.12) pentru AA_20261217_0816_PrizaPatruFunctiiSedinta",
+ "stare_emotionala": "curiozitate",
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "fapte_din_fisa": [
+   "1 priză Schuko, curent nominal 16 A",
+   "un port USB-A și un port USB-C PD de 20 W",
+   "încărcare wireless de 15 W pentru telefoanele compatibile",
+   "mecanism cu revenire lentă, se ascunde complet în blat; panou din aliaj de aluminiu, carcasă din PC, cablu de 1,8 m",
+   "decupaj în blat 225 × 106 mm, fixare cu șuruburi; conectarea: un electrician autorizat"
+  ]
+ },
+ "cta": {
+  "sus": "Priză retractabilă în mobilier",
+  "categorie": "Prize încorporabile",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/casa-bucatarie-prize"
+ },
+ "programare": {
+  "data": "2026-12-17",
+  "ora": "08:16"
+ },
+ "tinta_caractere_voce": 190,
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "video": {
+    "pexels": 10567193,
+    "x": 0.5,
+    "start": 2
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.08
+    ]
+   },
+   "eticheta": "ȘEDINȚĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Câte încărcătoare\n*stau pe masă?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "voce": "Câte încărcătoare stau pe masa de ședință?",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-sala-sedinte.webp?v=1796584419",
+    "intreaga": true
+   },
+   "ecran": "Priza stă în masă.\n*Și se ridică.*",
+   "marime_ecran": 92,
+   "voce": "Aici, priza stă în masă și se ridică.",
+   "pauza": 0.1,
+   "culoare_eticheta": "teal",
+   "eticheta": "16 A",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+    "intreaga": true
+   },
+   "ecran": "USB-A\n*+ USB-C*",
+   "marime_ecran": 92,
+   "voce": "Are un port USB-A și unul USB-C.",
+   "pauza": 0.1,
+   "culoare_eticheta": "albastru",
+   "eticheta": "USB-C PD 20 W",
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-birou-telefon.webp?v=1796584419",
+    "intreaga": true
+   },
+   "ecran": "Telefonul,\n*fără fir*",
+   "marime_ecran": 92,
+   "voce": "Iar telefonul se încarcă fără fir, pe cerc.",
+   "pauza": 0.1,
+   "culoare_eticheta": "coral",
+   "eticheta": "wireless 15 W",
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Alege priza retractabilă\npe *AtentAles.ro*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Priză retractabilă în mobilier",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "",
+   "durata_min": 2.6,
+   "studio": {
+    "eticheta": "Produsul din clip",
+    "fapte": [
+     "1 Schuko",
+     "USB-A + USB-C",
+     "wireless 15 W"
+    ],
+    "buton": "Pe AtentAles.ro"
+   }
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "intrebare",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "casa-bucatarie-prize",
+  "stil": "poveste_ilustrata",
+  "stare": "curiozitate",
+  "avatar": "cel care amenajează sala de ședințe și vrea masa fără prelungitoare",
+  "unghi": "TikTok scurt (test 11–17.12) pentru AA_20261217_0816_PrizaPatruFunctiiSedinta",
+  "registru": "reporter"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Câte cabluri ai lăsa pe masa de ședință? 🔌\nConținut realizat cu ajutorul AI.\n#prizaincorporabila #atomkit #saladesedinte #organizarebirou #atentales"
+  },
+  "first_comment": ""
+ },
+ "titlu_scurt": "Masa ascunde 4 funcții. Care?",
+ "format_tiktok": true,
+ "versiune_de": "AA_20261217_0816_PrizaPatruFunctiiSedinta",
+ "cadre_refolosite_motiv": "Versiunea scurtă TikTok (test 11–17.12): cadru Pexels verificat, în mișcare, ales pentru hook; nu există încă alt cadru verificat pe aceeași temă.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
