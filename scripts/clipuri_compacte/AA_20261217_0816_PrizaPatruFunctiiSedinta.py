@@ -1,0 +1,43 @@
+# 17.12 08:16 prize (+TikTok) — programul nou din 14.12, format v5 („produsul întâi”). Registru `reporter`
+# („Ultima oră din sala de ședințe”, ton de știre scurtă), hook `cifra` („Masa asta ascunde patru funcții. Care?”),
+# numărătoarea funcțiilor 1–4 în corp, finalul = „asta a fost știrea”.
+# Produs: priza retractabilă în mobilier ATOMKIT (ARG), argintie: 1 Schuko, USB-A + USB-C PD 20 W, wireless 15 W.
+# Poze OK (planșa mv70-*, verificată din nou 14.12): 0, 1, 2, 3, 4, 5, 7 (6 = „buton de deschidere”, nu e în fișă → NU).
+CLIP = {'motor': 5, 'id': 'AA_20261217_0816_PrizaPatruFunctiiSedinta', 'data': '2026-12-17', 'ora': '08:16',
+ 'handle': 'priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w', 'poza': 0,
+ 'categorie': 'casa-bucatarie-prize', 'categorie_titlu': 'Prize încorporabile',
+ 'unghi': 'cifra ca întrebare: un singur modul în masa de ședință, patru funcții — priză Schuko, USB-A, USB-C PD 20 W, încărcare wireless 15 W; se ascunde complet în blat cu revenire lentă; birou, bucătărie, living',
+ 'avatar': 'cel care amenajează sala de ședințe și vrea masa fără prelungitoare',
+ 'stare_txt': 'curiozitatea unei știri scurte, apoi ordine', 'stare': 'curiozitate',
+ 'registru': 'reporter', 'hook_tip': 'cifra', 'tinta': 340, 'voce_id': 'Q1khAM9K4Mi6p5TK0ueC',
+ 'fapte': ['1 priză Schuko, curent nominal 16 A',
+           'un port USB-A și un port USB-C PD de 20 W',
+           'încărcare wireless de 15 W pentru telefoanele compatibile',
+           'mecanism cu revenire lentă, se ascunde complet în blat; panou din aliaj de aluminiu, carcasă din PC, cablu de 1,8 m',
+           'decupaj în blat 225 × 106 mm, fixare cu șuruburi; conectarea: un electrician autorizat'],
+ 'scene': [
+  {'tip': 'hook', 'poza': 1, 'fond': 'deschis', 'ecran': 'Masa ascunde\n*4 funcții.*\nCare?',
+   'voce': 'Ultima oră din sala de ședințe. Masa asta ascunde patru funcții.',
+   'subtitlu': 'Ultima oră din sala de ședințe. Masa asta ascunde 4 funcții.'},
+  {'tip': 'fapt', 'poza': 5, 'fond': 'inchis', 'ecran': '*Funcția 1:*\no priză Schuko', 'eticheta': '16 A',
+   'voce': 'Capacul se ridică. Prima funcție. O priză Schuko.'},
+  {'tip': 'fapt', 'poza': 0, 'fond': 'deschis', 'ecran': '*2 și 3:*\nUSB-A + USB-C', 'eticheta': 'USB-C PD 20 W',
+   'voce': 'A doua și a treia. Un port USB-A și unul USB-C.'},
+  {'tip': 'fapt', 'poza': 2, 'fond': 'deschis', 'ecran': '*Funcția 4:*\nfără fir', 'eticheta': 'wireless 15 W',
+   'voce': 'A patra. Telefonul stă pe cerc și se încarcă fără fir.', 'cercuri': [[0.62, 0.62, 0.17, 0.12]]},
+  {'tip': 'fapt', 'poza': 1, 'fond': 'deschis', 'ecran': 'Revine lent.\n*Masa rămâne liberă.*', 'eticheta': 'revenire lentă',
+   'voce': 'Apoi coboară lent și dispare complet în blat. Asta a fost știrea.'}],
+ 'cta': {'poza': 0, 'ecran': 'Patru funcții.\n*Un singur modul.*', 'voce': 'Alege priza retractabilă pe AtentAles.ro.',
+         'fapte': ['1 Schuko', 'USB-A + USB-C', 'wireless 15 W'], 'buton': 'Alege-o pe AtentAles.ro'},
+ 'text': 'Ultima oră din sala de ședințe: masa asta ascunde patru funcții. 🔌\nO priză Schuko, USB-A, USB-C PD 20 W și încărcare wireless de 15 W, într-un modul care se ascunde în blat.\nAlege priza retractabilă pe AtentAles.ro.',
+ 'texte': {
+  'tiktok': 'Câte funcții ai ghicit până la final? 🔌',
+  'instagram': 'ULTIMA ORĂ 🔌 Masa din sala de ședințe ascunde patru funcții.\n1. O priză Schuko (16 A)\n2. Un port USB-A\n3. Un port USB-C PD de 20 W\n4. Încărcare wireless de 15 W pentru telefoanele compatibile\nCând nu le folosești, modulul coboară lent și se ascunde complet în blat.\nAlege priza retractabilă pe AtentAles.ro.',
+  'facebook': 'Știrea zilei pentru cine amenajează birouri: o masă de ședință fără prelungitor pe ea. 🔌\nPriza retractabilă ATOMKIT se ridică din blat când ai nevoie și coboară lent înapoi când ai terminat. Într-un singur modul ai o priză Schuko, un port USB-A, un port USB-C PD de 20 W și încărcare wireless de 15 W. Panou din aluminiu, cablu de 1,8 m, decupaj de 225 × 106 mm. Conectarea o face un electrician autorizat.\nAlege priza retractabilă pe AtentAles.ro:',
+  'threads': 'Patru funcții într-o bucată de aluminiu cât o palmă: priză, USB-A, USB-C și încărcare fără fir. Voi pe ce le-ați folosi primele? 🔌',
+  'youtube': 'Priză retractabilă în mobilier ATOMKIT, argintie: 1 priză Schuko (16 A), port USB-A, port USB-C PD de 20 W și încărcare wireless de 15 W pentru telefoanele compatibile. Mecanism cu revenire lentă, se ascunde complet în blat. Panou din aliaj de aluminiu, carcasă din PC, cablu de 1,8 m, decupaj 225 × 106 mm, fixare cu șuruburi. Pentru birouri, mese de conferință, insule de bucătărie și living. Alege priza retractabilă pe AtentAles.ro:'},
+ 'hashtaguri': '#prizaincorporabila #atomkit #saladesedinte #organizarebirou #atentales',
+ 'text_pin': 'Priză retractabilă în mobilier: priză Schuko, USB-A, USB-C PD 20 W și încărcare wireless 15 W, într-un singur modul care se ascunde în blat 🔌 Alege priza retractabilă pe AtentAles.ro.',
+ 'titlu': 'Masa ascunde 4 funcții. Care?',
+ 'titlu_yt': 'Masa de ședință ascunde 4 funcții. Priză retractabilă cu USB-C, USB-A și wireless',
+ 'comentariu': 'Ce ați pune primul pe masa de ședință: laptopul sau telefonul? 🔌'}
