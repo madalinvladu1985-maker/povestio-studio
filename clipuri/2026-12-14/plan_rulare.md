@@ -22,3 +22,9 @@ Orele (`ore_zilnice`): Atent Ales 08:00 priză + 17:53 cadou; ATOMKIT 08:20 + 17
 - ElevenLabs: testat cu workflow-ul nou `test_elevenlabs.yml` (o cerere de 60 de caractere, fără randare) → „quota_exceeded: 0 credits remaining” (cota 90 000). Nu s-au scris spec-uri. ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și 18.12 rămân neproduse.
 - Erori de publicare: postarea principală de azi 08:00 (465668787, priza cu buton ON/OFF) a căzut pe Facebook („Length of the file has changed”), Instagram („unknown error”) și Threads („Media container not created”); YouTube publicat. → Repostată pe FB + IG + Threads azi la 12:40 (467257861), cu MP4-ul din release (`?v=2`). TikTok și Pinterest de la 08:00: publicate.
 - Analiza (11–13.12, ambele branduri, 45 de măsurători) înregistrată în `performanta/metrici/2026-12-14.json`; referința actualizată (luni): `verificari/referinte_2026-11-30.md` → „Actualizarea de luni, 14.12”.
+
+## Rularea de 15:13 (14.12) — producție tot blocată (ElevenLabs 0 credite)
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- ElevenLabs: `test_elevenlabs.yml` la 15:14 → tot „quota_exceeded: 0 credits remaining” (cota 90 000). Nu s-au scris spec-uri. Neproduse: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și toată ziua de 18.12.
+- Erori de publicare: repostarea de la 12:40 (467257861) a trecut pe Facebook și Instagram, dar Threads a căzut din nou („Media container not created”) → nerepostat a treia oară (ca la peria rotativă); de raportat la 20:13. Restul postărilor de azi (17:22, 17:53): în așteptare, normal.
+- Mădălin anunțat prin notificare că producția e blocată.
