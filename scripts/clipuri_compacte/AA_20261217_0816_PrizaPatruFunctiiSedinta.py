@@ -22,7 +22,7 @@ CLIP = {'motor': 5, 'id': 'AA_20261217_0816_PrizaPatruFunctiiSedinta', 'data': '
   {'tip': 'fapt', 'poza': 5, 'fond': 'inchis', 'ecran': '*Funcția 1:*\no priză Schuko', 'eticheta': '16 A',
    'voce': 'Capacul se ridică. Prima funcție. O priză Schuko.'},
   {'tip': 'fapt', 'poza': 0, 'fond': 'deschis', 'ecran': '*2 și 3:*\nUSB-A + USB-C', 'eticheta': 'USB-C PD 20 W',
-   'voce': 'A doua și a treia. Un port USB-A și unul USB-C.'},
+   'voce': 'Apoi porturile. Un USB-A și un USB-C.'},
   {'tip': 'fapt', 'poza': 2, 'fond': 'deschis', 'ecran': '*Funcția 4:*\nfără fir', 'eticheta': 'wireless 15 W',
    'voce': 'A patra. Telefonul stă pe cerc și se încarcă fără fir.', 'cercuri': [[0.62, 0.62, 0.17, 0.12]]},
   {'tip': 'fapt', 'poza': 1, 'fond': 'deschis', 'ecran': 'Revine lent.\n*Masa rămâne liberă.*', 'eticheta': 'revenire lentă',
