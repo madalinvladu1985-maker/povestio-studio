@@ -1,0 +1,17 @@
+{
+ "id": "AA_20261217_0816_PrizaPatruFunctiiSedinta",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "voce_masculina": true,
+ "potrivire": 0.984,
+ "probleme": [
+  {
+   "scris": "doi",
+   "auzit": "doa",
+   "secunda": 8.9,
+   "p_min": 0.64,
+   "blocheaza": true
+  }
+ ],
+ "de_ascultat": [],
+ "verdict": "respins"
+}
