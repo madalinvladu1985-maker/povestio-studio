@@ -41,9 +41,9 @@
       "livrat în cutia originală, potrivit pentru cadou"
     ]
   },
-  "actualizat": "2026-12-14T03:29:57+00:00",
+  "actualizat": "2026-12-14T03:31:00+00:00",
   "status": "eroare_randare",
   "erori": [
-    "Niciun furnizor de voce nu a mers: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 10 credits remaining, while 56 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"4442f134ee9cf49db3273bad50688f98\"}} | AZURE_SPEECH_KEY lipsește"
+    "Niciun furnizor de voce nu a mers: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 2 credits remaining, while 51 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"92dcd0f45efdf5199ea693765c772264\"}} | AZURE_SPEECH_KEY lipsește"
   ]
 }

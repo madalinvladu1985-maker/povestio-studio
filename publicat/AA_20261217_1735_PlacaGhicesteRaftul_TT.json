@@ -1,0 +1,32 @@
+{
+  "id": "AA_20261217_1735_PlacaGhicesteRaftul_TT",
+  "brand": "atentales",
+  "spec": "clipuri/2026-12-17/AA_20261217_1735_PlacaGhicesteRaftul_TT.json",
+  "programare": {
+    "data": "2026-12-17",
+    "ora": "17:35"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Un aparat sau patru: tu ce i-ai pune sub brad? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+    "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "fapte_din_fisa": [
+      "4 stiluri: îndreptare, ondulare, creponare, valuri retro, cu mecanismul de conversie 4 în 1",
+      "tub de 36 mm, plăci din aluminiu cu glazură ceramică",
+      "12 trepte de temperatură, 120–230 °C, afișaj LED",
+      "livrat în cutia originală, potrivit pentru cadou"
+    ]
+  },
+  "actualizat": "2026-12-14T03:31:01+00:00",
+  "status": "eroare_randare",
+  "erori": [
+    "Niciun furnizor de voce nu a mers: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 2 credits remaining, while 59 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"09b8b7858fba24ba0c11a15207213ded\"}} | AZURE_SPEECH_KEY lipsește"
+  ]
+}
