@@ -1,5 +1,10 @@
 # Agentul zilnic Povestio — Atent Ales
 
+## ⛔ 14.12 05:13: ELEVENLABS FĂRĂ CREDITE — verifică la FIECARE rulare înainte să scrii spec-uri
+- Randarea din 14.12 05:29 a căzut cu „quota_exceeded: 10 credits remaining” (cota 90 000). `studio.py buget` arată încă ~40 000 (estimare greșită; soldul real nu se mai citește din 15.12, `sold_elevenlabs.py` → 401).
+- Până nu revin creditele (Mădălin reîncarcă sau se resetează abonamentul): NU scrie spec-uri noi (fiecare push reîncearcă randarea și cade). Verifică întâi cu un singur spec sau în logul ultimei randări (`gh api …/actions/jobs/<id>/logs`, caută „quota_exceeded”). Clipurile deja programate rămân.
+- Atent Ales 17.12 e complet (v2 la 17:35, fără _TT). ATOMKIT 17.12 (AKB33, AKB34) și zilele următoare: neproduse.
+
 ## 🕗 PROGRAMUL NOU DIN 14.12 (Mădălin, 12.12) — are prioritate față de TOT restul documentului (orele și numărul de clipuri)
 **Ce s-a cerut:** pe **Atent Ales** și pe **ATOMKIT**, câte **2 clipuri pe zi**: **dimineața între 08:00 și 08:59** și **seara între 17:00 și 17:59**, la **altă oră în fiecare zi**. Se aplică de la prima zi fără nimic programat: **14.12.2026**. 12.12 și 13.12 rămân cum sunt deja programate.
 - **Orele exacte**: `python -m povestio.ore_zilnice <data> [nr_zile]` (deterministe; diferă cu ≥ 10 min față de ziua precedentă, iar Atent Ales și ATOMKIT sunt la ≥ 15 min distanță în aceeași zi). `python studio.py buget <data>` dă direct orele reale ale Atent Ales (câmpul `ora`; `slot` = dimineata/seara).
