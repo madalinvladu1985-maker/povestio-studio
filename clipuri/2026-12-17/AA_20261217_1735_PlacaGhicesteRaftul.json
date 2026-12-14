@@ -1,0 +1,234 @@
+{
+ "id": "AA_20261217_1735_PlacaGhicesteRaftul",
+ "brand": "atentales",
+ "versiune_motor": 4,
+ "unghi_marketing": "ghicitoare cu umor: câte aparate de păr sunt în cutie? Răspunsul: unul — creponat, valuri retro, bucle cu tubul de 36 mm și drept, cu 12 trepte pe afișaj; raftul din baie se eliberează; final = ea desface cadoul, „tu câte ai ghicit?”",
+ "stare_emotionala": "zâmbetul unei situații recunoscute, apoi bucuria desfacerii cadoului",
+ "produs": {
+  "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "imagine_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "imagine_principala_url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "fapte_din_fisa": [
+   "4 stiluri: îndreptare, ondulare, creponare, valuri retro, cu mecanismul de conversie 4 în 1",
+   "tub de 36 mm, plăci din aluminiu cu glazură ceramică",
+   "12 trepte de temperatură, 120–230 °C, afișaj LED",
+   "livrat în cutia originală, potrivit pentru cadou"
+  ]
+ },
+ "cta": {
+  "sus": "Placă și ondulator 4 în 1",
+  "categorie": "Plăci și ondulatoare de păr",
+  "domeniu": "AtentAles.ro",
+  "url_categorie": "https://atentales.ro/collections/par-perii-stylere"
+ },
+ "programare": {
+  "data": "2026-12-17",
+  "ora": "17:35"
+ },
+ "tinta_caractere_voce": 340,
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "aspect": {
+  "fundal_ai": {
+   "model": "figma"
+  },
+  "pasi_y": 1120,
+  "titlu_cutie": true
+ },
+ "scene": [
+  {
+   "tip": "hook",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+    "intreaga": true
+   },
+   "eticheta": "CADOU DE CRĂCIUN",
+   "culoare_eticheta": "coral",
+   "ecran": "Câte aparate\n*sunt în cutie?*",
+   "marime_ecran": 92,
+   "titlu_instant": true,
+   "efect": "intrebari",
+   "efect_poz": [
+    760,
+    760
+   ],
+   "voce": "Ghicește câte aparate de păr sunt în cutia asta.",
+   "pauza": 0.2,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 34848391,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.52,
+     1.1
+    ]
+   },
+   "eticheta": "INDICIU 😅",
+   "culoare_eticheta": "teal",
+   "ecran": "Raftul din baie,\n*un mic magazin*",
+   "marime_ecran": 90,
+   "voce": "Indiciu. Raftul ei din baie arată deja ca un mic magazin.",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-4.webp?v=1794145870",
+    "intreaga": true
+   },
+   "eticheta": "RĂSPUNSUL",
+   "culoare_eticheta": "albastru",
+   "ecran": "Unul singur.\n*Face și creponat.*",
+   "marime_ecran": 90,
+   "voce": "Răspunsul e unul. Dar face și creponat.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-6.webp?v=1794145870",
+    "intreaga": true
+   },
+   "eticheta": "ȘI BUCLELE?",
+   "culoare_eticheta": "coral",
+   "ecran": "Valuri retro.\n*Și bucle, tub 36 mm.*",
+   "marime_ecran": 88,
+   "voce": "Și valuri retro. Și buclele? Pe tubul de treizeci și șase de milimetri.",
+   "subtitlu": "Și valuri retro. Și buclele? Pe tubul de 36 de milimetri.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "imagine": {
+    "url": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-8.webp?v=1794145870",
+    "intreaga": true
+   },
+   "eticheta": "AFIȘAJ LED",
+   "culoare_eticheta": "teal",
+   "ecran": "Și drept.\n*12 trepte pe ecran.*",
+   "marime_ecran": 90,
+   "voce": "Și drept. Cu douăsprezece trepte de temperatură pe ecran.",
+   "subtitlu": "Și drept. Cu 12 trepte de temperatură pe ecran.",
+   "pauza": 0.1,
+   "decor": "hartie"
+  },
+  {
+   "tip": "explica",
+   "video": {
+    "pexels": 6813255,
+    "x": 0.5,
+    "start": 1
+   },
+   "camera": {
+    "de": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "la": [
+     0.5,
+     0.57,
+     1.1
+    ]
+   },
+   "eticheta": "COMENTEAZĂ",
+   "culoare_eticheta": "coral",
+   "ecran": "Tu câte\n*ai ghicit?*",
+   "marime_ecran": 92,
+   "efect": "sclipiri",
+   "efect_poz": [
+    560,
+    900
+   ],
+   "voce": "Pe raft se face loc. Tu câte aparate de păr ai ghicit?",
+   "pauza": 0.15,
+   "decor": "hartie"
+  },
+  {
+   "tip": "cta",
+   "decor": "hartie",
+   "ecran": "Un aparat.\n*Patru coafuri.*",
+   "marime_ecran": 80,
+   "produs": {
+    "x": 540,
+    "baza": 1170,
+    "latime": 420,
+    "inaltime_max": 640,
+    "start": 0.2
+   },
+   "cta": {
+    "sus": "Placă și ondulator 4 în 1",
+    "domeniu": "AtentAles.ro"
+   },
+   "voce": "Alege placa pentru patru coafuri pe AtentAles.ro.",
+   "durata_min": 4.2,
+   "studio": {
+    "eticheta": "Cadoul din clip",
+    "fapte": [
+     "creponat + valuri",
+     "tub 36 mm",
+     "12 trepte"
+    ],
+    "buton": "Alege-o pe AtentAles.ro"
+   },
+   "subtitlu": "Alege placa pentru 4 coafuri pe AtentAles.ro."
+  }
+ ],
+ "sursa_personaje": "ilustratii AI (Figma, gemini-3.1-flash-lite-image)",
+ "personaj_descriere": "",
+ "varianta": {
+  "hook_tip": "ghiceste",
+  "text": "v5_bucla",
+  "deschidere": "personaj_situatie",
+  "mix_scene": "ilustratii_miscatoare",
+  "categorie": "par-perii-stylere",
+  "stil": "poveste_ilustrata",
+  "stare": "bucuria_cadoului",
+  "avatar": "cine îi caută cadou de Crăciun unei femei cu raftul din baie plin de aparate de păr",
+  "unghi": "ghicitoare cu umor: câte aparate de păr sunt în cutie? Răspunsul: unul — creponat, valuri retro, bucle cu tubul de 36 mm și drept, cu 12 trepte pe afișaj; raftul din baie se eliberează; final = ea desface cadoul, „tu câte ai ghicit?”",
+  "registru": "umor"
+ },
+ "platforme": {
+  "tiktok": {
+   "text": "Câte aparate ai ghicit în cutie? 🎄\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "instagram": {
+   "text": "Raftul ei din baie arată ca un mic magazin? 😅🎄\nCadoul ăsta face loc: un singur aparat pentru drept, bucle, creponat și valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte de temperatură pe afișajul LED, livrat în cutia originală.\nAlege placa pentru 4 coafuri pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "facebook": {
+   "text": "Ghicitoarea de Crăciun 🎄 Câte aparate de păr sunt în cutia asta?\nRăspuns: unul.\nPlaca și ondulatorul 4 în 1 face drept, bucle, creponat și valuri retro, cu mecanismul de conversie. Are tub de 36 mm cu glazură ceramică, 12 trepte între 120 și 230 °C pe afișajul LED, blocarea plăcilor și oprire automată după 60 de minute. Vine în cutia originală, gata de pus sub brad.\nTu câte ai ghicit?\nAlege placa pentru 4 coafuri pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261217_1735_PlacaGhicesteRaftul\nConținut realizat cu ajutorul AI.\n#cadouridecraciun #cadoupentruea #placadepar #craciun2026 #atentales"
+  },
+  "threads": {
+   "text": "Recunoașteți: la voi în baie câte aparate de păr stau pe raft? Noi am găsit patru coafuri într-o singură cutie. 😅🎄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Ghicește câte aparate de păr sunt în cutie. Placă 4 în 1, cadou de Crăciun pentru ea",
+   "descriere": "Ghicește câte aparate de păr sunt în cutie. Răspunsul: unul. Placă și ondulator de păr 4 în 1 cu mecanism de conversie: îndreptare, ondulare, creponare și valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte de temperatură între 120 și 230 °C, afișaj LED, blocarea plăcilor, oprire automată după 60 de minute, cablu rotativ la 360°. Livrat în cutia originală, potrivit pentru un cadou de Crăciun pentru ea. Alege placa pentru 4 coafuri pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261217_1735_PlacaGhicesteRaftul\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎄 Un singur aparat pentru drept, bucle, creponat și valuri retro: placă și ondulator 4 în 1, tub de 36 mm, 12 trepte pe afișajul LED. Alege placa pentru 4 coafuri pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261217_1735_PlacaGhicesteRaftul"
+  },
+  "first_comment": "Recunoaște: câte aparate de păr stau la tine pe raft? 😅🎄"
+ },
+ "titlu_scurt": "Câte aparate sunt în cutie?",
+ "cadre_refolosite_motiv": "Fluxul de Crăciun (10.12): cadre din lista verificată în AGENT_ZILNIC (34848391 = brad cu cadouri, pentru „indiciul” de acasă; 6813255 = mâini care desfac un cadou, pentru final); căutările noi de pe Pexels nu sunt verificabile din această rulare fără un ciclu suplimentar de randare.",
+ "voce_setari": {
+  "elevenlabs_model": "eleven_multilingual_v2"
+ }
+}
