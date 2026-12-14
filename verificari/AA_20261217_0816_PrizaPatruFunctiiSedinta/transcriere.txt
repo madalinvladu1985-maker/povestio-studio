@@ -1,22 +1,14 @@
-[ 0.00- 2.22] Ultima oră din sala de ședințe.
-    Ultima(0.00,p=0.96) oră(0.60,p=0.80) din(0.86,p=1.00) sala(1.10,p=0.99) de(1.36,p=1.00) ședințe.(1.58,p=0.97)
-[ 2.44- 4.38] Masa asta ascunde patru funcții.
-    Masa(2.44,p=0.84) asta(2.72,p=0.99) ascunde(2.90,p=0.94) patru(3.34,p=0.95) funcții.(3.82,p=0.99)
-[ 4.84- 5.98] Capacul se ridică.
-    Capacul(4.84,p=0.98) se(5.30,p=0.99) ridică.(5.42,p=0.88)
-[ 6.22- 8.16] Prima funcție. O priză Shuko.
-    Prima(6.22,p=0.99) funcție.(6.42,p=0.99) O(7.24,p=0.98) priză(7.42,p=0.98) Shuko.(7.68,p=0.61)
-[ 8.68- 9.94] A doa și a treia.
-    A(8.68,p=1.00) doa(8.90,p=0.64) și(9.24,p=0.94) a(9.38,p=0.97) treia.(9.56,p=0.99)
-[10.16-12.78] Un port USB-A și unul USB-C.
-    Un(10.16,p=0.99) port(10.28,p=0.99) USB(10.54,p=0.95) -A(10.96,p=0.90) și(11.28,p=0.97) unul(11.52,p=0.98) USB(11.82,p=0.99) -C.(12.32,p=1.00)
-[13.04-13.66] A patra.
-    A(13.04,p=1.00) patra.(13.26,p=0.99)
-[13.84-16.58] Telefonul stă pe cerc și se încarcă fără fir.
-    Telefonul(13.84,p=0.99) stă(14.38,p=0.99) pe(14.50,p=1.00) cerc(14.74,p=0.93) și(14.96,p=0.97) se(15.32,p=0.98) încarcă(15.64,p=0.99) fără(16.12,p=0.99) fir.(16.40,p=0.76)
-[17.26-19.94] Apoi coboară lent și dispare complet în blat.
-    Apoi(17.26,p=0.99) coboară(17.56,p=0.99) lent(18.12,p=0.93) și(18.28,p=0.99) dispare(18.64,p=0.96) complet(19.08,p=1.00) în(19.48,p=0.97) blat.(19.76,p=0.94)
-[20.48-21.72] Asta a fost știrea.
-    Asta(20.48,p=0.99) a(20.62,p=1.00) fost(20.78,p=1.00) știrea.(21.20,p=0.99)
-[22.12-25.18] Alege priza retractabilă pe atentales.ro
-    Alege(22.12,p=0.85) priza(22.44,p=0.97) retractabilă(22.78,p=0.95) pe(23.46,p=1.00) atentales(23.78,p=0.64) .ro(24.44,p=0.98)
+[ 0.00- 4.48] Ultima oră din sala de ședințe, masa asta ascunde patru funcții.
+    Ultima(0.00,p=0.97) oră(0.60,p=0.81) din(0.86,p=1.00) sala(1.10,p=0.99) de(1.36,p=1.00) ședințe,(1.58,p=0.97) masa(2.40,p=0.92) asta(2.62,p=0.99) ascunde(2.90,p=0.95) patru(3.34,p=0.96) funcții.(3.82,p=0.99)
+[ 4.84- 8.16] Capacul se ridică, prima funcție, o priză Shuko.
+    Capacul(4.84,p=0.98) se(5.30,p=0.99) ridică,(5.42,p=0.88) prima(6.24,p=0.99) funcție,(6.38,p=1.00) o(7.30,p=0.78) priză(7.42,p=0.98) Shuko.(7.68,p=0.60)
+[ 8.78-11.68] Apoi porturile, un USB-A și un USB-C.
+    Apoi(8.78,p=1.00) porturile,(9.06,p=0.85) un(9.92,p=0.99) USB(10.04,p=0.87) -A(10.34,p=0.90) și(10.60,p=0.95) un(10.70,p=0.97) USB(10.84,p=1.00) -C.(11.30,p=1.00)
+[11.94-15.50] A4, telefonul stă pe cerc și se încarcă fără fir.
+    A4,(11.94,p=0.75) telefonul(12.86,p=1.00) stă(13.26,p=0.99) pe(13.38,p=1.00) cerc(13.62,p=0.94) și(13.84,p=0.97) se(14.20,p=0.99) încarcă(14.52,p=0.99) fără(15.00,p=0.99) fir.(15.28,p=0.72)
+[16.18-18.84] Apoi coboară lent și dispare complet în blat.
+    Apoi(16.18,p=1.00) coboară(16.44,p=0.99) lent(17.00,p=0.92) și(17.16,p=0.99) dispare(17.54,p=0.97) complet(17.96,p=1.00) în(18.38,p=0.97) blat.(18.64,p=0.93)
+[19.36-20.70] Asta a fost știrea.
+    Asta(19.36,p=0.99) a(19.50,p=1.00) fost(19.68,p=1.00) știrea.(20.10,p=0.99)
+[21.00-24.06] Alege priza retractabilă pe atentales.ro
+    Alege(21.00,p=0.79) priza(21.32,p=0.98) retractabilă(21.66,p=0.98) pe(22.36,p=1.00) atentales(22.66,p=0.64) .ro(23.32,p=0.99)

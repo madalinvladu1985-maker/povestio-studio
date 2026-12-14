@@ -2,13 +2,13 @@
  "id": "AA_20261217_0816_PrizaPatruFunctiiSedinta",
  "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
  "voce_masculina": true,
- "potrivire": 0.984,
+ "potrivire": 0.973,
  "probleme": [
   {
-   "scris": "doi",
-   "auzit": "doa",
-   "secunda": 8.9,
-   "p_min": 0.64,
+   "scris": "a patra",
+   "auzit": "A4,",
+   "secunda": 11.94,
+   "p_min": 0.75,
    "blocheaza": true
   }
  ],
