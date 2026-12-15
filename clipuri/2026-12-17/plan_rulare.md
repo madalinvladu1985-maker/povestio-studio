@@ -12,3 +12,9 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - STOP.txt: nu există. Test ElevenLabs (15.12 00:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
 - Erori de publicare noi (14.12 08:00 → 15.12 00:15): niciuna (doar Threads-ul știut de la 14.12 12:40, 467257861). ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Programat și neatins: Atent Ales 15, 16, 17.12 complete; ATOMKIT 15 și 16.12 complete. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și toate clipurile pentru 18.12.
+
+## Rularea de 05:13 (15.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (15.12 05:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Postările din 14.12 17:22 (ATOMKIT) și 17:53 (Atent Ales): publicate pe toate rețelele, nicio eroare nouă. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: 15 și 16.12 complete pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
+- Fără notificare la 05:13 (Mădălin anunțat pe 14.12 la 15:13 și 20:13, situația e neschimbată). Dacă la 15:13 azi creditele tot lipsesc, anunță-l: primul slot pierdut e ATOMKIT 17.12 08:01.
