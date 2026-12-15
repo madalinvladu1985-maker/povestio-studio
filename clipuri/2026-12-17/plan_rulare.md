@@ -31,3 +31,9 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
   - Instagram: 1–30 viz., skip 3 s 62–100 %. YouTube: date doar până pe 12.12 (61 / 49 / 12); 13.12 arată 0 și 14.12 lipsește din Metricool, probabil întârziere → neînregistrate.
   - Nicio schimbare de formulă: diferențele sunt prea mici, iar producția e oprită.
 - Fără notificare la 10:13 (situația e neschimbată față de anunțurile din 14.12). La 15:13: dacă tot 0 credite, anunță-l (primul slot pierdut: ATOMKIT 17.12 08:01).
+
+## Rularea de 15:13 (15.12) — tot blocat (ElevenLabs 0 credite); Mădălin anunțat
+- STOP.txt: nu există. Test ElevenLabs (15.12 15:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Nicio eroare de publicare nouă (14.12 12:00 → 15.12 15:15; doar Threads-ul știut 467257861). ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: azi 17:21 (Atent Ales) și 17:55 (ATOMKIT); 16.12 complet pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
+- Notificare trimisă la 15:13, cum s-a stabilit la 10:13.
