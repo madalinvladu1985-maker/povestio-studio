@@ -37,3 +37,10 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Nicio eroare de publicare nouă (14.12 12:00 → 15.12 15:15; doar Threads-ul știut 467257861). ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Programat: azi 17:21 (Atent Ales) și 17:55 (ATOMKIT); 16.12 complet pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
 - Notificare trimisă la 15:13, cum s-a stabilit la 10:13.
+
+## Rularea de 20:13 (15.12) — tot blocat (ElevenLabs 0 credite); raport de seară trimis
+- STOP.txt: nu există. Test ElevenLabs (15.12 20:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Eroare de publicare nouă: stylerul de azi 17:21 (466010321) a căzut pe Threads („Media container not created”); FB, IG și YouTube publicate. → Repostat doar pe Threads azi la 21:00 (469921777), media din release (`?v=2`). Dacă pică și asta, nu mai reposta. Restul postărilor de azi: publicate.
+- ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: 16.12 complet pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
+- Metricile din Metricool pentru 14.12 sunt identice cu cele de la 10:13 (nereîmprospătate) → neînregistrate din nou.
