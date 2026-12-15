@@ -18,3 +18,16 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Postările din 14.12 17:22 (ATOMKIT) și 17:53 (Atent Ales): publicate pe toate rețelele, nicio eroare nouă. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Programat: 15 și 16.12 complete pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
 - Fără notificare la 05:13 (Mădălin anunțat pe 14.12 la 15:13 și 20:13, situația e neschimbată). Dacă la 15:13 azi creditele tot lipsesc, anunță-l: primul slot pierdut e ATOMKIT 17.12 08:01.
+
+## Rularea de 10:13 (15.12) — tot blocat (ElevenLabs 0 credite); analiza făcută
+- STOP.txt: nu există. Test ElevenLabs (15.12 10:13): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Postările de azi 08:35 (ATOMKIT) și 08:56 (Atent Ales): publicate pe toate rețelele, nicio eroare nouă. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: restul zilei de 15.12 și 16.12 complete pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
+- Analiza 12–14.12 (43 de măsurători, 16–73 h): `performanta/metrici/2026-12-15.json`.
+  - Facebook Atent Ales: prize 241 și 234; cadouri 101–217 (ondulatorul „De ce are trei tuburi?” 217 la 16 h, cel mai bun dintre cadourile din 12–14.12). Timp mediu 1–2 s.
+  - Facebook, distribuție aproape zero: repostarea de 14.12 12:40 (butonul ON/OFF) 0 viz. la 21 h; AKB27 (14.12 08:20) 13; AKB25 (13.12 14:30) 4. Metricool le arată publicate; cauza nu e cunoscută.
+  - TikTok: @atent.ales 63–82, @atentales (ATOMKIT) 601–716, timp mediu 3 s.
+  - Testul TikTok scurt, intermediar (clipuri din decembrie, ultima măsurătoare ≥ 12 h): Atent Ales _TT mediana 69 (n=11) față de 81,5 la clipurile de bază (n=26); ATOMKIT _TT 673 (n=11) față de 672 (n=17). Fără câștig de vizualizări până acum; concluzia pe 18.12.
+  - Instagram: 1–30 viz., skip 3 s 62–100 %. YouTube: date doar până pe 12.12 (61 / 49 / 12); 13.12 arată 0 și 14.12 lipsește din Metricool, probabil întârziere → neînregistrate.
+  - Nicio schimbare de formulă: diferențele sunt prea mici, iar producția e oprită.
+- Fără notificare la 10:13 (situația e neschimbată față de anunțurile din 14.12). La 15:13: dacă tot 0 credite, anunță-l (primul slot pierdut: ATOMKIT 17.12 08:01).
