@@ -81,3 +81,9 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Programat: 17.12 complet doar pe Atent Ales (08:16, 17:35). Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
 - Metricile din 15.12 (TikTok, Facebook) sunt identice cu cele de la 10:13 → neînregistrate din nou.
 - Ultima șansă pentru ATOMKIT 17.12 08:01: rularea de 00:13; pentru 17:00: rularea de 10:13. Clipurile din 18.12 08:28/08:45: cel târziu rularea de 00:13 din 18.12.
+
+## Rularea de 00:13 (17.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (17.12 00:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: 17.12 complet doar pe Atent Ales (08:16, 17:35). Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
+- Fără notificare la 00:13 (Mădălin anunțat pe 16.12 la 10:13 și 20:13, situația e neschimbată). La 10:13, dacă tot 0 credite, anunță-l: după 17.12 17:35 nu mai e nimic programat pe niciun brand.
