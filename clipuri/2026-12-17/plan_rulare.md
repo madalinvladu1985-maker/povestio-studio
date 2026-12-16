@@ -50,3 +50,9 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Repostarea stylerului pe Threads (469921777, 15.12 21:00): publicată. Nicio eroare nouă pe 15.12. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Programat: 16.12 complet pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
 - Fără notificare la 00:13 (Mădălin anunțat pe 15.12 la 15:13 și 20:13, situația e neschimbată). La 10:13 azi, dacă tot 0 credite, anunță-l: e ultima zi în care se mai pot face clipurile ATOMKIT din 17.12.
+
+## Rularea de 05:13 (16.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (16.12 05:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Nicio eroare de publicare nouă (15.12 17:00 → 16.12 05:15; doar Threads-ul știut 466010321, deja repostat cu succes). ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: 16.12 complet pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
+- Fără notificare la 05:13 (situația e neschimbată). La 10:13, dacă tot 0 credite, anunță-l: e ultima zi în care se mai pot face clipurile ATOMKIT din 17.12.
