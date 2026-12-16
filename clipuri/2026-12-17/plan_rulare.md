@@ -68,3 +68,9 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
   - TikTok Atent Ales 63–84. Instagram 3–24 viz., skip 3 s 67–100 %. YouTube (s-au completat 13–14.12): 2–76; cele mai bune ATK16 76, peria cald/rece 57, ondulatorul 42.
   - Nicio schimbare de formulă: producția e oprită, iar diferențele dintre hook-uri sunt mici. Concluzia testului TikTok scurt: pe 18.12.
 - Notificare trimisă la 10:13. La 15:13: fără notificare dacă situația e neschimbată; la 20:13 intră în raportul de seară (ultima șansă pentru ATOMKIT 17.12 08:01 e rularea de 00:13).
+
+## Rularea de 15:13 (16.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (16.12 15:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Repostarea prizei pe Threads (470740910, azi 12:40): publicată. Nicio eroare de publicare nouă. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: azi 17:10 (ATOMKIT) și 17:52 (Atent Ales); 17.12 complet doar pe Atent Ales (08:16, 17:35). Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
+- Fără notificare la 15:13 (Mădălin anunțat azi la 10:13, situația e neschimbată). La 20:13: raportul de seară; ultima șansă pentru ATOMKIT 17.12 08:01 e rularea de 00:13.
