@@ -14,9 +14,9 @@
   },
   "castigatori": {
     "hook_tip": {
-      "valoare": "hai_sa_vedem",
-      "mediana_vizualizari": 570,
-      "esantion": 7,
+      "valoare": "ghiceste",
+      "mediana_vizualizari": 684,
+      "esantion": 3,
       "toate": {
         "mit_adevar": [
           138,
@@ -87,8 +87,8 @@
           3
         ],
         "hai_sa_vedem": [
-          570,
-          7
+          218,
+          10
         ],
         "vrei": [
           78,
@@ -99,8 +99,8 @@
           5
         ],
         "hai_sa_iti_arat": [
-          196,
-          7
+          192,
+          9
         ],
         "avem": [
           152,
@@ -109,13 +109,21 @@
         "uite_cum": [
           132,
           4
+        ],
+        "ce_nu_vezi": [
+          61,
+          3
+        ],
+        "ghiceste": [
+          684,
+          3
         ]
       }
     },
     "registru": {
       "valoare": "brand_atomkit",
       "mediana_vizualizari": 673,
-      "esantion": 19,
+      "esantion": 21,
       "toate": {
         "scrisoare": [
           26,
@@ -142,23 +150,23 @@
           3
         ],
         "intrebari": [
-          106,
-          10
+          105,
+          11
         ],
         "brand_atomkit": [
           673,
-          19
+          21
         ],
         "campanie_atomkit": [
-          69,
-          19
+          70,
+          24
         ]
       }
     },
     "deschidere": {
       "valoare": "produs_primul_cadru",
-      "mediana_vizualizari": 192.0,
-      "esantion": 42,
+      "mediana_vizualizari": 191,
+      "esantion": 47,
       "toate": {
         "personaj_problema": [
           155,
@@ -166,26 +174,26 @@
         ],
         "personaj_situatie": [
           108,
-          83
+          87
         ],
         "produs_primul_cadru": [
-          192,
-          42
+          191,
+          47
         ]
       }
     },
     "mix_scene": {
       "valoare": "poze_site",
-      "mediana_vizualizari": 192.0,
-      "esantion": 42,
+      "mediana_vizualizari": 191,
+      "esantion": 47,
       "toate": {
         "ilustratii_miscatoare": [
-          110,
-          87
+          108,
+          91
         ],
         "poze_site": [
-          192,
-          42
+          191,
+          47
         ]
       }
     },
@@ -246,8 +254,8 @@
           3
         ],
         "07:03": [
-          10,
-          5
+          12,
+          7
         ],
         "08:02": [
           84,
@@ -266,12 +274,12 @@
           3
         ],
         "07:02": [
-          70,
-          8
+          75,
+          10
         ],
         "06:30": [
           196,
-          7
+          9
         ]
       }
     },
@@ -281,16 +289,16 @@
       "esantion": 4,
       "toate": {
         "par-placi": [
-          121,
-          10
+          113,
+          11
         ],
         "par-perii-stylere": [
-          106,
-          24
+          105,
+          25
         ],
         "casa-bucatarie-prize": [
-          107,
-          68
+          106,
+          75
         ],
         "beauty-ingrijire-ten": [
           92,
@@ -317,23 +325,23 @@
     "retea": {
       "valoare": "facebook",
       "mediana_vizualizari": 203.0,
-      "esantion": 38,
+      "esantion": 40,
       "toate": {
         "tiktok": [
           96,
-          48
+          50
         ],
         "instagram": [
-          95,
-          38
+          85,
+          39
         ],
         "facebook": [
           203,
-          38
+          40
         ],
         "youtube": [
           24,
-          8
+          12
         ]
       }
     }
@@ -373,6 +381,6 @@
     "categorie: diferenta sub 20% — inca neconcludent, continua testul.",
     "Tinta 5000: 0/6 din ultimele clipuri mature au trecut-o (e nevoie de 3/6)."
   ],
-  "actualizat": "2026-12-15T08:15:50+00:00",
-  "clipuri_mature": 132
+  "actualizat": "2026-12-16T08:15:12+00:00",
+  "clipuri_mature": 141
 }

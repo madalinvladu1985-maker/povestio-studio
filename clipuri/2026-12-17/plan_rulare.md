@@ -56,3 +56,15 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Nicio eroare de publicare nouă (15.12 17:00 → 16.12 05:15; doar Threads-ul știut 466010321, deja repostat cu succes). ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Programat: 16.12 complet pe ambele branduri; 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12.
 - Fără notificare la 05:13 (situația e neschimbată). La 10:13, dacă tot 0 credite, anunță-l: e ultima zi în care se mai pot face clipurile ATOMKIT din 17.12.
+
+## Rularea de 10:13 (16.12) — tot blocat (ElevenLabs 0 credite); analiza făcută, Mădălin anunțat
+- STOP.txt: nu există. Test ElevenLabs (16.12 10:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou.
+- Eroare de publicare nouă: priza de azi 08:46 (466542139) a căzut pe Threads („Media container not created”); FB, IG, YouTube, Pinterest și TikTok publicate. → Repostată doar pe Threads azi la 12:40 (470740910), media din release (`?v=1`). Dacă pică și asta, nu mai reposta. ATOMKIT 08:24: publicat pe Facebook și TikTok.
+- ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Programat: azi 17:10 (ATOMKIT) și 17:52 (Atent Ales); 17.12 complet doar pe Atent Ales. Lipsă: ATOMKIT 17.12 (AKB33 08:01, AKB34 17:00) și tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
+- Analiza 12–15.12 (43 de măsurători, 16–97 h): `performanta/metrici/2026-12-16.json`.
+  - TikTok ATOMKIT: clipurile din 15.12 stau la 238 (25 h) și 246 (16 h), față de 672–712 la cele din 13–14.12 (AKB28 avea deja 601 la 16 h). Două clipuri, cauză necunoscută; de urmărit cu cele din 16.12.
+  - Facebook: Atent Ales 200–234 la 5 din 7, dar priza albă din 15.12 08:56 are 3 (25 h), iar repostarea din 14.12 tot 0. ATOMKIT 117–194, cu AKB27 14 și AKB25 4.
+  - TikTok Atent Ales 63–84. Instagram 3–24 viz., skip 3 s 67–100 %. YouTube (s-au completat 13–14.12): 2–76; cele mai bune ATK16 76, peria cald/rece 57, ondulatorul 42.
+  - Nicio schimbare de formulă: producția e oprită, iar diferențele dintre hook-uri sunt mici. Concluzia testului TikTok scurt: pe 18.12.
+- Notificare trimisă la 10:13. La 15:13: fără notificare dacă situația e neschimbată; la 20:13 intră în raportul de seară (ultima șansă pentru ATOMKIT 17.12 08:01 e rularea de 00:13).
