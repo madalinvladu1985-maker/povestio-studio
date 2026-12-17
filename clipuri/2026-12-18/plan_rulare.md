@@ -1,0 +1,14 @@
+# Plan rulare 18.12 — prima zi a testului „istoria lucrurilor” (4 clipuri)
+| Ora | Brand | Clip | Voce | Stare |
+|---|---|---|---|---|
+| 08:12 | ATOMKIT | `AK_20261218_0812_IST01_UsbDinPrima` | Bogdan Gamaleț | scris, fără voce |
+| 08:22 | Atent Ales | `AA_20261218_0822_PrizaDeOSutaDeAni` | Daniel Mihai | scris, fără voce |
+| 17:06 | Atent Ales | `AA_20261218_1706_ParulCuAspiratorul` | Gabriela | scris, fără voce |
+| 17:20 | ATOMKIT | `AK_20261218_1720_IST02_TeslaFaraFir` | Cristi Romana | scris, fără voce |
+
+## Rularea de 20:13 (17.12) — blocat doar de ElevenLabs; raport de seară trimis
+- STOP.txt: nu există. Test ElevenLabs (17.12 20:14): `quota_exceeded`, 0 credite din 90 000 (aceeași cotă ca înainte → cheia din GitHub pare neschimbată). Randarea nu s-a repornit: ar fi căzut la fel.
+- Postarea de azi 17:35 (Atent Ales): publicată pe toate cele 6 rețele. Threads la priza de 08:16 rămâne căzut după repostare (nu se mai repostează). ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Metricool: NIMIC programat din 18.12 încolo, pe niciun brand.
+- Metricile Facebook din 15–16.12 sunt identice cu cele de la 10:13 → neînregistrate din nou.
+- La rularea de 00:13: întâi testul de credite; dacă e ok, dispatch `istoria.yml`, verificare (cadre + comparatie.json), programare. Altfel, sloturile de dimineață se pierd și clipurile se mută la primul slot liber; pentru 17:06/17:20 ultima șansă sigură e rularea de 10:13 (15:13 la limită).
