@@ -83,9 +83,9 @@ spec("AA_20261218_1706_ParulCuAspiratorul", D, "uscator", ("Gabriela", "kZXTQful
 # 4. ATOMKIT 17:20 — Tesla și lumina fără fir
 spec("AK_20261218_1720_IST02_TeslaFaraFir", D, "bec", ("Cristi Romana", "sGcPNcpR5PikknzyXcy7"), [
  P("Curentul fără fir e mai bătrân ca *străbunica ta!*", fond="albastru", marime=[.8, .95], titluri=[T("FĂRĂ FIR?!", "fără", px=170)], efecte=[BOOM("străbunica")]),
- P("*Nu crezi?* Ascultă!", fond="rosu", marime=[1, 1.2], rot=-5, efecte=[BOOM()]),
+ P("*Nu crezi?*", fond="rosu", marime=[1, 1.2], rot=-5, efecte=[BOOM()]),
  I("New York, {1891.|o mie opt sute nouăzeci și unu.} Nikola Tesla, *pe scenă.*", f("img_tesla_tuburi2", [.5, .5, 1], [.5, .42, .9], gri=True), titluri=[T("1891", px=210)]),
- I("Ia în mâini două tuburi de sticlă. *Se aprind!*", f("img_tesla_tuburi2", [.5, .42, .95], [.55, .33, .72]), titluri=[T("ZZZAP!", "aprind")], efecte=[dict(e="bzz", la="aprind", fulgere=[[260, 560, 820, 620]])]),
+ I("Ia două tuburi în mâini. *Se aprind!*", f("img_tesla_tuburi2", [.5, .42, .95], [.55, .33, .72]), titluri=[T("ZZZAP!", "aprind")], efecte=[dict(e="bzz", la="aprind", fulgere=[[260, 560, 820, 620]])]),
  I("Fără *niciun fir!* Lumea, *cu gura căscată!*", f("img_tesla_public1", [.5, .6, 1], [.5, .62, .8]), efecte=[BOOM("niciun")]),
  I("Și tu? Te lupți *cu cablurile!*", f("img_tesla_azi1", [.46, .5, .95], [.46, .42, .66]), titluri=[T("SERIOS?!", "cablurile")], efecte=[BOOM("cablurile")]),
  I("Pui telefonul. *Se încarcă!*", f("poza_W1_1", [.33, .7, .46], [.36, .72, .4]), titluri=[E("WIRELESS", "teal", "Se"), E("telefoane compatibile", "negru", "încarcă", px=52)], efecte=[dict(e="ding", la="încarcă")]),

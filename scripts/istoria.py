@@ -65,7 +65,7 @@ class Clip:
                     q = None
             cum = np.append(0, np.cumsum(keep)) / sr; f = lambda z: cum[np.clip((z * sr).astype(int), 0, len(a))]
             st, en, a = f(st), f(en), a[keep]; dur = len(a) / sr
-            tempo = min(1.18, max(1, dur / (sp.get("durata_max", 25) - .75)))     # nu depășește 25 s
+            tempo = min(1.25, max(1, dur / (sp.get("durata_max", 25) - .75)))     # nu depășește 25 s
             o = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={tempo:.4f}", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-"],
                                input=(a * 32767).astype(np.int16).tobytes(), capture_output=True, check=True).stdout
             a = np.frombuffer(o, np.int16) / 32768; st, en = st / tempo, en / tempo; s.tempo = tempo

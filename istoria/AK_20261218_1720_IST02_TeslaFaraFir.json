@@ -36,7 +36,7 @@
   },
   {
    "tip": "personaj",
-   "voce": "*Nu crezi?* Ascultă!",
+   "voce": "*Nu crezi?*",
    "fond": "rosu",
    "marime": [
     1,
@@ -79,7 +79,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "Ia în mâini două tuburi de sticlă. *Se aprind!*",
+   "voce": "Ia două tuburi în mâini. *Se aprind!*",
    "imagini": [
     {
      "f": "img_tesla_tuburi2",

@@ -120,3 +120,7 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 
 ## 17.12, după rularea de 15:13 — răspunsul lui Mădălin: „vreau clipuri și acolo”
 - ATOMKIT iese din pauză: 2 clipuri/zi în formatul nou (18.12: 08:12 și 17:20). Încă lipsesc aprobarea demo-ului și creditele ElevenLabs → nimic produs încă.
+
+## 17.12, ~18:50–19:15 — formatul APROBAT; 4 clipuri pentru 18.12 pregătite, lipsește doar vocea
+- Scrise și previzualizate: AK 08:12 IST01 (USB, Bogdan Gamaleț), AA 08:22 (priza de 100 de ani, Daniel Mihai), AA 17:06 (aspiratorul, peria MV88, Gabriela), AK 17:20 IST02 (Tesla, Cristi Romana). Montaj testat cap-coadă cu voce simulată (24,8 s).
+- ElevenLabs 19:00: tot 0 credite pe cheia din GitHub, deși Mădălin vede credite în cont → i s-a cerut să înlocuiască secretul ELEVENLABS_API_KEY. Nimic programat în Metricool încă.
