@@ -117,3 +117,6 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Repostările prizei de azi 08:16: YouTube (472429760, 12:10) publicată; Threads (472429780, 12:40) a căzut din nou („Media container not created”) → nu se mai repostează.
 - Programat: azi 17:35 (Atent Ales, 6 rețele, PENDING). ATOMKIT: nimic programat (în pauză), rețele neschimbate (tiktok, facebook). 18.12: nimic pe niciun brand.
 - Ca să existe clip pe 18.12 dimineața trebuie, până la rularea de 00:13, și aprobarea demo-ului, și creditele ElevenLabs. Mădălin a fost anunțat la 15:13.
+
+## 17.12, după rularea de 15:13 — răspunsul lui Mădălin: „vreau clipuri și acolo”
+- ATOMKIT iese din pauză: 2 clipuri/zi în formatul nou (18.12: 08:12 și 17:20). Încă lipsesc aprobarea demo-ului și creditele ElevenLabs → nimic produs încă.
