@@ -41,7 +41,7 @@ if c.get("voci") or c.get("piper"):
     from faster_whisper import WhisperModel
     m = WhisperModel("medium", device="cpu", compute_type="int8")
     for p in sorted(x for x in out.glob("voce_*") if x.suffix in (".mp3", ".wav")):
-        j = out / p.name.replace("voce_", "cuvinte_").rsplit(".", 1)[0] + ".json"
+        j = out / (p.stem.replace("voce_", "cuvinte_") + ".json")
         if j.exists(): continue
         s, i = m.transcribe(str(p), language="ro", word_timestamps=True)
         j.write_text(json.dumps({"durata": i.duration, "cuvinte": [[w.word.strip(), round(w.start, 2), round(w.end, 2), round(w.probability, 2)] for x in s for w in x.words]}, ensure_ascii=False))
