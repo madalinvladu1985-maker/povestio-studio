@@ -1,49 +1,9 @@
 {
  "id": "istoria_prizei",
- "voci": {
-  "fenrir": {
-   "model": "fal-ai/gemini-3.1-flash-tts",
-   "corp": {
-    "prompt": "Băi! Priza din peretele tău are o sută de ani! Și tu habar n-ai! Germania, anii douăzeci. Trăgeai fierul de călcat din priză și... bzzzt! Te curentai! Vine unul, Albert, și pune două cleme de metal. Alea! Uită-te la ele! Și tu, după o sută de ani, ce faci? Te târăști sub birou, după prelungitor! Serios?! Priza a evoluat, băi! Apeși. Urcă din blat! Trei prize, USB, încărcare fără fir. Gata? Dispare! Alege priza ascunsă pe Atent Ales punct ro!",
-    "style_instructions": "Native Romanian male narrator of a viral comedy history channel. Furious, loud, exasperated, fast, in-your-face, as if scolding a friend who is clueless, but funny. Rough gravelly voice, huge contrast between shouted words and sudden deadpan. No pauses between sentences. Perfect Romanian pronunciation.",
-    "voice": "Fenrir",
-    "language_code": "Romanian (Romania)",
-    "output_format": "mp3"
-   }
-  },
-  "algenib": {
-   "model": "fal-ai/gemini-3.1-flash-tts",
-   "corp": {
-    "prompt": "Băi! Priza din peretele tău are o sută de ani! Și tu habar n-ai! Germania, anii douăzeci. Trăgeai fierul de călcat din priză și... bzzzt! Te curentai! Vine unul, Albert, și pune două cleme de metal. Alea! Uită-te la ele! Și tu, după o sută de ani, ce faci? Te târăști sub birou, după prelungitor! Serios?! Priza a evoluat, băi! Apeși. Urcă din blat! Trei prize, USB, încărcare fără fir. Gata? Dispare! Alege priza ascunsă pe Atent Ales punct ro!",
-    "style_instructions": "Native Romanian male narrator of a viral comedy history channel. Furious, loud, exasperated, fast, in-your-face, as if scolding a friend who is clueless, but funny. Rough gravelly voice, huge contrast between shouted words and sudden deadpan. No pauses between sentences. Perfect Romanian pronunciation.",
-    "voice": "Algenib",
-    "language_code": "Romanian (Romania)",
-    "output_format": "mp3"
-   }
-  },
-  "puck": {
-   "model": "fal-ai/gemini-3.1-flash-tts",
-   "corp": {
-    "prompt": "Băi! Priza din peretele tău are o sută de ani! Și tu habar n-ai! Germania, anii douăzeci. Trăgeai fierul de călcat din priză și... bzzzt! Te curentai! Vine unul, Albert, și pune două cleme de metal. Alea! Uită-te la ele! Și tu, după o sută de ani, ce faci? Te târăști sub birou, după prelungitor! Serios?! Priza a evoluat, băi! Apeși. Urcă din blat! Trei prize, USB, încărcare fără fir. Gata? Dispare! Alege priza ascunsă pe Atent Ales punct ro!",
-    "style_instructions": "Native Romanian male narrator of a viral comedy history channel. Furious, loud, exasperated, fast, in-your-face, as if scolding a friend who is clueless, but funny. Rough gravelly voice, huge contrast between shouted words and sudden deadpan. No pauses between sentences. Perfect Romanian pronunciation.",
-    "voice": "Puck",
-    "language_code": "Romanian (Romania)",
-    "output_format": "mp3"
-   }
-  },
-  "v4_callum": {
-   "model": "elevenlabs/tts/eleven-v4",
-   "corp": {
-    "text": "[shouting] Băi! Priza din peretele tău are o sută de ani! Și tu habar n-ai! [fast] Germania, anii douăzeci. Trăgeai fierul de călcat din priză și... bzzzt! Te curentai! Vine unul, Albert, și pune două cleme de metal. Alea! Uită-te la ele! [angry] Și tu, după o sută de ani, ce faci? Te târăști sub birou, după prelungitor! Serios?! [shouting] Priza a evoluat, băi! Apeși. Urcă din blat! Trei prize, USB, încărcare fără fir. Gata? Dispare! Alege priza ascunsă pe Atent Ales punct ro!",
-    "voice": "Callum",
-    "stability": 0.3,
-    "language_code": "ro"
-   }
-  }
- },
+ "voci": {},
  "imagini": {
   "fier1": {
-   "model": "fal-ai/flux/dev",
+   "model": "fal-ai/flux/schnell",
    "corp": {
     "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s German kitchen, a terrified woman with bob haircut in a vintage dress yanks the cord of an old iron out of a wall outlet, big yellow electric sparks, her hair standing on end",
     "image_size": {
@@ -55,7 +15,7 @@
    }
   },
   "fier2": {
-   "model": "fal-ai/flux/dev",
+   "model": "fal-ai/flux/schnell",
    "corp": {
     "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s German kitchen, a terrified woman with bob haircut in a vintage dress yanks the cord of an old iron out of a wall outlet, big yellow electric sparks, her hair standing on end",
     "image_size": {
@@ -67,7 +27,7 @@
    }
   },
   "albert1": {
-   "model": "fal-ai/flux/dev",
+   "model": "fal-ai/flux/schnell",
    "corp": {
     "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s workshop, a proud mad inventor with round glasses, big moustache and brown waistcoat holds up a round wall socket like a trophy, finger raised, light bulb glow behind him",
     "image_size": {
@@ -79,7 +39,7 @@
    }
   },
   "albert2": {
-   "model": "fal-ai/flux/dev",
+   "model": "fal-ai/flux/schnell",
    "corp": {
     "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s workshop, a proud mad inventor with round glasses, big moustache and brown waistcoat holds up a round wall socket like a trophy, finger raised, light bulb glow behind him",
     "image_size": {
@@ -91,7 +51,7 @@
    }
   },
   "birou1": {
-   "model": "fal-ai/flux/dev",
+   "model": "fal-ai/flux/schnell",
    "corp": {
     "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. a modern office man in shirt crawls on hands and knees under a desk, tangled in a huge mess of black cables and a white power strip, sweating, desperate face",
     "image_size": {
@@ -103,7 +63,7 @@
    }
   },
   "birou2": {
-   "model": "fal-ai/flux/dev",
+   "model": "fal-ai/flux/schnell",
    "corp": {
     "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. a modern office man in shirt crawls on hands and knees under a desk, tangled in a huge mess of black cables and a white power strip, sweating, desperate face",
     "image_size": {
@@ -115,14 +75,62 @@
    }
   }
  },
- "poze": {
-  "0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_b1835e4278269d55b72ddfb85e55e330.jpg?v=1795130130",
-  "1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_6b910e057333a5b5d7f0bef898189a1e.jpg?v=1795130130",
-  "2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_36ff1bd3476b64aa89344e5d0ec194d3.jpg?v=1795130130",
-  "3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_3d67c4da587d1a294f5c1c90391f8f9d.jpg?v=1795130130",
-  "4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_f3cd5c29392e4ae8d7cecfc4c77220cd.jpg?v=1795130131",
-  "5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_9cb9ee818670a2e379ace33ca203f17b.jpg?v=1795130131",
-  "6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7e215094eb9a5a2b063d96d14f0f29e6.jpg?v=1795130131",
-  "7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_92b7ff98d4ae7d7e29209da5f7d83884.jpg?v=1795130132"
+ "poze": {},
+ "piper": {
+  "model": "ro_RO-mihai-medium",
+  "propozitii": [
+   [
+    "Băi! Priza din peretele tău are o sută de ani!",
+    0.82
+   ],
+   [
+    "Și tu habar n-ai!",
+    0.85
+   ],
+   [
+    "Germania, anii douăzeci.",
+    0.85
+   ],
+   [
+    "Trăgeai fierul de călcat din priză, și te curentai!",
+    0.8
+   ],
+   [
+    "Vine unul, Albert, și pune două cleme de metal.",
+    0.82
+   ],
+   [
+    "Alea! Uită-te la ele!",
+    0.85
+   ],
+   [
+    "Și tu, după o sută de ani, ce faci?",
+    0.82
+   ],
+   [
+    "Te târăști sub birou, după prelungitor! Serios?",
+    0.82
+   ],
+   [
+    "Priza a evoluat, băi!",
+    0.85
+   ],
+   [
+    "Apeși. Urcă din blat!",
+    0.85
+   ],
+   [
+    "Trei prize, USB, încărcare fără fir.",
+    0.82
+   ],
+   [
+    "Gata? Dispare!",
+    0.85
+   ],
+   [
+    "Alege priza ascunsă pe Atent Ales punct ro!",
+    0.88
+   ]
+  ]
  }
 }

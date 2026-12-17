@@ -31,11 +31,17 @@ with cf.ThreadPoolExecutor(6) as ex:
         except Exception as e: rez[n] = str(e)[:300].replace(os.environ["FAL_KEY"], "***")
 for n, u in c.get("poze", {}).items():
     (out / f"poza_{n}.jpg").write_bytes(requests.get(u + "&width=1400", headers={"User-Agent": "Mozilla/5.0"}, timeout=60).content)
-if c.get("voci"):
+if c.get("piper"):   # voce locală open-source, fără credite: fiecare propoziție separat
+    import subprocess
+    P = c["piper"]; subprocess.run(["python", "-m", "piper.download_voices", P["model"], "--download-dir", "/tmp"], check=True)
+    for i, (t, ls) in enumerate(P["propozitii"]):
+        subprocess.run(["python", "-m", "piper", "-m", P["model"], "--data-dir", "/tmp", "--length-scale", str(ls), "--noise-scale", "0.9",
+                        "--noise-w-scale", "1.0", "-f", str(out / f"voce_{i:02d}.wav"), "--", t], check=True)
+if c.get("voci") or c.get("piper"):
     from faster_whisper import WhisperModel
     m = WhisperModel("medium", device="cpu", compute_type="int8")
-    for p in sorted(out.glob("voce_*.mp3")):
-        j = out / p.name.replace("voce_", "cuvinte_").replace(".mp3", ".json")
+    for p in sorted(x for x in out.glob("voce_*") if x.suffix in (".mp3", ".wav")):
+        j = out / p.name.replace("voce_", "cuvinte_").rsplit(".", 1)[0] + ".json"
         if j.exists(): continue
         s, i = m.transcribe(str(p), language="ro", word_timestamps=True)
         j.write_text(json.dumps({"durata": i.duration, "cuvinte": [[w.word.strip(), round(w.start, 2), round(w.end, 2), round(w.probability, 2)] for x in s for w in x.words]}, ensure_ascii=False))
