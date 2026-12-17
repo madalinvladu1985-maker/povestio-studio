@@ -111,3 +111,9 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Vezi „FLUXUL NOU (17.12.2026)” în docs/AGENT_ZILNIC.md. Orele din 18.12 sunt în ferestrele 08:00–08:30 / 17:00–17:30.
 - Demo: „Priza de 100 de ani”, 24,4 s, produs One ZA albă (MV72-ALB), `scripts/demo_istoria.py`. Nepublicat.
 - Surse istorice: plugsocketmuseum.nl (brevetul DRP 489003 al lui Albert Büttner, valabil din 22.01.1926; două cleme de împământare; oamenii se curentau când scoteau ștecherul aparatelor mici, ca fierul de călcat) și en.wikipedia.org/wiki/Schuko. Nuanță: forma finală Schuko e atribuită de muzeu și lui Wilhelm Klement (Siemens-Schuckert).
+
+## Rularea de 15:13 (17.12) — producția oprită: demo-ul așteaptă aprobarea; ElevenLabs tot 0 credite
+- STOP.txt: nu există. Test ElevenLabs (17.12 15:14): `quota_exceeded`, 0 credite din 90 000. Conform „FLUXUL NOU (17.12.2026)”: nu s-a produs și nu s-a programat nimic.
+- Repostările prizei de azi 08:16: YouTube (472429760, 12:10) publicată; Threads (472429780, 12:40) a căzut din nou („Media container not created”) → nu se mai repostează.
+- Programat: azi 17:35 (Atent Ales, 6 rețele, PENDING). ATOMKIT: nimic programat (în pauză), rețele neschimbate (tiktok, facebook). 18.12: nimic pe niciun brand.
+- Ca să existe clip pe 18.12 dimineața trebuie, până la rularea de 00:13, și aprobarea demo-ului, și creditele ElevenLabs. Mădălin a fost anunțat la 15:13.
