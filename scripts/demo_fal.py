@@ -35,8 +35,8 @@ if c.get("piper"):   # voce locală open-source, fără credite: fiecare propozi
     import subprocess
     P = c["piper"]; subprocess.run(["python", "-m", "piper.download_voices", P["model"], "--download-dir", "/tmp"], check=True)
     for i, (t, ls) in enumerate(P["propozitii"]):
-        subprocess.run(["python", "-m", "piper", "-m", P["model"], "--data-dir", "/tmp", "--length-scale", str(ls), "--noise-scale", "0.9",
-                        "--noise-w-scale", "1.0", "-f", str(out / f"voce_{i:02d}.wav"), "--", t], check=True)
+        subprocess.run(["python", "-m", "piper", "-m", P["model"], "--data-dir", "/tmp", "--length-scale", str(ls), "--noise-scale", "0.6",
+                        "--noise-w-scale", "0.7", "-f", str(out / f"voce_{i:02d}.wav"), "--", t], check=True)
 if c.get("voci") or c.get("piper"):
     from faster_whisper import WhisperModel
     import subprocess

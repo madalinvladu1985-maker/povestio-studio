@@ -80,56 +80,108 @@
   "model": "ro_RO-mihai-medium",
   "propozitii": [
    [
-    "Băi! Priza din peretele tău are o sută de ani!",
-    0.82
+    "Băi! Priza ta are o sută de ani!",
+    0.9
    ],
    [
     "Și tu habar n-ai!",
-    0.85
+    0.9
    ],
    [
     "Germania, anii douăzeci.",
-    0.85
+    0.9
    ],
    [
-    "Trăgeai fierul de călcat din priză, și te curentai!",
-    0.8
+    "Scoteai fierul din priză și te curentai!",
+    0.9
    ],
    [
-    "Vine unul, Albert, și pune două cleme de metal.",
-    0.82
+    "Apare Albert, și pune două cleme de metal.",
+    0.9
    ],
    [
-    "Alea! Uită-te la ele!",
-    0.85
+    "Uită-te la ele!",
+    0.9
    ],
    [
-    "Și tu, după o sută de ani, ce faci?",
-    0.82
+    "După o sută de ani, tu ce faci?",
+    0.9
    ],
    [
-    "Te târăști sub birou, după prelungitor! Serios?",
-    0.82
+    "Te târăști sub birou, după prelungitor!",
+    0.9
    ],
    [
-    "Priza a evoluat, băi!",
-    0.85
+    "Băi, priza a evoluat!",
+    0.9
    ],
    [
     "Apeși. Urcă din blat!",
-    0.85
+    0.9
    ],
    [
-    "Trei prize, USB, încărcare fără fir.",
-    0.82
+    "Trei prize. USB. Încărcare fără fir.",
+    0.9
    ],
    [
     "Gata? Dispare!",
-    0.85
+    0.9
    ],
    [
     "Alege priza ascunsă pe Atent Ales punct ro!",
-    0.88
+    0.9
+   ],
+   [
+    "Băi! Priza ta are o sută de ani!",
+    1.02
+   ],
+   [
+    "Și tu habar n-ai!",
+    1.02
+   ],
+   [
+    "Germania, anii douăzeci.",
+    1.02
+   ],
+   [
+    "Scoteai fierul din priză și te curentai!",
+    1.02
+   ],
+   [
+    "Apare Albert, și pune două cleme de metal.",
+    1.02
+   ],
+   [
+    "Uită-te la ele!",
+    1.02
+   ],
+   [
+    "După o sută de ani, tu ce faci?",
+    1.02
+   ],
+   [
+    "Te târăști sub birou, după prelungitor!",
+    1.02
+   ],
+   [
+    "Băi, priza a evoluat!",
+    1.02
+   ],
+   [
+    "Apeși. Urcă din blat!",
+    1.02
+   ],
+   [
+    "Trei prize. USB. Încărcare fără fir.",
+    1.02
+   ],
+   [
+    "Gata? Dispare!",
+    1.02
+   ],
+   [
+    "Alege priza ascunsă pe Atent Ales punct ro!",
+    1.02
    ]
   ]
  }
