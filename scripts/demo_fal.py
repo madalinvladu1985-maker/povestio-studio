@@ -39,10 +39,15 @@ if c.get("piper"):   # voce locală open-source, fără credite: fiecare propozi
                         "--noise-w-scale", "1.0", "-f", str(out / f"voce_{i:02d}.wav"), "--", t], check=True)
 if c.get("voci") or c.get("piper"):
     from faster_whisper import WhisperModel
+    import subprocess
+    import numpy as np
+    def audio(p):  # ca în transcrie.py: decodare prin ffmpeg, nu prin PyAV
+        b = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(p), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, check=True).stdout
+        return np.frombuffer(b, np.int16).astype(np.float32) / 32768
     m = WhisperModel("medium", device="cpu", compute_type="int8")
     for p in sorted(x for x in out.glob("voce_*") if x.suffix in (".mp3", ".wav")):
         j = out / (p.stem.replace("voce_", "cuvinte_") + ".json")
         if j.exists(): continue
-        s, i = m.transcribe(str(p), language="ro", word_timestamps=True)
+        s, i = m.transcribe(audio(p), language="ro", word_timestamps=True)
         j.write_text(json.dumps({"durata": i.duration, "cuvinte": [[w.word.strip(), round(w.start, 2), round(w.end, 2), round(w.probability, 2)] for x in s for w in x.words]}, ensure_ascii=False))
 (out / "rezultat.json").write_text(json.dumps(rez, ensure_ascii=False, indent=1)); print(rez)
