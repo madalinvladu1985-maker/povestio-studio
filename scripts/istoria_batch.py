@@ -7,7 +7,9 @@ sys.path[:0] = [".", "scripts"]
 from istoria import cuvinte, rostit
 from povestio.compara_voce import _cuvinte
 REPO = os.environ["GITHUB_REPOSITORY"]; OUT = Path("iesire"); OUT.mkdir(exist_ok=True); m = None
-def ruleaza(*a, **k): return subprocess.run(a, check=True, **k)
+def ruleaza(*a):
+    r = subprocess.run(a, capture_output=True, text=True); print(r.stdout)
+    if r.returncode: raise RuntimeError((r.stderr or r.stdout)[-400:])
 erori = []
 for f in sorted(Path("istoria").glob("*.json")):
     sp = json.loads(f.read_text()); cid = sp["id"]; man = Path("publicat") / f"{cid}.json"
