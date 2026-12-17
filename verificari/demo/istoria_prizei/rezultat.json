@@ -1,0 +1,12 @@
+{
+ "voce_fenrir": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/gemini-3.1-flash-tts\",\"type\":\"resource_restricted\"}",
+ "voce_algenib": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/gemini-3.1-flash-tts\",\"type\":\"resource_restricted\"}",
+ "voce_puck": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/gemini-3.1-flash-tts\",\"type\":\"resource_restricted\"}",
+ "voce_v4_callum": "HTTP 403: {\"detail\":\"API key does not have access to model: elevenlabs/tts/eleven-v4\",\"type\":\"resource_restricted\"}",
+ "img_fier1": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/flux/dev\",\"type\":\"resource_restricted\"}",
+ "img_fier2": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/flux/dev\",\"type\":\"resource_restricted\"}",
+ "img_albert1": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/flux/dev\",\"type\":\"resource_restricted\"}",
+ "img_albert2": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/flux/dev\",\"type\":\"resource_restricted\"}",
+ "img_birou1": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/flux/dev\",\"type\":\"resource_restricted\"}",
+ "img_birou2": "HTTP 403: {\"detail\":\"API key does not have access to model: fal-ai/flux/dev\",\"type\":\"resource_restricted\"}"
+}
