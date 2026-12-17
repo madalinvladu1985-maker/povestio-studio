@@ -5,6 +5,9 @@ Atent Ales (AA) și ATOMKIT (AK): câte 2 clipuri pe zi,
   - seara, la o oră între 17:00 și 17:59;
 cu altă oră în fiecare zi.
 
+Din 18.12.2026 (Mădălin, 17.12): ferestrele sunt 08:00–08:30 și 17:00–17:30, cu altă oră în fiecare zi
+(≥ 5 minute față de ziua precedentă, ≥ 10 minute între branduri, dacă ATOMKIT e activ).
+
 Reguli (deterministe, deci orice rulare a agentului obține aceleași ore pentru aceeași zi):
   - ora unui slot diferă cu cel puțin 10 minute față de același slot din ziua precedentă, pe același brand;
   - în aceeași zi, Atent Ales și ATOMKIT sunt la cel puțin 15 minute distanță în aceeași fereastră.
@@ -22,6 +25,8 @@ START = date(2026, 12, 14)          # prima zi fără nimic programat când s-a 
 FERESTRE = {"dimineata": (8 * 60, 8 * 60 + 59), "seara": (17 * 60, 17 * 60 + 59)}
 DIF_ZI = 10                          # minute față de ziua precedentă (același brand, același slot)
 DIF_BRAND = 15                       # minute între Atent Ales și ATOMKIT în aceeași zi
+START_INGUST = date(2026, 12, 18)
+FERESTRE_INGUSTE = {"dimineata": (8 * 60, 8 * 60 + 30), "seara": (17 * 60, 17 * 60 + 30)}
 BRANDURI = ("AA", "AK")
 
 _cache: dict[date, dict] = {}
@@ -37,12 +42,14 @@ def _min(zi: date) -> dict:
         return _cache[zi]
     ieri = _min(zi - timedelta(days=1)) if zi > START else None
     out = {b: {} for b in BRANDURI}
-    for slot, (a, z) in FERESTRE.items():
+    ingust = zi >= START_INGUST
+    dif_zi, dif_brand = (5, 10) if ingust else (DIF_ZI, DIF_BRAND)
+    for slot, (a, z) in (FERESTRE_INGUSTE if ingust else FERESTRE).items():
         r = random.Random(f"ore-{zi.isoformat()}-{slot}")
         for b in BRANDURI:
             cand = [m for m in range(a, z + 1)
-                    if (ieri is None or abs(m - ieri[b][slot]) >= DIF_ZI)
-                    and all(abs(m - out[o][slot]) >= DIF_BRAND for o in BRANDURI if slot in out[o])]
+                    if (ieri is None or abs(m - ieri[b][slot]) >= dif_zi)
+                    and all(abs(m - out[o][slot]) >= dif_brand for o in BRANDURI if slot in out[o])]
             out[b][slot] = r.choice(cand)
     _cache[zi] = out
     return out

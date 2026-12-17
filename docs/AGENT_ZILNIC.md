@@ -1,5 +1,21 @@
 # Agentul zilnic Povestio — Atent Ales
 
+## 🔥 FLUXUL NOU (Mădălin, 17.12.2026) — are prioritate față de TOT restul documentului
+**Ce a cerut:** doar **2 reclame pe zi**: una dimineața între **08:00 și 08:30**, una după-amiaza între **17:00 și 17:30**, la altă oră în fiecare zi; **clipuri diferite de fiecare dată**; **maximum 25 de secunde**; hook de curiozitate bine structurat; voce și ton **agresive**, „în stilul lui Gicu Căraș”; clipuri similare cu ale lui.
+**STARE: demo trimis pe 17.12 (`scripts/demo_istoria.py`, „Priza de 100 de ani”), AȘTEAPTĂ APROBAREA lui Mădălin.** Până aprobă: nu produce și nu programa clipuri noi, nici în formatul vechi; la rulări doar verifici erorile de publicare, faci analiza de la 10:13 și testul de credite. Când aprobă, notezi aici data și pornești producția.
+- **Orele:** `python -m povestio.ore_zilnice <data>` (din 18.12: 08:00–08:30 și 17:00–17:30; diferență ≥ 5 min față de ziua precedentă). `studio.py buget` le ia de acolo.
+- **Branduri:** „doar două pe zi” = 2 în total, pe **Atent Ales (8391098)**: dimineața priză, după-amiaza cadou (până la Crăciun, din pool). **ATOMKIT (8595258) e în pauză** până confirmă Mădălin dacă vrea câte 2 și acolo.
+- **Formatul „istoria lucrurilor obișnuite”** (referința: canalul lui = povestea lucrurilor de zi cu zi, pe înțelesul tuturor, cu animații și glume):
+  1. 0–3 s: o afirmație-șoc despre un obiect pe care îl ai în casă + „habar n-ai”. Cifra apare mare pe ecran.
+  2. 3–10 s: povestea reală, cu o întâmplare comică (ilustrații 2D, contur gros, expresii exagerate). **Faptul istoric se verifică în 2 surse** și se notează în plan.
+  3. La mijloc: plata curiozității („Uită-te la ele!”).
+  4. Se întoarce la privitor („Tu ce faci?”), apoi produsul ca următorul capitol al poveștii, pe pozele reale, cu fapte doar din fișă.
+  5. CTA de maximum 8 cuvinte, identic în voce și pe ecran.
+  - Tăietură la 1–2,5 s, zguduituri și efecte sonore pe cuvintele-cheie, subtitrări de 1–3 cuvinte. Vocea ~300–330 de caractere; durata ≤ 25 s.
+  - Alt obiect, altă poveste, alt personaj (obiectul care vorbește: priză, placă, uscător, perie…) la fiecare clip.
+- **Ce NU facem:** nu clonăm vocea lui Gicu Căraș, nu îi folosim numele, imaginea, replicile sau cadrele. Luăm energia și structura; personajele și textele sunt ale noastre. Tonul e răstit și amuzant, fără înjurături și fără jigniri la adresa clienților.
+- **Vocea:** demo-ul folosește Piper `ro_RO-mihai-medium` (gratuită, robotică; licența vocii NU e verificată pentru uz comercial → nu publica cu ea). Pentru publicare: voce românească nativă din `brand.json`, ElevenLabs, stabilitate mică (~0,3) și stil mare, după reîncărcarea creditelor. Cheia fal.ai nu are acces la modelele de voce (403), doar la FLUX schnell.
+
 ## ⛔ 14.12 05:13: ELEVENLABS FĂRĂ CREDITE — verifică la FIECARE rulare înainte să scrii spec-uri
 - Randarea din 14.12 05:29 a căzut cu „quota_exceeded: 10 credits remaining” (cota 90 000). `studio.py buget` arată încă ~40 000 (estimare greșită; soldul real nu se mai citește din 15.12, `sold_elevenlabs.py` → 401).
 - Până nu revin creditele (Mădălin reîncarcă sau se resetează abonamentul): NU scrie spec-uri noi (fiecare push reîncearcă randarea și cade). Verifică întâi cu un singur spec sau în logul ultimei randări (`gh api …/actions/jobs/<id>/logs`, caută „quota_exceeded”). Clipurile deja programate rămân.

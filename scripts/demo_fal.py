@@ -22,7 +22,7 @@ def fal(model, corp, cale, camp):
 
 with cf.ThreadPoolExecutor(6) as ex:
     f = {}
-    for n, v in c.get("voci", {}).items():
+    for n, v in {k: v for k, v in c.get("voci", {}).items() if v}.items():
         f[f"voce_{n}"] = ex.submit(fal, v["model"], v["corp"], out / f"voce_{n}.mp3", "audio")
     for n, v in c.get("imagini", {}).items():
         f[f"img_{n}"] = ex.submit(fal, v["model"], v["corp"], out / f"img_{n}.jpg", "images")

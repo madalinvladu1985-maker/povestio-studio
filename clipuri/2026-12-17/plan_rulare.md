@@ -106,3 +106,8 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
   - Instagram: 0–19 viz.; skip 3 s 67–100 %. YouTube fără cifre încă pentru 15–16.12.
   - Nicio schimbare de formulă: producția e oprită.
 - Notificare trimisă la 10:13. La 15:13: fără notificare dacă situația e neschimbată și repostările au trecut; la 20:13: raportul de seară. Clipurile din 18.12 08:28/08:45: ultima șansă e rularea de 00:13.
+
+## 17.12 după-amiaza — cererea lui Mădălin: flux nou + demo
+- Vezi „FLUXUL NOU (17.12.2026)” în docs/AGENT_ZILNIC.md. Orele din 18.12 sunt în ferestrele 08:00–08:30 / 17:00–17:30.
+- Demo: „Priza de 100 de ani”, 24,4 s, produs One ZA albă (MV72-ALB), `scripts/demo_istoria.py`. Nepublicat.
+- Surse istorice: plugsocketmuseum.nl (brevetul DRP 489003 al lui Albert Büttner, valabil din 22.01.1926; două cleme de împământare; oamenii se curentau când scoteau ștecherul aparatelor mici, ca fierul de călcat) și en.wikipedia.org/wiki/Schuko. Nuanță: forma finală Schuko e atribuită de muzeu și lui Wilhelm Klement (Siemens-Schuckert).
