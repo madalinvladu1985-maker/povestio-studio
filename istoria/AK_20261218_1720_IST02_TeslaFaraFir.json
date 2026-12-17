@@ -1,0 +1,295 @@
+{
+ "id": "AK_20261218_1720_IST02_TeslaFaraFir",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261218",
+ "personaj": "bec",
+ "voce_nume": "Cristi Romana",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "titlu_scurt": "Curent fără fir în 1891",
+ "programare": {
+  "data": "2026-12-18",
+  "ora": "17:20"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Curentul fără fir e mai bătrân ca *străbunica ta!*",
+   "fond": "albastru",
+   "marime": [
+    0.8,
+    0.95
+   ],
+   "titluri": [
+    {
+     "t": "FĂRĂ FIR?!",
+     "la": "fără",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "străbunica"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Nu crezi?* Ascultă!",
+   "fond": "rosu",
+   "marime": [
+    1,
+    1.2
+   ],
+   "rot": -5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "New York, {1891.|o mie opt sute nouăzeci și unu.} Nikola Tesla, *pe scenă.*",
+   "imagini": [
+    {
+     "f": "img_tesla_tuburi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.42,
+      0.9
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1891",
+     "la": null,
+     "px": 210
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Ia în mâini două tuburi de sticlă. *Se aprind!*",
+   "imagini": [
+    {
+     "f": "img_tesla_tuburi2",
+     "cam": [
+      0.5,
+      0.42,
+      0.95
+     ],
+     "cam2": [
+      0.55,
+      0.33,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ZZZAP!",
+     "la": "aprind"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "aprind",
+     "fulgere": [
+      [
+       260,
+       560,
+       820,
+       620
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Fără *niciun fir!* Lumea, *cu gura căscată!*",
+   "imagini": [
+    {
+     "f": "img_tesla_public1",
+     "cam": [
+      0.5,
+      0.6,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.62,
+      0.8
+     ]
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "niciun"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Te lupți *cu cablurile!*",
+   "imagini": [
+    {
+     "f": "img_tesla_azi1",
+     "cam": [
+      0.46,
+      0.5,
+      0.95
+     ],
+     "cam2": [
+      0.46,
+      0.42,
+      0.66
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SERIOS?!",
+     "la": "cablurile"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cablurile"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pui telefonul. *Se încarcă!*",
+   "imagini": [
+    {
+     "f": "poza_W1_1",
+     "cam": [
+      0.33,
+      0.7,
+      0.46
+     ],
+     "cam2": [
+      0.36,
+      0.72,
+      0.4
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS",
+     "eticheta": "teal",
+     "la": "Se"
+    },
+    {
+     "t": "telefoane compatibile",
+     "eticheta": "negru",
+     "la": "încarcă",
+     "px": 52
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "încarcă"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Plus două {USB-uri|u-se-be-uri} și o priză, *direct în mobilă!*",
+   "imagini": [
+    {
+     "f": "poza_W1_4",
+     "cam": [
+      0.5,
+      0.75,
+      0.46
+     ],
+     "cam2": [
+      0.55,
+      0.75,
+      0.42
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 × USB-A",
+     "eticheta": "albastru",
+     "la": "două"
+    },
+    {
+     "t": "1 SCHUKO",
+     "eticheta": "rosu",
+     "la": "priză"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Descoperă gama {ATOMKIT|Atom Kit} pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_W1_0",
+   "box": [
+    0.02,
+    0.07,
+    0.99,
+    0.95
+   ],
+   "sus": "Descoperă gama ATOMKIT",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Câte cabluri ai acum pe birou? ⚡\nConținut realizat cu ajutorul AI.\n#tesla #istorie #stiaica #incarcarewireless #atomkit"
+  },
+  "instagram": {
+   "text": "1891, New York: Nikola Tesla ține în mâini două tuburi de sticlă și ele se aprind, fără niciun fir legat de ele ⚡\nAzi pui telefonul compatibil pe priză și se încarcă. În același loc ai și 2 porturi USB-A, și o priză Schuko, montate direct în mobilă.\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#tesla #istorie #stiaica #incarcarewireless #atomkit"
+  },
+  "facebook": {
+   "text": "Ce s-a întâmplat în 1891 la New York, în fața unei săli întregi? ⚡\nNikola Tesla a ținut câte un tub de sticlă în fiecare mână, între două plăci legate la curent. Tuburile s-au aprins fără fir.\nPriza ATOMKIT din clip încarcă wireless telefoanele compatibile și mai are 2 USB-A și o priză Schuko.\nDescoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_1720_IST02_TeslaFaraFir\nConținut realizat cu ajutorul AI.\n#tesla #istorie #stiaica #incarcarewireless #atomkit"
+  },
+  "threads": {
+   "text": "Tesla aprindea lumini fără fir în 1891. Voi câte cabluri aveți acum pe birou? ⚡\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Tesla aprindea lumina FĂRĂ FIR în 1891",
+   "descriere": "În mai 1891, la Columbia, Nikola Tesla a ținut în mâini două tuburi care s-au aprins fără să fie legate la vreun fir. Priza încorporabilă ATOMKIT din clip are încărcare wireless pentru telefoane compatibile, 2 USB-A și o priză Schuko. Descoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_1720_IST02_TeslaFaraFir\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la demonstrația lui Tesla din 1891 la încărcarea wireless din birou. Descoperă gama ATOMKIT pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_1720_IST02_TeslaFaraFir"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "fapte_din_fisa": [
+   "încărcare wireless pentru telefoane compatibile",
+   "2 × USB-A",
+   "1 × Schuko",
+   "montaj încastrat în mobilier"
+  ]
+ },
+ "surse_istorice": [
+  "gothamcenter.org (W. B. Carlson: Columbia, mai 1891, câte un tub în fiecare mână, între două plăci)",
+  "sfu.ca/~ljilja (prelegerile lui Tesla, 1891 și 1893)"
+ ]
+}

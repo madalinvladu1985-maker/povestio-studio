@@ -1,0 +1,378 @@
+{
+ "id": "AA_20261218_0822_PrizaDeOSutaDeAni",
+ "v": 1,
+ "dir": "verificari/demo/istoria_prizei",
+ "personaj": "priza",
+ "voce_nume": "Daniel Mihai",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "titlu_scurt": "Priza ta are 100 de ani",
+ "programare": {
+  "data": "2026-12-18",
+  "ora": "08:22"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Băi! Priza ta are *o sută de ani!*",
+   "fond": "rosu",
+   "marime": [
+    0.86,
+    1.02
+   ],
+   "titluri": [
+    {
+     "t": "100 DE ANI",
+     "la": "sută"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "sută"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Și tu *habar n-ai!*",
+   "fond": "galben",
+   "marime": [
+    1.1,
+    1.36
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Germania, anii *douăzeci.*",
+   "imagini": [
+    {
+     "f": "img_fier2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.45,
+      0.88
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "GERMANIA, 1926",
+     "la": null,
+     "px": 110
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Scoteai fierul din priză și *te curentai!*",
+   "imagini": [
+    {
+     "f": "img_fier2",
+     "cam": [
+      0.5,
+      0.42,
+      0.9
+     ],
+     "cam2": [
+      0.42,
+      0.42,
+      0.68
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "BZZZT!",
+     "la": "curentai",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "curentai",
+     "fulgere": [
+      [
+       190,
+       830,
+       760,
+       620
+      ],
+      [
+       190,
+       830,
+       640,
+       1250
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apare Albert și pune două cleme *de metal.*",
+   "imagini": [
+    {
+     "f": "img_albert1",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.88
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ALBERT BÜTTNER",
+     "eticheta": "rosu",
+     "la": "Albert",
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Uită-te* la ele!",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "titluri": [
+    {
+     "t": "ALEA!",
+     "la": "ele"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu, după o sută de ani? Te târăști *sub birou!*",
+   "imagini": [
+    {
+     "f": "img_birou1",
+     "cam": [
+      0.55,
+      0.62,
+      0.95
+     ],
+     "cam2": [
+      0.55,
+      0.62,
+      0.78
+     ]
+    },
+    {
+     "f": "img_birou2",
+     "cam": [
+      0.5,
+      0.4,
+      0.95
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SERIOS?!",
+     "la": "sub"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "sub"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Băi, priza *a evoluat!*",
+   "fond": "teal",
+   "marime": [
+    0.95,
+    1.15
+   ],
+   "rot": 4,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "evoluat"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apeși. *Urcă din blat!*",
+   "imagini": [
+    {
+     "f": "poza_1",
+     "cam": [
+      0.25,
+      0.76,
+      0.4
+     ],
+     "cam2": [
+      0.56,
+      0.5,
+      0.46
+     ],
+     "rapid": true
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "Urcă"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Trei prize. {USB.|U-se-be.} Încărcare *fără fir.*",
+   "imagini": [
+    {
+     "f": "poza_2",
+     "cam": [
+      0.52,
+      0.62,
+      0.46
+     ],
+     "cam2": [
+      0.52,
+      0.62,
+      0.42
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "3 PRIZE",
+     "eticheta": "rosu",
+     "la": "Trei"
+    },
+    {
+     "t": "USB-A + USB-C",
+     "eticheta": "teal",
+     "la": "U-se-be"
+    },
+    {
+     "t": "WIRELESS 15 W",
+     "eticheta": "negru",
+     "la": "Încărcare"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Gata? *Dispare!*",
+   "imagini": [
+    {
+     "f": "poza_1",
+     "cam": [
+      0.56,
+      0.5,
+      0.46
+     ],
+     "cam2": [
+      0.26,
+      0.8,
+      0.38
+     ],
+     "rapid": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PUF!",
+     "la": "Dispare"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Dispare"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza ascunsă pe {AtentAles.ro|Atent Ales punct ro}.",
+   "f": "poza_1",
+   "box": [
+    0.236,
+    0.164,
+    0.893,
+    0.757
+   ],
+   "sus": "Alege priza ascunsă",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Știai la ce folosesc clemele alea două din priză? 🔌\nConținut realizat cu ajutorul AI.\n#istorie #curiozitati #stiaica #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Priza din perete are o poveste de o sută de ani 🔌\nÎn anii '20, când scoteai fierul din priză, te puteai curenta. Un neamț, Albert Büttner, a pus două cleme de metal pentru împământare. Le ai și azi pe perete.\nCapitolul următor urcă din blat: 3 prize, USB-A, USB-C și wireless de 15 W pentru dispozitivele compatibile. Când ai terminat, coboară la loc.\nAlege priza ascunsă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#istorie #curiozitati #stiaica #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Știai la ce folosesc cele două cleme de metal din priză? 🔌\nSunt împământarea, iar ideea vine din Germania anilor '20, de la Albert Büttner.\nO sută de ani mai târziu, priza stă ascunsă în blat: o apeși și urcă, cu 3 prize, USB-A, USB-C și încărcare wireless de 15 W pentru dispozitivele compatibile.\nTu știai povestea asta?\nAlege priza ascunsă pe AtentAles.ro: https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261218_0822_PrizaDeOSutaDeAni\nConținut realizat cu ajutorul AI.\n#istorie #curiozitati #stiaica #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Cele două cleme de metal din priza voastră au o sută de ani ca idee. Cine știa la ce folosesc? 🔌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce are priza două cleme de metal? Povestea de 100 de ani",
+   "descriere": "În anii '20, oamenii se puteau curenta când scoteau aparatele din priză. Albert Büttner a brevetat priza cu două cleme de împământare, strămoșul prizei Schuko de azi. Varianta modernă: priză pop-up cu 3 prize, USB-A, USB-C și wireless 15 W, care coboară în blat. Alege priza ascunsă pe AtentAles.ro: https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261218_0822_PrizaDeOSutaDeAni\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Povestea prizei, de la 1926 la priza care se ascunde în blat: 3 prize, USB-A, USB-C și wireless 15 W. Alege priza ascunsă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261218_0822_PrizaDeOSutaDeAni"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "url": "https://atentales.ro/products/priza-pop-up-incastrabila-5-in-1-atomkit-one-za-3-prize-usb-a-usb-c-wireless-15-w-alba",
+  "fapte_din_fisa": [
+   "3 prize",
+   "USB-A și USB-C",
+   "wireless 15 W",
+   "coboară complet în blat"
+  ]
+ },
+ "surse_istorice": [
+  "plugsocketmuseum.nl (brevet DRP 489003, Albert Büttner, 1926)",
+  "en.wikipedia.org/wiki/Schuko"
+ ]
+}

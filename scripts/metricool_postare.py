@@ -7,7 +7,7 @@ import json, sys
 from pathlib import Path
 cid = sys.argv[1]; v = sys.argv[2] if len(sys.argv) > 2 else "1"
 d = cid.split("_")[1]; data = f"{d[:4]}-{d[4:6]}-{d[6:]}"
-s = json.load(open(next(Path("clipuri").glob(f"*/{cid}.json")))); m = json.load(open(f"publicat/{cid}.json"))
+s = json.load(open(next(iter([*Path("clipuri").glob(f"*/{cid}.json"), *Path("istoria").glob(f"{cid}.json")])))); m = json.load(open(f"publicat/{cid}.json"))
 ora = sys.argv[3] if len(sys.argv) > 3 else s["programare"]["ora"]
 prog = json.load(open("brands/atentales/brand.json")).get("program", {})
 cu_tiktok = ora in prog.get("tiktok", [ora])

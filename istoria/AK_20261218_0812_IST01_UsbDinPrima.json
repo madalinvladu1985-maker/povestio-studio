@@ -1,0 +1,295 @@
+{
+ "id": "AK_20261218_0812_IST01_UsbDinPrima",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261218",
+ "personaj": "usb",
+ "voce_nume": "Bogdan Gamaleț",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "titlu_scurt": "De ce nu intră USB-ul din prima?",
+ "programare": {
+  "data": "2026-12-18",
+  "ora": "08:12"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Știi de ce {USB-ul|u-se-be-ul} nu intră *din prima?*",
+   "fond": "rosu",
+   "marime": [
+    0.8,
+    0.95
+   ],
+   "titluri": [
+    {
+     "t": "DE CE?!",
+     "la": "din"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "din"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Ca să iasă *ieftin!*",
+   "fond": "galben",
+   "marime": [
+    1,
+    1.2
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "ieftin"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Anii nouăzeci. Un inginer se satură de imprimanta *de acasă.*",
+   "imagini": [
+    {
+     "f": "img_usb_imprimanta1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.6,
+      0.55,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ANII '90",
+     "la": null,
+     "px": 150
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și face {USB-ul.|u-se-be-ul.} Dar cu două fețe bune costa *dublu!*",
+   "imagini": [
+    {
+     "f": "img_usb_ingineri2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "DUBLU!",
+     "la": "dublu"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "dublu"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Așa că l-au lăsat *așa!*",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu îl întorci *de trei ori!*",
+   "imagini": [
+    {
+     "f": "img_usb_azi2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.52,
+      0.38,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "IAR NU!",
+     "la": "trei"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "trei"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Aici ai de toate. Doi vechi, unul nou, care intră *oricum!*",
+   "imagini": [
+    {
+     "f": "poza_CAPAC3_2",
+     "cam": [
+      0.5,
+      0.55,
+      0.56
+     ],
+     "cam2": [
+      0.55,
+      0.55,
+      0.46
+     ]
+    },
+    {
+     "f": "poza_CAPAC3_3",
+     "cam": [
+      0.55,
+      0.55,
+      0.56
+     ],
+     "cam2": [
+      0.62,
+      0.5,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 × USB-A",
+     "eticheta": "albastru",
+     "la": "Doi"
+    },
+    {
+     "t": "1 × USB-C",
+     "eticheta": "rosu",
+     "la": "unul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Plus trei prize. Închizi capacul. *Gata!*",
+   "imagini": [
+    {
+     "f": "poza_CAPAC3_1",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.56
+     ]
+    },
+    {
+     "f": "poza_CAPAC3_7",
+     "cam": [
+      0.5,
+      0.55,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.55,
+      0.5
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "3 PRIZE",
+     "eticheta": "negru",
+     "la": "trei"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Gata"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Descoperă gama {ATOMKIT|Atom Kit} pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_CAPAC3_0",
+   "box": [
+    0.03,
+    0.12,
+    0.97,
+    0.85
+   ],
+   "sus": "Descoperă gama ATOMKIT",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Din câte încercări îți intră USB-ul? 😤\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #usb #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Îl pui: nu intră. Îl întorci: nu intră. Îl mai întorci o dată: intră 😤\nInginerul care a condus echipa USB a explicat de ce: un conector bun pe ambele părți cerea de două ori mai multe fire și costa dublu.\nÎn priza ATOMKIT din clip ai 2 porturi USB-A, un USB-C (intră pe orice parte) și 3 prize, sub un capac.\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #usb #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "De câte ori întorci mufa USB până intră? 😤\nNu e vina ta. Ajay Bhatt, omul care a condus echipa USB la Intel, a spus că varianta cu două fețe ar fi costat dublu.\nPriza de blat ATOMKIT din clip are 2 USB-A, un USB-C care intră pe orice parte și 3 prize sub capac.\nDescoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_0812_IST01_UsbDinPrima\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #usb #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "De câte ori întoarceți mufa USB până intră? Noi: de trei ori, mereu. 😤\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce nu intră USB-ul din prima? Răspunsul inginerului",
+   "descriere": "Ajay Bhatt, care a condus echipa USB la Intel, a explicat de ce mufa nu e reversibilă: ar fi avut nevoie de două ori mai multe fire și ar fi costat dublu. Priza de blat ATOMKIT din clip are 2 USB-A, 1 USB-C și 3 prize sub un capac. Descoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_0812_IST01_UsbDinPrima\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De ce USB-ul nu intră din prima și ce porturi ai într-o priză de blat: 2 USB-A, 1 USB-C și 3 prize. Descoperă gama ATOMKIT pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_0812_IST01_UsbDinPrima"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "fapte_din_fisa": [
+   "3 prize",
+   "2 × USB-A, 1 × USB-C",
+   "capac de protecție"
+  ]
+ },
+ "surse_istorice": [
+  "pcworld.com 2015 (Ajay Bhatt: „twice as many wires, that means twice the cost”; imprimanta de acasă)",
+  "NPR 2019"
+ ]
+}

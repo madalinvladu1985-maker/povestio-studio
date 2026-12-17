@@ -1,0 +1,280 @@
+{
+ "id": "AA_20261218_1706_ParulCuAspiratorul",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261218",
+ "personaj": "uscator",
+ "voce_nume": "Gabriela",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "titlu_scurt": "Își uscau părul cu aspiratorul",
+ "programare": {
+  "data": "2026-12-18",
+  "ora": "17:06"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Stai! Femeile își uscau părul cu *aspiratorul!*",
+   "fond": "roz",
+   "marime": [
+    0.8,
+    0.95
+   ],
+   "titluri": [
+    {
+     "t": "CUUUM?!",
+     "la": "aspiratorul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "aspiratorul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Nu râde. *Pe bune!*",
+   "imagini": [
+    {
+     "f": "img_par_aspirator2",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.3,
+      0.7
+     ],
+     "rapid": true
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "bune"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Anii douăzeci. O revistă te învăța *cum să pui furtunul!*",
+   "imagini": [
+    {
+     "f": "img_par_revista2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ANII '20",
+     "la": null,
+     "px": 150
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Uscătoarele aveau vreo *sută de wați!*",
+   "fond": "mov",
+   "marime": [
+    0.9,
+    1
+   ],
+   "titluri": [
+    {
+     "t": "100 W",
+     "la": "sută"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "sută"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și azi? Uscătorul într-o mână, peria în cealaltă. *Circ!*",
+   "imagini": [
+    {
+     "f": "img_par_azi2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CIRC!",
+     "la": "Circ"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Circ"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Asta usucă și coafează *deodată!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_PERIE_0",
+     "box": [
+      0.04,
+      0.63,
+      0.99,
+      0.96
+     ]
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Se rotește singură. Are patru accesorii.",
+   "fond": "roz",
+   "y": 950,
+   "cadre": [
+    {
+     "f": "poza_PERIE_0",
+     "box": [
+      0.04,
+      0.63,
+      0.99,
+      0.96
+     ]
+    },
+    {
+     "f": "poza_PERIE_2",
+     "box": [
+      0.03,
+      0.535,
+      0.98,
+      0.99
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ROTAȚIE AUTOMATĂ",
+     "eticheta": "mov",
+     "la": "rotește"
+    },
+    {
+     "t": "4 ACCESORII",
+     "eticheta": "rosu",
+     "la": "patru"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine în *cutie de cadou!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_PERIE_0",
+     "box": [
+      0.55,
+      0.2,
+      0.995,
+      0.6
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CADOU!",
+     "la": "cutie",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cutie"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege peria rotativă pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_PERIE_0",
+   "box": [
+    0.04,
+    0.6,
+    0.99,
+    0.97
+   ],
+   "sus": "Alege peria rotativă",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Tu ai fi încercat cu aspiratorul? 😳\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #cadouridecraciun #cadoupentruea #atentales"
+  },
+  "instagram": {
+   "text": "Acum o sută de ani, revistele te învățau să-ți usuci părul cu furtunul aspiratorului 😳\nAzi e mai simplu: peria rotativă 4 în 1 usucă și coafează în același timp, se rotește automat în ambele direcții și are 4 accesorii. Vine în cutie de prezentare, gata de pus sub brad 🎄\nAlege peria rotativă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #cadouridecraciun #cadoupentruea #atentales"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: în anii '20, femeile își uscau părul cu aspiratorul? 😳\nAdevărat. O revistă a vremii explica cum legi furtunul la evacuarea aspiratorului.\nPentru cine ține azi uscătorul într-o mână și peria în cealaltă: peria rotativă 4 în 1 le face pe amândouă deodată, se rotește singură și vine cu 4 accesorii, în cutie de cadou 🎄\nAlege peria rotativă pe AtentAles.ro: https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261218_1706_ParulCuAspiratorul\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #cadouridecraciun #cadoupentruea #atentales"
+  },
+  "threads": {
+   "text": "Bunica bunicii voastre își usca părul cu aspiratorul. Serios. Voi ce ați folosit în lipsă de uscător? 😳\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Își uscau părul cu ASPIRATORUL? Povestea uscătorului de păr",
+   "descriere": "În anii '20, revistele explicau cum îți usuci părul cu furtunul legat la aspirator, iar primele uscătoare aveau în jur de 100 W. Azi, peria rotativă 4 în 1 de 1200 W usucă și coafează în același timp, cu rotație automată și 4 accesorii, în cutie de prezentare. Alege peria rotativă pe AtentAles.ro: https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261218_1706_ParulCuAspiratorul\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Cadou de Crăciun pentru ea 🎄 Perie rotativă 4 în 1 cu aer cald: usucă și coafează în același timp, 4 accesorii, cutie de prezentare. Alege peria rotativă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261218_1706_ParulCuAspiratorul"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "fapte_din_fisa": [
+   "usucă și coafează în același timp",
+   "rotație automată",
+   "4 accesorii",
+   "cutie de prezentare"
+  ]
+ },
+ "surse_istorice": [
+  "vintagehairstyling.com (Popular Mechanics, anii '20: furtun la evacuarea aspiratorului)",
+  "vintageinn.ca (aspiratorul; uscătoare din anii '20 de ~100 W)"
+ ]
+}
