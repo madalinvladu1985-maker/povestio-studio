@@ -93,3 +93,16 @@ Orele (`ore_zilnice`): Atent Ales 08:16 priză + 17:35 cadou; ATOMKIT 08:01 (AKB
 - Nicio eroare de publicare nouă pe 16.12 (doar Threads-ul știut 466542139, deja repostat cu succes). ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Programat: azi 08:16 și 17:35 pe Atent Ales (toate rețelele). ATOMKIT: nimic programat; AKB33 (08:01) nu se mai poate face la timp, AKB34 (17:00) are ultima șansă la 10:13. Lipsă: tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
 - Fără notificare la 05:13 (Mădălin anunțat pe 16.12 la 10:13 și 20:13, situația e neschimbată). La 10:13, dacă tot 0 credite, anunță-l: după azi 17:35 nu mai e nimic programat pe niciun brand.
+
+## Rularea de 10:13 (17.12) — tot blocat (ElevenLabs 0 credite); analiza făcută, Mădălin anunțat
+- STOP.txt: nu există. Test ElevenLabs (17.12 10:14): `quota_exceeded`, 0 credite din 90 000 → nu s-a scris niciun spec nou. ATOMKIT 17.12 (AKB33, AKB34) se pierde.
+- Erori de publicare noi, la priza de azi 08:16 (467035709): YouTube (cota zilnică „Video Uploads” a aplicației Metricool, project 352613795929) și Threads („Media container not created”). FB, IG, Pinterest și TikTok publicate. → Repostată doar pe YouTube azi la 12:10 (472429760) și doar pe Threads la 12:40 (472429780), cu media Metricool a postării vechi. La 15:13 verifică-le; dacă pică, nu mai reposta.
+- ATOMKIT 16.12: publicat pe Facebook și TikTok la ambele ore. Rețele neschimbate (tiktok, facebook).
+- Programat: azi 17:35 (Atent Ales, toate rețelele). După aceea NIMIC pe niciun brand. Lipsă: tot 18.12 (Atent Ales 08:45 + 17:13; ATOMKIT 08:28 + 17:47).
+- Analiza 13–16.12 (35 de măsurători): `performanta/metrici/2026-12-17.json`.
+  - **Facebook, dimineața vs seara (din 14.12, ambele branduri):** dimineața 0*, 3, 2 (Atent Ales) și 14, 118, 3 (ATOMKIT); seara 222, 215, 118 și 158, 197, 109. 5 din 6 clipuri de dimineață au ≤ 14 vizualizări, toate cele de seară ≥ 109. La ATOMKIT ambele ore au prize, deci nu e doar produsul. Dar pe 13.12 reelurile de la 08:30 și 09:00 au avut 192 și 235 → ora nu e dovedită drept cauză. (*repostare la 12:40.) Programul e cerut de Mădălin → nu s-a schimbat, i s-a semnalat.
+  - **TikTok ATOMKIT:** scăderea se confirmă pe 4 clipuri la rând: 240, 248, 242, 252 (15–16.12), față de 635–720 la cele 11 _TT din 11–14.12. AKB29/30 au stat pe loc la 40–49 h. Cauză necunoscută.
+  - **Testul TikTok scurt (provizoriu, concluzia pe 18.12):** ATOMKIT, _TT (15 clipuri, ~16 s) vs bază (12 clipuri 07–10.12, ~28 s): timp mediu 3,1 s vs 2,1 s (~19 % din clip vs ~7 %); vizualizări mediană 672 vs 674. Atent Ales: 72 (15 clipuri) vs 73,5 (12); timpul mediu nu e raportat. Adică se uită mai mult, dar nu aduce vizualizări în plus. Vizionări complete ~0 la ambele.
+  - Instagram: 0–19 viz.; skip 3 s 67–100 %. YouTube fără cifre încă pentru 15–16.12.
+  - Nicio schimbare de formulă: producția e oprită.
+- Notificare trimisă la 10:13. La 15:13: fără notificare dacă situația e neschimbată și repostările au trecut; la 20:13: raportul de seară. Clipurile din 18.12 08:28/08:45: ultima șansă e rularea de 00:13.
