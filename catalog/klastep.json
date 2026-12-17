@@ -1,6 +1,6 @@
 {
  "domeniu": "klastep.ro",
- "actualizat": "2026-12-16T13:14:28Z",
+ "actualizat": "2026-12-17T08:24:18Z",
  "colectii": [
   {
    "handle": "drumetii",
@@ -49,9 +49,7 @@
     "drumetii",
     "in-curand"
    ],
-   "colectii": [
-    "drumetii"
-   ],
+   "colectii": [],
    "disponibil": false,
    "variante": [
     {
@@ -77,9 +75,7 @@
     "in-curand",
     "lanterna-frontala"
    ],
-   "colectii": [
-    "drumetii"
-   ],
+   "colectii": [],
    "disponibil": false,
    "variante": [
     {
@@ -105,11 +101,7 @@
     "pescuit",
     "principal"
    ],
-   "colectii": [
-    "oferte-de-craciun",
-    "pescuit",
-    "produse-principale"
-   ],
+   "colectii": [],
    "disponibil": true,
    "variante": [
     {
@@ -143,12 +135,7 @@
     "principal",
     "vanatoare"
    ],
-   "colectii": [
-    "oferte-de-craciun",
-    "paza-la-tara",
-    "produse-principale",
-    "vanatoare-si-fauna"
-   ],
+   "colectii": [],
    "disponibil": true,
    "variante": [
     {
@@ -181,11 +168,7 @@
     "principal",
     "sonar"
    ],
-   "colectii": [
-    "oferte-de-craciun",
-    "pescuit",
-    "produse-principale"
-   ],
+   "colectii": [],
    "disponibil": true,
    "variante": [
     {
@@ -218,12 +201,7 @@
     "principal",
     "sonar"
    ],
-   "colectii": [
-    "oferte-de-craciun",
-    "pescuit",
-    "produse-principale",
-    "frontpage"
-   ],
+   "colectii": [],
    "disponibil": true,
    "variante": [
     {
