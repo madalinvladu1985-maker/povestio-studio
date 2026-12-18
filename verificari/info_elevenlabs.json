@@ -1,0 +1,26 @@
+{
+ "data": "2026-12-18T13:48:33.138582Z",
+ "cheie_sfarsit": "…dd3b",
+ "lungime_cheie": 51,
+ "user": {
+  "user_id": null,
+  "first_name": null,
+  "is_new_user": null,
+  "eroare": 401,
+  "mesaj": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission user_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"5fdbb9d6835effa389f8a25d4ff4f3a1\"}}"
+ },
+ "abonament": {
+  "tier": null,
+  "status": null,
+  "character_count": null,
+  "character_limit": null,
+  "next_character_count_reset_unix": null,
+  "billing_period": null,
+  "eroare": 401,
+  "mesaj": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission user_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"9dbaf672dcd09bbe244e73084a95947f\"}}"
+ },
+ "voci_in_cont": {
+  "eroare": 401,
+  "mesaj": "{\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission voices_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"7add378306b86a742f24cbb58ac9134b\"}}"
+ }
+}
