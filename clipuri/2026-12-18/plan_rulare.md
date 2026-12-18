@@ -43,3 +43,9 @@
 - Metricool: nimic programat 18–20.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Sloturile de azi 17:06 (Atent Ales) și 17:20 (ATOMKIT) sunt pierdute: `AA_…_ParulCuAspiratorul` și `AK_…_IST02_TeslaFaraFir` se mută pe sloturile de seară din 19.12 (Atent Ales 17:14, ATOMKIT 17:25) când revin creditele (ID și `programare` schimbate atunci, ca să nu pornească o randare care cade).
 - Fără notificare (situație neschimbată față de 10:13). La 20:13: raportul de seară (fără cheia nouă, nimic programat pe 19.12) + concluzia testului _TT.
+
+## Rularea de 20:13 (18.12) — tot blocat (ElevenLabs 0 credite); raportul de seară trimis
+- STOP.txt: nu există. Test ElevenLabs (18.12 20:14): `quota_exceeded`, 0 din 90 000 (aceeași cheie …dd3b). `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 18–20.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Sloturile 19.12: Atent Ales 08:11 / 17:14, ATOMKIT 08:28 / 17:25. Cele 4 clipuri scrise (din 18.12) se mută acolo când revin creditele (ID + `programare` schimbate atunci). Nu s-au scris clipuri noi (ar fi blocate la fel).
+- Rularea de 00:13: testul de credite întâi; dacă e ok, mută cele 4 clipuri pe 19.12, push, randare, verificare, programare.
