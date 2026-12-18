@@ -25,3 +25,15 @@
 - Metricool: nimic programat 18–20.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Sloturile de azi 08:12 (ATOMKIT) și 08:22 (Atent Ales) sunt pierdute: `AK_…_IST01_UsbDinPrima` și `AA_…_PrizaDeOSutaDeAni` se mută pe sloturile de dimineață din 19.12 (ATOMKIT 08:28, Atent Ales 08:11) când revin creditele (ID și `programare` schimbate atunci).
 - Rularea de 10:13: testul de credite întâi; dacă e ok, randare pentru 17:06 / 17:20 azi. Apoi analiza testului TikTok scurt (_TT, 11–17.12).
+
+## Rularea de 10:13 (18.12) — tot blocat (ElevenLabs 0 credite); analiza făcută, Mădălin anunțat
+- STOP.txt: nu există. Test ElevenLabs (18.12 10:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch), cum cere documentul; va cădea la fel până se schimbă cheia.
+- Metricool: nimic programat 18–20.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Azi nu s-a publicat nimic pe niciun brand (08:12/08:22 pierdute). 17:06 / 17:20: ultima șansă e rularea de 15:13 (randare ~10–15 min + programare).
+- Metrici înregistrate (20 de măsurători, TikTok + Facebook, postările 15–17.12): `performanta/metrici/2026-12-18.json`.
+- **Concluzia testului TikTok scurt (_TT, 11–16.12):**
+  - ATOMKIT: _TT 11–14.12 (12 clipuri, 15–19 s) mediana ~684 viz. vs bază 07–10.12 (12 clipuri, 24–31 s) ~676. Timp mediu 3 s vs ~2 s. _TT 15–16.12 au scăzut la 240–253 (tot _TT, deci nu lungimea e cauza).
+  - Atent Ales: _TT (16 clipuri) mediana ~73 vs bază ~73,5; timpul mediu nu e raportat de Metricool.
+  - Vizionări complete ~0 la ambele. → Clipul scurt e privit cu ~1 s mai mult, dar nu aduce vizualizări în plus. Propunere: renunțăm la versiunea separată _TT (o singură randare pe slot = mai puține credite); formatul nou „istoria” are oricum ≤ 25 s. Raportat lui Mădălin în notificarea de seară.
+- Facebook 17.12: priza 08:16 = 0 viz., placa 17:35 = 2 viz. la 16–26 h (la 15–16.12 cadourile de seară aveau 200+) → probabil date nereîmprospătate; reverifică la 10:13 mâine.
+- Notificare trimisă la 10:13 (azi nu s-a publicat nimic; fără cheia nouă se pierd și 17:06/17:20). La 15:13: fără notificare dacă situația e neschimbată; la 20:13: raportul de seară cu concluzia _TT.
