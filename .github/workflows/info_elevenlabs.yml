@@ -1,0 +1,40 @@
+name: Povestio - info cont ElevenLabs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.error, datetime
+          from pathlib import Path
+          k = os.environ["ELEVENLABS_API_KEY"]; rez = {"data": datetime.datetime.utcnow().isoformat() + "Z", "cheie_sfarsit": "…" + k[-4:], "lungime_cheie": len(k)}
+          def get(p):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request("https://api.elevenlabs.io" + p, headers={"xi-api-key": k}), timeout=30); return json.load(r)
+              except urllib.error.HTTPError as e: return {"eroare": e.code, "mesaj": e.read().decode()[:400]}
+          u = get("/v1/user"); s = get("/v1/user/subscription")
+          rez["user"] = {x: u.get(x) for x in ("user_id", "first_name", "is_new_user", "eroare", "mesaj")} if isinstance(u, dict) else u
+          rez["abonament"] = {x: s.get(x) for x in ("tier", "status", "character_count", "character_limit", "next_character_count_reset_unix", "billing_period", "eroare", "mesaj")}
+          v = get("/v1/voices?show_legacy=false")
+          rez["voci_in_cont"] = [x["name"] for x in v.get("voices", [])][:60] if "voices" in v else v
+          print(json.dumps(rez, ensure_ascii=False, indent=1))
+          Path("verificari/info_elevenlabs.json").write_text(json.dumps(rez, ensure_ascii=False, indent=1))
+          PY
+      - run: |
+          git config user.name "Povestio Bot"
+          git config user.email "povestio-bot@users.noreply.github.com"
+          git add verificari/info_elevenlabs.json
+          git diff --cached --quiet || git commit -m "Povestio: info cont ElevenLabs"
+          git pull --rebase --autostash
+          git push
