@@ -19,3 +19,9 @@
 - Nu s-au scris clipuri noi pentru 19.12: cele 4 de mai sus așteaptă vocea, iar cele care pierd ora se mută pe sloturile din 19.12 (Atent Ales 08:11 / 17:14, ATOMKIT 08:28 / 17:25), cu ID și `programare` schimbate.
 - Rularea de 05:13: ultima șansă pentru 08:12 / 08:22 azi. Întâi testul de credite; dacă e ok, dispatch `istoria.yml`, cadre + comparatie.json, programare.
 - De făcut pe 18.12: la 10:13 analiza testului TikTok scurt (_TT, 11–17.12), cu raportul către Mădălin în notificarea de seară.
+
+## Rularea de 05:13 (18.12) — blocat doar de ElevenLabs
+- STOP.txt: nu există. Test ElevenLabs (18.12 05:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` nu a fost repornit (ar fi căzut la fel).
+- Metricool: nimic programat 18–20.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Sloturile de azi 08:12 (ATOMKIT) și 08:22 (Atent Ales) sunt pierdute: `AK_…_IST01_UsbDinPrima` și `AA_…_PrizaDeOSutaDeAni` se mută pe sloturile de dimineață din 19.12 (ATOMKIT 08:28, Atent Ales 08:11) când revin creditele (ID și `programare` schimbate atunci).
+- Rularea de 10:13: testul de credite întâi; dacă e ok, randare pentru 17:06 / 17:20 azi. Apoi analiza testului TikTok scurt (_TT, 11–17.12).
