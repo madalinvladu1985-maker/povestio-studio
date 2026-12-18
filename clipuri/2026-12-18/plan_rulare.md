@@ -37,3 +37,9 @@
   - Vizionări complete ~0 la ambele. → Clipul scurt e privit cu ~1 s mai mult, dar nu aduce vizualizări în plus. Propunere: renunțăm la versiunea separată _TT (o singură randare pe slot = mai puține credite); formatul nou „istoria” are oricum ≤ 25 s. Raportat lui Mădălin în notificarea de seară.
 - Facebook 17.12: priza 08:16 = 0 viz., placa 17:35 = 2 viz. la 16–26 h (la 15–16.12 cadourile de seară aveau 200+) → probabil date nereîmprospătate; reverifică la 10:13 mâine.
 - Notificare trimisă la 10:13 (azi nu s-a publicat nimic; fără cheia nouă se pierd și 17:06/17:20). La 15:13: fără notificare dacă situația e neschimbată; la 20:13: raportul de seară cu concluzia _TT.
+
+## Rularea de 15:13 (18.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (18.12 15:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 18–20.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Sloturile de azi 17:06 (Atent Ales) și 17:20 (ATOMKIT) sunt pierdute: `AA_…_ParulCuAspiratorul` și `AK_…_IST02_TeslaFaraFir` se mută pe sloturile de seară din 19.12 (Atent Ales 17:14, ATOMKIT 17:25) când revin creditele (ID și `programare` schimbate atunci, ca să nu pornească o randare care cade).
+- Fără notificare (situație neschimbată față de 10:13). La 20:13: raportul de seară (fără cheia nouă, nimic programat pe 19.12) + concluzia testului _TT.
