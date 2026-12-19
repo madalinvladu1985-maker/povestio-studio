@@ -28,3 +28,10 @@ Sloturi 19.12: Atent Ales 08:11 / 17:14, ATOMKIT 08:28 / 17:25. Clipurile scrise
 - Metricool: nimic programat 19–21.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Sloturile de seară 19.12 (Atent Ales 17:14, ATOMKIT 17:25) sunt pierdute. Toate cele 4 clipuri scrise (din 18.12) se mută pe 20.12: dimineața Atent Ales 08:20 / ATOMKIT 08:00, seara Atent Ales 17:10 / ATOMKIT 17:28 (ID + `programare` schimbate când revin creditele).
 - Fără notificare (situație neschimbată față de 10:13). La 20:13: raportul de seară (nimic programat pe 20.12 fără cheia nouă).
+
+## Rularea de 20:13 (19.12) — tot blocat (ElevenLabs 0 credite); raportul de seară trimis
+- STOP.txt: nu există. Test ElevenLabs (19.12 20:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 19–21.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Pe 20.12 nu e nimic programat. Orele corecte din `ore_zilnice` pentru 20.12: Atent Ales 08:20 / 17:02, ATOMKIT 08:00 / 17:12 (seara diferă de cele notate la 15:13 → se folosesc acestea când se mută clipurile).
+- Nu s-au scris clipuri noi (ar fi blocate la fel). Notificare de seară trimisă.
+- Rularea de 00:13 (20.12): testul de credite întâi; dacă e ok, mută cele 4 clipuri pe 20.12 la orele de mai sus, push, randare, verificare, programare (ATOMKIT 08:00 e strâns: dacă nu e gata la 05:13, se mută pe seară/21.12).
