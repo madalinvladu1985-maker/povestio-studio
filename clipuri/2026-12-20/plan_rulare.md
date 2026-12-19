@@ -1,0 +1,9 @@
+# Plan rulare 20.12 — testul „istoria lucrurilor” (blocat de ElevenLabs)
+Orele 20.12 (din `ore_zilnice`): Atent Ales 08:20 / 17:02, ATOMKIT 08:00 / 17:12. Orele 21.12: Atent Ales 08:02 / 17:28, ATOMKIT 08:30 / 17:07.
+Cele 4 clipuri scrise pe 18.12 (`clipuri/2026-12-18/plan_rulare.md`) se mută la primul slot liber când revin creditele (ID + `programare` schimbate atunci).
+
+## Rularea de 00:13 (20.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (20.12 00:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 20–21.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Nu s-au scris clipuri noi (ar fi blocate la fel). Fără notificare (situație neschimbată; raportul de seară a plecat la 20:13 pe 19.12).
+- Rularea de 05:13: testul de credite întâi; dacă e ok, clipurile de dimineață 20.12 (Atent Ales 08:20; ATOMKIT 08:00 doar dacă încape, altfel seara/21.12), apoi serile 17:02 / 17:12.
