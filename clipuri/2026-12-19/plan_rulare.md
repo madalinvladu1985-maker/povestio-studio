@@ -13,3 +13,12 @@ Sloturi 19.12: Atent Ales 08:11 / 17:14, ATOMKIT 08:28 / 17:25. Clipurile scrise
 - Sloturile de dimineață 19.12 (Atent Ales 08:11, ATOMKIT 08:28) sunt pierdute (randare ~10–15 min + programare nu mai încap sigur fără credite). Clipurile de dimineață se mută pe 20.12 (Atent Ales 08:20, ATOMKIT 08:00); cele de seară rămân țintite pe 19.12 17:14 / 17:25 — ultima șansă sigură e rularea de 15:13.
 - Fără notificare (situație neschimbată; raportul de seară a plecat la 20:13 pe 18.12).
 - Rularea de 10:13: testul de credite întâi; apoi metricile (24 h / 72 h) și `studio.py analiza` (azi nu s-a publicat nimic nou).
+
+## Rularea de 10:13 (19.12) — tot blocat (ElevenLabs 0 credite); metrici + analiza făcute
+- STOP.txt: nu există. Test ElevenLabs (19.12 10:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 19–21.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Metrici (12 măsurători, TikTok + Facebook Reels, postările 16–17.12 la 40–74 h): `performanta/metrici/2026-12-19.json`. `studio.py analiza`: 0/6 clipuri mature peste ținta de 5 000.
+  - Facebook: cadourile de seară Atent Ales 201 (16.12) și 6 (17.12, la 40 h); prizele de dimineață 0–3. ATOMKIT FB: seara 111, dimineața 5 → pe Facebook slotul de seară aduce aproape toate vizualizările, pe ambele branduri.
+  - TikTok: Atent Ales 80–92 / clip; ATOMKIT 254–257 / clip (în scădere față de ~680 la 11–14.12).
+- Notificare trimisă (a doua zi pierdută dimineața; 15:13 e ultima șansă pentru serile de azi, 17:14 / 17:25).
+- Rularea de 15:13: testul de credite întâi; dacă e ok, cele 2 clipuri de seară (Atent Ales 17:14, ATOMKIT 17:25) → randare, verificare, programare.
