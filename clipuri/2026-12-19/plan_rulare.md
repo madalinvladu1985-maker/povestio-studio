@@ -22,3 +22,9 @@ Sloturi 19.12: Atent Ales 08:11 / 17:14, ATOMKIT 08:28 / 17:25. Clipurile scrise
   - TikTok: Atent Ales 80–92 / clip; ATOMKIT 254–257 / clip (în scădere față de ~680 la 11–14.12).
 - Notificare trimisă (a doua zi pierdută dimineața; 15:13 e ultima șansă pentru serile de azi, 17:14 / 17:25).
 - Rularea de 15:13: testul de credite întâi; dacă e ok, cele 2 clipuri de seară (Atent Ales 17:14, ATOMKIT 17:25) → randare, verificare, programare.
+
+## Rularea de 15:13 (19.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (19.12 15:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 19–21.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Sloturile de seară 19.12 (Atent Ales 17:14, ATOMKIT 17:25) sunt pierdute. Toate cele 4 clipuri scrise (din 18.12) se mută pe 20.12: dimineața Atent Ales 08:20 / ATOMKIT 08:00, seara Atent Ales 17:10 / ATOMKIT 17:28 (ID + `programare` schimbate când revin creditele).
+- Fără notificare (situație neschimbată față de 10:13). La 20:13: raportul de seară (nimic programat pe 20.12 fără cheia nouă).
