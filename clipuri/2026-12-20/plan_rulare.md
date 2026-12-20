@@ -7,3 +7,9 @@ Cele 4 clipuri scrise pe 18.12 (`clipuri/2026-12-18/plan_rulare.md`) se mută la
 - Metricool: nimic programat 20–21.12 pe niciun brand. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Nu s-au scris clipuri noi (ar fi blocate la fel). Fără notificare (situație neschimbată; raportul de seară a plecat la 20:13 pe 19.12).
 - Rularea de 05:13: testul de credite întâi; dacă e ok, clipurile de dimineață 20.12 (Atent Ales 08:20; ATOMKIT 08:00 doar dacă încape, altfel seara/21.12), apoi serile 17:02 / 17:12.
+
+## Rularea de 05:13 (20.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (20.12 05:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 20–21.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Slotul de dimineață 20.12 (AA 08:20, AK 08:00) se pierde; nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
+- Rularea de 10:13: testul de credite întâi; dacă e ok, serile 20.12 (AA 17:02, AK 17:12) cu clipurile gata scrise din 18.12, apoi 21.12. Plus metricile/analiza de la 10:13.
