@@ -20,3 +20,9 @@ Cele 4 clipuri scrise pe 18.12 (`clipuri/2026-12-18/plan_rulare.md`) se mută la
 - Metrici (12 măsurători, aceleași postări 16–17.12, acum la 64–97 h): `performanta/metrici/2026-12-20.json`. Practic neschimbate față de 19.12: FB cadou 16.12 = 201, ATOMKIT FB seara 118; TikTok AA 80–92, ATOMKIT 256–260. `studio.py analiza`: 0/6 peste ținta de 5 000.
 - Nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
 - Rularea de 15:13: testul de credite întâi; dacă e ok, serile 20.12 (AA 17:02, AK 17:12) cu clipurile din 18.12, apoi 21.12 (AA 08:02 / 17:28, AK 08:30 / 17:07).
+
+## Rularea de 15:13 (20.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (20.12 15:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 20–21.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Serile 20.12 (AA 17:02, AK 17:12) se pierd; nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
+- Rularea de 20:13: testul de credite întâi; dacă e ok, 21.12 (AA 08:02 / 17:28, AK 08:30 / 17:07) cu clipurile gata scrise din 18.12; apoi raportul de seară către Mădălin (blocajul ElevenLabs, reînnoirea pe 29.12, colecția „Cadouri de Crăciun”).
