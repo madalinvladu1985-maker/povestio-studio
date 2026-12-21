@@ -27,3 +27,9 @@ Cele 4 clipuri scrise pe 18.12 se mută la primul slot liber când revin credite
 - Metricool: nimic programat 21–22.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Serile 21.12 (AA 17:28, AK 17:07) nu mai pot fi produse la timp. Nu s-au scris clipuri noi. Fără notificare (raportul vine la 20:13).
 - Rularea de 20:13: testul de credite întâi; dacă e ok, clipurile din 18.12 pe 22.12 (AK 08:00, AA 08:12, apoi AA 17:00, AK 17:22); raportul de seară către Mădălin (credite, linkul colecției „Cadouri de Crăciun”).
+
+## Rularea de 20:13 (21.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (21.12 20:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 21–22.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Nu s-au scris clipuri noi. Notificare de seară trimisă lui Mădălin (blocajul, cele 4 clipuri gata scrise, resetarea pe 29.12, colecția „Cadouri de Crăciun”).
+- Rularea de 00:13 (22.12): testul de credite întâi; dacă e ok, clipurile din 18.12 pe 22.12 (AK 08:00, AA 08:12, apoi AA 17:00, AK 17:22).
