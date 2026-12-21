@@ -21,3 +21,9 @@ Cele 4 clipuri scrise pe 18.12 se mută la primul slot liber când revin credite
 - Luni: referința de hook-uri/stiluri NU s-a schimbat — nicio postare în formatul „istoria lucrurilor” n-a fost publicată, deci nu există date noi.
 - Slotul de dimineață 21.12 s-a pierdut. Nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
 - Rularea de 15:13: testul de credite întâi; dacă e ok, serile 21.12 (AK 17:07, AA 17:28) cu clipurile din 18.12, apoi 22.12 (AA 08:12 / 17:00, AK 08:00 / 17:22).
+
+## Rularea de 15:13 (21.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (21.12 15:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 21–22.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Serile 21.12 (AA 17:28, AK 17:07) nu mai pot fi produse la timp. Nu s-au scris clipuri noi. Fără notificare (raportul vine la 20:13).
+- Rularea de 20:13: testul de credite întâi; dacă e ok, clipurile din 18.12 pe 22.12 (AK 08:00, AA 08:12, apoi AA 17:00, AK 17:22); raportul de seară către Mădălin (credite, linkul colecției „Cadouri de Crăciun”).
