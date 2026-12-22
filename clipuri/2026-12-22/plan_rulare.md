@@ -26,3 +26,10 @@ Cele 4 clipuri scrise pe 18.12 se mută la primul slot liber când revin credite
 - Metricool: nimic programat 22–23.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Seara 22.12 (AA 17:00, AK 17:22) se pierde dacă creditele nu revin în ~1 h. Nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
 - Rularea de 20:13: testul de credite întâi; dacă e ok, clipurile din 18.12 pe 23.12 (AA 08:01 / 17:28, AK 08:20 / 17:10); notificarea de seară cu situația creditelor (reînnoire 29.12 → reamintire 28.12) și linkul colecției „Cadouri de Crăciun”.
+
+## Rularea de 20:13 (22.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (22.12 20:14): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 22–23.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook). Fără erori de publicare (nimic publicat din 17.12).
+- Colecția „Cadouri de Crăciun”: tot nu apare în catalog.
+- Nu s-au scris clipuri noi. Notificare de seară trimisă lui Mădălin (blocajul, a 5-a zi din testul 18–24.12 pierdută, resetarea pe 29.12).
+- Rularea de 00:13 (23.12): testul de credite întâi; dacă e ok, clipurile din 18.12 pe 23.12 (AA 08:01 / 17:28, AK 08:20 / 17:10).
