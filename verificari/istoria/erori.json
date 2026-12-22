@@ -1,9 +1,9 @@
 {
- "data": "2026-12-22T18:16:10+00:00",
+ "data": "2026-12-22T22:14:42+00:00",
  "erori": [
-  "AA_20261218_0822_PrizaDeOSutaDeAni: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 368 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"df5a0c5d0b736df87847a84a02ed503b\"}}\n",
-  "AA_20261218_1706_ParulCuAspiratorul: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 358 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"8386d8e9384f5ac409e8e2ef4b741575\"}}\n",
-  "AK_20261218_0812_IST01_UsbDinPrima: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 375 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"a75c4f4bcc25ab3c6073b8dc6d437182\"}}\n",
-  "AK_20261218_1720_IST02_TeslaFaraFir: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 359 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7b909940915a94a8965182c3ff050ce8\"}}\n"
+  "AA_20261218_0822_PrizaDeOSutaDeAni: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 368 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7129c29f320849c6c945f1f1b70e5bd6\"}}\n",
+  "AA_20261218_1706_ParulCuAspiratorul: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 358 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"f29035e933711d1d04287a3fc37d48de\"}}\n",
+  "AK_20261218_0812_IST01_UsbDinPrima: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 375 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"ac401dc15ca7782de0ade74d8ac5bf60\"}}\n",
+  "AK_20261218_1720_IST02_TeslaFaraFir: ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 359 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"8b058e2c9b4868c7644283c0ea22990b\"}}\n"
  ]
 }
