@@ -20,3 +20,9 @@ Cele 4 clipuri scrise pe 18.12 se mută la primul slot liber când revin credite
 - Metrici: nicio postare nouă din 17.12 → nimic nou în ferestrele de 24 h / 72 h. `studio.py analiza`: neschimbat (0/6 peste ținta 5 000; Facebook mediana 201).
 - Dimineața 23.12 s-a pierdut. Nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
 - Rularea de 15:13: testul de credite întâi; dacă e ok, serile 23.12 (AK 17:10 / AA 17:28) cu clipurile din 18.12, apoi 24.12 (AA 08:10 / 17:22, AK 08:28 / 17:03).
+
+## Rularea de 15:13 (23.12) — tot blocat (ElevenLabs 0 credite)
+- STOP.txt: nu există. Test ElevenLabs (23.12 13:14 UTC): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 23–25.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Serile 23.12 (AK 17:10 / AA 17:28) nu mai pot fi produse la timp fără voce. Nu s-au scris clipuri noi. Fără notificare (situație neschimbată; raportul vine la 20:13).
+- Rularea de 20:13: testul de credite întâi; dacă e ok, 24.12 (AA 08:10 / 17:22, AK 08:28 / 17:03) cu clipurile din 18.12; raportul de seară către Mădălin (inclusiv: testul se încheie pe 24.12, reamintirea reînnoirii ElevenLabs pe 28.12, linkul colecției „Cadouri de Crăciun”).
