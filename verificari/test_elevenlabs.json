@@ -1,7 +1,7 @@
 {
- "data": "2026-12-24T03:14:06.354335Z",
+ "data": "2026-12-24T08:14:20.670117Z",
  "caractere": 60,
  "ok": false,
  "status": 401,
- "mesaj": "{\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 60 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"afba3ded3c10c57e36cc7c597ec64563\"}}"
+ "mesaj": "{\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 60 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"fc94d45f0d3f68e41181059cad6cd9f3\"}}"
 }
