@@ -26,3 +26,10 @@ Cele 4 clipuri scrise pe 18.12 se mută la primul slot liber când revin credite
 - Metricool: nimic programat 24–26.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
 - Serile 24.12 (AK 17:03 / AA 17:22) nu mai pot fi produse la timp. Nu s-au scris clipuri noi. Fără notificare (raportul vine la 20:13).
 - Rularea de 20:13: testul de credite întâi; dacă e ok, 25.12 (AA 08:05 / 17:03, AK 08:17 / 17:27) cu clipurile din 18.12. Raportul final al testului „istoria lucrurilor” (18–24.12, practic nepublicat din lipsa creditelor), întrebarea dacă rămâne, linkul colecției „Cadouri de Crăciun”, reînnoirea ElevenLabs pe 29.12.
+
+## Rularea de 20:13 (24.12) — tot blocat (ElevenLabs 0 credite); raportul de seară trimis
+- STOP.txt: nu există. Test ElevenLabs (24.12 18:14 UTC): `quota_exceeded`, 0 din 90 000. `istoria.yml` pornit manual (dispatch).
+- Metricool: nimic programat 24–26.12 pe Atent Ales și ATOMKIT. ATOMKIT: rețele neschimbate (tiktok, facebook).
+- Nu s-au scris clipuri noi. Testul „istoria lucrurilor” (18–24.12) s-a încheiat fără nicio postare publicată (0 credite toată săptămâna) → nu există rezultate de raportat; i s-a cerut lui Mădălin decizia: continuăm testul după reîncărcare sau revenim la formatul vechi.
+- Notificare trimisă: blocaj, final de test fără date, reînnoirea ElevenLabs pe 29.12 (reamintire pe 28.12).
+- Rularea de 00:13 (25.12): testul de credite întâi; dacă e ok, 25.12 (AA 08:05 / 17:03, AK 08:17 / 17:27) cu clipurile din 18.12 (mută `programare` și ID-ul).
