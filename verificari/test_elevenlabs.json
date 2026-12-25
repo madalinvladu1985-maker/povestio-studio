@@ -1,7 +1,6 @@
 {
- "data": "2026-12-25T13:14:26.236545Z",
+ "data": "2026-12-25T18:14:15.573537Z",
  "caractere": 60,
- "ok": false,
- "status": 401,
- "mesaj": "{\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your quota of 90000. You have 0 credits remaining, while 60 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"7b03380044282147ad7d936b73a088b4\"}}"
+ "ok": true,
+ "status": 200
 }
