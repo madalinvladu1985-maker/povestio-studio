@@ -1,0 +1,291 @@
+{
+ "id": "AA_20261227_1701_ValulMarcel",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261227",
+ "personaj": "uscator",
+ "voce_nume": "Andreea",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "titlu_scurt": "Bucle cu cleștele pe flacără",
+ "programare": {
+  "data": "2026-12-27",
+  "ora": "17:01"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Străbunica se ondula cu un clește *încins pe flacără!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "PE FLACĂRĂ?!",
+     "la": "flacără",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "flacără"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Paris. Coaforul *Marcel.*",
+   "imagini": [
+    {
+     "f": "img_par_paris1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.5,
+      0.8
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PARIS, 1872",
+     "la": null,
+     "px": 130
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Îl încinge și… *direct pe păr!*",
+   "imagini": [
+    {
+     "f": "img_par_fum1",
+     "cam": [
+      0.5,
+      0.45,
+      0.95
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "FSSS!",
+     "la": "direct",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "direct"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Valurile Marcel. *Anii douăzeci le adoră!*",
+   "imagini": [
+    {
+     "f": "img_par_anii202",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.42,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ANII '20",
+     "la": null,
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "adoră"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și azi? Patru aparate. *Niciun loc!*",
+   "imagini": [
+    {
+     "f": "img_par_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.55,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PATRU?!",
+     "la": "Patru"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Niciun"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Asta face tot: drept, bucle, creponat, *valuri retro!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_PL_1",
+     "box": [
+      0.0,
+      0.0,
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "4 STILURI",
+     "eticheta": "rosu",
+     "la": "tot"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Douăsprezece trepte, *pe ecran!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_PL_7",
+     "box": [
+      0.3,
+      0.72,
+      1.0,
+      0.98
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "120–230 °C",
+     "eticheta": "negru",
+     "la": "Douăsprezece"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Vine în cutie. *Gata de dăruit!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_PL_0",
+     "box": [
+      0.02,
+      0.4,
+      0.99,
+      0.99
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CADOU!",
+     "la": "cutie",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cutie"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege placa 4 în 1 pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_PL_0",
+   "box": [
+    0.02,
+    0.4,
+    0.99,
+    0.99
+   ],
+   "sus": "Alege placa 4 în 1",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Tu ai fi încercat cleștele pe flacără? 🔥\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #valuriretro #atentales"
+  },
+  "instagram": {
+   "text": "Acum 150 de ani, la Paris, un coafor pe nume Marcel încingea cleștele pe flacără și făcea valuri în păr 🔥\nÎn anii '20, „valurile Marcel” erau peste tot.\nAzi le faci cu un singur aparat: placa și ondulatorul 4 în 1 trece de la păr drept la bucle, creponat și valuri retro, cu 12 trepte de temperatură între 120 și 230 °C. Vine în cutia originală, potrivită pentru cadou 🎁\nAlege placa 4 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #valuriretro #atentales"
+  },
+  "facebook": {
+   "text": "Știi de unde vin valurile retro? 🔥\nDe la Marcel Grateau, coafor din Paris, care în 1872 lucra cu clești încălziți pe flacăra de gaz. În anii '20, coafura lui era la modă.\nPentru cine are patru aparate pe raft: placa și ondulatorul 4 în 1 face îndreptare, ondulare, creponare și valuri retro, cu afișaj LED și 12 trepte de temperatură. Livrată în cutia originală, e o idee bună de cadou 🎁\nAlege placa 4 în 1 pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261227_1701_ValulMarcel\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #valuriretro #atentales"
+  },
+  "threads": {
+   "text": "Străbunicele noastre se ondulau cu cleștele încins pe flacără. Voi cu ce vă faceți buclele? 🔥\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Bucle cu cleștele pe FLACĂRĂ? Povestea valurilor Marcel",
+   "descriere": "În 1872, la Paris, coaforul Marcel Grateau făcea valuri cu clești încălziți pe flacără; în anii '20, „valurile Marcel” erau la modă. Azi: placa și ondulatorul 4 în 1, cu îndreptare, ondulare, creponare și valuri retro, 12 trepte între 120 și 230 °C, afișaj LED, în cutia originală. Alege placa 4 în 1 pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261227_1701_ValulMarcel\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Placă și ondulator 4 în 1: drept, bucle, creponat și valuri retro, 12 trepte de temperatură, în cutia originală. Alege placa 4 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261227_1701_ValulMarcel"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "fapte_din_fisa": [
+   "4 stiluri: îndreptare, ondulare, creponare, valuri retro",
+   "12 trepte, 120–230 °C",
+   "afișaj LED",
+   "livrat în cutia originală"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Marcelling (Marcel Grateau, anii 1870; populare în anii '20)",
+  "hji.co.uk/hairdressing-icons-marcel-grateau (1872, Paris, clești încălziți pe arzătoare cu gaz)"
+ ]
+}

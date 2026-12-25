@@ -1,0 +1,327 @@
+{
+ "id": "AA_20261227_0820_EterulDinCablu",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261227",
+ "personaj": "priza",
+ "voce_nume": "Liviu Mihai",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "titlu_scurt": "Cablul cu nume de fantomă",
+ "programare": {
+  "data": "2026-12-27",
+  "ora": "08:20"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Cablul de internet are nume de *ceva care nu există!*",
+   "fond": "rosu",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "NU EXISTĂ?!",
+     "la": "există",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "există"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Habar n-ai!*",
+   "fond": "galben",
+   "marime": [
+    1.1,
+    1.36
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Fizicienii căutau *eterul.* N-au găsit *nimic!*",
+   "imagini": [
+    {
+     "f": "img_eth_fizicieni2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.82
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ETERUL",
+     "la": "eterul",
+     "px": 170
+    },
+    {
+     "t": "NIMIC!",
+     "la": "nimic"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "nimic"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{1973.|Șaptezeci și trei.} Bob Metcalfe botează rețeaua *Ethernet!*",
+   "imagini": [
+    {
+     "f": "img_eth_parc1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.85
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1973",
+     "la": null,
+     "px": 210
+    },
+    {
+     "t": "ETHER-NET",
+     "eticheta": "rosu",
+     "la": "Ethernet",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Ethernet"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "De la eter! *Uită-te!*",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "FANTOMA!",
+     "la": "Uită-te"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? *Sub birou,* după cablu!",
+   "imagini": [
+    {
+     "f": "img_eth_azi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SERIOS?!",
+     "la": "Sub"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Sub"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apeși. *Iese din masă!*",
+   "imagini": [
+    {
+     "f": "poza_HD_3",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.55,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "Iese"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Două prize. {USB.|U-se-be.} Rețea. *HDMI!*",
+   "imagini": [
+    {
+     "f": "poza_HD_1",
+     "cam": [
+      0.55,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.6,
+      0.5,
+      0.48
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 PRIZE",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "USB-A + USB-C",
+     "eticheta": "teal",
+     "la": "U-se-be"
+    },
+    {
+     "t": "LAN + HDMI",
+     "eticheta": "negru",
+     "la": "Rețea"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Gata? *Dispare!*",
+   "imagini": [
+    {
+     "f": "poza_HD_2",
+     "cam": [
+      0.5,
+      0.65,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.72,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PUF!",
+     "la": "Dispare"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Dispare"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu rețea pe {AtentAles.ro|Atent Ales punct ro}.",
+   "f": "poza_HD_1",
+   "box": [
+    0.15,
+    0.25,
+    0.99,
+    0.78
+   ],
+   "sus": "Alege priza cu rețea",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Știai de unde vine numele „Ethernet”? 👻\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #ethernet #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Fiecare cablu de rețea poartă numele unui lucru care nu există 👻\nÎn secolul al XIX-lea, fizicienii credeau că lumina călătorește printr-un „eter”. Nu l-au găsit. În 1973, Bob Metcalfe a botezat după el rețeaua pe care o folosești și azi: Ethernet.\nCapitolul de azi stă în masă: priza pop-up ATOMKIT cu 2 prize Schuko, USB-A, USB-C, port LAN și HDMI. Când ai terminat, dispare complet în blat.\nAlege priza cu rețea pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #ethernet #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: Ethernet vine de la un lucru inventat de fizicieni, care nu există? 👻\nAdevărat. „Eterul” era mediul prin care se credea că se propagă lumina. Bob Metcalfe, la Xerox PARC, a numit așa rețeaua lui, în 1973.\nPentru masa de ședințe sau biroul de acasă: priza pop-up ATOMKIT cu 2 prize, USB-A, USB-C, rețea și HDMI, care dispare în blat când nu o folosești.\nTu știai de unde vine numele?\nAlege priza cu rețea pe AtentAles.ro: https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261227_0820_EterulDinCablu\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #ethernet #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Cablul vostru de internet are numele unui lucru care nu există: eterul. Mai știți vreun nume de-ăsta ciudat? 👻\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "De ce se numește Ethernet? Cablul cu nume de fantomă",
+   "descriere": "Fizicienii secolului al XIX-lea credeau că lumina se propagă prin „eter”. În 1973, la Xerox PARC, Bob Metcalfe a botezat după el rețeaua Ethernet. Varianta pentru birou: priză pop-up ATOMKIT cu 2 prize Schuko, USB-A, USB-C, LAN și HDMI, care dispare în blat. Alege priza cu rețea pe AtentAles.ro: https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261227_0820_EterulDinCablu\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la eterul fizicienilor la priza din masă cu 2 prize Schuko, USB-A, USB-C, LAN și HDMI. Alege priza cu rețea pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261227_0820_EterulDinCablu"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "fapte_din_fisa": [
+   "2 prize Schuko 16 A",
+   "USB-A și USB-C",
+   "port LAN",
+   "port HDMI",
+   "dispare complet în blat"
+  ]
+ },
+ "surse_istorice": [
+  "spectrum.ieee.org/ethernet-ieee-milestone (memo Metcalfe, Xerox PARC, 1973; „captive ether”)",
+  "resources.telegeography.com (luminiferous ether, 22.05.1973)"
+ ]
+}
