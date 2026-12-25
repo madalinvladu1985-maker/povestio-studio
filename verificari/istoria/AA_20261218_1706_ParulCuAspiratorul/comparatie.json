@@ -1,0 +1,29 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.951,
+ "diferente": [
+  [
+   "aspiratorul",
+   "aspiradorul"
+  ],
+  [
+   "furtunul",
+   "furtucunul"
+  ],
+  [
+   "wati",
+   "oati"
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "punct",
+   0.27
+  ],
+  [
+   "ro.",
+   0.25
+  ]
+ ],
+ "transcriere": "Stai! Femeile își uscau părul cu aspiradorul. Nu râde. Pe bune. Anii 20. O revistă te învăța cum să pui furtucunul. Uscătoarele aveau vreo 100 de oați. Și azi, uscătorul într-o mână, peria în cealaltă. Circ. Asta usucă și coafează deodată. Se rotește singură. Are patru accesorii. Și vine în cutie de cadou. Alege peria rotativă pe atent ales punct ro."
+}

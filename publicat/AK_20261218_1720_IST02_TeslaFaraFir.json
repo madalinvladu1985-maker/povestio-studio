@@ -1,0 +1,54 @@
+{
+  "id": "AK_20261218_1720_IST02_TeslaFaraFir",
+  "v": 1,
+  "format": "istoria",
+  "spec": "istoria/AK_20261218_1720_IST02_TeslaFaraFir.json",
+  "programare": {
+    "data": "2026-12-18",
+    "ora": "17:20"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Câte cabluri ai acum pe birou? ⚡\nConținut realizat cu ajutorul AI.\n#tesla #istorie #stiaica #incarcarewireless #atomkit"
+    },
+    "instagram": {
+      "text": "1891, New York: Nikola Tesla ține în mâini două tuburi de sticlă și ele se aprind, fără niciun fir legat de ele ⚡\nAzi pui telefonul compatibil pe priză și se încarcă. În același loc ai și 2 porturi USB-A, și o priză Schuko, montate direct în mobilă.\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#tesla #istorie #stiaica #incarcarewireless #atomkit"
+    },
+    "facebook": {
+      "text": "Ce s-a întâmplat în 1891 la New York, în fața unei săli întregi? ⚡\nNikola Tesla a ținut câte un tub de sticlă în fiecare mână, între două plăci legate la curent. Tuburile s-au aprins fără fir.\nPriza ATOMKIT din clip încarcă wireless telefoanele compatibile și mai are 2 USB-A și o priză Schuko.\nDescoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_1720_IST02_TeslaFaraFir\nConținut realizat cu ajutorul AI.\n#tesla #istorie #stiaica #incarcarewireless #atomkit"
+    },
+    "threads": {
+      "text": "Tesla aprindea lumini fără fir în 1891. Voi câte cabluri aveți acum pe birou? ⚡\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Tesla aprindea lumina FĂRĂ FIR în 1891",
+      "descriere": "În mai 1891, la Columbia, Nikola Tesla a ținut în mâini două tuburi care s-au aprins fără să fie legate la vreun fir. Priza încorporabilă ATOMKIT din clip are încărcare wireless pentru telefoane compatibile, 2 USB-A și o priză Schuko. Descoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_1720_IST02_TeslaFaraFir\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "De la demonstrația lui Tesla din 1891 la încărcarea wireless din birou. Descoperă gama ATOMKIT pe atentales.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_1720_IST02_TeslaFaraFir"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+    "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+    "fapte_din_fisa": [
+      "încărcare wireless pentru telefoane compatibile",
+      "2 × USB-A",
+      "1 × Schuko",
+      "montaj încastrat în mobilier"
+    ]
+  },
+  "voce": [
+    "elevenlabs",
+    "Cristi Romana"
+  ],
+  "status": "gata_de_programat",
+  "durata_s": 20.42,
+  "tempo": 1,
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-18/AK_20261218_1720_IST02_TeslaFaraFir.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-18/AK_20261218_1720_IST02_TeslaFaraFir.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-18/AK_20261218_1720_IST02_TeslaFaraFir.srt",
+  "actualizat": "2026-12-25T18:19:50+00:00"
+}

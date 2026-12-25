@@ -1,0 +1,53 @@
+{
+  "id": "AK_20261218_0812_IST01_UsbDinPrima",
+  "v": 1,
+  "format": "istoria",
+  "spec": "istoria/AK_20261218_0812_IST01_UsbDinPrima.json",
+  "programare": {
+    "data": "2026-12-18",
+    "ora": "08:12"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Din câte încercări îți intră USB-ul? 😤\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #usb #prizaincorporabila #atomkit"
+    },
+    "instagram": {
+      "text": "Îl pui: nu intră. Îl întorci: nu intră. Îl mai întorci o dată: intră 😤\nInginerul care a condus echipa USB a explicat de ce: un conector bun pe ambele părți cerea de două ori mai multe fire și costa dublu.\nÎn priza ATOMKIT din clip ai 2 porturi USB-A, un USB-C (intră pe orice parte) și 3 prize, sub un capac.\nDescoperă gama ATOMKIT pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #usb #prizaincorporabila #atomkit"
+    },
+    "facebook": {
+      "text": "De câte ori întorci mufa USB până intră? 😤\nNu e vina ta. Ajay Bhatt, omul care a condus echipa USB la Intel, a spus că varianta cu două fețe ar fi costat dublu.\nPriza de blat ATOMKIT din clip are 2 USB-A, un USB-C care intră pe orice parte și 3 prize sub capac.\nDescoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_0812_IST01_UsbDinPrima\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #usb #prizaincorporabila #atomkit"
+    },
+    "threads": {
+      "text": "De câte ori întoarceți mufa USB până intră? Noi: de trei ori, mereu. 😤\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "De ce nu intră USB-ul din prima? Răspunsul inginerului",
+      "descriere": "Ajay Bhatt, care a condus echipa USB la Intel, a explicat de ce mufa nu e reversibilă: ar fi avut nevoie de două ori mai multe fire și ar fi costat dublu. Priza de blat ATOMKIT din clip are 2 USB-A, 1 USB-C și 3 prize sub un capac. Descoperă gama ATOMKIT pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_0812_IST01_UsbDinPrima\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "De ce USB-ul nu intră din prima și ce porturi ai într-o priză de blat: 2 USB-A, 1 USB-C și 3 prize. Descoperă gama ATOMKIT pe atentales.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261218_0812_IST01_UsbDinPrima"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+    "fapte_din_fisa": [
+      "3 prize",
+      "2 × USB-A, 1 × USB-C",
+      "capac de protecție"
+    ]
+  },
+  "voce": [
+    "elevenlabs",
+    "Bogdan Gamaleț"
+  ],
+  "status": "gata_de_programat",
+  "durata_s": 20.7,
+  "tempo": 1,
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-18/AK_20261218_0812_IST01_UsbDinPrima.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-18/AK_20261218_0812_IST01_UsbDinPrima.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-18/AK_20261218_0812_IST01_UsbDinPrima.srt",
+  "actualizat": "2026-12-25T18:18:56+00:00"
+}
