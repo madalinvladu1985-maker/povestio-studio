@@ -1,248 +1,192 @@
 {
- "id": "ist_20261218",
+ "id": "ist_20261227",
  "voci": {},
  "imagini": {
-  "usb_imprimanta1": {
+  "eth_fizicieni1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1990s living room, a furious woman in a colorful sweater on a corded telephone points at a huge beige computer and a big printer that spits crumpled paper everywhere",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1880s physics laboratory, two bearded Victorian scientists in frock coats search the empty air with giant magnifying glasses and butterfly nets, confused faces, brass instruments on the table",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 21,
+    "seed": 41,
     "output_format": "jpeg"
    }
   },
-  "usb_imprimanta2": {
+  "eth_fizicieni2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1990s living room, a furious woman in a colorful sweater on a corded telephone points at a huge beige computer and a big printer that spits crumpled paper everywhere",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1880s physics laboratory, two bearded Victorian scientists in frock coats search the empty air with giant magnifying glasses and butterfly nets, confused faces, brass instruments on the table",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 22,
+    "seed": 42,
     "output_format": "jpeg"
    }
   },
-  "usb_ingineri1": {
+  "eth_parc1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1990s electronics lab, two shocked engineers in white shirts and ties with big glasses look at a giant mountain of tangled wires and gold coins on the table",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1970s computer lab, a young engineer with big mustache and wide collar shirt proudly holds up a thick yellow coaxial cable connecting several boxy beige computers, colleagues amazed",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 21,
+    "seed": 41,
     "output_format": "jpeg"
    }
   },
-  "usb_ingineri2": {
+  "eth_parc2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1990s electronics lab, two shocked engineers in white shirts and ties with big glasses look at a giant mountain of tangled wires and gold coins on the table",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1970s computer lab, a young engineer with big mustache and wide collar shirt proudly holds up a thick yellow coaxial cable connecting several boxy beige computers, colleagues amazed",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 22,
+    "seed": 42,
     "output_format": "jpeg"
    }
   },
-  "usb_azi1": {
+  "eth_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. night bedroom, a sleepy angry man in pajamas sits on the bed trying again and again to push a cable into a small charger, sweating, gritted teeth",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern living room, a frustrated man crawls on the floor under a desk tangled in many cables, holding a network cable that does not reach the laptop, sweating",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 21,
+    "seed": 41,
     "output_format": "jpeg"
    }
   },
-  "usb_azi2": {
+  "eth_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. night bedroom, a sleepy angry man in pajamas sits on the bed trying again and again to push a cable into a small charger, sweating, gritted teeth",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern living room, a frustrated man crawls on the floor under a desk tangled in many cables, holding a network cable that does not reach the laptop, sweating",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 22,
+    "seed": 42,
     "output_format": "jpeg"
    }
   },
-  "par_aspirator1": {
+  "par_paris1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s living room, a woman with short bob hair in a vintage dress holds the hose of an old canister vacuum cleaner that blows strong air at her own head, hair flying wildly, terrified wide eyes",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1870s Paris hair salon, a hairdresser with a curled mustache heats long metal curling tongs over a small blue gas flame, a lady in a Victorian dress watches nervously in the mirror",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 21,
+    "seed": 41,
     "output_format": "jpeg"
    }
   },
-  "par_aspirator2": {
+  "par_paris2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s living room, a woman with short bob hair in a vintage dress holds the hose of an old canister vacuum cleaner that blows strong air at her own head, hair flying wildly, terrified wide eyes",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1870s Paris hair salon, a hairdresser with a curled mustache heats long metal curling tongs over a small blue gas flame, a lady in a Victorian dress watches nervously in the mirror",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 22,
+    "seed": 42,
     "output_format": "jpeg"
    }
   },
-  "par_revista1": {
+  "par_fum1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s parlor, a woman with bob hair reads an open magazine with blank pages, jaw dropped, eyes popping out in disbelief",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1870s Paris hair salon, smoke rising from hot metal tongs held near a shocked lady's hair, the mustached hairdresser grins nervously, comic panic",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 21,
+    "seed": 41,
     "output_format": "jpeg"
    }
   },
-  "par_revista2": {
+  "par_fum2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s parlor, a woman with bob hair reads an open magazine with blank pages, jaw dropped, eyes popping out in disbelief",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1870s Paris hair salon, smoke rising from hot metal tongs held near a shocked lady's hair, the mustached hairdresser grins nervously, comic panic",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 22,
+    "seed": 42,
+    "output_format": "jpeg"
+   }
+  },
+  "par_anii201": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s jazz party, elegant women with short glossy finger-wave bob hairstyles dance happily, art deco background, pearls",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "seed": 41,
+    "output_format": "jpeg"
+   }
+  },
+  "par_anii202": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1920s jazz party, elegant women with short glossy finger-wave bob hairstyles dance happily, art deco background, pearls",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "seed": 42,
     "output_format": "jpeg"
    }
   },
   "par_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern bathroom, a stressed young woman holds a hair dryer in one hand and a round hair brush in the other hand, brush tangled in her messy hair, frustrated funny face",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern bathroom counter cluttered with four different hair styling tools and tangled cables, a young woman with messy hair looks overwhelmed, hands on her head",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 21,
+    "seed": 41,
     "output_format": "jpeg"
    }
   },
   "par_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern bathroom, a stressed young woman holds a hair dryer in one hand and a round hair brush in the other hand, brush tangled in her messy hair, frustrated funny face",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern bathroom counter cluttered with four different hair styling tools and tangled cables, a young woman with messy hair looks overwhelmed, hands on her head",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 22,
-    "output_format": "jpeg"
-   }
-  },
-  "tesla_tuburi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1890s theater stage, dark blue background, a tall thin inventor with a moustache in a black tailcoat triumphantly holds one glowing bright glass tube in each hand, no wires, light rays around",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "seed": 21,
-    "output_format": "jpeg"
-   }
-  },
-  "tesla_tuburi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1890s theater stage, dark blue background, a tall thin inventor with a moustache in a black tailcoat triumphantly holds one glowing bright glass tube in each hand, no wires, light rays around",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "seed": 22,
-    "output_format": "jpeg"
-   }
-  },
-  "tesla_public1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1890s theater audience, men with top hats and moustaches and ladies with feathered hats, all with jaws dropped and eyes popping out, lit by a bright glow",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "seed": 21,
-    "output_format": "jpeg"
-   }
-  },
-  "tesla_public2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1890s theater audience, men with top hats and moustaches and ladies with feathered hats, all with jaws dropped and eyes popping out, lit by a bright glow",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "seed": 22,
-    "output_format": "jpeg"
-   }
-  },
-  "tesla_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern home office, a man in a t-shirt is completely wrapped in tangled white charging cables, holding a phone, desperate funny face",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "seed": 21,
-    "output_format": "jpeg"
-   }
-  },
-  "tesla_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern home office, a man in a t-shirt is completely wrapped in tangled white charging cables, holding a phone, desperate funny face",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "seed": 22,
+    "seed": 42,
     "output_format": "jpeg"
    }
   }
  },
  "poze": {
-  "W1_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-1-alb.webp?v=1797354039",
-  "W1_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-2-birou.webp?v=1797354039",
-  "W1_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-3-ce-gasesti.webp?v=1797354039",
-  "W1_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-4-trei-dispozitive.webp?v=1797354039",
-  "W1_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-5-noptiera.webp?v=1797354039",
-  "W1_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-6-montaj-pasi.webp?v=1797354039",
-  "W1_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-7-bucatarie.webp?v=1797354039",
-  "W1_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-8-beneficii.webp?v=1797354039",
-  "CAPAC3_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
-  "CAPAC3_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-vedere-frontala.webp?v=1796572460",
-  "CAPAC3_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-insula-bucatarie.webp?v=1796572459",
-  "CAPAC3_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-birou-incarcare-telefon.webp?v=1796572460",
-  "CAPAC3_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-capac-prize-usb.webp?v=1796572460",
-  "CAPAC3_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-dimensiuni-decupaj-270x70.webp?v=1796572459",
-  "CAPAC3_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-continut-pachet.webp?v=1796572459",
-  "CAPAC3_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-inchisa-pe-birou.webp?v=1796573749",
-  "PERIE_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
-  "PERIE_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-2.webp?v=1794145959",
-  "PERIE_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-3.webp?v=1794145959",
-  "PERIE_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-4.webp?v=1794145959",
-  "PERIE_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-5.webp?v=1794145959",
-  "PERIE_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-6.webp?v=1794145959",
-  "PERIE_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-7.webp?v=1794145959",
-  "PERIE_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-8.webp?v=1794145959"
+  "HD_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "HD_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-hdmi-lan-vedere-frontala.webp?v=1796575726",
+  "HD_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-masa-sedinte.webp?v=1796575726",
+  "HD_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-acasa.webp?v=1796575726",
+  "HD_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726",
+  "HD_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766",
+  "HD_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-dimensiuni-montaj.webp?v=1796575766",
+  "HD_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-continut-pachet.webp?v=1796575766",
+  "PL_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "PL_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-2.webp?v=1794145870",
+  "PL_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-3.webp?v=1794145870",
+  "PL_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-4.webp?v=1794145870",
+  "PL_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-5.webp?v=1794145870",
+  "PL_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-6.webp?v=1794145870",
+  "PL_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-7.webp?v=1794145870",
+  "PL_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-8.webp?v=1794145869"
  }
 }
