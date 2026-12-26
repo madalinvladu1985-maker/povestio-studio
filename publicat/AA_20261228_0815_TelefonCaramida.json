@@ -1,0 +1,55 @@
+{
+  "id": "AA_20261228_0815_TelefonCaramida",
+  "v": 1,
+  "format": "istoria",
+  "spec": "istoria/AA_20261228_0815_TelefonCaramida.json",
+  "programare": {
+    "data": "2026-12-28",
+    "ora": "08:15"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Ce telefon ai avut primul? 📱\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atentales"
+    },
+    "instagram": {
+      "text": "Primul telefon mobil vândut în magazin cântărea cam 800 de grame și i se spunea „cărămida” 📱\nVorbeai cu el o jumătate de oră, apoi îl încărcai… zece ore.\nAzi telefonul compatibil stă pe blat și se încarcă wireless. Priza ATOMKIT încorporată în blat are și 2 prize Schuko, un port USB-C și 2 USB-A, iar capacul glisant le acoperă când nu le folosești.\nAlege priza cu wireless pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atentales"
+    },
+    "facebook": {
+      "text": "Ghicitoare: cât se încărca primul telefon mobil din magazine? 📱\n1 oră? 3 ore? 10 ore?\nRăspunsul e 10 ore, pentru 30 de minute de vorbit. Îi spuneau „cărămida”: avea cam 800 de grame.\nPe birou sau pe blatul din bucătărie, priza ATOMKIT încorporată are încărcare wireless Qi pentru telefoanele compatibile, 2 prize Schuko, USB-C și 2 USB-A, cu capac glisant.\nCe telefon ai avut primul?\nAlege priza cu wireless pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_0815_TelefonCaramida\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atentales"
+    },
+    "threads": {
+      "text": "Primul telefon mobil se încărca 10 ore ca să vorbești o jumătate de oră. Voi cât stați azi după priză? 📱\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Primul telefon mobil: 800 de grame și 10 ore la încărcat",
+      "descriere": "DynaTAC 8000X, „cărămida” anilor '80: cam 790 de grame, 30 de minute de vorbit, aproximativ 10 ore de încărcare. Azi: priza ATOMKIT încorporată în blat, cu încărcare wireless Qi pentru telefoane compatibile, 2 prize Schuko, USB-C și 2 USB-A, capac glisant. Alege priza cu wireless pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_0815_TelefonCaramida\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "De la telefonul-cărămidă la încărcarea wireless din blat: priza ATOMKIT cu 2 prize Schuko, USB-C, 2 USB-A și capac glisant. Alege priza cu wireless pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_0815_TelefonCaramida"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+    "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+    "fapte_din_fisa": [
+      "2 prize Schuko, 2400 W total",
+      "1 USB-C și 2 USB-A",
+      "încărcare wireless Qi pentru telefoane compatibile",
+      "capac glisant",
+      "cablu 1,8 m"
+    ]
+  },
+  "voce": [
+    "elevenlabs",
+    "Cristi Romana"
+  ],
+  "status": "gata_de_programat",
+  "durata_s": 17.94,
+  "tempo": 1,
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-28/AA_20261228_0815_TelefonCaramida.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-28/AA_20261228_0815_TelefonCaramida.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-28/AA_20261228_0815_TelefonCaramida.srt",
+  "actualizat": "2026-12-26T08:23:36+00:00"
+}
