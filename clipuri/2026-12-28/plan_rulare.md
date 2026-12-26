@@ -31,3 +31,10 @@ Orele 28.12 (`ore_zilnice`): AA 08:15 / 17:16, AK 08:03 / 17:05.
 | ATOMKIT 8595258 | 08:03 | AK_20261228_0803_IST05_NumeChinezesc | priză încastrabilă ATOMKIT wireless Qi, 2 Schuko + 2 USB-A + USB-C, albă (poze 3, 5, 0; CTA 1) | Liviu Mihai | „Încărcarea wireless are nume chinezesc!” (Qi = „ci”) | randat v1, neprogramat |
 | ATOMKIT 8595258 | 17:05 | AK_20261228_1705_IST06_PrajitorulPeOParte | priză în blat ATOMKIT 3 prize + USB-A/USB-C 18 W, capac (poze 2, 1, 7; CTA 0) | Daniel Mihai | „Primul prăjitor de pâine prăjea doar o parte!” | randat v1, neprogramat |
 - Povești folosite până acum: Schuko 1926, USB nereversibil, uscatul cu aspiratorul, Tesla 1891, Ethernet/eterul, valurile Marcel, fierul în dulie/Hubbell, simbolul 1+0, telefonul-cărămidă, părul călcat 1964, Qi = „ci”, prăjitorul pe o parte. Nu le repeta.
+
+## Rularea de 20:13 (26.12) — ATOMKIT 28.12 PROGRAMAT
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok). Wikipedia blocată la WebFetch și acum; poveștile confirmate din alte surse citite:
+  - Qi: anker.com (blog Qi: „'Qi' is a Chinese word that simply means 'energy flow' and is pronounced as 'chee.'”, „Developed by the Wireless Power Consortium”), smarthomegeeks.co.uk/what-is/qi-wireless-charging („the Chinese word for "energy flow"”), promate.net/blogs/blog/qi-wireless-charging, en.wikipedia.org/wiki/Wireless_Power_Consortium (pronunție „chee”).
+  - Prăjitorul: worldatlas.com/history/who-invented-the-toaster.html (D-12 „could only toast one side … required manual flipping”; Strite „Minnesota mechanic”), en.wikipedia.org/wiki/Charles_Strite (pâine arsă la cantina fabricii; brevet 1921), thedailymeal.com/1542571/toaster-history-explained.
+- Programat v1 pe 8595258: 08:03 IST05 → 487115610 (TikTok), 487115650 (Facebook); 17:05 IST06 → 487115679 (TikTok), 487115711 (Facebook).
+- 27.12 și 28.12 complete pe ambele branduri. Următoarea rulare (00:13, 27.12): 29.12 Atent Ales (`python -m povestio.ore_zilnice 2026-12-29`), povești noi. Soldul real ElevenLabs necunoscut (`sold_elevenlabs.py` → 401); resetare 29.12 → reamintire în notificarea de 28.12 20:13.
