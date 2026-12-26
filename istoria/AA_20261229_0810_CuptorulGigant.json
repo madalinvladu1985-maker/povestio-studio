@@ -1,0 +1,301 @@
+{
+ "id": "AA_20261229_0810_CuptorulGigant",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261229",
+ "personaj": "priza",
+ "voce_nume": "Bogdan Gamaleț",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "titlu_scurt": "Cuptorul cât un frigider",
+ "programare": {
+  "data": "2026-12-29",
+  "ora": "08:10"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul cuptor cu microunde era *cât un frigider!*",
+   "fond": "rosu",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "CÂT UN FRIGIDER?!",
+     "la": "frigider",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "frigider"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{În 1947:|În patruzeci și șapte:} *Trei sute patruzeci de kilograme!*",
+   "imagini": [
+    {
+     "f": "img_mw_gigant2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "340 KG",
+     "la": "Trei",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "kilograme"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și costa *cinci mii de dolari!*",
+   "imagini": [
+    {
+     "f": "img_mw_carat2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.45,
+      0.82
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "5.000 $",
+     "eticheta": "rosu",
+     "la": "cinci",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "dolari"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Nu era pentru casă!*",
+   "fond": "galben",
+   "marime": [
+    1.1,
+    1.36
+   ],
+   "rot": 5,
+   "titluri": [
+    {
+     "t": "NU ÎN CASĂ!",
+     "la": "casă"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? *Prelungitor pe blat!*",
+   "imagini": [
+    {
+     "f": "img_mw_azi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SERIOS?!",
+     "la": "Prelungitor"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Prelungitor"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Asta intră *direct în blat!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_R_1",
+     "box": [
+      0.0,
+      0.25,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎN BLAT",
+     "eticheta": "teal",
+     "la": "direct"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "O priză, două {USB-A|u-se-be A}, *și wireless!*",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_R_3",
+     "box": [
+      0.0,
+      0.22,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 SCHUKO + 2 USB-A",
+     "eticheta": "negru",
+     "la": "priză"
+    },
+    {
+     "t": "WIRELESS",
+     "eticheta": "rosu",
+     "la": "wireless"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "wireless"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Telefonul compatibil? *Îl pui și gata!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_R_4",
+     "box": [
+      0.0,
+      0.22,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PÂNĂ LA 3 DISPOZITIVE",
+     "la": "pui",
+     "px": 95,
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "gata"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu încărcare wireless pe {AtentAles.ro|Atent Ales punct ro}.",
+   "f": "poza_R_1",
+   "box": [
+    0.0,
+    0.25,
+    1.0,
+    0.95
+   ],
+   "sus": "Alege priza cu încărcare wireless",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ghicește cât cântărea primul cuptor cu microunde 🤔\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #bucatarie #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Primul cuptor cu microunde, Radarange, a apărut în 1947: cam cât un frigider de înalt, 340 de kilograme și 5.000 de dolari 😳 Nu era pentru casă, primul model de bucătărie de acasă a venit abia în 1955.\nAzi problema din bucătărie e alta: prelungitorul de pe blat. Priza ATOMKIT încorporabilă se montează în blat sau în mobilier și are o priză Schuko, 2 porturi USB-A și încărcare wireless pentru telefoanele compatibile.\nAlege priza cu încărcare wireless pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #bucatarie #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Ghicitoare: cât cântărea primul cuptor cu microunde? 🤔\n30 kg? 100 kg? 340 kg?\nRăspunsul: 340 de kilograme. Radarange, 1947, cam cât un frigider, 5.000 de dolari.\nPe blatul de azi încape altceva: priza ATOMKIT încorporabilă, cu o priză Schuko, 2 porturi USB-A și încărcare wireless până la 15 W pentru telefoanele compatibile. Până la 3 dispozitive la încărcat deodată, fără prelungitor pe blat.\nVoi unde țineți prelungitorul în bucătărie?\nAlege priza cu încărcare wireless pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261229_0810_CuptorulGigant\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #bucatarie #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Primul cuptor cu microunde cântărea 340 de kilograme. Al vostru ce aparat din bucătărie are cea mai ciudată poveste? 🤔\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul cuptor cu microunde: 340 kg și cât un frigider",
+   "descriere": "Radarange, 1947: cam 1,7 metri înălțime, 340 de kilograme, 5.000 de dolari. Azi: priza ATOMKIT încorporabilă în blat sau mobilier, cu o priză Schuko, 2 porturi USB-A și încărcare wireless până la 15 W pentru telefoane compatibile. Alege priza cu încărcare wireless pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261229_0810_CuptorulGigant\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la cuptorul de 340 de kilograme la priza din blat: priza ATOMKIT cu o priză Schuko, 2 USB-A și încărcare wireless. Alege priza cu încărcare wireless pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261229_0810_CuptorulGigant"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "fapte_din_fisa": [
+   "1 priză Schuko 16 A",
+   "2 porturi USB-A 5 V / 2,1 A",
+   "încărcare wireless până la 15 W pentru telefoane compatibile",
+   "până la 3 dispozitive la încărcat deodată, plus un aparat în priză",
+   "montaj în birou, noptieră sau blat de bucătărie, placă neagră mată 195 × 60 mm"
+  ]
+ },
+ "surse_istorice": [
+  "history.com/articles/microwave-oven-invention („Standing nearly six feet tall and weighing 750 pounds … cost around $5,000”; Radarange, 1947; primul model de casă: Tappan, 1955)",
+  "livescience.com/57405-who-invented-microwave-oven.html („5.5 feet (1.7 meters) tall, weighed 750 lbs. (340 kilograms) and cost $5,000”)",
+  "aps.org/apsnews/2015/10/first-patent-for-microwave („nearly six feet tall and more than 750 pounds, and cost $5000”)"
+ ]
+}

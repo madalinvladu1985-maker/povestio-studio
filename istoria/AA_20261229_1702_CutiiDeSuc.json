@@ -1,0 +1,295 @@
+{
+ "id": "AA_20261229_1702_CutiiDeSuc",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261229",
+ "personaj": "uscator",
+ "voce_nume": "Gabriela",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "titlu_scurt": "Bigudiuri din cutii de suc",
+ "programare": {
+  "data": "2026-12-29",
+  "ora": "17:02"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Bunicile își făceau părul *cu cutii de suc!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "CUTII DE SUC?!",
+     "la": "cutii",
+     "px": 140
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cutii"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Anii șaizeci. Cutii goale, *pe post de bigudiuri!*",
+   "imagini": [
+    {
+     "f": "img_can_bigudiuri2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ANII '60",
+     "la": "Anii",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "bigudiuri"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pentru volum. Unele *dormeau cu ele!*",
+   "imagini": [
+    {
+     "f": "img_can_bigudiuri1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.48,
+      0.38,
+      0.82
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "TOATĂ NOAPTEA?!",
+     "la": "dormeau",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "dormeau"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Pe bune! *Cutii de suc!*",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "PE BUNE!",
+     "la": "Pe"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Uscător, perie, ondulator. *Trei aparate!*",
+   "imagini": [
+    {
+     "f": "img_can_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "TREI?!",
+     "la": "Trei"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Trei"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Ăsta le face pe toate. *Șapte în unu!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_S_0",
+     "box": [
+      0.02,
+      0.05,
+      0.98,
+      0.98
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "7 ÎN 1",
+     "eticheta": "rosu",
+     "la": "Șapte",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Usucă, îndreaptă, *face bucle!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_S_2",
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1400 W",
+     "eticheta": "negru",
+     "la": "Usucă"
+    },
+    {
+     "t": "BUCLE CU AER",
+     "eticheta": "rosu",
+     "la": "bucle",
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine *într-o cutie de cadou!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_S_1",
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "GATA DE OFERIT!",
+     "la": "cutie",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cadou"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege stylerul șapte în unu pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_S_0",
+   "box": [
+    0.02,
+    0.05,
+    0.98,
+    0.98
+   ],
+   "sus": "Alege stylerul 7 în 1",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Tu ai fi dormit cu cutii de suc în păr? 🥫\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "instagram": {
+   "text": "În anii '60, fetele își rulau părul pe cutii goale de suc concentrat, pe post de bigudiuri uriașe, pentru volum 🥫 Unele dormeau așa toată noaptea.\nAzi e un singur aparat: stylerul 7 în 1 usucă, netezește, îndreaptă, dă volum și face bucle cu cele 2 capete de ondulare automată, stânga și dreapta. Motor de 1400 W, 3 viteze și 3 temperaturi. Vine într-un ambalaj elegant, gata de oferit 🎁\nAlege stylerul 7 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: în anii '60, fetele își făceau părul cu cutii de suc? 🥫\nAdevărat. Cutiile goale de suc concentrat erau bigudiuri „jumbo” pentru volum, iar unele fete dormeau cu ele.\nVarianta de azi: stylerul și uscătorul 7 în 1, cu 2 capete de ondulare automată, perie rotundă pentru volum, perie 2 în 1, 2 difuzoare și duză de netezire. Motor de 1400 W, ambalaj potrivit pentru cadou.\nTu ai fi dormit cu cutii în păr?\nAlege stylerul 7 în 1 pe AtentAles.ro: https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261229_1702_CutiiDeSuc\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "threads": {
+   "text": "În anii '60, bigudiurile erau cutii goale de suc. Mamele voastre ce trucuri foloseau? 🥫\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Bigudiuri din CUTII DE SUC? Trucul anilor '60",
+   "descriere": "În anii '60, fetele își rulau părul pe cutii goale de suc concentrat, pentru volum, și uneori dormeau cu ele. Azi: stylerul și uscătorul 7 în 1, cu motor de 1400 W, 2 capete de ondulare automată (stânga și dreapta), perie rotundă, perie 2 în 1, 2 difuzoare și duză de netezire, în ambalaj de cadou. Alege stylerul 7 în 1 pe AtentAles.ro: https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261229_1702_CutiiDeSuc\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Styler și uscător 7 în 1: uscare, îndreptare, volum și bucle cu aer, motor de 1400 W, ambalaj elegant. Alege stylerul 7 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261229_1702_CutiiDeSuc"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "url": "https://atentales.ro/products/styler-si-uscator-de-par-7-in-1-perie-cu-aer-cald",
+  "fapte_din_fisa": [
+   "7 funcții: uscare, netezire, îndreptare, volum, ondulare, definirea buclelor",
+   "motor 1400 W, aer 20 m/s, 3 viteze, 3 temperaturi",
+   "2 capete de ondulare automată (stânga și dreapta), efect Coandă",
+   "perie 2 în 1, perie rotundă, 2 difuzoare, duză de netezire",
+   "ambalaj elegant, potrivit pentru cadou"
+  ]
+ },
+ "surse_istorice": [
+  "mentalfloss.com/article/92787/8-vintage-hairstyling-products-your-grandmother-probably-swore („rinsed-out cans of frozen orange juice concentrate … as makeshift jumbo hair rollers”; „women often had to sleep with their hair rolled thusly”)",
+  "historiola.substack.com/p/the-history-of-orange-juice-can-curlers (Olathe News, iulie 1965: „roll your hair in empty frozen juice cans”; scopul era volumul)"
+ ]
+}
