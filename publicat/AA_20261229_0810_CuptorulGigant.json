@@ -1,6 +1,6 @@
 {
   "id": "AA_20261229_0810_CuptorulGigant",
-  "v": 1,
+  "v": 2,
   "format": "istoria",
   "spec": "istoria/AA_20261229_0810_CuptorulGigant.json",
   "programare": {
@@ -46,10 +46,10 @@
     "Bogdan Gamaleț"
   ],
   "status": "gata_de_programat",
-  "durata_s": 18.77,
+  "durata_s": 18.84,
   "tempo": 1,
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-29/AA_20261229_0810_CuptorulGigant.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-29/AA_20261229_0810_CuptorulGigant.jpg",
   "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-29/AA_20261229_0810_CuptorulGigant.srt",
-  "actualizat": "2026-12-26T22:22:40+00:00"
+  "actualizat": "2026-12-26T22:27:27+00:00"
 }
