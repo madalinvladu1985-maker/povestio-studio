@@ -9,11 +9,11 @@ def f(n, a, b=None, **k): return dict(f=n, cam=a, **({"cam2": b} if b else {}), 
 def T(t, la=None, **k): return dict(t=t, la=la, **k)
 def E(t, c, la=None, **k): return dict(t=t, eticheta=c, la=la, **k)
 BOOM = lambda la=None: dict(e="boom", la=la)
-def spec(id, dir, pers, voce, sc, handle, scurt, fapte, surse, ig, fb, th, yt, pin, tik, tags, cta, atom=False):
+def spec(id, dir, pers, voce, sc, handle, scurt, fapte, surse, ig, fb, th, yt, pin, tik, tags, cta, atom=False, v=1):
     u = f"https://atentales.ro/products/{handle}"; L = lambda r: f"{u}?utm_source={r}&utm_medium=short&utm_campaign=povestio&utm_content={id}"; d = id.split("_")
     pl = {"tiktok": {"text": f"{tik}\n{AI}\n{tags}"}, "instagram": {"text": f"{ig}\n{cta}\n{AI}\n{tags}"}, "facebook": {"text": f"{fb}\n{cta[:-1]}: {L('facebook')}\n{AI}\n{tags}"},
           "threads": {"text": f"{th}\n{AI}"}, "youtube": {"titlu": yt[0], "descriere": f"{yt[1]} {cta[:-1]}: {L('youtube')}\n{AI}"}, "pinterest": {"text": f"{pin} {cta} {AI}", "link": L("pinterest")}, "first_comment": ""}
-    s = dict(id=id, v=1, dir=dir, personaj=pers, voce_nume=voce[0], voce_id=voce[1], titlu_scurt=scurt, programare=dict(data=f"{d[1][:4]}-{d[1][4:6]}-{d[1][6:]}", ora=f"{d[2][:2]}:{d[2][2:]}"),
+    s = dict(id=id, v=v, dir=dir, personaj=pers, voce_nume=voce[0], voce_id=voce[1], titlu_scurt=scurt, programare=dict(data=f"{d[1][:4]}-{d[1][4:6]}-{d[1][6:]}", ora=f"{d[2][:2]}:{d[2][2:]}"),
              campanie="atomkit_brand" if atom else "istoria", scene=sc, platforme=pl, produs=dict(handle=handle, url=u, fapte_din_fisa=fapte), surse_istorice=surse)
     (RAD / "istoria").mkdir(exist_ok=True); (RAD / "istoria" / f"{id}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
 D = "verificari/demo/ist_20261229"
@@ -25,7 +25,7 @@ BG = ("Bogdan Gamaleț", "NKQBjfoAhInP7Bjx6P7l"); GA = ("Gabriela", "kZXTQfulCLO
 
 # 1. Atent Ales 08:10 — priză: primul cuptor cu microunde, cât un frigider (Radarange, 1947)
 spec("AA_20261229_0810_CuptorulGigant", D, "priza", BG, [
- P("Primul cuptor cu microunde era *cât un frigider!*", fond="rosu", marime=[.84, 1.0], titluri=[T("CÂT UN FRIGIDER?!", "frigider", px=130)], efecte=[BOOM("frigider")]),
+ P("Primul cuptor cu {microunde|micro-unde} era *cât un frigider!*", fond="rosu", marime=[.84, 1.0], titluri=[T("CÂT UN FRIGIDER?!", "frigider", px=130)], efecte=[BOOM("frigider")]),
  I("{În 1947:|În patruzeci și șapte:} *Trei sute patruzeci de kilograme!*", f("img_mw_gigant2", [.5, .5, 1], [.45, .55, .8]), titluri=[T("340 KG", "Trei", px=200)], efecte=[BOOM("kilograme")]),
  I("Și costa *cinci mii de dolari!*", f("img_mw_carat2", [.5, .45, 1], [.55, .45, .82], gri=True), titluri=[E("5.000 $", "rosu", "cinci", px=170)], efecte=[BOOM("dolari")]),
  P("*Nu era pentru casă!*", fond="galben", marime=[1.1, 1.36], rot=5, titluri=[T("NU ÎN CASĂ!", "casă")], efecte=[BOOM()]),
@@ -40,7 +40,7 @@ spec("AA_20261229_0810_CuptorulGigant", D, "priza", BG, [
  "Ghicitoare: cât cântărea primul cuptor cu microunde? 🤔\n30 kg? 100 kg? 340 kg?\nRăspunsul: 340 de kilograme. Radarange, 1947, cam cât un frigider, 5.000 de dolari.\nPe blatul de azi încape altceva: priza ATOMKIT încorporabilă, cu o priză Schuko, 2 porturi USB-A și încărcare wireless până la 15 W pentru telefoanele compatibile. Până la 3 dispozitive la încărcat deodată, fără prelungitor pe blat.\nVoi unde țineți prelungitorul în bucătărie?",
  "Primul cuptor cu microunde cântărea 340 de kilograme. Al vostru ce aparat din bucătărie are cea mai ciudată poveste? 🤔",
  ("Primul cuptor cu microunde: 340 kg și cât un frigider", "Radarange, 1947: cam 1,7 metri înălțime, 340 de kilograme, 5.000 de dolari. Azi: priza ATOMKIT încorporabilă în blat sau mobilier, cu o priză Schuko, 2 porturi USB-A și încărcare wireless până la 15 W pentru telefoane compatibile."),
- "De la cuptorul de 340 de kilograme la priza din blat: priza ATOMKIT cu o priză Schuko, 2 USB-A și încărcare wireless.", "Ghicește cât cântărea primul cuptor cu microunde 🤔", "#stiaica #curiozitati #bucatarie #prizaincorporabila #atentales", "Alege priza cu încărcare wireless pe AtentAles.ro.")
+ "De la cuptorul de 340 de kilograme la priza din blat: priza ATOMKIT cu o priză Schuko, 2 USB-A și încărcare wireless.", "Ghicește cât cântărea primul cuptor cu microunde 🤔", "#stiaica #curiozitati #bucatarie #prizaincorporabila #atentales", "Alege priza cu încărcare wireless pe AtentAles.ro.", v=2)
 
 # 2. Atent Ales 17:02 — cadou: bigudiuri din cutii de suc, anii '60
 spec("AA_20261229_1702_CutiiDeSuc", D, "uscator", GA, [

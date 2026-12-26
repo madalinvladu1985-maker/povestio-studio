@@ -1,6 +1,6 @@
 {
  "id": "AA_20261229_0810_CuptorulGigant",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20261229",
  "personaj": "priza",
  "voce_nume": "Bogdan Gamaleț",
@@ -14,7 +14,7 @@
  "scene": [
   {
    "tip": "personaj",
-   "voce": "Primul cuptor cu microunde era *cât un frigider!*",
+   "voce": "Primul cuptor cu {microunde|micro-unde} era *cât un frigider!*",
    "fond": "rosu",
    "marime": [
     0.84,
