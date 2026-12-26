@@ -1,0 +1,25 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.966,
+ "diferente": [
+  [
+   "q i",
+   "qi"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "Qi.",
+   0.13
+  ],
+  [
+   "ci",
+   0.33
+  ]
+ ],
+ "transcriere": "Încărcarea wireless are nume chinezesc. Pe bune, se scrie QI. În chineză, energia care curge. Inginerii l-au ales pentru încărcarea fără fir. Și se citește Qi. Uită-te! Și tu? Cauți cablul prin toată casa. Priza asta stă în birou. Două prize, trei USB-uri. Pui telefonul, se încarcă. Alege priza cu wireless ci pe atentales.ro"
+}
