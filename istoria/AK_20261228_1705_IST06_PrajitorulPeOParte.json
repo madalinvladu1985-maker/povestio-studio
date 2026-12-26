@@ -1,0 +1,321 @@
+{
+ "id": "AK_20261228_1705_IST06_PrajitorulPeOParte",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261228b",
+ "personaj": "priza",
+ "voce_nume": "Daniel Mihai",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "titlu_scurt": "Prăjitorul pe o singură parte",
+ "programare": {
+  "data": "2026-12-28",
+  "ora": "17:05"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul prăjitor de pâine prăjea *doar o parte!*",
+   "fond": "albastru",
+   "marime": [
+    0.82,
+    0.98
+   ],
+   "titluri": [
+    {
+     "t": "O PARTE?!",
+     "la": "parte",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "parte"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Serios!*",
+   "fond": "rosu",
+   "marime": [
+    1,
+    1.2
+   ],
+   "rot": -5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Întorceai felia *cu mâna!*",
+   "imagini": [
+    {
+     "f": "img_toast_flip1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CU MÂNA!",
+     "la": "felia",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mâna"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Te luai cu vorba? *Cărbune!*",
+   "imagini": [
+    {
+     "f": "img_toast_burn1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.35,
+      0.8
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CĂRBUNE!",
+     "la": "Cărbune",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Cărbune"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Un mecanic s-a săturat. Uită-te: *sare singur!*",
+   "imagini": [
+    {
+     "f": "img_toast_strite1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.3,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "HOP!",
+     "la": "sare",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "sare"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Prăjitor, fierbător. *O priză!*",
+   "imagini": [
+    {
+     "f": "img_toast_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "UNA?!",
+     "la": "priză"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "priză"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Priza asta stă *în blat!*",
+   "imagini": [
+    {
+     "f": "poza_C_2",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "blat"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Trei prize. Plus {USB-A|u-se-be A} și {USB-C.|u-se-be C.}",
+   "imagini": [
+    {
+     "f": "poza_C_1",
+     "cam": [
+      0.5,
+      0.5,
+      0.58
+     ],
+     "cam2": [
+      0.62,
+      0.55,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "3 PRIZE",
+     "eticheta": "rosu",
+     "la": "Trei"
+    },
+    {
+     "t": "USB-A + USB-C 18 W",
+     "eticheta": "teal",
+     "la": "Plus"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Capacul jos. *Blat liber!*",
+   "imagini": [
+    {
+     "f": "poza_C_7",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.55,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "GATA!",
+     "la": "liber"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "liber"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza pentru toate aparatele pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_C_0",
+   "box": [
+    0.02,
+    0.15,
+    0.98,
+    0.9
+   ],
+   "sus": "Alege priza pentru toate aparatele",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Câte aparate ai pe blat și câte prize? 🍞\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Primul prăjitor electric de pâine vândut cu succes prăjea doar o parte a feliei 🍞\nStăteai lângă el și o întorceai cu mâna. Dacă te luai cu vorba, ieșea cărbune. Apoi un mecanic sătul de pâinea arsă a inventat prăjitorul care aruncă singur felia.\nAzi problema e alta: prăjitor, fierbător, cafetieră și o singură priză. Priza ATOMKIT din clip stă în blat: 3 prize, USB-A și USB-C cu încărcare rapidă de 18 W, sub un capac de protecție.\nAlege priza pentru toate aparatele pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: primele prăjitoare electrice prăjeau doar o parte a pâinii? 🍞\nAdevărat. Felia se întorcea cu mâna, iar prăjitorul care o aruncă singur a apărut abia mai târziu, inventat de un mecanic sătul de pâinea arsă.\nPriza ATOMKIT din clip se montează în blat și are 3 prize, USB-A și USB-C cu încărcare rapidă de 18 W, sub un capac de protecție.\nCâte aparate ții tu pe blat?\nAlege priza pentru toate aparatele pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261228_1705_IST06_PrajitorulPeOParte\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Primele prăjitoare de pâine prăjeau doar o parte. Felia o întorceai cu mâna. Voi câte aparate aveți pe blat și câte prize? 🍞\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul prăjitor de pâine prăjea DOAR O PARTE?",
+   "descriere": "Primele prăjitoare electrice prăjeau o singură față a feliei, iar pâinea se întorcea cu mâna. Prăjitorul care aruncă singur felia a venit mai târziu. Priza încorporabilă în blat ATOMKIT din clip are 3 prize, USB-A și USB-C cu încărcare rapidă de 18 W și capac de protecție. Alege priza pentru toate aparatele pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261228_1705_IST06_PrajitorulPeOParte\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Primul prăjitor prăjea doar o parte. Azi: priză în blat cu 3 prize, USB-A și USB-C 18 W, capac de protecție. Alege priza pentru toate aparatele pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261228_1705_IST06_PrajitorulPeOParte"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "fapte_din_fisa": [
+   "3 prize",
+   "2 × USB-A, 1 × USB-C, încărcare rapidă 18 W",
+   "capac de protecție",
+   "montaj încastrat în blat"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Toaster (General Electric D-12, primul prăjitor electric de succes comercial, prăjea o singură față; pâinea se întorcea manual; Charles Strite, prăjitorul pop-up cu temporizator, brevet 1921)",
+  "hagley.org/librarynews/history-making-toast; artsandculture.google.com (General Electric Model D-12 Electric Toaster)"
+ ]
+}

@@ -1,0 +1,325 @@
+{
+ "id": "AK_20261228_0803_IST05_NumeChinezesc",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261228b",
+ "personaj": "telefon",
+ "voce_nume": "Liviu Mihai",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "titlu_scurt": "Wireless cu nume chinezesc",
+ "programare": {
+  "data": "2026-12-28",
+  "ora": "08:03"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Încărcarea wireless are nume *chinezesc!*",
+   "fond": "galben",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "CHINEZESC?!",
+     "la": "chinezesc",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "chinezesc"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Pe bune!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Se scrie {Qi.|Q, I.} În chineză: *energia care curge!*",
+   "imagini": [
+    {
+     "f": "img_qi_energie1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "QI",
+     "la": "scrie",
+     "px": 230
+    },
+    {
+     "t": "= ENERGIA CARE CURGE",
+     "eticheta": "rosu",
+     "la": "energia",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "energia"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Inginerii l-au ales pentru încărcarea *fără fir!*",
+   "imagini": [
+    {
+     "f": "img_qi_ingineri2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "FĂRĂ FIR!",
+     "la": "fără",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "fără"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Și se citește *ci!* Uită-te!",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "„CI”!",
+     "la": "citește",
+     "px": 190
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Cauți cablul *prin toată casa!*",
+   "imagini": [
+    {
+     "f": "img_qi_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "IAR?!",
+     "la": "cablul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "toată"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Priza asta stă *în birou!*",
+   "imagini": [
+    {
+     "f": "poza_W_3",
+     "cam": [
+      0.5,
+      0.55,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.58,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎNCASTRATĂ",
+     "eticheta": "negru",
+     "la": "birou"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "birou"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Două prize. Trei {USB-uri.|u-se-be-uri.}",
+   "imagini": [
+    {
+     "f": "poza_W_5",
+     "cam": [
+      0.5,
+      0.55,
+      0.58
+     ],
+     "cam2": [
+      0.6,
+      0.58,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "2 × USB-A + 1 × USB-C",
+     "eticheta": "teal",
+     "la": "Trei"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pui telefonul. *Se încarcă!*",
+   "imagini": [
+    {
+     "f": "poza_W_0",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.35,
+      0.4,
+      0.44
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS QI",
+     "eticheta": "negru",
+     "la": "încarcă"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "încarcă"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu wireless {Qi|ci} pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_W_1",
+   "box": [
+    0.05,
+    0.3,
+    0.97,
+    0.75
+   ],
+   "sus": "Alege priza cu wireless Qi",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Tu cum citeai „Qi”? ⚡\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Când pui telefonul pe un încărcător wireless, folosești un cuvânt chinezesc ⚡\nStandardul se numește Qi și se citește „ci”: în chineză, qi înseamnă energia care curge. Numele l-au ales inginerii care au pus la punct încărcarea fără fir.\nCapitolul de azi stă în birou: priza încastrabilă ATOMKIT, albă, cu 2 prize Schuko, 2 USB-A, un USB-C și încărcare wireless Qi, accesibilă și cu capacul închis.\nAlege priza cu wireless Qi pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Știai cum se citește Qi, standardul de încărcare wireless? ⚡\n„Ci”. E un cuvânt chinezesc care înseamnă energia care curge.\nÎn priza ATOMKIT din clip îl găsești lângă 2 prize Schuko, 2 porturi USB-A și un USB-C, sub un capac rabatabil. Zona wireless rămâne accesibilă și cu capacul închis.\nTu cum îl citeai până acum?\nAlege priza cu wireless Qi pe atentales.ro: https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261228_0803_IST05_NumeChinezesc\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Qi, de la încărcarea wireless, se citește „ci” și înseamnă în chineză energia care curge. Voi cum îl citeați? ⚡\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Încărcarea wireless are nume CHINEZESC? Ce înseamnă Qi",
+   "descriere": "Qi, standardul de încărcare wireless, se citește „ci” și vine din cuvântul chinezesc pentru energia care curge. Priza încastrabilă ATOMKIT din clip are 2 prize Schuko, 2 USB-A, un USB-C și încărcare wireless Qi, accesibilă și cu capacul închis. Alege priza cu wireless Qi pe atentales.ro: https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261228_0803_IST05_NumeChinezesc\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Qi se citește „ci” și înseamnă energia care curge. Priză încastrabilă albă cu wireless Qi, 2 prize Schuko, 2 USB-A și USB-C. Alege priza cu wireless Qi pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261228_0803_IST05_NumeChinezesc"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "fapte_din_fisa": [
+   "2 prize Schuko",
+   "2 × USB-A, 1 × USB-C",
+   "încărcare wireless standard Qi, accesibilă și cu capacul închis",
+   "capac rabatabil, montaj încastrat, cablu 1,8 m",
+   "albă"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Qi_(standard) (numele vine din cuvântul chinezesc qi, „flux de energie”; standard al Wireless Power Consortium)",
+  "mouser.com/applications/wireless-charging („Qi (pronounced \"Chee\") is the global wireless charging standard developed and licensed by the Wireless Power Consortium”); engadget.com 2009-08-18 („Wireless power standard almost here, named Qi”)"
+ ]
+}
