@@ -1,0 +1,321 @@
+{
+ "id": "AK_20261227_1712_IST04_UnuSiZero",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261227b",
+ "personaj": "priza",
+ "voce_nume": "Bogdan Gamaleț",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "titlu_scurt": "Butonul de pornire = 1 + 0",
+ "programare": {
+  "data": "2026-12-27",
+  "ora": "17:12"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Butonul de pornire e *un unu și un zero!*",
+   "fond": "albastru",
+   "marime": [
+    0.82,
+    0.98
+   ],
+   "titluri": [
+    {
+     "t": "1 + 0 ?!",
+     "la": "unu",
+     "px": 190
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "zero"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Stai așa!*",
+   "fond": "rosu",
+   "marime": [
+    1,
+    1.2
+   ],
+   "rot": -5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pentru ingineri: unu, *pornit.* Zero, *oprit.*",
+   "imagini": [
+    {
+     "f": "img_sim_comitet1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 = PORNIT",
+     "eticheta": "teal",
+     "la": "unu"
+    },
+    {
+     "t": "0 = OPRIT",
+     "eticheta": "rosu",
+     "la": "Zero"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "oprit"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{1973.|Șaptezeci și trei.} Cele două se unesc. *Gata simbolul!*",
+   "imagini": [
+    {
+     "f": "img_sim_comitet2",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.3,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1973",
+     "la": null,
+     "px": 210
+    },
+    {
+     "t": "SIMBOLUL!",
+     "la": "Gata",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Gata"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Acum e pe orice aparat. *Uită-te!*",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": 4,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Scoți fișele *una câte una!*",
+   "imagini": [
+    {
+     "f": "img_sim_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "IAR?!",
+     "la": "una"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "una"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Priza asta *are buton!*",
+   "imagini": [
+    {
+     "f": "poza_B_3",
+     "cam": [
+      0.5,
+      0.55,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.58,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ON / OFF",
+     "eticheta": "negru",
+     "la": "buton"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "buton"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Două prize. Trei {USB-uri.|u-se-be-uri.}",
+   "imagini": [
+    {
+     "f": "poza_B_0",
+     "cam": [
+      0.45,
+      0.42,
+      0.62
+     ],
+     "cam2": [
+      0.38,
+      0.4,
+      0.52
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "2 × USB-A + 1 × USB-C",
+     "eticheta": "teal",
+     "la": "Trei"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apeși. *Curentul, oprit!*",
+   "imagini": [
+    {
+     "f": "poza_B_2",
+     "cam": [
+      0.5,
+      0.65,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.7,
+      0.44
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CLIC!",
+     "la": "Apeși"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "oprit"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu buton pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_B_0",
+   "box": [
+    0.02,
+    0.15,
+    0.98,
+    0.9
+   ],
+   "sus": "Alege priza cu buton",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ai știut că butonul de pornire e un 1 și un 0? ⏻\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #simbol #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Simbolul de pe butonul de pornire e, de fapt, un 1 și un 0 puse unul peste altul ⏻\nÎn limbajul inginerilor, 1 înseamnă pornit și 0 oprit. Combinația a ajuns în standardul internațional IEC în 1973 și azi o vezi pe aproape orice aparat.\nCapitolul de azi: priza încorporabilă în blat ATOMKIT, cu 2 prize Schuko, 2 USB-A, un USB-C și buton ON/OFF care întrerupe alimentarea cu o apăsare.\nAlege priza cu buton pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #simbol #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Știai ce înseamnă simbolul de pe butonul de pornire? ⏻\nE un 1 (pornit) și un 0 (oprit), combinate. A intrat în standardul IEC în 1973.\nCât despre fișele pe care le scoți una câte una: priza ATOMKIT din clip se montează în blat, are 2 prize Schuko, 2 USB-A, un USB-C și un buton ON/OFF care întrerupe alimentarea.\nTu ai observat vreodată că e un 1 și un 0?\nAlege priza cu buton pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261227_1712_IST04_UnuSiZero\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #simbol #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Simbolul de pornire e un 1 și un 0 suprapuse. Voi ați știut sau abia acum vă uitați la telecomandă? ⏻\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Simbolul de PORNIRE e un 1 și un 0?",
+   "descriere": "În limbajul inginerilor, 1 înseamnă pornit și 0 oprit; simbolul care le combină a intrat în standardul IEC în 1973. Priza încorporabilă în blat ATOMKIT din clip are 2 prize Schuko, 2 USB-A, un USB-C și buton ON/OFF pentru întreruperea alimentării. Alege priza cu buton pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261227_1712_IST04_UnuSiZero\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Simbolul de pornire = 1 + 0. Și o priză de blat cu buton ON/OFF, 2 prize Schuko, 2 USB-A și un USB-C. Alege priza cu buton pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261227_1712_IST04_UnuSiZero"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "fapte_din_fisa": [
+   "2 prize Schuko, până la 2400 W",
+   "2 × USB-A 5 V / 2 A, 1 × USB-C",
+   "buton ON/OFF pentru întreruperea alimentării",
+   "doză de încastrare inclusă, cablu 1,8 m"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Power_symbol (IEC 60417: linia = pornit, cercul = oprit; ediția din 1973, IEC 417)",
+  "99percentinvisible.org (simbolul = combinație între 1 și 0, „pornit” și „oprit” în binar)"
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "AK_20261227_0808_IST03_FierulInBec",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261227b",
+ "personaj": "bec",
+ "voce_nume": "Daniel Mihai",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "titlu_scurt": "Fierul de călcat, în bec",
+ "programare": {
+  "data": "2026-12-27",
+  "ora": "08:08"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Fierul de călcat se băga *în bec!*",
+   "fond": "galben",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "ÎN BEC?!",
+     "la": "bec",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "bec"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Pe bune!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pe vremuri, scoteai becul și *înșurubai fierul!*",
+   "imagini": [
+    {
+     "f": "img_hub_dulie1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.3,
+      0.8
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎN DULIE!",
+     "la": "înșurubai",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "înșurubai"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{1904.|O mie nouă sute patru.} Harvey Hubbell face fișa din *două bucăți!*",
+   "imagini": [
+    {
+     "f": "img_hub_inventator1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1904",
+     "la": null,
+     "px": 210
+    },
+    {
+     "t": "FIȘA SEPARABILĂ",
+     "eticheta": "rosu",
+     "la": "două",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "două"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Bunica prizei tale! *Uită-te!*",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "BUNICA!",
+     "la": "Bunica"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Te târăști *după prize!*",
+   "imagini": [
+    {
+     "f": "img_hub_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SERIOS?!",
+     "la": "târăști"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "după"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apeși. *Se ridică din blat!*",
+   "imagini": [
+    {
+     "f": "poza_R_3",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "ridică"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Priză, {USB-A,|u-se-be A,} {USB-C.|u-se-be C.} Telefonul, *wireless!*",
+   "imagini": [
+    {
+     "f": "poza_R_4",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.55,
+      0.45,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Priză"
+    },
+    {
+     "t": "USB-A + USB-C 20 W",
+     "eticheta": "teal",
+     "la": "A"
+    },
+    {
+     "t": "WIRELESS 15 W",
+     "eticheta": "negru",
+     "la": "wireless"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "wireless"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "*Dispare!*",
+   "imagini": [
+    {
+     "f": "poza_R_1",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.46
+     ],
+     "rapid": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PUF!",
+     "la": "Dispare"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Dispare"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza care se ascunde pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_R_5",
+   "box": [
+    0.02,
+    0.2,
+    0.99,
+    0.85
+   ],
+   "sus": "Alege priza care se ascunde",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Unde e cea mai incomodă priză din casa ta? 💡\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Acum mai bine de o sută de ani, ca să-ți folosești fierul de călcat, scoteai becul și înșurubai cablul în dulie 💡\nÎn 1904, Harvey Hubbell a patentat fișa din două bucăți: una rămânea în dulie, cealaltă pe cablul aparatului. Bunica prizei de azi.\nCapitolul de azi stă în blat: priza retractabilă ATOMKIT cu o priză Schuko, USB-A, USB-C PD 20 W și încărcare wireless de 15 W. Se ridică când ai nevoie și se ascunde complet când ai terminat.\nAlege priza care se ascunde pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: primele aparate electrice se băgau în dulia becului? 💡\nAdevărat. Multe aveau la capătul cablului o fișă care se înșuruba în locul becului. În 1904, Harvey Hubbell a patentat fișa separabilă, din două bucăți.\nPriza retractabilă ATOMKIT din clip are o priză Schuko, USB-A, USB-C PD 20 W și încărcare wireless de 15 W pentru telefoanele compatibile. Se ridică din blat și se ascunde complet.\nTu ai fi călcat la lumina lumânării?\nAlege priza care se ascunde pe atentales.ro: https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261227_0808_IST03_FierulInBec\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Străbunicii noștri își băgau fierul de călcat în dulia becului. Voi unde aveți cea mai incomodă priză din casă? 💡\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Fierul de călcat se băga ÎN BEC? Povestea fișei",
+   "descriere": "Primele aparate electrice aveau la capătul cablului o fișă care se înșuruba în dulia becului. În 1904, Harvey Hubbell a patentat fișa separabilă. Varianta de azi: priza retractabilă ATOMKIT cu o priză Schuko, USB-A, USB-C PD 20 W și încărcare wireless de 15 W, care se ascunde complet în blat. Alege priza care se ascunde pe atentales.ro: https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261227_0808_IST03_FierulInBec\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la fierul de călcat băgat în dulie la priza care se ridică din blat: Schuko, USB-A, USB-C PD 20 W, wireless 15 W. Alege priza care se ascunde pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261227_0808_IST03_FierulInBec"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "fapte_din_fisa": [
+   "1 priză Schuko",
+   "USB-A și USB-C PD 20 W",
+   "încărcare wireless 15 W pentru telefoane compatibile",
+   "se ridică din blat și se ascunde complet"
+  ]
+ },
+ "surse_istorice": [
+  "jlconline.com „Dawn of the Duplex Receptacle” (aparate cu fișă înșurubabilă în dulia becului; Hubbell, „separable plugs”)",
+  "patents.google.com/patent/US774250 și US774251 (Harvey Hubbell, Separable attachment-plug, 1904)"
+ ]
+}
