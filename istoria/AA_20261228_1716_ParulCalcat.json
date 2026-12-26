@@ -1,0 +1,287 @@
+{
+ "id": "AA_20261228_1716_ParulCalcat",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261228",
+ "personaj": "placa",
+ "voce_nume": "Corina Ioana",
+ "voce_id": "gbLy9ep70G3JW53cTzFC",
+ "titlu_scurt": "Părul călcat cu fierul",
+ "programare": {
+  "data": "2026-12-28",
+  "ora": "17:16"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Bunicile își călcau părul *cu fierul de haine!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "CU FIERUL?!",
+     "la": "fierul",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "fierul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pe masa de călcat. *Cu abur!*",
+   "imagini": [
+    {
+     "f": "img_par_masa2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "FSSS!",
+     "la": "abur",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "abur"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{New York, 1964.|New York, anii șaizeci.} Așa ieșeau *în oraș!*",
+   "imagini": [
+    {
+     "f": "img_par_ny1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.42,
+      0.8
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "NEW YORK, 1964",
+     "la": null,
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "oraș"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Pe bune! *Fierul de cămăși!*",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "PE BUNE!",
+     "la": "Fierul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Trei aparate, *zece cabluri!*",
+   "imagini": [
+    {
+     "f": "img_par_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ZECE?!",
+     "la": "zece"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "zece"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Asta are plăci late, *din aluminiu!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_M_3",
+     "box": [
+      0.0,
+      0.15,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "100 × 45 mm",
+     "eticheta": "rosu",
+     "la": "late"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Ecran cu *șapte trepte!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_M_6",
+     "box": [
+      0.0,
+      0.28,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "7 TREPTE · 220 °C",
+     "eticheta": "negru",
+     "la": "șapte"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine cu *husă și clame!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_M_0",
+     "box": [
+      0.02,
+      0.05,
+      0.98,
+      0.98
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SET CADOU!",
+     "la": "husă",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "husă"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege placa cu set cadou pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_M_0",
+   "box": [
+    0.02,
+    0.05,
+    0.98,
+    0.98
+   ],
+   "sus": "Alege placa cu set cadou",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Tu ți-ai fi călcat părul? 😳\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "instagram": {
+   "text": "În 1964, la New York, fetele se pregăteau de ieșit în oraș așa: una întindea părul pe masa de călcat, alta îl călca cu fierul de haine 😳\nAzi e o singură placă: plăci late din aluminiu de 100 × 45 mm, afișaj LCD cu 7 trepte până la 220 °C și oprire automată după 60 de minute. Vine într-un set cu husă din catifea, 2 clame și un elastic, gata de oferit 🎁\nAlege placa cu set cadou pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: în anii '60, fetele își îndreptau părul cu fierul de călcat? 😳\nAdevărat. Există o fotografie din decembrie 1964, din New York: trei adolescente, o masă de călcat și un fier cu abur, înainte de o seară în oraș.\nVarianta de azi: placa de păr cu plăci late de 100 × 45 mm, afișaj LCD, 7 trepte de temperatură și set cadou cu husă și clame.\nTu ai fi avut curaj?\nAlege placa cu set cadou pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_1716_ParulCalcat\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "threads": {
+   "text": "În 1964 fetele își călcau părul pe masa de călcat. Voi ce metodă ciudată ați încercat? 😳\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Își CĂLCAU părul cu fierul de haine? New York, 1964",
+   "descriere": "În decembrie 1964, la New York, trei adolescente își îndreptau părul cu fierul de călcat, pe masa de călcat, înainte de o seară în oraș. Azi: placa de păr cu plăci din aluminiu de 100 × 45 mm, afișaj LCD cu 7 trepte până la 220 °C, oprire automată după 60 de minute și set cadou cu husă din catifea, 2 clame și elastic. Alege placa cu set cadou pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_1716_ParulCalcat\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Placă de păr cu plăci late de 100 × 45 mm, afișaj LCD cu 7 trepte și set cu husă din catifea și clame. Alege placa cu set cadou pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_1716_ParulCalcat"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "fapte_din_fisa": [
+   "plăci din aluminiu 100 × 45 mm",
+   "afișaj LCD, 7 trepte, până la 220 °C",
+   "husă din catifea, 2 clame, 1 elastic",
+   "oprire automată după 60 de minute"
+  ]
+ },
+ "surse_istorice": [
+  "designyoutrust.com/2017/05/teenage-girls-iron-their-hair-before-a-night-out-in-new-york-city-in-1964 (Glen Oaks, Queens, 23.12.1964: adolescente își calcă părul cu fierul cu abur)",
+  "refinery29.com/en-us/2017/03/145602/throwback-straightening-hair-photo-ironing-board (fier de haine pe masa de călcat, anii '60)"
+ ]
+}

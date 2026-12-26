@@ -1,0 +1,292 @@
+{
+ "id": "AA_20261228_0815_TelefonCaramida",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261228",
+ "personaj": "telefon",
+ "voce_nume": "Cristi Romana",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "titlu_scurt": "Telefonul cât o cărămidă",
+ "programare": {
+  "data": "2026-12-28",
+  "ora": "08:15"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul telefon mobil cântărea *cât o cărămidă!*",
+   "fond": "rosu",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "CĂRĂMIDA?!",
+     "la": "cărămidă",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cărămidă"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Și nu-i tot!*",
+   "fond": "galben",
+   "marime": [
+    1.1,
+    1.36
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Anii optzeci. *Aproape opt sute de grame* la ureche!",
+   "imagini": [
+    {
+     "f": "img_tel_caramida3",
+     "cam": [
+      0.5,
+      0.42,
+      1
+     ],
+     "cam2": [
+      0.48,
+      0.35,
+      0.82
+     ],
+     "gri": true
+    }
+   ],
+   "titluri": [
+    {
+     "t": "~800 g",
+     "la": "Aproape",
+     "px": 190
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "ureche"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Vorbeai o jumătate de oră. Îl încărcai *zece ore!*",
+   "imagini": [
+    {
+     "f": "img_tel_noapte2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.5,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "30 MIN",
+     "la": "jumătate",
+     "px": 150
+    },
+    {
+     "t": "10 ORE!",
+     "eticheta": "rosu",
+     "la": "zece",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "zece"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? *Tot sub birou,* după priză!",
+   "imagini": [
+    {
+     "f": "img_tel_azi1",
+     "cam": [
+      0.5,
+      0.55,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SERIOS?!",
+     "la": "Tot"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Tot"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Pui telefonul compatibil pe blat. *Se încarcă!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_Q_1",
+     "box": [
+      0.0,
+      0.36,
+      1.0,
+      0.62
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS Qi",
+     "eticheta": "teal",
+     "la": "blat"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "încarcă"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Două prize. Trei porturi {USB!|u-se-be!}",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_Q_5",
+     "box": [
+      0.02,
+      0.66,
+      0.98,
+      0.92
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 PRIZE SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "USB-C + 2 USB-A",
+     "eticheta": "negru",
+     "la": "Trei"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Gata? *Tragi capacul!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_Q_2",
+     "box": [
+      0.05,
+      0.45,
+      0.98,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CLAC!",
+     "la": "capacul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "capacul"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu wireless pe {AtentAles.ro|Atent Ales punct ro}.",
+   "f": "poza_Q_1",
+   "box": [
+    0.0,
+    0.34,
+    1.0,
+    0.64
+   ],
+   "sus": "Alege priza cu wireless",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ce telefon ai avut primul? 📱\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Primul telefon mobil vândut în magazin cântărea cam 800 de grame și i se spunea „cărămida” 📱\nVorbeai cu el o jumătate de oră, apoi îl încărcai… zece ore.\nAzi telefonul compatibil stă pe blat și se încarcă wireless. Priza ATOMKIT încorporată în blat are și 2 prize Schuko, un port USB-C și 2 USB-A, iar capacul glisant le acoperă când nu le folosești.\nAlege priza cu wireless pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Ghicitoare: cât se încărca primul telefon mobil din magazine? 📱\n1 oră? 3 ore? 10 ore?\nRăspunsul e 10 ore, pentru 30 de minute de vorbit. Îi spuneau „cărămida”: avea cam 800 de grame.\nPe birou sau pe blatul din bucătărie, priza ATOMKIT încorporată are încărcare wireless Qi pentru telefoanele compatibile, 2 prize Schuko, USB-C și 2 USB-A, cu capac glisant.\nCe telefon ai avut primul?\nAlege priza cu wireless pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_0815_TelefonCaramida\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #incarcarewireless #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Primul telefon mobil se încărca 10 ore ca să vorbești o jumătate de oră. Voi cât stați azi după priză? 📱\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul telefon mobil: 800 de grame și 10 ore la încărcat",
+   "descriere": "DynaTAC 8000X, „cărămida” anilor '80: cam 790 de grame, 30 de minute de vorbit, aproximativ 10 ore de încărcare. Azi: priza ATOMKIT încorporată în blat, cu încărcare wireless Qi pentru telefoane compatibile, 2 prize Schuko, USB-C și 2 USB-A, capac glisant. Alege priza cu wireless pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_0815_TelefonCaramida\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la telefonul-cărămidă la încărcarea wireless din blat: priza ATOMKIT cu 2 prize Schuko, USB-C, 2 USB-A și capac glisant. Alege priza cu wireless pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261228_0815_TelefonCaramida"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "fapte_din_fisa": [
+   "2 prize Schuko, 2400 W total",
+   "1 USB-C și 2 USB-A",
+   "încărcare wireless Qi pentru telefoane compatibile",
+   "capac glisant",
+   "cablu 1,8 m"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/DynaTAC (DynaTAC 8000X: 790 g, 30 min de vorbire, ~10 ore de încărcare, „the brick”)",
+  "mobilephonemuseum.com/phone-detail/dynatac-8000x (790 g, 30 min, încărcare de 10 ore, 1984)"
+ ]
+}
