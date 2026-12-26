@@ -1,11 +1,11 @@
 {
- "id": "ist_20261227b",
+ "id": "ist_20261228",
  "voci": {},
  "imagini": {
-  "hub_dulie1": {
+  "tel_caramida1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1905 Victorian kitchen, a housewife in long dress stands on a wooden chair and screws the cord of a heavy black electric iron into the ceiling light bulb socket, the bulb removed and held in her teeth, room half dark, cat staring shocked",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 busy city street, a businessman in a big-shouldered 1980s suit holds a huge heavy brick-sized grey mobile phone with a long antenna to his ear, his arm trembling and bending under the weight, sweat drops, passers-by staring amazed",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -14,10 +14,10 @@
     "output_format": "jpeg"
    }
   },
-  "hub_dulie2": {
+  "tel_caramida2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1905 Victorian kitchen, a housewife in long dress stands on a wooden chair and screws the cord of a heavy black electric iron into the ceiling light bulb socket, the bulb removed and held in her teeth, room half dark, cat staring shocked",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 busy city street, a businessman in a big-shouldered 1980s suit holds a huge heavy brick-sized grey mobile phone with a long antenna to his ear, his arm trembling and bending under the weight, sweat drops, passers-by staring amazed",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -26,10 +26,10 @@
     "output_format": "jpeg"
    }
   },
-  "hub_inventator1": {
+  "tel_noapte1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1904 workshop, a proud inventor with big handlebar mustache and bowler hat holds up a simple two-part electrical plug, one part in each hand, sparks of joy around him, assistant clapping",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 living room at night, a tired man in pyjamas sits next to a huge grey brick mobile phone plugged into a wall socket, a big wall clock, the man yawning with bags under his eyes, a cat asleep, moonlight through the window",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -38,10 +38,10 @@
     "output_format": "jpeg"
    }
   },
-  "hub_inventator2": {
+  "tel_noapte2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1904 workshop, a proud inventor with big handlebar mustache and bowler hat holds up a simple two-part electrical plug, one part in each hand, sparks of joy around him, assistant clapping",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 living room at night, a tired man in pyjamas sits next to a huge grey brick mobile phone plugged into a wall socket, a big wall clock, the man yawning with bags under his eyes, a cat asleep, moonlight through the window",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -50,10 +50,10 @@
     "output_format": "jpeg"
    }
   },
-  "hub_azi1": {
+  "tel_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern kitchen, a frustrated man crawls behind the counter looking for a wall socket, a tangled extension cord in his hand, blender and toaster waiting on the counter, sweating",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office desk, a frustrated young woman crawls under the desk looking for a free wall socket, holding a smartphone with an empty red battery icon, tangled charging cables everywhere, chaotic and funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -62,10 +62,10 @@
     "output_format": "jpeg"
    }
   },
-  "hub_azi2": {
+  "tel_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern kitchen, a frustrated man crawls behind the counter looking for a wall socket, a tangled extension cord in his hand, blender and toaster waiting on the counter, sweating",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office desk, a frustrated young woman crawls under the desk looking for a free wall socket, holding a smartphone with an empty red battery icon, tangled charging cables everywhere, chaotic and funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -74,10 +74,10 @@
     "output_format": "jpeg"
    }
   },
-  "sim_ingineri1": {
+  "par_masa1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1950s electronics lab, two engineers in white shirts and ties stare at a huge machine with one giant round toggle switch, one says on the other says off, arguing comically, blinking lamps",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 small kitchen, a teenage girl kneels and lays her long hair flat on an ironing board, her friend presses it with a steam iron while a third friend holds a comb, big cloud of steam, the girl's eyes wide with panic, retro 1960s clothes",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -86,10 +86,10 @@
     "output_format": "jpeg"
    }
   },
-  "sim_ingineri2": {
+  "par_masa2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1950s electronics lab, two engineers in white shirts and ties stare at a huge machine with one giant round toggle switch, one says on the other says off, arguing comically, blinking lamps",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 small kitchen, a teenage girl kneels and lays her long hair flat on an ironing board, her friend presses it with a steam iron while a third friend holds a comb, big cloud of steam, the girl's eyes wide with panic, retro 1960s clothes",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -98,10 +98,10 @@
     "output_format": "jpeg"
    }
   },
-  "sim_comitet1": {
+  "par_ny1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1970s international committee meeting, engineers from many countries around a long table each holding up a large card with only a simple circle or a single vertical line drawn on it, puzzled faces, coffee cups",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 city apartment bedroom, three teenage girls with very straight long hair and 1960s dresses get ready for a night out, posing proudly in front of a mirror, an ironing board and an iron behind them, funny proud faces",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -110,10 +110,10 @@
     "output_format": "jpeg"
    }
   },
-  "sim_comitet2": {
+  "par_ny2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. 1970s international committee meeting, engineers from many countries around a long table each holding up a large card with only a simple circle or a single vertical line drawn on it, puzzled faces, coffee cups",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 city apartment bedroom, three teenage girls with very straight long hair and 1960s dresses get ready for a night out, posing proudly in front of a mirror, an ironing board and an iron behind them, funny proud faces",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -122,10 +122,10 @@
     "output_format": "jpeg"
    }
   },
-  "sim_azi1": {
+  "par_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern kitchen island at night, a sleepy woman in pajamas stares confused at many small appliances plugged into a messy extension cord with tiny glowing red standby lights",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom, a young woman holds a strand of hair and looks confused at a huge tangle of power cords from many different hair tools on the counter, funny exasperated expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -134,10 +134,10 @@
     "output_format": "jpeg"
    }
   },
-  "sim_azi2": {
+  "par_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no logos. modern kitchen island at night, a sleepy woman in pajamas stares confused at many small appliances plugged into a messy extension cord with tiny glowing red standby lights",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom, a young woman holds a strand of hair and looks confused at a huge tangle of power cords from many different hair tools on the counter, funny exasperated expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -148,21 +148,13 @@
   }
  },
  "poze": {
-  "R_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
-  "R_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-inchisa-vedere-sus.webp?v=1796584419",
-  "R_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-birou-telefon.webp?v=1796584419",
-  "R_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-bucatarie.webp?v=1796584419",
-  "R_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-noptiera-telefon.webp?v=1796584420",
-  "R_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-sala-sedinte.webp?v=1796584419",
-  "R_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-functii.webp?v=1796584419",
-  "R_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-dimensiuni-decupaj.webp?v=1796584420",
-  "B_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_00dcf2771a81e847a2b380b1232fd5f6.jpg?v=1795130324",
-  "B_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-2-prize-3-usb-vedere-sus.webp?v=1796574560",
-  "B_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-birou-acasa.webp?v=1796574560",
-  "B_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-insula-bucatarie.webp?v=1796574560",
-  "B_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-masa-sedinte.webp?v=1796574560",
-  "B_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-prize-usb-buton.webp?v=1796574600",
-  "B_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-dimensiuni-decupaj-160x55.webp?v=1796574600",
-  "B_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem17-priza-blat-continut-pachet.webp?v=1796574600"
+  "Q_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-vedere-sus.webp?v=1796578109",
+  "Q_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398",
+  "Q_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109",
+  "Q_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109",
+  "Q_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-masa-sedinte.webp?v=1796578109",
+  "M_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "M_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
+  "M_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961"
  }
 }
