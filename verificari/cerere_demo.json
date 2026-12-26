@@ -1,11 +1,11 @@
 {
- "id": "ist_20261228",
+ "id": "ist_20261228b",
  "voci": {},
  "imagini": {
-  "tel_caramida1": {
+  "qi_energie1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 busy city street, a businessman in a big-shouldered 1980s suit holds a huge heavy brick-sized grey mobile phone with a long antenna to his ear, his arm trembling and bending under the weight, sweat drops, passers-by staring amazed",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. a calm old wise man in a traditional chinese silk robe sits cross-legged on a mountain top, glowing swirls of golden energy flow around him like wind, a modern smartphone floats in front of him surrounded by the same swirls, the man winks, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -14,10 +14,10 @@
     "output_format": "jpeg"
    }
   },
-  "tel_caramida2": {
+  "qi_energie2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 busy city street, a businessman in a big-shouldered 1980s suit holds a huge heavy brick-sized grey mobile phone with a long antenna to his ear, his arm trembling and bending under the weight, sweat drops, passers-by staring amazed",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. a calm old wise man in a traditional chinese silk robe sits cross-legged on a mountain top, glowing swirls of golden energy flow around him like wind, a modern smartphone floats in front of him surrounded by the same swirls, the man winks, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -26,10 +26,10 @@
     "output_format": "jpeg"
    }
   },
-  "tel_noapte1": {
+  "qi_ingineri1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 living room at night, a tired man in pyjamas sits next to a huge grey brick mobile phone plugged into a wall socket, a big wall clock, the man yawning with bags under his eyes, a cat asleep, moonlight through the window",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 2009 meeting room, a group of engineers in shirts and ties stand around a table with a smartphone lying on a round charging pad, one engineer raises his finger with a big lightbulb idea, the others look amazed, funny exaggerated faces",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -38,10 +38,10 @@
     "output_format": "jpeg"
    }
   },
-  "tel_noapte2": {
+  "qi_ingineri2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1984 living room at night, a tired man in pyjamas sits next to a huge grey brick mobile phone plugged into a wall socket, a big wall clock, the man yawning with bags under his eyes, a cat asleep, moonlight through the window",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 2009 meeting room, a group of engineers in shirts and ties stand around a table with a smartphone lying on a round charging pad, one engineer raises his finger with a big lightbulb idea, the others look amazed, funny exaggerated faces",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -50,10 +50,10 @@
     "output_format": "jpeg"
    }
   },
-  "tel_azi1": {
+  "qi_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office desk, a frustrated young woman crawls under the desk looking for a free wall socket, holding a smartphone with an empty red battery icon, tangled charging cables everywhere, chaotic and funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office, a frustrated man crawls on the floor and looks under the sofa for a lost phone charging cable, smartphone with empty red battery in his hand, tangled cables everywhere, chaotic and funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -62,10 +62,10 @@
     "output_format": "jpeg"
    }
   },
-  "tel_azi2": {
+  "qi_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office desk, a frustrated young woman crawls under the desk looking for a free wall socket, holding a smartphone with an empty red battery icon, tangled charging cables everywhere, chaotic and funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office, a frustrated man crawls on the floor and looks under the sofa for a lost phone charging cable, smartphone with empty red battery in his hand, tangled cables everywhere, chaotic and funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -74,10 +74,10 @@
     "output_format": "jpeg"
    }
   },
-  "par_masa1": {
+  "toast_flip1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 small kitchen, a teenage girl kneels and lays her long hair flat on an ironing board, her friend presses it with a steam iron while a third friend holds a comb, big cloud of steam, the girl's eyes wide with panic, retro 1960s clothes",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 kitchen, a woman in an early 1900s dress stands at a table next to an open wire electric toaster with glowing red heating coils, she turns a slice of bread by hand with her fingertips, burning her fingers, funny wide-eyed face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -86,10 +86,10 @@
     "output_format": "jpeg"
    }
   },
-  "par_masa2": {
+  "toast_flip2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 small kitchen, a teenage girl kneels and lays her long hair flat on an ironing board, her friend presses it with a steam iron while a third friend holds a comb, big cloud of steam, the girl's eyes wide with panic, retro 1960s clothes",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 kitchen, a woman in an early 1900s dress stands at a table next to an open wire electric toaster with glowing red heating coils, she turns a slice of bread by hand with her fingertips, burning her fingers, funny wide-eyed face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -98,10 +98,10 @@
     "output_format": "jpeg"
    }
   },
-  "par_ny1": {
+  "toast_burn1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 city apartment bedroom, three teenage girls with very straight long hair and 1960s dresses get ready for a night out, posing proudly in front of a mirror, an ironing board and an iron behind them, funny proud faces",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 kitchen full of black smoke, a man in suspenders talks on a wall telephone while behind him a slice of bread on an open electric toaster burns completely black, a cat runs away, funny panic",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -110,10 +110,10 @@
     "output_format": "jpeg"
    }
   },
-  "par_ny2": {
+  "toast_burn2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1964 city apartment bedroom, three teenage girls with very straight long hair and 1960s dresses get ready for a night out, posing proudly in front of a mirror, an ironing board and an iron behind them, funny proud faces",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 kitchen full of black smoke, a man in suspenders talks on a wall telephone while behind him a slice of bread on an open electric toaster burns completely black, a cat runs away, funny panic",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -122,10 +122,10 @@
     "output_format": "jpeg"
    }
   },
-  "par_azi1": {
+  "toast_strite1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom, a young woman holds a strand of hair and looks confused at a huge tangle of power cords from many different hair tools on the counter, funny exasperated expression",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920 factory cafeteria, a grumpy mechanic in overalls holds a plate of burnt black toast, then has an idea, he holds a wrench and a small metal toaster from which a golden slice of bread jumps up into the air, funny proud face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -134,10 +134,34 @@
     "output_format": "jpeg"
    }
   },
-  "par_azi2": {
+  "toast_strite2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom, a young woman holds a strand of hair and looks confused at a huge tangle of power cords from many different hair tools on the counter, funny exasperated expression",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920 factory cafeteria, a grumpy mechanic in overalls holds a plate of burnt black toast, then has an idea, he holds a wrench and a small metal toaster from which a golden slice of bread jumps up into the air, funny proud face",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "seed": 42,
+    "output_format": "jpeg"
+   }
+  },
+  "toast_azi1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern kitchen island, a stressed young man holds plugs from a toaster, a kettle and a coffee machine in his hands and stares at a single wall socket, cables tangled, funny confused expression",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "seed": 41,
+    "output_format": "jpeg"
+   }
+  },
+  "toast_azi2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern kitchen island, a stressed young man holds plugs from a toaster, a kettle and a coffee machine in his hands and stares at a single wall socket, cables tangled, funny confused expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -148,13 +172,15 @@
   }
  },
  "poze": {
-  "Q_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-vedere-sus.webp?v=1796578109",
-  "Q_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398",
-  "Q_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109",
-  "Q_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109",
-  "Q_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-masa-sedinte.webp?v=1796578109",
-  "M_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
-  "M_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
-  "M_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-7.webp?v=1794145961"
+  "W_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
+  "W_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-vedere-frontala.webp?v=1796580855",
+  "W_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-pe-birou.webp?v=1796580855",
+  "W_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-bucatarie.webp?v=1796580855",
+  "W_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-sala-sedinte.webp?v=1796580855",
+  "C_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-usb-neagra-fundal-alb.webp?v=1796572460",
+  "C_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-vedere-frontala.webp?v=1796572460",
+  "C_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-insula-bucatarie.webp?v=1796572459",
+  "C_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-3-prize-birou-incarcare-telefon.webp?v=1796572460",
+  "C_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv68-priza-blat-inchisa-pe-birou.webp?v=1796573749"
  }
 }
