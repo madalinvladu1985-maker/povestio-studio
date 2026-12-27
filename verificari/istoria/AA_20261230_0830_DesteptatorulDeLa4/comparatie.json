@@ -1,0 +1,29 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.967,
+ "diferente": [
+  [
+   "optzeci",
+   "opt zeci"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "o",
+   0.1
+  ],
+  [
+   "plus",
+   0.45
+  ],
+  [
+   "USB",
+   0.43
+  ]
+ ],
+ "transcriere": "Deșteptătorul ăsta suna mereu la patru dimineața, o mie șapte sute opt zeci și șapte. Levi Hutchins și-l face singur. Ora lui de trezire, patru fix. Noroc că nu l-a patentat. Azi, alarma e pe telefon. Descărcat, apeși, se ridică din mobilă. Telefonul se încarcă wireless plus priză. USB-A și USB-C. Alege priza retractabilă pe atentales.ro."
+}
