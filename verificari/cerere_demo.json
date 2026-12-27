@@ -1,207 +1,30 @@
 {
  "id": "ist_20261231b",
  "voci": {},
- "poze": {
-  "HD_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
-  "HD_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-masa-sedinte.webp?v=1796575726",
-  "HD_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726",
-  "HD_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766",
-  "Q_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-vedere-sus.webp?v=1796578109",
-  "Q_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398",
-  "Q_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109",
-  "Q_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109"
- },
+ "poze": {},
  "imagini": {
-  "sms_pc1": {
+  "pai_1928c": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office at night, a young engineer with glasses typing excitedly on a huge beige old desktop computer with a bulky monitor, a tiny paper Christmas tree on the desk, funny proud face",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery interior with plain walls and no signs, a proud mustached baker next to a big strange plain unmarked cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 51
    }
   },
-  "sms_pc2": {
+  "pai_1928d": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office at night, a young engineer with glasses typing excitedly on a huge beige old desktop computer with a bulky monitor, a tiny paper Christmas tree on the desk, funny proud face",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery interior with plain walls and no signs, a proud mustached baker next to a big strange plain unmarked cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "sms_petrecere1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office Christmas party, a surprised manager in a suit holding a big grey old mobile phone with a long antenna close to his face, colleagues with party hats and drinks behind him, confetti, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "sms_petrecere2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office Christmas party, a surprised manager in a suit holding a big grey old mobile phone with a long antenna close to his face, colleagues with party hats and drinks behind him, confetti, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "sms_raspuns1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. a frustrated man in a suit angrily pressing the buttons of a big grey old mobile phone with a long antenna, sweat drops, question marks floating as shapes, Christmas lights in the background, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "sms_raspuns2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. a frustrated man in a suit angrily pressing the buttons of a big grey old mobile phone with a long antenna, sweat drops, question marks floating as shapes, Christmas lights in the background, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "sms_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern meeting room, a panicked office worker holding an open laptop showing a red empty battery icon, colleagues waiting around a long table looking at a blank projector screen, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "sms_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern meeting room, a panicked office worker holding an open laptop showing a red empty battery icon, colleagues waiting around a long table looking at a blank projector screen, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "pai_19281": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery, a proud mustached baker next to a big strange cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "pai_19282": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery, a proud mustached baker next to a big strange cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "pai_brutari1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s bakery, two skeptical bakers in white hats frowning with crossed arms while a sliced loaf of bread falls apart on the counter and slices fly in the air, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "pai_brutari2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s bakery, two skeptical bakers in white hats frowning with crossed arms while a sliced loaf of bread falls apart on the counter and slices fly in the air, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "pai_19431": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1940s American kitchen, an annoyed housewife in an apron sawing a huge whole loaf of bread with a big knife, crumbs everywhere, a stern official in a suit and hat pointing at a stack of wrapping paper, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "pai_19432": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1940s American kitchen, an annoyed housewife in an apron sawing a huge whole loaf of bread with a big knife, crumbs everywhere, a stern official in a suit and hat pointing at a stack of wrapping paper, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
-   }
-  },
-  "pai_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern kitchen counter in the morning, a sleepy man with a toast in his mouth staring at a smartphone with a red empty battery icon lying among a kettle, toaster and blender with tangled cables, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 37
-   }
-  },
-  "pai_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern kitchen counter in the morning, a sleepy man with a toast in his mouth staring at a smartphone with a red empty battery icon lying among a kettle, toaster and blender with tangled cables, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 44
+    "seed": 58
    }
   }
  }
