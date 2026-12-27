@@ -1,0 +1,314 @@
+{
+ "id": "AK_20261229_1730_IST08_MouseDinLemn",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261229b",
+ "personaj": "usb",
+ "voce_nume": "Liviu Mihai",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "titlu_scurt": "Primul mouse, din lemn",
+ "programare": {
+  "data": "2026-12-29",
+  "ora": "17:30"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul mouse de calculator era *din lemn!*",
+   "fond": "albastru",
+   "marime": [
+    0.82,
+    0.98
+   ],
+   "titluri": [
+    {
+     "t": "DIN LEMN?!",
+     "la": "lemn",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "lemn"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Jur!*",
+   "fond": "rosu",
+   "marime": [
+    1,
+    1.2
+   ],
+   "rot": -5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "1964. O cutiuță *cu două rotițe!*",
+   "imagini": [
+    {
+     "f": "img_mou_lemn2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.3,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1964",
+     "la": "1964",
+     "px": 200
+    },
+    {
+     "t": "2 ROTIȚE",
+     "eticheta": "rosu",
+     "la": "rotițe",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "rotițe"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Cablul ieșea prin spate. *Ca o coadă!*",
+   "imagini": [
+    {
+     "f": "img_mou_coada2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.55,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "COADA!",
+     "la": "coadă",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "coadă"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Și i-au zis *șoarece!* Uită-te!",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": 4,
+   "titluri": [
+    {
+     "t": "MOUSE = ȘOARECE",
+     "la": "șoarece",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Laptop, proiector. Iar cablul *nu ajunge!*",
+   "imagini": [
+    {
+     "f": "img_mou_azi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "NU AJUNGE?!",
+     "la": "ajunge"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "ajunge"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Priza asta stă *ascunsă în masă!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_HD_2",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "POP-UP",
+     "eticheta": "negru",
+     "la": "ascunsă"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "masă"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Curent, internet. *Și HDMI pentru proiector!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_HD_5",
+     "box": [
+      0.0,
+      0.08,
+      1.0,
+      0.92
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Curent"
+    },
+    {
+     "t": "LAN + HDMI",
+     "eticheta": "teal",
+     "la": "internet"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Terminat? *Coboară în blat!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_HD_4",
+     "box": [
+      0.1,
+      0.4,
+      0.95,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "GATA!",
+     "la": "Coboară"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "blat"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu HDMI pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_HD_0",
+   "box": [
+    0.0,
+    0.05,
+    1.0,
+    0.95
+   ],
+   "sus": "Alege priza cu HDMI",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Știai de ce i se zice „mouse”? 🖱️\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Primul mouse de calculator era o cutiuță de lemn cu două rotițe de metal 🖱️\nA fost construit în 1964, iar cablul îi ieșea prin spate, ca o coadă. De aici și numele: mouse, adică șoarece.\nAzi problema din sala de ședințe e alta: cablul de la laptop care nu ajunge. Priza pop-up ATOMKIT din clip stă în masă: 2 prize Schuko, USB-A, USB-C, port de rețea și HDMI pentru proiector sau monitor.\nAlege priza cu HDMI pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Adevărat sau fals: primul mouse de calculator era din lemn? 🖱️\nAdevărat. În 1964 era o cutiuță de lemn cu două rotițe de metal, iar cablul îi ieșea prin spate ca o coadă. Așa a primit numele de „șoarece”.\nPentru masa de ședințe: priza pop-up ATOMKIT cu 2 prize Schuko, USB-A, USB-C, port LAN și HDMI. Când ai terminat, dispare complet în blat.\nTu știai de unde vine numele?\nAlege priza cu HDMI pe atentales.ro: https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261229_1730_IST08_MouseDinLemn\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Primul mouse era din lemn și i-au zis „șoarece” din cauza cablului-coadă. Voi știați? 🖱️\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul mouse de calculator era DIN LEMN?",
+   "descriere": "În 1964, primul mouse era o cutiuță de lemn cu două rotițe de metal, iar cablul ieșea prin spate ca o coadă. Priza pop-up ATOMKIT din clip are 2 prize Schuko, USB-A, USB-C, LAN și HDMI și dispare în blat când ai terminat. Alege priza cu HDMI pe atentales.ro: https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261229_1730_IST08_MouseDinLemn\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Primul mouse, 1964, era o cutie de lemn cu cablu-coadă. Azi: priză pop-up în masă cu 2 Schuko, USB, LAN și HDMI. Alege priza cu HDMI pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261229_1730_IST08_MouseDinLemn"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "url": "https://atentales.ro/products/priza-pop-up-in-mobilier-atomkit-2-prize-schuko-usb-a-usb-c-hdmi-si-retea-neagra",
+  "fapte_din_fisa": [
+   "2 prize Schuko 16 A / 250 V",
+   "1 × USB-A, 1 × USB-C",
+   "port LAN și port HDMI (pentru proiector sau monitor)",
+   "dispare complet în blat când ai terminat",
+   "neagră"
+  ]
+ },
+ "surse_istorice": [
+  "ethw.org/Milestones:SRI_Computer_Mouse („a small wooden block housing two perpendicular metal wheels”; „nicknamed the 'mouse' because the cord emerged from the back like a tail”; „The first prototype – a one-button mouse in a wooden shell on wheels – was built in the fall of 1964”)",
+  "computerhistory.org/revolution/input-output/14/350 („Bill English built the original wooden Engelbart mouse prototype”; Engelbart: „It just looked like a mouse with a tail, and we all called it that.”); sri.com/hoi/computer-mouse-and-interactive-computing („built the first computer mouse prototype in 1964”)"
+ ]
+}
