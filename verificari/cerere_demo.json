@@ -1,20 +1,21 @@
 {
- "id": "ist_20261231",
+ "id": "ist_20261231b",
  "voci": {},
  "poze": {
-  "W_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_5855ff68158e0c1860b01fbe2bc167b3.jpg?v=1795130128",
-  "W_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-vedere-frontala.webp?v=1796580855",
-  "W_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-deschisa-pe-birou.webp?v=1796580855",
-  "W_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem114-priza-blat-alba-sala-sedinte.webp?v=1796580855",
-  "R_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-1.webp?v=1794145959",
-  "R_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-3.webp?v=1794145959",
-  "R_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-perie-rotativa-4-in-1-vlateo-cu-aer-cald-1200-w-7.webp?v=1794145959"
+  "HD_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
+  "HD_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-masa-sedinte.webp?v=1796575726",
+  "HD_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726",
+  "HD_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766",
+  "Q_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-vedere-sus.webp?v=1796578109",
+  "Q_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-inchisa-montata-blat.webp?v=1796578398",
+  "Q_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-birou-acasa.webp?v=1796578109",
+  "Q_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem12-priza-wireless-deschisa-bucatarie.webp?v=1796578109"
  },
  "imagini": {
-  "glob_19071": {
+  "sms_pc1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1907 New York night rooftop of a tall building, workers in caps lowering a big round ball made of iron and wood covered with one hundred glowing light bulbs down a flagpole, a huge crowd in bowler hats and long coats far below cheering, festive, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office at night, a young engineer with glasses typing excitedly on a huge beige old desktop computer with a bulky monitor, a tiny paper Christmas tree on the desk, funny proud face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -23,10 +24,10 @@
     "seed": 37
    }
   },
-  "glob_19072": {
+  "sms_pc2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1907 New York night rooftop of a tall building, workers in caps lowering a big round ball made of iron and wood covered with one hundred glowing light bulbs down a flagpole, a huge crowd in bowler hats and long coats far below cheering, festive, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office at night, a young engineer with glasses typing excitedly on a huge beige old desktop computer with a bulky monitor, a tiny paper Christmas tree on the desk, funny proud face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -35,10 +36,10 @@
     "seed": 44
    }
   },
-  "glob_artificii1": {
+  "sms_petrecere1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s city street at night, fireworks raining hot sparks and ash on a crowd, gentlemen in top hats with smoking hats jumping, an angry mustached city official in a top hat waving his arms to stop the fireworks, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office Christmas party, a surprised manager in a suit holding a big grey old mobile phone with a long antenna close to his face, colleagues with party hats and drinks behind him, confetti, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -47,10 +48,10 @@
     "seed": 37
    }
   },
-  "glob_artificii2": {
+  "sms_petrecere2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s city street at night, fireworks raining hot sparks and ash on a crowd, gentlemen in top hats with smoking hats jumping, an angry mustached city official in a top hat waving his arms to stop the fireworks, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1992 office Christmas party, a surprised manager in a suit holding a big grey old mobile phone with a long antenna close to his face, colleagues with party hats and drinks behind him, confetti, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -59,10 +60,10 @@
     "seed": 44
    }
   },
-  "glob_azi1": {
+  "sms_raspuns1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room at a New Year's Eve party with confetti and paper party hats, a young man in a party hat panics staring at his smartphone with a completely dark dead screen, friends laughing behind him, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. a frustrated man in a suit angrily pressing the buttons of a big grey old mobile phone with a long antenna, sweat drops, question marks floating as shapes, Christmas lights in the background, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -71,10 +72,10 @@
     "seed": 37
    }
   },
-  "glob_azi2": {
+  "sms_raspuns2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room at a New Year's Eve party with confetti and paper party hats, a young man in a party hat panics staring at his smartphone with a completely dark dead screen, friends laughing behind him, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. a frustrated man in a suit angrily pressing the buttons of a big grey old mobile phone with a long antenna, sweat drops, question marks floating as shapes, Christmas lights in the background, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -83,10 +84,10 @@
     "seed": 44
    }
   },
-  "usc_soba1": {
+  "sms_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890 French hair salon, a lady in a Victorian dress sits under a huge metal bonnet hood on her head, a long bent metal pipe connects the hood to the chimney of a cast-iron gas stove, a mustached hairdresser proudly adjusts the stove, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern meeting room, a panicked office worker holding an open laptop showing a red empty battery icon, colleagues waiting around a long table looking at a blank projector screen, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -95,10 +96,10 @@
     "seed": 37
    }
   },
-  "usc_soba2": {
+  "sms_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890 French hair salon, a lady in a Victorian dress sits under a huge metal bonnet hood on her head, a long bent metal pipe connects the hood to the chimney of a cast-iron gas stove, a mustached hairdresser proudly adjusts the stove, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern meeting room, a panicked office worker holding an open laptop showing a red empty battery icon, colleagues waiting around a long table looking at a blank projector screen, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -107,10 +108,10 @@
     "seed": 44
    }
   },
-  "usc_fum1": {
+  "pai_19281": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890 French hair salon, a lady sits under a huge metal bonnet hood connected by a pipe to a stove, puffs of hot air and steam around her, her cheeks are red and she is sweating with a shocked face, the hairdresser fans her with a towel, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery, a proud mustached baker next to a big strange cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -119,10 +120,10 @@
     "seed": 37
    }
   },
-  "usc_fum2": {
+  "pai_19282": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890 French hair salon, a lady sits under a huge metal bonnet hood connected by a pipe to a stove, puffs of hot air and steam around her, her cheeks are red and she is sweating with a shocked face, the hairdresser fans her with a towel, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery, a proud mustached baker next to a big strange cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -131,10 +132,10 @@
     "seed": 44
    }
   },
-  "usc_azi1": {
+  "pai_brutari1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom on a festive evening, a woman in a sparkly party dress with wet messy hair is overwhelmed at a vanity table cluttered with many different hair tools and tangled cables, confetti on the floor, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s bakery, two skeptical bakers in white hats frowning with crossed arms while a sliced loaf of bread falls apart on the counter and slices fly in the air, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -143,10 +144,58 @@
     "seed": 37
    }
   },
-  "usc_azi2": {
+  "pai_brutari2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom on a festive evening, a woman in a sparkly party dress with wet messy hair is overwhelmed at a vanity table cluttered with many different hair tools and tangled cables, confetti on the floor, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s bakery, two skeptical bakers in white hats frowning with crossed arms while a sliced loaf of bread falls apart on the counter and slices fly in the air, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "pai_19431": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1940s American kitchen, an annoyed housewife in an apron sawing a huge whole loaf of bread with a big knife, crumbs everywhere, a stern official in a suit and hat pointing at a stack of wrapping paper, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "pai_19432": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1940s American kitchen, an annoyed housewife in an apron sawing a huge whole loaf of bread with a big knife, crumbs everywhere, a stern official in a suit and hat pointing at a stack of wrapping paper, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "pai_azi1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern kitchen counter in the morning, a sleepy man with a toast in his mouth staring at a smartphone with a red empty battery icon lying among a kettle, toaster and blender with tangled cables, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "pai_azi2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern kitchen counter in the morning, a sleepy man with a toast in his mouth staring at a smartphone with a red empty battery icon lying among a kettle, toaster and blender with tangled cables, funny",
     "image_size": {
      "width": 768,
      "height": 1344
