@@ -1,6 +1,6 @@
 {
   "id": "AK_20261229_0830_IST07_FierbatorulLent",
-  "v": 1,
+  "v": 2,
   "format": "istoria",
   "spec": "istoria/AK_20261229_0830_IST07_FierbatorulLent.json",
   "programare": {
@@ -46,10 +46,10 @@
     "Cristi Romana"
   ],
   "status": "gata_de_programat",
-  "durata_s": 20.76,
+  "durata_s": 21.19,
   "tempo": 1,
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-29/AK_20261229_0830_IST07_FierbatorulLent.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-29/AK_20261229_0830_IST07_FierbatorulLent.jpg",
   "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2026-12-29/AK_20261229_0830_IST07_FierbatorulLent.srt",
-  "actualizat": "2026-12-27T03:22:26+00:00"
+  "actualizat": "2026-12-27T03:26:19+00:00"
 }

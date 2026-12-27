@@ -1,10 +1,14 @@
 {
  "verdict": "de_ascultat",
- "potrivire": 0.928,
+ "potrivire": 0.915,
  "diferente": [
   [
-   "1891",
-   "unu 800 turnuri in josunul"
+   "o mie opt sute nouazeci",
+   "1890"
+  ],
+  [
+   "abia",
+   "abea"
   ],
   [
    "azi",
@@ -17,17 +21,9 @@
  ],
  "incredere_mica": [
   [
-   "1",
-   0.13
-  ],
-  [
-   "turnuri",
-   0.31
-  ],
-  [
    "2",
-   0.29
+   0.3
   ]
  ],
- "transcriere": "Primul fierbător electric fierbea peste 10 minute. Pe cuvânt, 1.800 turnuri în joșunul, rezistența stătea separat, puneai apa și așteptai. Abia prin anii 20 rezistența intră în apă, uită-te și tu ați fierbe repede, dar blatul plin de cabluri. Priza asta stă în blat, 2 prize și 3 USB-uri, telefonul pe cerc, se încarcă, alege priza din blat pe atentales.ro."
+ "transcriere": "Primul fierbător electric fierbea peste 10 minute, pe cuvânt, 1890 și 1. Rezistența stătea separat, puneai apa și așteptai. Abea prin anii 20, rezistența intră în apă. Uită-te și tu, ați fierbe repede, dar blatul plin de cabluri. Priza asta stă în blat, 2 prize și 3 USB-uri. Telefonul pe cerc, se încarcă, alege priza din blat pe atentales.ro."
 }
