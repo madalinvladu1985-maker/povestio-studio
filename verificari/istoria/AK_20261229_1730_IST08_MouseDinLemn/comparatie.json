@@ -1,0 +1,21 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.992,
+ "diferente": [
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "JUR",
+   0.47
+  ],
+  [
+   "și",
+   0.4
+  ]
+ ],
+ "transcriere": "Primul mouse de calculator era din lemn JUR 1964, o cutiuță cu două rotițe. Cablul ieșea prin spate ca o coadă și i-au zis, șoarece, uită-te și tu? Laptop, proiector, iar cablul nu ajunge. Priza asta stă ascunsă în masă. Curent, internet și HDMI pentru proiector. Terminat, coboară în blat, alege priza cu HDMI pe atentales.ro."
+}
