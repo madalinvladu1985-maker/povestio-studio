@@ -1,0 +1,33 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.967,
+ "diferente": [
+  [
+   "sms",
+   "semese"
+  ],
+  [
+   "",
+   "app"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "Merry",
+   0.08
+  ],
+  [
+   "pe",
+   0.41
+  ],
+  [
+   "-up",
+   0.5
+  ]
+ ],
+ "transcriere": "Primul semese din lume a fost scris pe calculator, serios! Un inginer tasteaza Merry Christmas! Şeful îl citeşte pe un telefon uriaş. Răspuns? Imposibil! Telefonul nu trimitea mesaje. Uită-te! Şi tu? Şedinţă, iar laptopul e pe roşu? Priza asta iese din masă. Curent, internet şi HDMI. Gata? Dispare în blat. Alege priza Pop-up App, cu HDMI pe atentales.ro."
+}
