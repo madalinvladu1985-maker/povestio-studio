@@ -1,0 +1,297 @@
+{
+ "id": "AA_20261230_0830_DesteptatorulDeLa4",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261230",
+ "personaj": "telefon",
+ "voce_nume": "Daniel Mihai",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "titlu_scurt": "Deșteptătorul de la 4",
+ "programare": {
+  "data": "2026-12-30",
+  "ora": "08:30"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Deșteptătorul ăsta suna *mereu la patru dimineața!*",
+   "fond": "rosu",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "LA 4?!",
+     "la": "patru",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "patru"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{1787.|O mie șapte sute optzeci și șapte.} Levi Hutchins *și-l face singur!*",
+   "imagini": [
+    {
+     "f": "img_ala_17871",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1787",
+     "la": null,
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "singur"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Ora lui de trezire? *Patru fix!*",
+   "imagini": [
+    {
+     "f": "img_ala_41",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "04:00",
+     "eticheta": "rosu",
+     "la": "Patru",
+     "px": 190
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "Patru"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Noroc că *nu l-a patentat!*",
+   "fond": "galben",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "titluri": [
+    {
+     "t": "NOROC!",
+     "la": "Noroc"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "patentat"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Azi? Alarma e pe telefon. *Descărcat!*",
+   "imagini": [
+    {
+     "f": "img_ala_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1%?!",
+     "la": "descărcat",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "descărcat"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apeși. *Se ridică din mobilă!*",
+   "imagini": [
+    {
+     "f": "poza_R_5",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.44
+     ],
+     "rapid": true
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "ridică"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Telefonul se încarcă *wireless!*",
+   "imagini": [
+    {
+     "f": "poza_R_4",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.55,
+      0.45,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS 15 W",
+     "eticheta": "negru",
+     "la": "wireless"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "wireless"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Plus priză, {USB-A|u-se-be A} și *{USB-C!|u-se-be C!}*",
+   "imagini": [
+    {
+     "f": "poza_R_3",
+     "cam": [
+      0.5,
+      0.5,
+      0.56
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.46
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 SCHUKO",
+     "eticheta": "rosu",
+     "la": "priză"
+    },
+    {
+     "t": "USB-C PD 20 W",
+     "eticheta": "teal",
+     "la": "C"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza retractabilă pe {AtentAles.ro|Atent Ales punct ro}.",
+   "f": "poza_R_1",
+   "box": [
+    0.02,
+    0.2,
+    0.99,
+    0.85
+   ],
+   "sus": "Alege priza retractabilă",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Te-ai trezi zilnic la 4 dimineața? ⏰\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "În 1787, un ceasornicar din New Hampshire, Levi Hutchins, și-a făcut un deșteptător care suna în fiecare dimineață la ora 4 fix ⏰ Era ora lui de trezire. Nu l-a patentat, așa că restul lumii a mai dormit.\nAzi alarma e pe telefon, iar problema e alta: să fie încărcat. Priza retractabilă ATOMKIT se ridică din mobilă când ai nevoie și are încărcare wireless de 15 W pentru telefoanele compatibile, o priză Schuko, USB-A și USB-C PD 20 W. Când ai terminat, se ascunde complet.\nAlege priza retractabilă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Te-ai trezi la 4 dimineața în fiecare zi? ⏰\nLevi Hutchins, din Concord, New Hampshire, așa făcea. În 1787 și-a construit un deșteptător care suna mereu la 4 fix, ora lui de trezire. Bine că nu l-a patentat.\nDe la clopoțelul lui la telefonul de azi: priza retractabilă ATOMKIT, încastrată în mobilier, cu încărcare wireless de 15 W, o priză Schuko, USB-A și USB-C PD 20 W. Se ridică din blat când îți trebuie și coboară la loc.\nLa ce oră vă sună alarma?\nAlege priza retractabilă pe AtentAles.ro: https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261230_0830_DesteptatorulDeLa4\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Primul deșteptător american suna mereu la 4 dimineața, că așa voia inventatorul. Voi la ce oră vă treziți? ⏰\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Deșteptătorul care suna mereu la 4 dimineața",
+   "descriere": "1787, Concord, New Hampshire: Levi Hutchins își face un deșteptător care sună zilnic la 4 fix, ora lui de trezire, și nu-l patentează. Azi alarma e pe telefon: priza retractabilă ATOMKIT, cu încărcare wireless 15 W, priză Schuko, USB-A și USB-C PD 20 W, se ascunde complet în mobilier. Alege priza retractabilă pe AtentAles.ro: https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261230_0830_DesteptatorulDeLa4\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la deșteptătorul de la 4 dimineața la telefonul încărcat wireless: priza retractabilă ATOMKIT cu priză Schuko, USB-A și USB-C PD 20 W. Alege priza retractabilă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261230_0830_DesteptatorulDeLa4"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "url": "https://atentales.ro/products/priza-retractabila-in-mobilier-atomkit-1-priza-schuko-usb-a-usb-c-20-w-wireless-15-w",
+  "fapte_din_fisa": [
+   "1 priză Schuko, 16 A",
+   "USB-A și USB-C PD 20 W",
+   "încărcare wireless 15 W pentru telefoane compatibile",
+   "se ridică din blat și se ascunde complet, mecanism cu revenire lentă",
+   "birouri, insule de bucătărie, mobilier de living"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Levi_Hutchins („In 1787 Hutchins created the first American alarm clock”; „an extra gear that rang an attached bell at 4 a.m.”; Concord)",
+  "history.com/news/who-invented-alarm-clock (Hutchins, Concord, New Hampshire, 1787: „ring a bell every morning at precisely 4 a.m., his preferred wake-up time”; „Hutchins didn't patent his invention”)"
+ ]
+}

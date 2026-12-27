@@ -1,0 +1,294 @@
+{
+ "id": "AA_20261230_1712_PrimulPermanent",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261230",
+ "personaj": "placa",
+ "voce_nume": "Stela",
+ "voce_id": "Qweusd8gxjdsP8dWKMSG",
+ "titlu_scurt": "Primul permanent",
+ "programare": {
+  "data": "2026-12-30",
+  "ora": "17:12"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Inventatorul permanentului *l-a testat pe soție!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "PE SOȚIE?!",
+     "la": "soție",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "soție"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Karl Nessler. Tije de metal *încinse, în păr!*",
+   "imagini": [
+    {
+     "f": "img_perm_masina1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "TIJE ÎNCINSE",
+     "la": "încinse",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "încinse"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Primele încercări? *Arsuri pe scalp!*",
+   "imagini": [
+    {
+     "f": "img_perm_fum1",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.48,
+      0.35,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "AU!",
+     "la": "Arsuri",
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "Arsuri"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Abia a treia oară *a mers!*",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "A TREIA!",
+     "la": "treia"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mers"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Raftul, *plin de aparate!*",
+   "imagini": [
+    {
+     "f": "img_perm_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.5,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PLIN?!",
+     "la": "plin"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "aparate"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Unul singur: drept, bucle, creponat, *valuri retro!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_PL_1",
+     "box": [
+      0.0,
+      0.0,
+      0.5,
+      0.52
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "4 STILURI",
+     "eticheta": "rosu",
+     "la": "Unul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Tub cu *glazură ceramică!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_PL_4",
+     "box": [
+      0.0,
+      0.4,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "TUB 36 MM",
+     "eticheta": "negru",
+     "la": "Tub"
+    },
+    {
+     "t": "CERAMIC",
+     "eticheta": "rosu",
+     "la": "glazură",
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine *în cutia originală!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_PL_0",
+     "box": [
+      0.02,
+      0.4,
+      0.99,
+      0.99
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "DE DĂRUIT!",
+     "la": "cutia",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cutia"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege ondulatorul {4 în 1|patru în unu} pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_PL_0",
+   "box": [
+    0.02,
+    0.4,
+    0.99,
+    0.99
+   ],
+   "sus": "Alege ondulatorul 4 în 1",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ai fi fost cobai pentru primul permanent? 😳\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #permanent #atentales"
+  },
+  "instagram": {
+   "text": "Primul permanent a avut un cobai curajos: Katharina, soția inventatorului Karl Nessler 😳 Tije de metal încinse prinse în păr, primele încercări cu arsuri pe scalp și abia a treia oară a ieșit.\nAzi buclele nu mai cer curaj: placa și ondulatorul 4 în 1 face păr drept, bucle, creponat și valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte între 120 și 230 °C și oprire automată după 60 de minute. Vine în cutia originală 🎁\nAlege ondulatorul 4 în 1 pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #permanent #atentales"
+  },
+  "facebook": {
+   "text": "Cine a fost primul om cu permanent? 🤔\nSoția inventatorului. Karl Nessler și-a încercat aparatul cu tije de metal încinse pe Katharina Laible. Primele încercări i-au lăsat arsuri pe scalp, a treia a reușit.\nVarianta de azi, fără cobai: placa și ondulatorul 4 în 1, cu îndreptare, ondulare, creponare și valuri retro, tub de 36 mm cu glazură ceramică, afișaj LED cu 12 trepte și oprire automată după 60 de minute. În cutia originală, bună de dăruit.\nVoi v-ați fi lăsat să fiți cobai?\nAlege ondulatorul 4 în 1 pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261230_1712_PrimulPermanent\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #permanent #atentales"
+  },
+  "threads": {
+   "text": "Primul permanent din istorie l-a încercat soția inventatorului. Cu tije de metal încinse. Voi ați fi avut curaj? 😳\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul PERMANENT a fost testat pe soția inventatorului",
+   "descriere": "Karl Nessler și-a încercat aparatul cu tije de metal încinse pe Katharina Laible: primele încercări i-au lăsat arsuri pe scalp, abia a treia a reușit. Azi: placa și ondulatorul 4 în 1, cu îndreptare, ondulare, creponare și valuri retro, tub de 36 mm cu glazură ceramică, 12 trepte între 120 și 230 °C. Alege ondulatorul 4 în 1 pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261230_1712_PrimulPermanent\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Placă și ondulator 4 în 1: drept, bucle, creponat și valuri retro, tub de 36 mm cu glazură ceramică, în cutia originală. Alege ondulatorul 4 în 1 pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261230_1712_PrimulPermanent"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "fapte_din_fisa": [
+   "4 stiluri: îndreptare, ondulare, creponare, valuri retro",
+   "tub de 36 mm cu glazură ceramică",
+   "12 trepte, 120–230 °C, afișaj LED",
+   "oprire automată după 60 de minute",
+   "livrat în cutia originală, potrivit pentru cadou"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Karl_Nessler (primul permanent testat pe Katharina Laible, viitoarea lui soție; „initially blisters rose on Laible's scalp”; reușit „on Nessler's third attempt”; tije de metal „like horns”)",
+  "en.wikipedia.org/wiki/Perm_(hairstyle) („Nessler conducted his first experiments on his wife, Katharina Laible”; primele două încercări: păr ars și arsuri pe scalp; role de alamă încălzite)",
+  "blogs.loc.gov/inside_adams/2022/06/nessler-inventor-hair-entrepreneur/ (Nessler, patentul aparatului de permanent din 1909)"
+ ]
+}
