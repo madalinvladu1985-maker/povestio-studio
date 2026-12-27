@@ -1,165 +1,168 @@
 {
- "id": "ist_20261229b",
+ "id": "ist_20261230",
  "voci": {},
  "imagini": {
-  "ket_18911": {
+  "ala_17871": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890s Victorian kitchen, a mustached man in a waistcoat sits on a stool waiting next to a strange early electric kettle standing on a separate metal box with a wire, he checks his pocket watch, extremely bored, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1787 colonial New England workshop at night, a cheerful man in a white nightcap and colonial clothes proudly builds a tall wooden clock with a big brass bell on top, candle light, tools on the bench, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 41,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 37
    }
   },
-  "ket_18912": {
+  "ala_17872": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890s Victorian kitchen, a mustached man in a waistcoat sits on a stool waiting next to a strange early electric kettle standing on a separate metal box with a wire, he checks his pocket watch, extremely bored, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1787 colonial New England workshop at night, a cheerful man in a white nightcap and colonial clothes proudly builds a tall wooden clock with a big brass bell on top, candle light, tools on the bench, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 42,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 44
    }
   },
-  "ket_somn1": {
+  "ala_41": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890s Victorian kitchen, a whole family in old-fashioned clothes is yawning and falling asleep on chairs around a slow electric kettle on the table, a cat sleeping too, cobweb on the kettle, funny exaggerated boredom",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. dark colonial bedroom at night, a wooden clock with a brass bell rings violently with big motion lines, a sleepy man in a nightcap jumps out of bed in shock, hair standing up, a cat flies off the bed, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 41,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 37
    }
   },
-  "ket_somn2": {
+  "ala_42": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1890s Victorian kitchen, a whole family in old-fashioned clothes is yawning and falling asleep on chairs around a slow electric kettle on the table, a cat sleeping too, cobweb on the kettle, funny exaggerated boredom",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. dark colonial bedroom at night, a wooden clock with a brass bell rings violently with big motion lines, a sleepy man in a nightcap jumps out of bed in shock, hair standing up, a cat flies off the bed, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 42,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 44
    }
   },
-  "ket_azi1": {
+  "ala_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home kitchen, a frustrated man on the countertop juggles a kettle plug, a toaster plug and a phone charging cable, only one wall socket, tangled cords everywhere, chaotic and funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bedroom at night, a person lying on the floor next to the bed searching for a phone charger behind the nightstand, tangled extension cords everywhere, phone with empty red battery icon shape, frustrated funny face",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 41,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 37
    }
   },
-  "ket_azi2": {
+  "ala_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home kitchen, a frustrated man on the countertop juggles a kettle plug, a toaster plug and a phone charging cable, only one wall socket, tangled cords everywhere, chaotic and funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bedroom at night, a person lying on the floor next to the bed searching for a phone charger behind the nightstand, tangled extension cords everywhere, phone with empty red battery icon shape, frustrated funny face",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 42,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 44
    }
   },
-  "mou_lemn1": {
+  "perm_masina1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1960s computer laboratory with big tape machines, a young engineer in white shirt and tie proudly holds up a small carved wooden box with a long cable hanging from the back like a tail, two colleagues laugh, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s hair salon, a woman sits under a huge strange steampunk machine with many metal rods on wires clipped to her hair like octopus arms, she looks terrified, a mustached inventor in an apron proudly pulls a big lever, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 41,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 37
    }
   },
-  "mou_lemn2": {
+  "perm_masina2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1960s computer laboratory with big tape machines, a young engineer in white shirt and tie proudly holds up a small carved wooden box with a long cable hanging from the back like a tail, two colleagues laugh, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s hair salon, a woman sits under a huge strange steampunk machine with many metal rods on wires clipped to her hair like octopus arms, she looks terrified, a mustached inventor in an apron proudly pulls a big lever, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 42,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 44
    }
   },
-  "mou_coada1": {
+  "perm_fum1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. close-up on a desk, a small wooden block with a long cord tail sits face to face with a real cute grey cartoon mouse, both look at each other surprised, big eyes, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s hair salon, comic puffs of grey smoke rise from a woman's hair clipped into many metal rods on wires, her eyes are wide, a mustached inventor in an apron panics holding a water bucket, cartoon slapstick, no injuries, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 41,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 37
    }
   },
-  "mou_coada2": {
+  "perm_fum2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. close-up on a desk, a small wooden block with a long cord tail sits face to face with a real cute grey cartoon mouse, both look at each other surprised, big eyes, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s hair salon, comic puffs of grey smoke rise from a woman's hair clipped into many metal rods on wires, her eyes are wide, a mustached inventor in an apron panics holding a water bucket, cartoon slapstick, no injuries, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 42,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 44
    }
   },
-  "mou_azi1": {
+  "perm_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern meeting room, a big table covered in a mess of laptop cables, video cables and phone chargers running to the floor, a stressed man crawls under the table looking for a socket, colleagues watch, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom, a young woman stares at a crowded shelf with four different hair styling tools and tangled cables, she scratches her head confused, funny exaggerated face",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 41,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 37
    }
   },
-  "mou_azi2": {
+  "perm_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern meeting room, a big table covered in a mess of laptop cables, video cables and phone chargers running to the floor, a stressed man crawls under the table looking for a socket, colleagues watch, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom, a young woman stares at a crowded shelf with four different hair styling tools and tangled cables, she scratches her head confused, funny exaggerated face",
     "image_size": {
      "width": 768,
      "height": 1344
     },
-    "seed": 42,
-    "output_format": "jpeg"
+    "output_format": "jpeg",
+    "seed": 44
    }
   }
  },
  "poze": {
-  "Q_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_7680d0dcde4f32ca637348aab0ef6e15.jpg?v=1795130127",
-  "Q_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-vedere-frontala.webp?v=1796580303",
-  "Q_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-deschisa-pe-birou.webp?v=1796580303",
-  "Q_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-bucatarie.webp?v=1796580303",
-  "Q_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem18-priza-blat-sala-sedinte.webp?v=1796580303",
-  "HD_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/res_1a81a62fabbd2ba5e33a7c46bdd0cc28.jpg?v=1795130221",
-  "HD_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-hdmi-lan-vedere-frontala.webp?v=1796575726",
-  "HD_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-masa-sedinte.webp?v=1796575726",
-  "HD_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-acasa.webp?v=1796575726",
-  "HD_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-birou-lemn.webp?v=1796575726",
-  "HD_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-prize-lan-hdmi-usb.webp?v=1796575766",
-  "HD_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-dimensiuni-montaj.webp?v=1796575766",
-  "HD_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv25-priza-pop-up-continut-pachet.webp?v=1796575766"
+  "R_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-4-in-1-wireless-15w.webp?v=1796584419",
+  "R_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-inchisa-vedere-sus.webp?v=1796584419",
+  "R_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-birou-telefon.webp?v=1796584419",
+  "R_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-bucatarie.webp?v=1796584419",
+  "R_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-noptiera-telefon.webp?v=1796584420",
+  "R_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-sala-sedinte.webp?v=1796584419",
+  "R_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-functii.webp?v=1796584419",
+  "R_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv70-priza-retractabila-dimensiuni-decupaj.webp?v=1796584420",
+  "PL_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-1.webp?v=1794145870",
+  "PL_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-2.webp?v=1794145870",
+  "PL_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-3.webp?v=1794145870",
+  "PL_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-4.webp?v=1794145870",
+  "PL_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-5.webp?v=1794145870",
+  "PL_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-6.webp?v=1794145870",
+  "PL_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-7.webp?v=1794145870",
+  "PL_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-si-ondulator-de-par-4-in-1-vlateo-cilindru-3-8.webp?v=1794145869"
  }
 }
