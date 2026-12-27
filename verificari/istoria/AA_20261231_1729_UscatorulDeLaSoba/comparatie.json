@@ -1,0 +1,25 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.932,
+ "diferente": [
+  [
+   "sobei",
+   "sobai"
+  ],
+  [
+   "diseara",
+   "di seara"
+  ],
+  [
+   "atentales punct",
+   "atentaless"
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "Di",
+   0.31
+  ]
+ ],
+ "transcriere": "Primul uscător de păr se lega de sobă, Franța. O cască uriașă legată de coșul sobăi, stăteai sub ea, fără să te miști, acasă cu ea nici vorbă, și tu? Di seară e revelion. Și părul? Ud. Peria asta usucă și coafează. Patru accesorii. Se rotește singură. Și vine în cutie de prezentare. Alege peria rotativă pe atentaless.ro"
+}

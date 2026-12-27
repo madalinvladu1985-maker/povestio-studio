@@ -1,0 +1,33 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.915,
+ "diferente": [
+  [
+   "cantarea",
+   "cantaria"
+  ],
+  [
+   "trei sute",
+   "300"
+  ],
+  [
+   "kile",
+   "chile"
+  ],
+  [
+   "qi",
+   "si"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "o",
+   0.39
+  ]
+ ],
+ "transcriere": "Globul de revelion avea o suta de becuri. New York. Artificiile, interzise de oras, au coborat un glob de fier si lemn. Cantaria peste 300 de chile. Si tu, la miezul noptii, telefonul mort. Priza asta e incastrata. Doua prize Shuko. Trei USB-uri. Cu capacul pus, tot se incarca. Alege priza cu wireless si pe atentales.ro"
+}
