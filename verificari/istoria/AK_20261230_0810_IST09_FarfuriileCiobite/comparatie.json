@@ -1,0 +1,21 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.97,
+ "diferente": [
+  [
+   "vase",
+   "vas se"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "se",
+   0.37
+  ]
+ ],
+ "transcriere": "Mașina de spălat vas se-a apărut din cauza unor farfurii ciobite, pe bune. Porțelanul ei se ciobea la spălat, așa că a făcut coșuri din sărmă. Plus apă fierbinte cu jet, uită-te, și tu, cafetieră, mixer, prăjitor. O priză! Priza asta stă în blat. Două prize și trei USB-uri. Un buton. Și tai curentul. Alege priza de blat cu buton pe atentales.ro."
+}
