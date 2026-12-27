@@ -1,0 +1,293 @@
+{
+ "id": "AA_20261231_1729_UscatorulDeLaSoba",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261231",
+ "personaj": "uscator",
+ "voce_nume": "Antonia",
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "titlu_scurt": "Uscătorul legat de sobă",
+ "programare": {
+  "data": "2026-12-31",
+  "ora": "17:29"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul uscător de păr *se lega de sobă!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "DE SOBĂ?!",
+     "la": "sobă",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "sobă"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Franța. O cască uriașă, *legată de coșul sobei!*",
+   "imagini": [
+    {
+     "f": "img_usc_soba1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CASCĂ + SOBĂ",
+     "la": "cască",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "coșul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Stăteai sub ea. *Fără să te miști!*",
+   "imagini": [
+    {
+     "f": "img_usc_fum1",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.48,
+      0.35,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "NU TE MIȘCA!",
+     "la": "Fără",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "Fără"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Acasă cu ea? *Nici vorbă!*",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "NICI VORBĂ!",
+     "la": "vorbă"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "vorbă"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Diseară e Revelion. *Și părul, ud!*",
+   "imagini": [
+    {
+     "f": "img_usc_azi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.5,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "REVELION!",
+     "la": "Revelion"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "ud"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Peria asta usucă *și coafează!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_R_6",
+     "box": [
+      0.0,
+      0.3,
+      0.62,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1200 W",
+     "eticheta": "rosu",
+     "la": "usucă"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Patru accesorii. *Se rotește singură!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_R_2",
+     "box": [
+      0.0,
+      0.35,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "4 ACCESORII",
+     "eticheta": "negru",
+     "la": "Patru"
+    },
+    {
+     "t": "ROTAȚIE AUTOMATĂ",
+     "eticheta": "rosu",
+     "la": "rotește",
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine *în cutie de prezentare!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_R_0",
+     "box": [
+      0.02,
+      0.05,
+      0.98,
+      0.98
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "DE DĂRUIT!",
+     "la": "cutie",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cutie"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege peria rotativă pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_R_0",
+   "box": [
+    0.02,
+    0.05,
+    0.98,
+    0.98
+   ],
+   "sus": "Alege peria rotativă",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Te-ai fi uscat sub casca legată de sobă? 😳\nConținut realizat cu ajutorul AI.\n#revelion #curiozitati #stiaica #ideicadou #atentales"
+  },
+  "instagram": {
+   "text": "Primul uscător de păr nu încăpea în sertar 😳 În Franța, coaforul Alexandre Godefroy a legat o cască uriașă de coșul unei sobe pe gaz. Stăteai sub ea, pe scaun, până se usca părul.\nAzi, înainte de Revelion, e mai simplu: peria rotativă 4 în 1 usucă și coafează în același timp, se rotește singură în ambele direcții și are 4 accesorii. 1200 W, 2 trepte de căldură și aer rece. Vine în cutie de prezentare 🎁\nAlege peria rotativă pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#revelion #curiozitati #stiaica #ideicadou #atentales"
+  },
+  "facebook": {
+   "text": "Știai de ce era legat primul uscător de păr? 🤔\nDe o sobă. Coaforul francez Alexandre Godefroy a pus o cască mare pe capul clientei și a legat-o de coșul unei sobe pe gaz. Te uscai stând sub ea, fără să te miști.\nVarianta de azi, pentru seara de Revelion: peria rotativă 4 în 1, care usucă și coafează în același timp, cu rotație automată în ambele direcții, 1200 W, 2 trepte de căldură, aer rece și 4 accesorii. În cutie de prezentare, bună de dăruit.\nVoi cum vă aranjați părul diseară?\nAlege peria rotativă pe AtentAles.ro: https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261231_1729_UscatorulDeLaSoba\nConținut realizat cu ajutorul AI.\n#revelion #curiozitati #stiaica #ideicadou #atentales"
+  },
+  "threads": {
+   "text": "Primul uscător de păr era o cască legată de coșul unei sobe pe gaz. Voi v-ați fi uscat așa părul înainte de Revelion? 😳\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul USCĂTOR de păr era legat de sobă",
+   "descriere": "Coaforul francez Alexandre Godefroy a legat o cască uriașă de coșul unei sobe pe gaz: stăteai sub ea până se usca părul. Azi: peria rotativă 4 în 1, care usucă și coafează în același timp, cu rotație automată, 1200 W, 2 trepte de căldură, aer rece și 4 accesorii. Alege peria rotativă pe AtentAles.ro: https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261231_1729_UscatorulDeLaSoba\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Perie rotativă 4 în 1 cu aer cald: usucă și coafează în același timp, rotație automată, 4 accesorii, cutie de prezentare. Alege peria rotativă pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20261231_1729_UscatorulDeLaSoba"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "fapte_din_fisa": [
+   "usucă și coafează în același timp",
+   "rotație automată în ambele direcții",
+   "1200 W, 2 trepte de căldură și aer rece",
+   "4 accesorii: duză concentratoare, perie de îndreptare, perie de volum, perie rotundă",
+   "cutie de prezentare și săculeț de depozitare"
+  ]
+ },
+ "surse_istorice": [
+  "wikiwand.com/en/articles/Blowdryer (Wikipedia: Alexandre Godefroy, Franța; „a bonnet that attached to the chimney pipe of a gas stove”; „could only be used by having the person sit underneath it”)",
+  "rarehistoricalphotos.com/vintage-hairdryers-history-1910-1930/ (Godefroy, salonul lui din Franța; aceeași cască legată de coșul unei sobe pe gaz; mare, nu se putea muta). Anul diferă între surse (1888 / 1890) → nefolosit."
+ ]
+}
