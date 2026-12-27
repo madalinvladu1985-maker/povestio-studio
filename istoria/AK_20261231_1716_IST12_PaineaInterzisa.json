@@ -1,0 +1,331 @@
+{
+ "id": "AK_20261231_1716_IST12_PaineaInterzisa",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261231b",
+ "personaj": "priza",
+ "voce_nume": "Bogdan Gamaleț",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "titlu_scurt": "Pâinea feliată, interzisă",
+ "programare": {
+  "data": "2026-12-31",
+  "ora": "17:16"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "În America, pâinea feliată *a fost interzisă!*",
+   "fond": "galben",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "INTERZISĂ?!",
+     "la": "interzisă",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "interzisă"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Nu glumesc!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Prima, *tăiată la mașină…*",
+   "imagini": [
+    {
+     "f": "img_pai_19282",
+     "cam": [
+      0.58,
+      0.62,
+      0.76
+     ],
+     "cam2": [
+      0.58,
+      0.66,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1928",
+     "la": "Prima",
+     "px": 200
+    },
+    {
+     "t": "FELIATĂ!",
+     "eticheta": "teal",
+     "la": "tăiată",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mașină"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Brutarii: *se usucă! Se desface!*",
+   "imagini": [
+    {
+     "f": "img_pai_brutari1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SE DESFACE!",
+     "eticheta": "rosu",
+     "la": "desface",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "desface"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "În război, interzisă. *Pentru hârtia de ambalat!* Uită-te!",
+   "imagini": [
+    {
+     "f": "img_pai_19432",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1943",
+     "la": "război",
+     "px": 200
+    },
+    {
+     "t": "HÂRTIA!",
+     "eticheta": "negru",
+     "la": "hârtia",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Pâine feliată, telefon *mort pe blat!*",
+   "imagini": [
+    {
+     "f": "img_pai_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "MORT!",
+     "la": "mort"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mort"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Telefonul compatibil *se încarcă fără fir!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_Q_4",
+     "box": [
+      0.02,
+      0.5,
+      0.98,
+      0.85
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS QI",
+     "eticheta": "teal",
+     "la": "telefonul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "fir"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Espressor, blender? *Două prize!*",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_Q_3",
+     "box": [
+      0.0,
+      0.55,
+      1.0,
+      0.85
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "USB-C + 2 × USB-A",
+     "eticheta": "teal",
+     "la": "prize"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Tragi capacul. *Fără praf!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_Q_2",
+     "box": [
+      0.05,
+      0.45,
+      0.98,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CAPAC GLISANT",
+     "eticheta": "negru",
+     "la": "capacul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "praf"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza wireless de blat pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_Q_1",
+   "box": [
+    0.0,
+    0.34,
+    1.0,
+    0.64
+   ],
+   "sus": "Alege priza wireless de blat",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "În 1943, pâinea feliată a fost interzisă în America. Știai? 🍞\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Știai că în America pâinea feliată a fost interzisă? 🍞\nPrima pâine tăiată la mașină s-a vândut în 1928, în Chillicothe, Missouri. Brutarii nu credeau în ea: ziceau că se usucă repede și că se desface. Apoi, în 1943, în plin război, guvernul a interzis-o, ca să economisească hârtia de ambalat. Interdicția a ținut doar câteva săptămâni.\nAzi pâinea e feliată, dar pe blat stă telefonul descărcat. Priza ATOMKIT din clip se montează în blat: încărcare wireless Qi pentru telefoanele compatibile, 2 prize Schuko, USB-C, 2 USB-A și capac glisant.\nAlege priza wireless de blat pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Pâinea feliată a fost interzisă în America. Pe bune 🍞\nÎn 1928 s-a vândut prima pâine tăiată la mașină. În ianuarie 1943, în timpul războiului, guvernul american a interzis-o, ca să economisească hârtia de ambalat. Până în martie, interdicția a fost anulată.\nPentru blatul tău de dimineață: priza ATOMKIT din clip are încărcare wireless Qi pentru telefoanele compatibile, 2 prize Schuko pentru espressor sau blender, USB-C, 2 USB-A și un capac glisant care ține praful departe.\nVoi tăiați pâinea acasă sau o luați feliată?\nAlege priza wireless de blat pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261231_1716_IST12_PaineaInterzisa\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "În 1943, America a interzis pâinea feliată, ca să economisească hârtia de ambalat. Voi o luați feliată sau o tăiați acasă? 🍞\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Pâinea feliată a fost INTERZISĂ în America",
+   "descriere": "Prima pâine tăiată la mașină s-a vândut în 1928, în Chillicothe, Missouri. În 1943, în timpul războiului, guvernul american a interzis-o câteva săptămâni, ca să economisească hârtia de ambalat. Priza încorporabilă în blat ATOMKIT din clip are încărcare wireless Qi pentru telefoanele compatibile, 2 prize Schuko, USB-C, 2 USB-A și capac glisant. Alege priza wireless de blat pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261231_1716_IST12_PaineaInterzisa\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Pâinea feliată, interzisă în SUA în 1943. Azi: priză în blat cu wireless Qi, 2 Schuko, USB-C, 2 USB-A și capac glisant. Alege priza wireless de blat pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261231_1716_IST12_PaineaInterzisa"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac",
+  "fapte_din_fisa": [
+   "2 prize Schuko, putere totală 2400 W",
+   "1 × USB-C, 2 × USB-A",
+   "încărcare wireless Qi pentru telefoanele compatibile",
+   "capac glisant care protejează prizele de praf",
+   "cablu 1,8 m, neagră"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Sliced_bread (Otto Rohwedder; primele felii vândute de Chillicothe Baking Company în iulie 1928; interdicția ordonată de Claude R. Wickard, în vigoare din 18.01.1943 — „the ready-sliced loaf must have a heavier wrapping”; anulată pe 8.03.1943)",
+  "history.com/articles/who-invented-sliced-bread (prima pâine feliată în iulie 1928, Chillicothe, Missouri; brutarii credeau că feliile „would quickly go stale or fall apart”; interzisă scurt de guvern „to conserve resources, such as the paper used to wrap each loaf”). Ziua (6 / 7 iulie) și anul incendiului (1912 / 1917) diferă → nefolosite."
+ ]
+}
