@@ -1,29 +1,29 @@
 {
- "verdict": "de_ascultat",
- "potrivire": 0.912,
+ "verdict": "respins",
+ "potrivire": 0.877,
  "diferente": [
   [
-   "karl nessler",
-   "carl nestler"
+   "karl nessler clesti",
+   "carl nesler cleste"
   ],
   [
    "incinsi",
    "in cinci"
   ],
   [
-   "unu",
-   "niu"
+   "cutia",
+   "cutie"
   ],
   [
-   "punct",
-   ""
+   "atentales punct",
+   "atentls"
   ]
  ],
  "incredere_mica": [
   [
-   "Niu",
-   0.46
+   "5",
+   0.36
   ]
  ],
- "transcriere": "Inventatorul permanentului l-a testat pe sotie. Carl Nestler Clești de metal în cinci în păr Primele încercări, arsuri pe scalp. Abia a treia oară a mers. Și tu? Raftul plin de aparate. Unul singur, drept, bucle, creponat, valuri retro. Tub cu glazură ceramică. Și vine în cutia originală. Alege placa 4 în Niu pe atentales.ro"
+ "transcriere": "Inventatorul permanentului l-a testat pe sotie. Carl Nesler. Clește de metal în 5 în păr, primele încercări, arsuri pe scalp, abia a treia oară a mers. Și tu? Raftul, plin de aparate, unul singur, drept, bucle, creponat, valuri retro. Tub cu glazură ceramică. Și vine în cutie originală, alege placa cu patru stiluri pe atentls.ro."
 }
