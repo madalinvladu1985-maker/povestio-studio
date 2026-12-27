@@ -1,28 +1,29 @@
 {
- "verdict": "respins",
- "potrivire": 0.865,
+ "verdict": "de_ascultat",
+ "potrivire": 0.912,
  "diferente": [
   [
-   "karl nessler tije",
-   "carl nesler tige"
+   "karl nessler",
+   "carl nestler"
   ],
   [
-   "in par",
-   "impar"
+   "incinsi",
+   "in cinci"
   ],
   [
-   "ondulatorul",
-   "undulatorul"
-  ],
-  [
-   "in unu",
-   "noua"
+   "unu",
+   "niu"
   ],
   [
    "punct",
    ""
   ]
  ],
- "incredere_mica": [],
- "transcriere": "Inventatorul permanentului l-a testat pe soție. Carl Nesler, tige de metal încinse, împăr, primele încercări, arsuri pe scalp, abia a treia oară a mers, și tu? Raftul plin de aparate, unul singur, drept, bucle, creponat, valuri retro, tub cu glazură ceramică. Și vine în cutia originală. Alege undulatorul 4-9 pe atentales.ro"
+ "incredere_mica": [
+  [
+   "Niu",
+   0.46
+  ]
+ ],
+ "transcriere": "Inventatorul permanentului l-a testat pe sotie. Carl Nestler Clești de metal în cinci în păr Primele încercări, arsuri pe scalp. Abia a treia oară a mers. Și tu? Raftul plin de aparate. Unul singur, drept, bucle, creponat, valuri retro. Tub cu glazură ceramică. Și vine în cutia originală. Alege placa 4 în Niu pe atentales.ro"
 }
