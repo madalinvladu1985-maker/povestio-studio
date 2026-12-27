@@ -1,0 +1,348 @@
+{
+ "id": "AK_20261230_1722_IST10_CafetieraDePeWeb",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261230b",
+ "personaj": "bec",
+ "voce_nume": "Cristi Romana",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "titlu_scurt": "Cafetiera de pe internet",
+ "programare": {
+  "data": "2026-12-30",
+  "ora": "17:22"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Prima cameră web din lume filma *o cafetieră!*",
+   "fond": "albastru",
+   "marime": [
+    0.82,
+    0.98
+   ],
+   "titluri": [
+    {
+     "t": "O CAFETIERĂ?!",
+     "la": "cafetieră",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cafetieră"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Chiar așa!*",
+   "fond": "rosu",
+   "marime": [
+    1,
+    1.2
+   ],
+   "rot": -5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Cambridge. Programatorii mergeau *după cafea…*",
+   "imagini": [
+    {
+     "f": "img_cof_scara2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1991",
+     "la": "Cambridge",
+     "px": 200
+    },
+    {
+     "t": "CAMBRIDGE",
+     "eticheta": "rosu",
+     "la": "Cambridge",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cafea"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și găseau cafetiera *goală!*",
+   "imagini": [
+    {
+     "f": "img_cof_gol2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "GOALĂ!",
+     "la": "goală",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "goală"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Așa că au pus pe ea *o cameră!*",
+   "imagini": [
+    {
+     "f": "img_cof_cam2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.4,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ALB-NEGRU",
+     "eticheta": "negru",
+     "la": "cameră",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cameră"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Apoi o vedea oricine, *pe internet!* Uită-te!",
+   "fond": "teal",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": 4,
+   "titluri": [
+    {
+     "t": "PE INTERNET!",
+     "la": "internet",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Cafeaua și telefonul *se ceartă pe priză!*",
+   "imagini": [
+    {
+     "f": "img_cof_azi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CEARTĂ!",
+     "la": "ceartă"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "ceartă"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Aici ai trei prize, *în blat!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_C_2",
+     "box": [
+      0.1,
+      0.32,
+      1.0,
+      0.85
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "3 PRIZE",
+     "eticheta": "rosu",
+     "la": "trei"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "blat"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Telefonul, pe {USB-C.|u-se-be C.} *Rapid!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_C_3",
+     "box": [
+      0.15,
+      0.3,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "USB-C 18 W + 2 × USB-A",
+     "eticheta": "teal",
+     "la": "Telefonul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "Rapid"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Închizi capacul. *Gata!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_C_7",
+     "box": [
+      0.2,
+      0.45,
+      0.9,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CAPAC DE PROTECȚIE",
+     "eticheta": "negru",
+     "la": "capacul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Gata"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza de blat cu {USB|u-se-be} pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_C_1",
+   "box": [
+    0.0,
+    0.25,
+    1.0,
+    0.75
+   ],
+   "sus": "Alege priza de blat cu USB",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ce crezi că a filmat prima cameră web din lume? ☕\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Prima cameră web din lume nu filma oameni. Filma o cafetieră ☕\nÎn 1991, la Universitatea Cambridge, programatorii se săturaseră să meargă până la cafetieră și s-o găsească goală. Așa că au îndreptat spre ea o cameră alb-negru și vedeau imaginea direct pe calculator. Din 1993, oricine o putea vedea pe internet.\nAzi, dimineața, cafetiera și încărcătorul de telefon se ceartă pe aceeași priză. Priza ATOMKIT din clip stă în blat: 3 prize, 2 USB-A și un USB-C cu încărcare rapidă de 18 W, sub un capac de protecție.\nAlege priza de blat cu USB pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Ghicește ce a filmat prima cameră web din lume ☕\nO cafetieră. În 1991, la Cambridge, niște programatori au pus o cameră alb-negru pe cafetiera din bucătăria lor, ca să nu mai meargă până acolo degeaba. Din 1993, imaginea putea fi văzută de oricine, pe internet.\nPentru blatul tău de dimineață: priza ATOMKIT din clip are 3 prize, 2 USB-A și un USB-C cu încărcare rapidă de 18 W, sub un capac de protecție.\nTu ce ai fi filmat primul?\nAlege priza de blat cu USB pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261230_1722_IST10_CafetieraDePeWeb\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Prima cameră web din lume filma o cafetieră goală, la Cambridge, în 1991. Voi ce ați fi filmat? ☕\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Prima cameră web din lume filma o CAFETIERĂ",
+   "descriere": "În 1991, la Universitatea Cambridge, programatorii au pus o cameră alb-negru pe cafetieră, ca să nu mai meargă degeaba până la ea; din 1993, imaginea a ajuns pe internet. Priza încorporabilă în blat ATOMKIT din clip are 3 prize, 2 USB-A și un USB-C cu încărcare rapidă de 18 W, sub un capac de protecție. Alege priza de blat cu USB pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261230_1722_IST10_CafetieraDePeWeb\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Prima cameră web filma o cafetieră, 1991. Azi: priză în blat cu 3 prize, 2 USB-A și USB-C 18 W, capac de protecție. Alege priza de blat cu USB pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261230_1722_IST10_CafetieraDePeWeb"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "fapte_din_fisa": [
+   "3 prize",
+   "2 × USB-A, 1 × USB-C, încărcare rapidă 18 W",
+   "capac de protecție, protecție pentru copii",
+   "montaj discret, încastrat în blat"
+  ]
+ },
+ "surse_istorice": [
+  "en.wikipedia.org/wiki/Trojan_Room_coffee_pot (webcam creat în 1991, la Universitatea Cambridge; ca să evite „the disappointment of finding the coffee machine empty after making the trip to the room”; „128×128 px greyscale camera”; pe web prin HTTP din noiembrie 1993; oprit pe 22 august 2001)",
+  "cl.cam.ac.uk/coffee/qsf/timeline.html („Late 1991” camera; „November 1993” conectată la web; oprită pe 22 Aug 2001)"
+ ]
+}
