@@ -23,7 +23,7 @@ DESC = "{atentales.ro|Atent Ales punct ro}."
 spec("AK_20261229_0830_IST07_FierbatorulLent", D, "bec", ("Cristi Romana", "sGcPNcpR5PikknzyXcy7"), [
  P("Primul fierbător electric fierbea *peste zece minute!*", fond="galben", marime=[.84, 1.0], titluri=[T("10+ MINUTE?!", "zece", px=140)], efecte=[BOOM("zece")]),
  P("*Pe cuvânt!*", fond="rosu", marime=[1.05, 1.3], rot=5, efecte=[BOOM()]),
- I("1891. Rezistența stătea *separat!*", f("img_ket_18911", [.5, .45, 1], [.45, .6, .8]), titluri=[T("1891", "1891", px=200), E("SEPARAT", "rosu", "separat", y=1270)], efecte=[BOOM("separat")]),
+ I("{1891.|O mie opt sute nouăzeci și unu.} Rezistența stătea *separat!*", f("img_ket_18911", [.5, .45, 1], [.45, .6, .8]), titluri=[T("1891", "O", px=200), E("SEPARAT", "rosu", "separat", y=1270)], efecte=[BOOM("separat")]),
  I("Puneai apa. *Și așteptai!*", f("img_ket_somn1", [.5, .45, 1], [.5, .38, .82], gri=True), titluri=[T("ZZZ…", "așteptai", px=180)], efecte=[BOOM("așteptai")]),
  P("Abia prin anii douăzeci rezistența intră *în apă!* Uită-te!", fond="teal", marime=[1, 1.15], rot=-4, titluri=[T("ÎN APĂ!", "apă", px=170)], efecte=[BOOM("Uită-te")]),
  I("Și tu? Azi fierbe repede. Dar blatul? *Plin de cabluri!*", f("img_ket_azi2", [.5, .5, 1], [.5, .6, .78]), titluri=[T("CABLURI!", "cabluri")], efecte=[BOOM("Plin")]),

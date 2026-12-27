@@ -1,6 +1,6 @@
 {
  "id": "AK_20261229_0830_IST07_FierbatorulLent",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20261229b",
  "personaj": "bec",
  "voce_nume": "Cristi Romana",
@@ -52,7 +52,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "1891. Rezistența stătea *separat!*",
+   "voce": "{1891.|O mie opt sute nouăzeci și unu.} Rezistența stătea *separat!*",
    "imagini": [
     {
      "f": "img_ket_18911",
@@ -71,7 +71,7 @@
    "titluri": [
     {
      "t": "1891",
-     "la": "1891",
+     "la": "O",
      "px": 200
     },
     {
