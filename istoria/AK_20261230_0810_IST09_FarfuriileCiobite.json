@@ -1,0 +1,325 @@
+{
+ "id": "AK_20261230_0810_IST09_FarfuriileCiobite",
+ "v": 1,
+ "dir": "verificari/demo/ist_20261230b",
+ "personaj": "priza",
+ "voce_nume": "Bogdan Gamaleț",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "titlu_scurt": "Farfuriile ciobite",
+ "programare": {
+  "data": "2026-12-30",
+  "ora": "08:10"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Mașina de spălat vase a apărut din cauza unor *farfurii ciobite!*",
+   "fond": "galben",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "CIOBITE?!",
+     "la": "ciobite",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "ciobite"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Pe bune!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Porțelanul ei se ciobea *la spălat!*",
+   "imagini": [
+    {
+     "f": "img_dw_ciob2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CIOBIT!",
+     "eticheta": "rosu",
+     "la": "ciobea",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "spălat"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Așa că a făcut coșuri *din sârmă!*",
+   "imagini": [
+    {
+     "f": "img_dw_sarma1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SÂRMĂ!",
+     "la": "sârmă",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "sârmă"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Plus apă fierbinte, *cu jet!* Uită-te!",
+   "imagini": [
+    {
+     "f": "img_dw_jet2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.3,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1886",
+     "la": "Plus",
+     "px": 200
+    },
+    {
+     "t": "JET!",
+     "eticheta": "teal",
+     "la": "jet",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Cafetieră, mixer, prăjitor. *O priză!*",
+   "imagini": [
+    {
+     "f": "img_dw_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "UNA?!",
+     "la": "priză"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "priză"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Priza asta stă *în blat!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_O_3",
+     "box": [
+      0.12,
+      0.5,
+      0.9,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎNCORPORATĂ",
+     "eticheta": "negru",
+     "la": "blat"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "blat"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Două prize și trei {USB-uri!|u-se-be-uri!}",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_O_1",
+     "box": [
+      0.02,
+      0.28,
+      0.98,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "USB-C + 2 × USB-A",
+     "eticheta": "teal",
+     "la": "trei"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Un buton. *Și tai curentul!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_O_2",
+     "box": [
+      0.12,
+      0.62,
+      0.9,
+      0.97
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "BUTON ON/OFF",
+     "eticheta": "negru",
+     "la": "buton"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "curentul"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza de blat cu buton pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_O_0",
+   "box": [
+    0.0,
+    0.1,
+    1.0,
+    0.9
+   ],
+   "sus": "Alege priza de blat cu buton",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Mașina de spălat vase, inventată din cauza unor farfurii ciobite. Știai? 🍽️\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Mașina de spălat vase a pornit de la niște farfurii ciobite 🍽️\nJosephine Cochrane avea porțelan de familie care se ciobea la spălat. Așa că a construit coșuri din sârmă pe măsura farfuriilor, ceștilor și farfurioarelor, cu apă fierbinte cu săpun care țâșnea peste ele. A primit brevetul în 1886.\nAzi bucătăria are altă problemă: cafetieră, mixer, prăjitor și o singură priză pe perete. Priza ATOMKIT din clip se montează în blat: 2 prize Schuko, 2 USB-A, un USB-C și buton ON/OFF care întrerupe alimentarea.\nAlege priza de blat cu buton pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "De unde a pornit mașina de spălat vase? Dintr-un porțelan ciobit 🍽️\n1. Josephine Cochrane avea farfurii de familie care se ciobeau la spălat.\n2. A construit coșuri din sârmă, fiecare pe măsura farfuriilor, ceștilor sau farfurioarelor.\n3. În loc de perii, a folosit apă cu săpun care țâșnea peste vase. Brevetul a venit în 1886.\nPentru bucătăria ta: priza ATOMKIT din clip se montează în blat, are 2 prize Schuko, 2 USB-A, un USB-C și un buton ON/OFF pentru întreruperea alimentării.\nTu câte aparate ai pe blat?\nAlege priza de blat cu buton pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261230_0810_IST09_FarfuriileCiobite\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Mașina de spălat vase a fost inventată de o femeie căreia i se ciobea porțelanul la spălat. Voi spălați vasele de mână sau la mașină? 🍽️\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Mașina de spălat vase a apărut din cauza unor FARFURII CIOBITE",
+   "descriere": "Josephine Cochrane avea porțelan de familie care se ciobea la spălat, așa că a construit coșuri din sârmă pe măsura vaselor și a folosit apă cu săpun sub presiune. Brevetul: 1886. Priza încorporabilă în blat ATOMKIT din clip are 2 prize Schuko, 2 USB-A, un USB-C și buton ON/OFF. Alege priza de blat cu buton pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261230_0810_IST09_FarfuriileCiobite\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Mașina de spălat vase a pornit de la porțelanul ciobit, 1886. Azi: priză în blat cu 2 Schuko, 2 USB-A, USB-C și buton ON/OFF. Alege priza de blat cu buton pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20261230_0810_IST09_FarfuriileCiobite"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "fapte_din_fisa": [
+   "2 prize Schuko, până la 2400 W",
+   "2 × USB-A 5 V / 2 A, 1 × USB-C",
+   "buton ON/OFF pentru întreruperea alimentării",
+   "doză de încastrare inclusă, cablu 1,8 m, ștecher european",
+   "neagră"
+  ]
+ },
+ "surse_istorice": [
+  "lemelson.mit.edu/resources/josephine-cochrane („set out to create the dishwasher after realizing her fine china would often chip when being scrubbed in the sink”; „In 1886, she patented her design”; apa cu săpun „would squirt up over the dishes”; Chicago 1893)",
+  "en.wikipedia.org/wiki/Josephine_Cochrane („some of the heirloom dishes were chipped while being washed”; brevet 355,139 din 28.12.1886; „built wire compartments, each specially designed to fit either plates, cups, or saucers”; „the first to use water pressure instead of scrubbers”)"
+ ]
+}
