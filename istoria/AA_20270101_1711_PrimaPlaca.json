@@ -1,0 +1,287 @@
+{
+ "id": "AA_20270101_1711_PrimaPlaca",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270101",
+ "personaj": "placa",
+ "voce_nume": "Andreea",
+ "voce_id": "QtObtrglHRaER8xlDZsr",
+ "titlu_scurt": "Prima placă: două fiare",
+ "programare": {
+  "data": "2027-01-01",
+  "ora": "17:11"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Prima placă de păr *erau două fiare încinse!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "2 FIARE?!",
+     "la": "fiare",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "fiare"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{1909.|O mie nouă sute nouă.} Un american *ia brevetul!*",
+   "imagini": [
+    {
+     "f": "img_placa_19091",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1909",
+     "la": null,
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "brevetul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Două fiare încălzite, *strânse pe păr!*",
+   "imagini": [
+    {
+     "f": "img_placa_apasa1",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.48,
+      0.35,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "STRÂNGE!",
+     "la": "strânse",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "strânse"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Și le trăgeai *pe toată șuvița!*",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "TRAGE!",
+     "la": "șuvița"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "bzz",
+     "la": "șuvița"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Întâi ianuarie. *Părul de după petrecere!*",
+   "imagini": [
+    {
+     "f": "img_placa_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.5,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 IANUARIE",
+     "la": "ianuarie"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "petrecere"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Asta are ecran. *Și șapte trepte!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_M_3",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "7 TREPTE · 220 °C",
+     "eticheta": "rosu",
+     "la": "șapte"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Se încălzește *în cam două minute!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_M_4",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "~100–130 S",
+     "eticheta": "negru",
+     "la": "două"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine *într-un set cadou!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_M_0",
+     "box": [
+      0.02,
+      0.05,
+      0.98,
+      0.98
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "HUSĂ + CLAME",
+     "la": "set",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cadou"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege placa cu ecran pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_M_0",
+   "box": [
+    0.02,
+    0.05,
+    0.98,
+    0.98
+   ],
+   "sus": "Alege placa cu ecran",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ai fi încercat placa din 1909? 😳\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "instagram": {
+   "text": "Primul aparat de îndreptat părul a fost brevetat în 1909, în America, de Isaac Shero 😳 Erau două fiare încălzite, strânse cu un mâner pe șuviță și trase de-a lungul ei.\nAzi, în dimineața de 1 ianuarie, e mai simplu: placa de păr cu ecran LCD are 7 trepte de temperatură, până la 220 °C, se încălzește în aproximativ 100–130 de secunde și are plăci late din aluminiu. Vine într-un set cadou, cu husă din catifea, clame și elastic 🎁\nAlege placa cu ecran pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "facebook": {
+   "text": "Știai cum arăta prima placă de păr? 🤔\nDouă fiare încălzite, prinse cu un mâner. Le strângeai pe șuviță și le trăgeai de-a lungul ei. Brevetul e din 1909, al unui american pe nume Isaac Shero.\nVarianta de azi: placa de păr cu ecran LCD, 7 trepte de temperatură, până la 220 °C, încălzire în aproximativ 100–130 de secunde, plăci din aluminiu de 100 × 45 mm și oprire automată după 60 de minute. Vine în set cadou, cu husă din catifea, 2 clame și un elastic.\nCum arată părul vostru în dimineața de după Revelion?\nAlege placa cu ecran pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_1711_PrimaPlaca\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "threads": {
+   "text": "Prima placă de păr brevetată, în 1909, erau două fiare încălzite pe care le strângeai pe șuviță. Voi ce coafură aveți azi, de 1 ianuarie? 😳\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Prima PLACĂ de păr: două fiare încălzite (1909)",
+   "descriere": "În 1909, americanul Isaac Shero brevetează primul aparat de îndreptat părul: două fiare încălzite, strânse pe șuviță și trase de-a lungul ei. Azi: placa de păr cu ecran LCD, 7 trepte de temperatură până la 220 °C, plăci din aluminiu și set cadou cu husă și clame. Alege placa cu ecran pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_1711_PrimaPlaca\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Placă de păr cu ecran LCD: 7 trepte până la 220 °C, plăci din aluminiu de 100 × 45 mm, set cu husă din catifea și clame. Alege placa cu ecran pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_1711_PrimaPlaca"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+  "fapte_din_fisa": [
+   "afișaj LCD, 7 trepte de temperatură, până la 220 °C",
+   "încălzire PTC în aproximativ 100–130 de secunde",
+   "plăci din aluminiu 100 × 45 mm",
+   "set cadou: husă din catifea, 2 clame, 1 elastic",
+   "oprire automată după 60 de minute"
+  ]
+ },
+ "surse_istorice": [
+  "patents.google.com/patent/US943321A/en (Isaac K. Shero, Okemah, Oklahoma, „Hair-straightener”, depus 08.03.1909, brevetat 14.12.1909; două „pressing irons” încălzite, strânse cu mânerul și trase de-a lungul părului)",
+  "scienceinsights.org/when-did-hair-straighteners-become-popular/ („Isaac K. Shero, who in 1909 patented the first hair straightener built from two flat irons that are heated and pressed together”, brevetul 943321). Cum se încălzeau fiarele nu spune nicio sursă → nefolosit."
+ ]
+}
