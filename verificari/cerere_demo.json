@@ -1,30 +1,186 @@
 {
- "id": "ist_20261231b",
+ "id": "ist_20270101",
  "voci": {},
- "poze": {},
+ "poze": {
+  "N_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-1-alb.webp?v=1797354039",
+  "N_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-2-birou.webp?v=1797354039",
+  "N_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-3-ce-gasesti.webp?v=1797354039",
+  "N_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-4-trei-dispozitive.webp?v=1797354039",
+  "N_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-5-noptiera.webp?v=1797354039",
+  "N_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-6-montaj-pasi.webp?v=1797354039",
+  "N_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-7-bucatarie.webp?v=1797354039",
+  "N_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/rem10-neagra-8-beneficii.webp?v=1797354039",
+  "M_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-1.webp?v=1794145961",
+  "M_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-4.webp?v=1794145961",
+  "M_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/vl-placa-de-par-profesionala-cu-ecran-lcd-si-set-cado-5.webp?v=1794145961"
+ },
  "imagini": {
-  "pai_1928c": {
+  "brad_lumanari1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery interior with plain walls and no signs, a proud mustached baker next to a big strange plain unmarked cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1880s Victorian parlor, a Christmas tree covered with many real burning wax candles clipped on the branches, a nervous mustached man standing next to it holding a bucket of water, a worried woman covering her mouth, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 51
+    "seed": 37
    }
   },
-  "pai_1928d": {
+  "brad_lumanari2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1920s small town bakery interior with plain walls and no signs, a proud mustached baker next to a big strange plain unmarked cast iron machine that pushes out a loaf of bread already cut into perfect slices, amazed customers in hats, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1880s Victorian parlor, a Christmas tree covered with many real burning wax candles clipped on the branches, a nervous mustached man standing next to it holding a bucket of water, a worried woman covering her mouth, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 58
+    "seed": 44
+   }
+  },
+  "brad_18821": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1882 New York parlor, a proud mustached gentleman in a dark suit connecting wires on a Christmas tree with eighty glowing red, white and blue electric light bulbs, loose wires on the floor, an amazed family in Victorian clothes, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "brad_18822": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1882 New York parlor, a proud mustached gentleman in a dark suit connecting wires on a Christmas tree with eighty glowing red, white and blue electric light bulbs, loose wires on the floor, an amazed family in Victorian clothes, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "brad_rotire1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1880s parlor at night, a Christmas tree covered in glowing red, white and blue light bulbs spinning on a small wooden pine box, dizzy guests in Victorian clothes with spiral eyes watching it turn, motion lines, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "brad_rotire2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1880s parlor at night, a Christmas tree covered in glowing red, white and blue light bulbs spinning on a small wooden pine box, dizzy guests in Victorian clothes with spiral eyes watching it turn, motion lines, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "brad_azi1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room at night, a Christmas tree with lights, a phone charger, a laptop charger and a lamp all plugged into one overloaded extension cord on the floor, a frustrated man tangled in cables, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "brad_azi2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room at night, a Christmas tree with lights, a phone charger, a laptop charger and a lamp all plugged into one overloaded extension cord on the floor, a frustrated man tangled in cables, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "placa_19091": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1909 small American town workshop, a mustached inventor in suspenders proudly holding up a strange tool made of two flat metal irons joined by a coiled wire spring handle, a surprised woman with huge curly hair next to him, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "placa_19092": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1909 small American town workshop, a mustached inventor in suspenders proudly holding up a strange tool made of two flat metal irons joined by a coiled wire spring handle, a surprised woman with huge curly hair next to him, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "placa_apasa1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s parlor, a nervous woman sitting on a wooden chair while a mustached man slides two flat heated metal irons pressed together along a long strand of her hair, a little steam, exaggerated expressions, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "placa_apasa2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1900s parlor, a nervous woman sitting on a wooden chair while a mustached man slides two flat heated metal irons pressed together along a long strand of her hair, a little steam, exaggerated expressions, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
+   }
+  },
+  "placa_azi1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bedroom on a winter morning after a New Year party, a young woman sitting on the bed with messy frizzy huge hair, a paper party hat and confetti on her head, sleepy funny expression, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 37
+   }
+  },
+  "placa_azi2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bedroom on a winter morning after a New Year party, a young woman sitting on the bed with messy frizzy huge hair, a paper party hat and confetti on her head, sleepy funny expression, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 44
    }
   }
  }
