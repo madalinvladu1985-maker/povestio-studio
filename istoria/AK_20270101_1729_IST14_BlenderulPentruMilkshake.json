@@ -1,0 +1,321 @@
+{
+ "id": "AK_20270101_1729_IST14_BlenderulPentruMilkshake",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270101b",
+ "personaj": "bec",
+ "voce_nume": "Daniel Mihai",
+ "voce_id": "0okaJWIq26j9LWMEOE8N",
+ "titlu_scurt": "Blenderul pentru milkshake",
+ "programare": {
+  "data": "2027-01-01",
+  "ora": "17:29"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Blenderul a fost inventat *pentru milkshake!*",
+   "fond": "galben",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "MILKSHAKE?!",
+     "la": "milkshake",
+     "px": 140
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "milkshake"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Ascultă!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Wisconsin, *anul {1922!|douăzeci și doi!}*",
+   "imagini": [
+    {
+     "f": "img_mix_inventator2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1922",
+     "la": null,
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "anul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Un aparat care *bate laptele cu malț!*",
+   "imagini": [
+    {
+     "f": "img_mix_19221",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "LAPTE + MALȚ",
+     "eticheta": "teal",
+     "la": "laptele",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "malț"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Pentru restaurante. *Cozi la milkshake!* Uită-te!",
+   "imagini": [
+    {
+     "f": "img_mix_coada2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "COADĂ!",
+     "eticheta": "negru",
+     "la": "cozi",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Blender, cafetieră, fierbător. *Un prelungitor!*",
+   "imagini": [
+    {
+     "f": "img_mix_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "UNUL?!",
+     "la": "prelungitor"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "prelungitor"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Pune priza *direct în blat!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_Q_3",
+     "box": [
+      0.02,
+      0.45,
+      0.98,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎN BLAT",
+     "eticheta": "negru",
+     "la": "blat"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "blat"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Două Schuko, *trei porturi {USB!|u-se-be!}*",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_Q_5",
+     "box": [
+      0.05,
+      0.58,
+      0.98,
+      0.93
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "USB-C + 2 × USB-A",
+     "eticheta": "teal",
+     "la": "porturi"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și *încărcare wireless!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_Q_4",
+     "box": [
+      0.05,
+      0.4,
+      0.95,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS Qi",
+     "eticheta": "negru",
+     "la": "încărcare"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "wireless"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza de blat cu capac pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_Q_1",
+   "box": [
+    0.0,
+    0.32,
+    1.0,
+    0.68
+   ],
+   "sus": "Alege priza de blat cu capac",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Pentru ce crezi că a fost inventat blenderul? 🥤\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Blenderul din bucătăria ta a pornit de la milkshake 🥤\nÎn 1922, Stephen Poplawski, un inventator din Racine, Wisconsin, lucra la un aparat care să bată automat laptele cu malț pentru restaurante. Așa a apărut blenderul electric, făcut la început pentru băuturi, nu pentru supe sau smoothie-uri.\nAzi pe blat stau blenderul, cafetiera și fierbătorul, toate într-un prelungitor. Priza ATOMKIT din clip se montează direct în blat: 2 prize Schuko, 2 USB-A, USB-C, încărcare wireless Qi pentru telefoanele compatibile și capac rabatabil, în negru havana.\nAlege priza de blat cu capac pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Știai pentru ce a fost inventat blenderul? 🥤\nPentru milkshake. În 1922, un inventator din Wisconsin, Stephen Poplawski, a făcut un aparat care bătea laptele cu malț pentru restaurantele cu cozi la băuturi. Supele și smoothie-urile au venit mult mai târziu.\nDacă și la tine pe blat stau blenderul, cafetiera și fierbătorul într-un singur prelungitor: priza ATOMKIT din clip se încastrează în blat, cu 2 prize Schuko, 2 USB-A, USB-C, încărcare wireless Qi pentru telefoanele compatibile și capac rabatabil.\nCe faceți cel mai des în blender?\nAlege priza de blat cu capac pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270101_1729_IST14_BlenderulPentruMilkshake\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Blenderul a fost inventat în 1922 pentru milkshake-urile cu malț din restaurante. Voi ce faceți în el: smoothie, supă sau tot milkshake? 🥤\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Blenderul a fost inventat PENTRU MILKSHAKE (1922)",
+   "descriere": "În 1922, Stephen Poplawski din Racine, Wisconsin, a făcut un aparat care bătea laptele cu malț pentru restaurante: primul blender electric. Priza ATOMKIT din clip se montează în blat: 2 prize Schuko, 2 USB-A, USB-C, încărcare wireless Qi pentru telefoanele compatibile și capac rabatabil. Alege priza de blat cu capac pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270101_1729_IST14_BlenderulPentruMilkshake\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Blenderul, inventat în 1922 pentru milkshake. Azi: priză în blat cu 2 Schuko, 2 USB-A, USB-C, wireless Qi și capac rabatabil. Alege priza de blat cu capac pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270101_1729_IST14_BlenderulPentruMilkshake"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c",
+  "fapte_din_fisa": [
+   "2 prize Schuko, 2 × USB-A, 1 × USB-C",
+   "încărcare wireless Qi pentru telefoanele compatibile",
+   "capac rabatabil",
+   "montaj încastrat în blat sau mobilier, cablu 1,8 m",
+   "negru havana"
+  ]
+ },
+ "surse_istorice": [
+  "wisconsinhistory.org/Records/Article/CS11926 (Stephen Poplawski, Racine, „inventor of the electric blender”; angajat în 1919 „to develop an automatic malted milk mixer for use in restaurants”; „In 1922 he filed a patent”)",
+  "thetakeout.com/1912988/blender-original-purpose/ („first patented by Stephen Poplawski with the Arnold Electric Company in 1922”; „a tool to make blended drinks like malted milkshakes”)",
+  "exhibits.museum.state.il.us/exhibits/athome/1920/objects/eblender.htm („The first electric blender was developed in 1922”, „specifically for making malts and milk shakes at soda fountains”). Brevet acordat vs. cerere în 1922 diferă → în clip doar „anul 1922”."
+ ]
+}
