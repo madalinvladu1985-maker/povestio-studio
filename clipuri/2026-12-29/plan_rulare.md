@@ -32,3 +32,8 @@ Orele 29.12 (`ore_zilnice`): AA 08:10 / 17:02, AK 08:30 / 17:30.
 - Surse: nationalmaglab.org (kettle-1891: Carpenter, Chicago 1891, element separat, „more than 10 minutes”, Swan anii '20), bitesizedbritain.co.uk/electric-kettle1111 („almost twelve minutes”, Swan 1922); ethw.org/Milestones:SRI_Computer_Mouse (bloc de lemn, două rotițe perpendiculare, toamna 1964, „cord … like a tail”), computerhistory.org/revolution/input-output/14/350 (prototipul din lemn, „a mouse with a tail”), sri.com/hoi (prototip 1964).
 - Povești folosite până acum: Schuko 1926, USB nereversibil, uscatul cu aspiratorul, Tesla 1891, Ethernet/eterul, valurile Marcel, fierul în dulie/Hubbell, simbolul 1+0, telefonul-cărămidă, părul călcat 1964, Qi = „ci”, prăjitorul pe o parte, cuptorul cu microunde gigant, bigudiurile din cutii de suc, fierbătorul lent 1891, mouse-ul din lemn. Nu le repeta.
 - 29.12 complet pe ambele branduri. Următoarea rulare (10:13): 30.12 Atent Ales (`python -m povestio.ore_zilnice 2026-12-30`) + metricile 24 h (clipurile istoria din 26.12 și 27.12). Prize ATOMKIT disponibile, nefolosite pe 28–29.12: retractabila 1 Schuko + wireless, blat 2 Schuko ON/OFF (ambele 27.12), restul au poze ≠ fișă.
+
+## Rularea de 00:13 (29.12) — doar verificări, niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Metricool 28–30.12: 28.12 publicat integral pe ambele branduri (YouTube 08:15 deja repostat la 12:40, 489505738 PUBLISHED). 29.12 și 30.12 programate complet (AA: 2 sloturi × principala/TikTok/Pinterest; AK: 2 sloturi × TikTok/Facebook), toate PENDING, nicio eroare nouă.
+- „Mâine” (30.12) e complet pe ambele branduri; producția e făcută până pe 01.01.2027. 02.01 se produce când devine „mâine”.
