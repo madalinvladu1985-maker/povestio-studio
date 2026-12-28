@@ -1,6 +1,6 @@
 {
  "id": "AA_20270101_0808_BradulCuBecuri",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20270101",
  "personaj": "priza",
  "voce_nume": "Cristi Romana",
@@ -244,7 +244,7 @@
   },
   {
    "tip": "card",
-   "voce": "Telefonul compatibil? *Îl așezi deasupra!*",
+   "voce": "Telefonul compatibil? *Îl pui deasupra!*",
    "fond": "galben",
    "cadre": [
     {
@@ -261,13 +261,13 @@
     {
      "t": "WIRELESS 15 W",
      "eticheta": "negru",
-     "la": "așezi"
+     "la": "pui"
     }
    ],
    "efecte": [
     {
      "e": "ding",
-     "la": "așezi"
+     "la": "pui"
     }
    ]
   },
