@@ -95,3 +95,10 @@ Ce reiese (aplică de acum):
 3. **Instagram: invers — „100 × 45 mm.” (stil `numar`) a fost cel mai bun**, dar volumul e prea mic (≤ 30) ca să fie concluzie; păstrează rotația.
 4. **Postări Facebook „căzute”:** 11.12 09:00 ATK13 (2 viz.) și 13.12 14:30 AKB25 ATOMKIT (3 viz.) — restul zilei 136–240. Probabil distribuție/încărcare eșuată pe FB; verifică statusul postării FB după publicare.
 5. Timpul mediu rămâne 1–4 s pe toate rețelele → primele 2 secunde (hook vizual + text pe ecran) contează mai mult decât descrierea.
+
+## Actualizare luni 28.12.2026 — formatul „istoria lucrurilor” (primele măsurători, 17–50 h)
+- Hook-urile „afirmație-șoc despre un obiect din casă” merg constant pe TikTok ATOMKIT: 746–784 viz./clip (USB din prima 784, fierul în bec 775, Tesla 746, simbolul 1+0 748), timp mediu 6–9 s (față de 2–3 s la formatul vechi). Pe TikTok Atent Ales rămân 87–311.
+- Facebook: cel mai bun = Tesla fără fir (ATOMKIT, 1 910 viz. la ~41 h) și priza Schuko 1926 (Atent Ales, 650). Hook-urile cu un nume celebru + un gest spectaculos („Tesla ține tuburile și se aprind”) bat hook-urile despre denumiri („de unde vine Ethernet” 219).
+- Instagram: timp mediu 10–13 s, skip în primele 3 s 32–44 % (la v5 era 76–80 %) → formatul ține mai bine oamenii.
+- Stiluri de descriere: pe TikTok întrebarea scurtă personală („Din câte încercări îți intră USB-ul?”) are cele mai multe aprecieri (25); pe Facebook povestea cu prima propoziție-șoc + produsul ca „capitolul de azi” rămâne regula.
+- De dat mai des: personaje celebre / inventatori cu o întâmplare vizuală, întrebări personale scurte pe TikTok. De evitat: hook-uri despre etimologii.
