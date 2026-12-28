@@ -1,0 +1,328 @@
+{
+ "id": "AA_20270101_0808_BradulCuBecuri",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270101",
+ "personaj": "priza",
+ "voce_nume": "Cristi Romana",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "titlu_scurt": "Bradul cu 80 de becuri",
+ "programare": {
+  "data": "2027-01-01",
+  "ora": "08:08"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Pe vremuri, în brad *ardeau lumânări!*",
+   "fond": "rosu",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "FOC ÎN BRAD?!",
+     "la": "lumânări",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "lumânări"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Frumos. *Dar periculos!*",
+   "imagini": [
+    {
+     "f": "img_brad_lumanari1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PERICULOS!",
+     "la": "periculos",
+     "px": 140
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "periculos"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "New York. Omul lui Edison *pune optzeci de becuri!*",
+   "imagini": [
+    {
+     "f": "img_brad_18821",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "80 DE BECURI",
+     "la": "optzeci",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "becuri"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Roșii, albe, albastre. *Și bradul se învârtea!*",
+   "imagini": [
+    {
+     "f": "img_brad_rotire1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "SE ÎNVÂRTEA!",
+     "la": "învârtea",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "învârtea"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Toate *legate de mână!*",
+   "fond": "galben",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "titluri": [
+    {
+     "t": "DE MÂNĂ!",
+     "la": "mână",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mână"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Totul *într-un prelungitor!*",
+   "imagini": [
+    {
+     "f": "img_brad_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 PRELUNGITOR?!",
+     "la": "prelungitor",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "prelungitor"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Priza asta *stă în birou!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_N_1",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.9
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎN MOBILIER",
+     "eticheta": "negru",
+     "la": "birou"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "O priză Schuko. *Două {USB-A!|u-se-be A!}*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_N_2",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.9
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Schuko"
+    },
+    {
+     "t": "2 × USB-A",
+     "eticheta": "teal",
+     "la": "Două",
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Telefonul compatibil? *Îl așezi deasupra!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_N_4",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.9
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS 15 W",
+     "eticheta": "negru",
+     "la": "așezi"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "așezi"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza fără prelungitor pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "mov",
+   "f": "poza_N_0",
+   "box": [
+    0.02,
+    0.2,
+    0.98,
+    0.8
+   ],
+   "sus": "Alege priza fără prelungitor",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Câte lucruri ai în prelungitorul de lângă brad? 🎄\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Până să apară luminițele electrice, bradul de Crăciun se aprindea cu lumânări de ceară adevărate 🕯️ Frumos, dar periculos. În 1882, la New York, Edward Johnson, un apropiat al lui Edison, a legat de mână 80 de becuri roșii, albe și albastre în bradul lui. Și l-a pus să se învârtă.\nAzi, problema de sărbători e alta: brad, telefon, laptop, toate într-un singur prelungitor. Priza încorporabilă ATOMKIT stă direct în birou, noptieră sau blat: o priză Schuko, 2 porturi USB-A și încărcare wireless pentru telefoanele compatibile.\nAlege priza fără prelungitor pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Știai că primul brad cu luminițe electrice se învârtea? 🎄\nNew York, 1882. Edward Johnson, un apropiat al lui Edison, a legat de mână 80 de becuri roșii, albe și albastre și a pus bradul pe o cutie care se rotea. Până atunci, în brad ardeau lumânări de ceară.\nAzi, de sărbători, totul ajunge în același prelungitor. Priza încorporabilă ATOMKIT, neagră mată, se montează în birou, noptieră sau blat: o priză Schuko, 2 porturi USB-A și încărcare wireless până la 15 W pentru telefoanele compatibile. Până la 3 dispozitive la încărcat deodată, plus un aparat în priză.\nLa voi câte lucruri stau în prelungitorul de lângă brad?\nAlege priza fără prelungitor pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_0808_BradulCuBecuri\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Primul brad cu luminițe electrice avea 80 de becuri legate de mână și se învârtea. New York, 1882. La voi luminițele de la brad în ce priză stau? 🎄\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul brad cu becuri electrice se ÎNVÂRTEA: New York, 1882",
+   "descriere": "1882, New York: Edward Johnson, un apropiat al lui Edison, leagă de mână 80 de becuri roșii, albe și albastre într-un brad care se rotește. Până atunci: lumânări de ceară. Azi: priza încorporabilă ATOMKIT cu o priză Schuko, 2 USB-A și încărcare wireless pentru telefoanele compatibile. Alege priza fără prelungitor pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_0808_BradulCuBecuri\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la bradul cu 80 de becuri legate de mână la priza din mobilier: priza încorporabilă ATOMKIT cu o priză Schuko, 2 USB-A și încărcare wireless, fără prelungitoare pe birou. Alege priza fără prelungitor pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_0808_BradulCuBecuri"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "fapte_din_fisa": [
+   "1 priză Schuko 16 A",
+   "2 porturi USB-A 5 V / 2,1 A",
+   "încărcare wireless până la 15 W pentru telefoane compatibile",
+   "până la 3 dispozitive la încărcat deodată, plus un aparat în priză",
+   "montaj în birou, noptieră sau blat de bucătărie, fără prelungitoare pe birou; placă neagră mată 195 × 60 mm"
+  ]
+ },
+ "surse_istorice": [
+  "history.com/articles/electric-christmas-tree-lights (Edward H. Johnson, asociatul lui Edison, 1882, casa din Manhattan; „80 brilliant red, white and blue hand-wired bulbs”; „spun in a circle six times a minute”; lumânările de ceară „a huge fire hazard”)",
+  "smithsonianmag.com/history/untangling-history-christmas-lights-180961140/ (1882, New York, 80 de becuri roșii, albe și albastre; „revolving pedestal”; lumânările „a fire hazard”)",
+  "spectrum.ieee.org/history-electric-christmas-lights (22.12.1882, Johnson, vicepreședintele Edison Electric Light Co.; 80 de becuri legate de mână; „revolving box”)"
+ ]
+}
