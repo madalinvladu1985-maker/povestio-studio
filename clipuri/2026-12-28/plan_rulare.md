@@ -44,3 +44,11 @@ Orele 28.12 (`ore_zilnice`): AA 08:15 / 17:16, AK 08:03 / 17:05.
 - Metricool 27–29.12: Atent Ales 28.12 și 29.12 complete (2 sloturi × principala/TikTok/Pinterest); ATOMKIT 28.12 și 29.12 complete (2 sloturi × TikTok/Facebook). Erori: Threads 27.12 08:20 (486085874) → deja repostat (487872524); YouTube 28.12 08:15 (486488065, cota zilnică Metricool) → deja repostat la 12:40 (489505738, PUBLISHED). Nicio eroare nouă.
 - Producția e deja făcută până pe 01.01.2027 pe ambele branduri. Promptul rulării cere clipuri doar pentru ZIUA DE MÂINE (29.12, completă), deci rularea asta nu a scris 02.01: evită consumul de credite ElevenLabs cu 5 zile înainte și ține clipurile adaptabile dacă Mădălin trimite o modificare. Rulările următoare reiau producția când 02.01 devine „mâine” (rularea din 01.01) sau dacă apare o zi neacoperită.
 - La 20:13: raportul de seară + reamintirea ElevenLabs (cerută de prompt pentru 28.12) + linkul colecției „Cadouri de Crăciun”.
+
+## Rularea de 20:13 (28.12) — verificări + raportul de seară, niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Metricool 28.12–01.01: 28.12 publicat integral pe ambele branduri (17:16 AA și 17:05 AK fără erori; YouTube 08:15 deja repostat la 12:40). 29.12–01.01 programate complet (AA: 2 sloturi × principala/TikTok/Pinterest; AK: 2 sloturi × TikTok/Facebook), toate PENDING, nicio eroare nouă.
+- Producția rămâne făcută până pe 01.01.2027; 02.01 se produce când devine „mâine”.
+- Colecția „Cadouri de Crăciun”: tot absentă din `catalog/atentales.json`. Fișele cadourilor încă scriu „cadou de Crăciun” după sărbători.
+- ElevenLabs: sold real necitibil (`sold_elevenlabs.py` → 401); estimarea `studio.py buget` = 39 984, resetare 2027-01-01 (promptul spunea 29.12). Reamintire trimisă în raportul de seară.
+- Raportul de seară trimis lui Mădălin.
