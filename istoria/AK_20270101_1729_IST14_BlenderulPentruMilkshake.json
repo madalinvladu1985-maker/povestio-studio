@@ -1,6 +1,6 @@
 {
  "id": "AK_20270101_1729_IST14_BlenderulPentruMilkshake",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20270101b",
  "personaj": "bec",
  "voce_nume": "Daniel Mihai",
@@ -84,7 +84,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "Un aparat care *bate laptele cu malț!*",
+   "voce": "Un aparat care amestecă malțul *cu laptele!*",
    "imagini": [
     {
      "f": "img_mix_19221",
@@ -104,14 +104,14 @@
     {
      "t": "LAPTE + MALȚ",
      "eticheta": "teal",
-     "la": "laptele",
+     "la": "malțul",
      "y": 1270
     }
    ],
    "efecte": [
     {
      "e": "boom",
-     "la": "malț"
+     "la": "laptele"
     }
    ]
   },

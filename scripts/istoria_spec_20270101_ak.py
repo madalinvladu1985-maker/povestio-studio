@@ -51,7 +51,7 @@ spec("AK_20270101_1729_IST14_BlenderulPentruMilkshake", D, "bec", ("Daniel Mihai
  P("Blenderul a fost inventat *pentru milkshake!*", fond="galben", marime=[.84, 1.0], titluri=[T("MILKSHAKE?!", "milkshake", px=140)], efecte=[BOOM("milkshake")]),
  P("*Ascultă!*", fond="rosu", marime=[1.05, 1.3], rot=5, efecte=[BOOM()]),
  I("Wisconsin, *anul {1922!|douăzeci și doi!}*", f("img_mix_inventator2", [.5, .45, 1], [.5, .38, .82]), titluri=[T("1922", px=210)], efecte=[BOOM("anul")]),
- I("Un aparat care *bate laptele cu malț!*", f("img_mix_19221", [.5, .45, 1], [.45, .4, .8]), titluri=[E("LAPTE + MALȚ", "teal", "laptele", y=1270)], efecte=[BOOM("malț")]),
+ I("Un aparat care amestecă malțul *cu laptele!*", f("img_mix_19221", [.5, .45, 1], [.45, .4, .8]), titluri=[E("LAPTE + MALȚ", "teal", "malțul", y=1270)], efecte=[BOOM("laptele")]),
  I("Pentru restaurante. *Cozi la milkshake!* Uită-te!", f("img_mix_coada2", [.5, .45, 1], [.5, .35, .8]), titluri=[E("COADĂ!", "negru", "cozi", y=1270)], efecte=[BOOM("Uită-te")]),
  I("Și tu? Blender, cafetieră, fierbător. *Un prelungitor!*", f("img_mix_azi1", [.5, .5, 1], [.5, .6, .78]), titluri=[T("UNUL?!", "prelungitor")], efecte=[BOOM("prelungitor")]),
  dict(tip="card", voce="Pune priza *direct în blat!*", fond="albastru", cadre=[dict(f="poza_Q_3", box=[.02, .45, .98, .82])], titluri=[E("ÎN BLAT", "negru", "blat")], efecte=[dict(e="sus", la="blat")]),
