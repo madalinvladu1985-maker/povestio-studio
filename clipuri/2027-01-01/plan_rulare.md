@@ -1,0 +1,17 @@
+# Plan rulare 01.01.2027 — „istoria lucrurilor”
+Orele 01.01 (`ore_zilnice`): AA 08:08 / 17:11, AK 08:25 / 17:29.
+
+## Rularea de 05:13 (28.12) — Atent Ales 01.01 complet
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok). Metricool 27.12–02.01: fără erori noi de publicare pe ambele branduri (Threads 27.12 08:20 deja republicat la 12:40); 28–31.12 complete pe ambele branduri.
+- Spec: `scripts/istoria_spec_20270101.py`; ilustrații FLUX + poze: `verificari/demo/ist_20270101` (alese varianta 1 la toate: brad_lumanari1, brad_18821, brad_rotire1, brad_azi1, placa_19091, placa_apasa1, placa_azi1; respinsă placa_azi2 — „New Year” scris pe pălărie).
+- Pozele prizei negre 1 Schuko s-au schimbat pe site (rem10-neagra-1…8): 0 = produs pe alb, 1 = birou, 2 = „Ce găsești pe priză” (etichete conforme), 3 = 3 dispozitive, 4 = noptieră, 5 = montaj, 6 = bucătărie, 7 = „De ce să o alegi”. Planșa `catalog/poze/…` e veche.
+- Voce: 08:08 v1 respins („îl așezi” → „așez”, Cristi Romana) → v2 „îl pui”: potrivire 1,0. 17:11 v1 0,918 (diferențe doar de transcriere: „pări”, „1909” în cifre). Planșele `cadre.jpg` verificate: zona sigură ok, produsul pe pozele de pe site în 3 scene + CTA.
+
+| Brand | Ora | Clip (ID) | Produs | Voce | Hook | ID-uri Metricool |
+|---|---|---|---|---|---|---|
+| Atent Ales 8391098 | 08:08 | AA_20270101_0808_BradulCuBecuri (v2) | priză încorporabilă ATOMKIT wireless, 1 Schuko + 2 USB-A, neagră (poze 1, 2, 4; CTA 0) | Cristi Romana | „Pe vremuri, în brad ardeau lumânări!” (Edward Johnson, New York 1882: 80 de becuri legate de mână, bradul se rotea) | 489254893 (IG/FB/YT/Threads), 489254918 (TikTok), 489254942 (Pinterest) |
+| Atent Ales 8391098 | 17:11 | AA_20270101_1711_PrimaPlaca | placa de păr cu ecran LCD și set cadou (MV87, pool cadouri; poze 3, 4, 0) | Andreea | „Prima placă de păr erau două fiare încinse!” (Isaac Shero, brevet 1909) | 489251662, 489251680, 489251698 |
+
+- Surse: history.com/articles/electric-christmas-tree-lights, smithsonianmag.com/history/untangling-history-christmas-lights-180961140/, spectrum.ieee.org/history-electric-christmas-lights; patents.google.com/patent/US943321A/en (brevetul), scienceinsights.org/when-did-hair-straighteners-become-popular/. Cum se încălzeau fiarele lui Shero: nespus în surse → nefolosit.
+- Povești folosite până acum: Schuko 1926, USB nereversibil, uscatul cu aspiratorul, Tesla 1891, Ethernet/eterul, valurile Marcel, fierul în dulie/Hubbell, simbolul 1+0, telefonul-cărămidă, părul călcat 1964, Qi = „ci”, prăjitorul pe o parte, cuptorul cu microunde gigant, bigudiurile din cutii de suc, fierbătorul lent 1891, mouse-ul din lemn, deșteptătorul de la 4 (1787), primul permanent (Nessler), mașina de spălat vase (Cochrane), cafetiera de pe web (Cambridge), globul de Revelion 1907, uscătorul legat de sobă (Godefroy), primul SMS (1992), pâinea feliată interzisă (1943), bradul cu becuri electrice (Johnson 1882), prima placă de păr (Shero 1909). Nu le repeta.
+- Următoarea rulare (10:13): ATOMKIT 01.01 (08:25 și 17:29) — `AK_20270101_<HHMM>_IST13/14_…`, voce masculină diferită (nu Cristi Romana; Liviu Mihai sau Daniel/Bogdan), povești noi, priză ATOMKIT nefolosită pe 31.12–01.01 (nu pop-up HDMI, nu blat Qi capac, nu Qi albă, nu wireless 1 Schuko neagră). Plus metricile 24/72 h și `studio.py analiza`. La 20:13: raportul de seară + reamintirea ElevenLabs (`resetare` din `studio.py buget` arată acum 2027-02-01; promptul spune 29.12 → reamintire azi seară).
