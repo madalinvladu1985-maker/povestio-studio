@@ -38,3 +38,9 @@ Orele 28.12 (`ore_zilnice`): AA 08:15 / 17:16, AK 08:03 / 17:05.
   - Prăjitorul: worldatlas.com/history/who-invented-the-toaster.html (D-12 „could only toast one side … required manual flipping”; Strite „Minnesota mechanic”), en.wikipedia.org/wiki/Charles_Strite (pâine arsă la cantina fabricii; brevet 1921), thedailymeal.com/1542571/toaster-history-explained.
 - Programat v1 pe 8595258: 08:03 IST05 → 487115610 (TikTok), 487115650 (Facebook); 17:05 IST06 → 487115679 (TikTok), 487115711 (Facebook).
 - 27.12 și 28.12 complete pe ambele branduri. Următoarea rulare (00:13, 27.12): 29.12 Atent Ales (`python -m povestio.ore_zilnice 2026-12-29`), povești noi. Soldul real ElevenLabs necunoscut (`sold_elevenlabs.py` → 401); resetare 29.12 → reamintire în notificarea de 28.12 20:13.
+
+## Rularea de 15:13 (28.12) — doar verificări, niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Metricool 27–29.12: Atent Ales 28.12 și 29.12 complete (2 sloturi × principala/TikTok/Pinterest); ATOMKIT 28.12 și 29.12 complete (2 sloturi × TikTok/Facebook). Erori: Threads 27.12 08:20 (486085874) → deja repostat (487872524); YouTube 28.12 08:15 (486488065, cota zilnică Metricool) → deja repostat la 12:40 (489505738, PUBLISHED). Nicio eroare nouă.
+- Producția e deja făcută până pe 01.01.2027 pe ambele branduri. Promptul rulării cere clipuri doar pentru ZIUA DE MÂINE (29.12, completă), deci rularea asta nu a scris 02.01: evită consumul de credite ElevenLabs cu 5 zile înainte și ține clipurile adaptabile dacă Mădălin trimite o modificare. Rulările următoare reiau producția când 02.01 devine „mâine” (rularea din 01.01) sau dacă apare o zi neacoperită.
+- La 20:13: raportul de seară + reamintirea ElevenLabs (cerută de prompt pentru 28.12) + linkul colecției „Cadouri de Crăciun”.
