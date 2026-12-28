@@ -1,6 +1,6 @@
 {
   "id": "AA_20270101_0808_BradulCuBecuri",
-  "v": 1,
+  "v": 2,
   "format": "istoria",
   "spec": "istoria/AA_20270101_0808_BradulCuBecuri.json",
   "programare": {
@@ -46,10 +46,10 @@
     "Cristi Romana"
   ],
   "status": "gata_de_programat",
-  "durata_s": 20.57,
+  "durata_s": 20.51,
   "tempo": 1,
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-01/AA_20270101_0808_BradulCuBecuri.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-01/AA_20270101_0808_BradulCuBecuri.jpg",
   "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-01/AA_20270101_0808_BradulCuBecuri.srt",
-  "actualizat": "2026-12-28T03:28:29+00:00"
+  "actualizat": "2026-12-28T03:36:03+00:00"
 }

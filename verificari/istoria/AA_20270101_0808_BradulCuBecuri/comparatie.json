@@ -1,21 +1,20 @@
 {
- "verdict": "de_ascultat",
- "potrivire": 0.949,
- "diferente": [
-  [
-   "asezi",
-   "asez"
-  ],
-  [
-   "atentales punct",
-   "www attentales"
-  ]
- ],
+ "verdict": "ok",
+ "potrivire": 1.0,
+ "diferente": [],
  "incredere_mica": [
   [
-   "www",
-   0.32
+   "Pe",
+   0.26
+  ],
+  [
+   "în",
+   0.44
+  ],
+  [
+   "RO.",
+   0.37
   ]
  ],
- "transcriere": "Pe vremuri, în brad ardeau lumânări, frumos, dar periculos, New York. Omul lui Edison pune 80 de becuri, roșii, albe, albastre, și bradul se învârtea, toate legate de mână. Și tu, totul într-un prelungitor, priza asta stă în birou, o priză Shuko. Două USB-A, telefonul compatibil, îl așez deasupra, alege priza fără prelungitor pe www.attentales.ro"
+ "transcriere": "Pe vremuri, în brad ardeau lumânări. Frumos, dar periculos. New York. Omul lui Edison pune 80 de becuri, roșii albe albastre. Și bradul se învârtea, toate legate de mână. Și tu, totul într-un prelungitor. Priza asta stă în birou. O priză, șuco. Două USB-A. Telefonul compatibil îl pui deasupra. Alege priza fără prelungitor pe atent ales punct RO."
 }
