@@ -1,0 +1,25 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.974,
+ "diferente": [
+  [
+   "cincizeci",
+   "50"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "și",
+   0.48
+  ],
+  [
+   "Priza",
+   0.35
+  ]
+ ],
+ "transcriere": "Prima telecomandă din lume avea fir. Pe bune. Anul 50. Apeși. Televizorul ascultă. Dar firul trecea prin sufragerie. Lumea se împiedica și se plângea. Uită-te. Și tu? Cabluri pe jos, telefon descărcat. Apeși. Priza iese din mobilă, telefonul se încarcă fără fir. Plus o priză și două mufe USB. Alege priza retractabilă wireless pe atentales.ro"
+}
