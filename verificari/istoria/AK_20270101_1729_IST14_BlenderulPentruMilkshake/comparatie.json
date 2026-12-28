@@ -1,25 +1,16 @@
 {
  "verdict": "de_ascultat",
- "potrivire": 0.936,
+ "potrivire": 0.954,
  "diferente": [
   [
    "douazeci si doi",
    "22"
   ],
   [
-   "malt",
-   "malti"
-  ],
-  [
    "punct",
    ""
   ]
  ],
- "incredere_mica": [
-  [
-   "2",
-   0.45
-  ]
- ],
- "transcriere": "Blenderul a fost inventat pentru Milkshake. Ascultă! Wisconsin, anul 22, un aparat care bate laptele cu malți. Pentru restaurante. Cozi la Milkshake, uită-te! Și tu? Blender, cafetieră, fierbător. Un prelungitor. Pune priza direct în blat. 2 Shuko, 3 porturi USB. Și încărcare wireless. Alege priza de blat cu capac pe atentales.ro."
+ "incredere_mica": [],
+ "transcriere": "Blenderul a fost inventat pentru Milkshake. Ascultă! Wisconsin, anul 22, un aparat care amestecă malțul cu laptele. Pentru restaurante. Cozi la Milkshake. Uită-te! Și tu? Blender, cafetieră, fierbător, un prelungitor. Pune priza direct în blat. Două șuco, trei porturi USB și încărcare wireless. Alege priza de blat cu capac pe atentales.ro"
 }
