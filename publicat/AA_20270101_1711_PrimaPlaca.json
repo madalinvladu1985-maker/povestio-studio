@@ -1,0 +1,55 @@
+{
+  "id": "AA_20270101_1711_PrimaPlaca",
+  "v": 1,
+  "format": "istoria",
+  "spec": "istoria/AA_20270101_1711_PrimaPlaca.json",
+  "programare": {
+    "data": "2027-01-01",
+    "ora": "17:11"
+  },
+  "platforme": {
+    "tiktok": {
+      "text": "Ai fi încercat placa din 1909? 😳\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+    },
+    "instagram": {
+      "text": "Primul aparat de îndreptat părul a fost brevetat în 1909, în America, de Isaac Shero 😳 Erau două fiare încălzite, strânse cu un mâner pe șuviță și trase de-a lungul ei.\nAzi, în dimineața de 1 ianuarie, e mai simplu: placa de păr cu ecran LCD are 7 trepte de temperatură, până la 220 °C, se încălzește în aproximativ 100–130 de secunde și are plăci late din aluminiu. Vine într-un set cadou, cu husă din catifea, clame și elastic 🎁\nAlege placa cu ecran pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+    },
+    "facebook": {
+      "text": "Știai cum arăta prima placă de păr? 🤔\nDouă fiare încălzite, prinse cu un mâner. Le strângeai pe șuviță și le trăgeai de-a lungul ei. Brevetul e din 1909, al unui american pe nume Isaac Shero.\nVarianta de azi: placa de păr cu ecran LCD, 7 trepte de temperatură, până la 220 °C, încălzire în aproximativ 100–130 de secunde, plăci din aluminiu de 100 × 45 mm și oprire automată după 60 de minute. Vine în set cadou, cu husă din catifea, 2 clame și un elastic.\nCum arată părul vostru în dimineața de după Revelion?\nAlege placa cu ecran pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_1711_PrimaPlaca\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+    },
+    "threads": {
+      "text": "Prima placă de păr brevetată, în 1909, erau două fiare încălzite pe care le strângeai pe șuviță. Voi ce coafură aveți azi, de 1 ianuarie? 😳\nConținut realizat cu ajutorul AI."
+    },
+    "youtube": {
+      "titlu": "Prima PLACĂ de păr: două fiare încălzite (1909)",
+      "descriere": "În 1909, americanul Isaac Shero brevetează primul aparat de îndreptat părul: două fiare încălzite, strânse pe șuviță și trase de-a lungul ei. Azi: placa de păr cu ecran LCD, 7 trepte de temperatură până la 220 °C, plăci din aluminiu și set cadou cu husă și clame. Alege placa cu ecran pe AtentAles.ro: https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_1711_PrimaPlaca\nConținut realizat cu ajutorul AI."
+    },
+    "pinterest": {
+      "text": "Idee de cadou pentru ea 🎁 Placă de păr cu ecran LCD: 7 trepte până la 220 °C, plăci din aluminiu de 100 × 45 mm, set cu husă din catifea și clame. Alege placa cu ecran pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+      "link": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270101_1711_PrimaPlaca"
+    },
+    "first_comment": ""
+  },
+  "produs": {
+    "handle": "placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+    "url": "https://atentales.ro/products/placa-de-par-profesionala-cu-ecran-lcd-si-set-cadou",
+    "fapte_din_fisa": [
+      "afișaj LCD, 7 trepte de temperatură, până la 220 °C",
+      "încălzire PTC în aproximativ 100–130 de secunde",
+      "plăci din aluminiu 100 × 45 mm",
+      "set cadou: husă din catifea, 2 clame, 1 elastic",
+      "oprire automată după 60 de minute"
+    ]
+  },
+  "voce": [
+    "elevenlabs",
+    "Andreea"
+  ],
+  "status": "gata_de_programat",
+  "durata_s": 20.53,
+  "tempo": 1,
+  "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-01/AA_20270101_1711_PrimaPlaca.mp4",
+  "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-01/AA_20270101_1711_PrimaPlaca.jpg",
+  "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-01/AA_20270101_1711_PrimaPlaca.srt",
+  "actualizat": "2026-12-28T03:32:33+00:00"
+}
