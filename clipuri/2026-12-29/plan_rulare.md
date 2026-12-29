@@ -54,3 +54,10 @@ Orele 29.12 (`ore_zilnice`): AA 08:10 / 17:02, AK 08:30 / 17:30.
 - STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
 - Metricool 29–30.12: repostările de la 12:40 au reușit (YouTube 491622798 și Threads 491622811 PUBLISHED). AK 29.12 08:30 publicat (TikTok + Facebook). AA 29.12 17:02 și AK 17:30, plus 30.12 pe ambele branduri (AA 08:30, 17:12; AK 08:10, 17:22) programate complet, toate PENDING, nicio eroare nouă.
 - „Mâine” (30.12) e complet pe ambele branduri; producția e făcută până pe 01.01.2027. 02.01 se produce când devine „mâine”. La 20:13: raportul de seară.
+
+## Rularea de 20:13 (29.12) — reparare eroare Threads + raportul de seară, niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Eroare nouă: 29.12 17:02 AA (487407150, CutiiDeSuc) — Threads „Media container not created by unknown cause” (IG/FB/YT/TikTok/Pinterest publicate). Repostat doar pe Threads azi la 20:45 (492611360), cu textul de Threads din `publicat/`, AI bifat. Threads a căzut la 3 din ultimele 4 postări AA (27.12 08:20, 29.12 08:10, 29.12 17:02) → semnalat lui Mădălin.
+- AK 29.12 08:30 și 17:30 publicate (TikTok + Facebook). 30.12 complet pe ambele branduri (AA 08:30, 17:12; AK 08:10, 17:22), toate PENDING. Producția e făcută până pe 01.01.2027; 02.01 se produce când devine „mâine”.
+- Colecția „Cadouri de Crăciun”: tot absentă din `catalog/atentales.json`. ElevenLabs: sold real necitibil (cheie fără `user_read`); estimarea `studio.py buget` = 39 984, resetare 2027-01-01 → reamintire în raport.
+- Raportul de seară trimis lui Mădălin.
