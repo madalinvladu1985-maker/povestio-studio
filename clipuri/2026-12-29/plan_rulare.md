@@ -37,3 +37,8 @@ Orele 29.12 (`ore_zilnice`): AA 08:10 / 17:02, AK 08:30 / 17:30.
 - STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
 - Metricool 28–30.12: 28.12 publicat integral pe ambele branduri (YouTube 08:15 deja repostat la 12:40, 489505738 PUBLISHED). 29.12 și 30.12 programate complet (AA: 2 sloturi × principala/TikTok/Pinterest; AK: 2 sloturi × TikTok/Facebook), toate PENDING, nicio eroare nouă.
 - „Mâine” (30.12) e complet pe ambele branduri; producția e făcută până pe 01.01.2027. 02.01 se produce când devine „mâine”.
+
+## Rularea de 05:13 (29.12) — doar verificări, niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Metricool 29–30.12: AA 4 sloturi (29.12 08:10, 17:02; 30.12 08:30, 17:12) × principala/TikTok/Pinterest și AK 4 sloturi (29.12 08:30, 17:30; 30.12 08:10, 17:22) × TikTok/Facebook, toate PENDING, nicio eroare.
+- „Mâine” (30.12) e complet pe ambele branduri; producția e făcută până pe 01.01.2027. 02.01 se produce când devine „mâine”.
