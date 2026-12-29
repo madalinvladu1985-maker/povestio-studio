@@ -42,3 +42,10 @@ Orele 29.12 (`ore_zilnice`): AA 08:10 / 17:02, AK 08:30 / 17:30.
 - STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
 - Metricool 29–30.12: AA 4 sloturi (29.12 08:10, 17:02; 30.12 08:30, 17:12) × principala/TikTok/Pinterest și AK 4 sloturi (29.12 08:30, 17:30; 30.12 08:10, 17:22) × TikTok/Facebook, toate PENDING, nicio eroare.
 - „Mâine” (30.12) e complet pe ambele branduri; producția e făcută până pe 01.01.2027. 02.01 se produce când devine „mâine”.
+
+## Rularea de 10:13 (29.12) — verificări, reparare erori, metrici; niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Erori de publicare noi: 29.12 08:10 AA (487409639, CuptorulGigant) — YouTube „Quota exceeded … Video Uploads per day” și Threads „Media container not created by unknown cause” (IG/FB/TikTok/Pinterest publicate). Repostat azi la 12:40, separat: YouTube 491622798 (titlul și descrierea din `publicat/`, short, AI bifat), Threads 491622811 (textul de Threads din `publicat/`, AI bifat).
+- 30.12 complet pe ambele branduri (AA 08:30, 17:12; AK 08:10, 17:22), toate PENDING. Producția e făcută până pe 01.01.2027.
+- Metrici (`performanta/metrici/2026-12-29.json`, 20 de măsurători): 24 h pentru 28.12 — TikTok AK Qi 749 / prăjitorul 699 (timp mediu 7 s / 6 s, For You 97–100 %); TikTok AA telefonul-cărămidă 75 / părul călcat 106; Facebook AA 244 / 200, AK 199 / 201; Instagram AA 161 / 125 (timp mediu ~9,5 s, skip 3 s 43 % / 33 %). 72 h pentru 26.12 — Facebook AK Tesla 1 932 (cel mai bun clip „istoria”), Facebook AA Schuko 652; TikTok AK USB 793 / Tesla 753; TikTok AA 311 / 92.
+- Concluzie: TikTok ATOMKIT stă constant la ~700–800, TikTok Atent Ales la 75–110 la clipurile noi (doar Schuko 311). Facebook rămâne rețeaua cu cele mai mari vârfuri (Tesla 1 932, Schuko 652): poveștile cu nume celebru/obiect familiar din casă merg cel mai bine. `studio.py analiza`: țintă 5 000, 0/6.
