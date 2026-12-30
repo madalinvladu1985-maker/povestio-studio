@@ -60,4 +60,4 @@ Orele 30.12 (`ore_zilnice`): AA 08:30 / 17:12, AK 08:10 / 17:22.
 - Eroare nouă: 30.12 17:12 AA (487888234, PrimulPermanent) — Threads „Media container not created by unknown cause” (IG/FB/YT/TikTok/Pinterest publicate). Repostat azi la 20:45 doar pe Threads: 494663002 (textul de Threads din `publicat/`, AI bifat).
 - AK 30.12 17:22 publicat (TikTok + Facebook). 31.12 și 01.01 programate complet pe ambele branduri, toate PENDING.
 - ElevenLabs: ~39 984 credite (estimare `studio.py buget`), resetare 2027-01-01 → reamintire trimisă azi.
-- Raportul de seară trimis lui Mădălin. Următoarea rulare (00:13, 31.12): 01.01 e „mâine” și e complet; 02.01 se produce de la rularea care îl are drept „mâine” (05:13 pe 01.01) — sau mai devreme dacă AGENT_ZILNIC cere.
+- Raportul de seară trimis lui Mădălin. Următoarea rulare (00:13, 31.12): 01.01 e „mâine” și e complet; 02.01 se produce de la rularea care îl are drept „mâine” (00:13 pe 01.01).
