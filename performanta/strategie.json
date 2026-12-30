@@ -127,8 +127,8 @@
           11
         ],
         "afirmatie_soc_istorie": [
-          311,
-          5
+          218,
+          10
         ]
       }
     },
@@ -178,15 +178,15 @@
           25
         ],
         "umor_rastit": [
-          311,
-          5
+          218,
+          10
         ]
       }
     },
     "deschidere": {
       "valoare": "afirmatie_soc",
-      "mediana_vizualizari": 311,
-      "esantion": 5,
+      "mediana_vizualizari": 217.5,
+      "esantion": 10,
       "toate": {
         "personaj_problema": [
           155,
@@ -201,15 +201,15 @@
           52
         ],
         "afirmatie_soc": [
-          311,
-          5
+          218,
+          10
         ]
       }
     },
     "mix_scene": {
       "valoare": "ilustratii_2d_poze",
-      "mediana_vizualizari": 311,
-      "esantion": 5,
+      "mediana_vizualizari": 217.5,
+      "esantion": 10,
       "toate": {
         "ilustratii_miscatoare": [
           108,
@@ -220,8 +220,8 @@
           52
         ],
         "ilustratii_2d_poze": [
-          311,
-          5
+          218,
+          10
         ]
       }
     },
@@ -329,8 +329,8 @@
           27
         ],
         "casa-bucatarie-prize": [
-          106,
-          97
+          110,
+          102
         ],
         "beauty-ingrijire-ten": [
           92,
@@ -356,20 +356,20 @@
     },
     "retea": {
       "valoare": "facebook",
-      "mediana_vizualizari": 201.0,
-      "esantion": 50,
+      "mediana_vizualizari": 201.5,
+      "esantion": 52,
       "toate": {
         "tiktok": [
           97,
-          61
+          63
         ],
         "instagram": [
-          95,
-          40
+          105,
+          41
         ],
         "facebook": [
-          201,
-          50
+          202,
+          52
         ],
         "youtube": [
           22,
@@ -413,6 +413,6 @@
     "categorie: diferenta sub 20% — inca neconcludent, continua testul.",
     "Tinta 5000: 0/6 din ultimele clipuri mature au trecut-o (e nevoie de 3/6)."
   ],
-  "actualizat": "2026-12-29T08:15:33+00:00",
-  "clipuri_mature": 167
+  "actualizat": "2026-12-30T08:15:51+00:00",
+  "clipuri_mature": 172
 }
