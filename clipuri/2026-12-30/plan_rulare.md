@@ -49,3 +49,8 @@ Orele 30.12 (`ore_zilnice`): AA 08:30 / 17:12, AK 08:10 / 17:22.
 - Metricool 30.12–01.01: AK 30.12 08:10 publicat (TikTok + Facebook); AA 17:12, AK 17:22 și 31.12 / 01.01 pe ambele branduri programate complet, toate PENDING. Producția e făcută până pe 01.01.2027.
 - Metrici (`performanta/metrici/2026-12-30.json`, 20 de măsurători): 24 h pentru 29.12 — TikTok AK fierbătorul 749 / mouse-ul 720 (timp mediu 5 s / 7 s, For You 99–100 %); TikTok AA cuptorul 69 / cutiile de suc 96; Facebook AA 258 / 223, AK 216 / 153; Instagram AA 9 (skip 71 %) / 78 (skip 53 %). 72 h pentru 27.12 — TikTok AK fierul în bec 784 / 1+0 765; Facebook AK 213 / 3 (1+0 aproape fără distribuție); TikTok AA Ethernet 92 / valurile Marcel 87; Facebook AA 222 / 251; Instagram AA 153 / 136 (skip 32–35 %, timp mediu 13 s / 10 s).
 - Concluzie: TikTok ATOMKIT rămâne stabil la 720–790; TikTok Atent Ales stă la 70–100. Instagram AA a scăzut puternic pe 29.12 (9 și 78 de vizualizări, skip 53–71 % vs ~35–43 % înainte) — posibil efect al erorilor/încărcării din 29.12; de urmărit la 72 h. Facebook rămâne rețeaua principală pe AA (200–260). `studio.py analiza`: țintă 5 000, 0/6.
+
+## Rularea de 15:13 (30.12) — doar verificări, niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Metricool 30.12–02.01: repostările 12:40 (YouTube 493667423, Threads 493667441) PUBLISHED; AK 30.12 08:10 publicat. AA 17:12, AK 17:22 și 31.12 / 01.01 pe ambele branduri programate complet, toate PENDING, nicio eroare nouă.
+- „Mâine” (31.12) e complet pe ambele branduri; producția e făcută până pe 01.01.2027. 02.01 se produce când devine „mâine”. La 20:13: raportul de seară + reamintirea ElevenLabs.
