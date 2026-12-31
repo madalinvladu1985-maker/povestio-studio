@@ -1,6 +1,6 @@
 {
  "id": "AA_20270102_0803_AspiratorulCuCai",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20270102",
  "personaj": "priza",
  "voce_nume": "Bogdan Gamaleț",
@@ -68,7 +68,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "Furtunurile intrau *pe fereastră!*",
+   "voce": "Furtunul intra *pe fereastră!*",
    "imagini": [
     {
      "f": "img_vac_furtun2",
@@ -132,7 +132,7 @@
   },
   {
    "tip": "personaj",
-   "voce": "Era să se *înece cu praf!*",
+   "voce": "Aproape *s-a sufocat!*",
    "fond": "galben",
    "marime": [
     1.05,
@@ -141,15 +141,15 @@
    "rot": 5,
    "titluri": [
     {
-     "t": "CU PRAF!",
-     "la": "praf",
+     "t": "PRAF!",
+     "la": "sufocat",
      "px": 170
     }
    ],
    "efecte": [
     {
      "e": "boom",
-     "la": "praf"
+     "la": "sufocat"
     }
    ]
   },

@@ -24,9 +24,9 @@ BG = ("Bogdan Gamaleț", "NKQBjfoAhInP7Bjx6P7l"); CI = ("Corina Ioana", "gbLy9ep
 spec("AA_20270102_0803_AspiratorulCuCai", D, "priza", BG, [
  P("Primul aspirator *venea cu calul!*", fond="rosu", marime=[.84, 1.0], titluri=[T("CU CALUL?!", "calul", px=150)], efecte=[BOOM("calul")]),
  I("Londra, {1901.|o mie nouă sute unu.} O căruță cu motor, *la ușă!*", f("img_vac_19012", [.5, .45, 1], [.5, .4, .8]), titluri=[T("1901", px=210)], efecte=[dict(e="ding", la="ușă")]),
- I("Furtunurile intrau *pe fereastră!*", f("img_vac_furtun2", [.5, .4, 1], [.45, .35, .8]), titluri=[T("PE FEREASTRĂ!", "fereastră", px=120)], efecte=[BOOM("fereastră")]),
+ I("Furtunul intra *pe fereastră!*", f("img_vac_furtun2", [.5, .4, 1], [.45, .35, .8]), titluri=[T("PE FEREASTRĂ!", "fereastră", px=120)], efecte=[BOOM("fereastră")]),
  I("Testul? *Cu gura, printr-o batistă!*", f("img_vac_batista1", [.5, .42, 1], [.5, .36, .82]), titluri=[T("CU GURA?!", "gura", px=150)], efecte=[BOOM("batistă")]),
- P("Era să se *înece cu praf!*", fond="galben", marime=[1.05, 1.3], rot=5, titluri=[T("CU PRAF!", "praf", px=170)], efecte=[BOOM("praf")]),
+ P("Aproape *s-a sufocat!*", fond="galben", marime=[1.05, 1.3], rot=5, titluri=[T("PRAF!", "sufocat", px=170)], efecte=[BOOM("sufocat")]),
  I("Și tu? Cauți priza *pe sub mobilă!*", f("img_vac_azi1", [.5, .5, 1], [.45, .55, .78]), titluri=[T("UNDE E PRIZA?!", "mobilă", px=120)], efecte=[BOOM("mobilă")]),
  dict(tip="card", voce="Aici ai trei prize. *Direct în blat!*", fond="mov", cadre=[dict(f="poza_C_2", box=[.1, .32, 1.0, .85])], titluri=[E("3 PRIZE", "rosu", "trei")], efecte=[dict(e="sus")]),
  dict(tip="card", voce="Plus două {USB-A|u-se-be A} și *un {USB-C!|u-se-be C!}*", fond="roz", cadre=[dict(f="poza_C_3", box=[.15, .3, 1.0, .95])], titluri=[E("2 × USB-A + USB-C 18 W", "teal", "Plus")]),
@@ -38,7 +38,7 @@ spec("AA_20270102_0803_AspiratorulCuCai", D, "priza", BG, [
  "Știai că primul aspirator venea cu calul la ușă? 🐴\nLondra, 1901. Hubert Cecil Booth a pus un motor zgomotos într-o căruță trasă de cai. Căruța rămânea afară, iar furtunurile intrau în casă pe fereastră. Înainte, își testase ideea sugând praful dintr-un fotoliu printr-o batistă.\nAzi cablurile se ascund altfel. Priza încorporabilă în blat ATOMKIT are 3 prize, 2 porturi USB-A și un port USB-C cu încărcare rapidă de 18 W, capac de protecție și protecție pentru copii. Se montează în blatul de birou, de bucătărie sau pe masa de ședință.\nVoi unde aveți priza: la îndemână sau pe sub mobilă?",
  "Primul aspirator, din 1901, era tras de cai și stătea în fața casei. Furtunurile intrau pe fereastră. Voi unde vă căutați priza azi? 🐴",
  ("Primul ASPIRATOR era tras de cai: Londra, 1901", "1901, Londra: Hubert Cecil Booth construiește un aspirator cu motor, tras de cai, care stă în fața casei; furtunurile intră pe fereastră. Azi: priza încorporabilă în blat ATOMKIT, cu 3 prize, 2 USB-A și USB-C de 18 W, sub capac de protecție."),
- "De la aspiratorul tras de cai la priza din blat: priza încorporabilă ATOMKIT cu 3 prize, 2 USB-A, USB-C 18 W și capac de protecție.", "Ai fi chemat aspiratorul cu cai? 🐴", "#stiaica #curiozitati #istorie #prizaincorporabila #atentales", "Alege priza din blat pe AtentAles.ro.")
+ "De la aspiratorul tras de cai la priza din blat: priza încorporabilă ATOMKIT cu 3 prize, 2 USB-A, USB-C 18 W și capac de protecție.", "Ai fi chemat aspiratorul cu cai? 🐴", "#stiaica #curiozitati #istorie #prizaincorporabila #atentales", "Alege priza din blat pe AtentAles.ro.", v=2)
 
 # 2. Atent Ales 17:26 — cadou: tubul de spray (bug bomb, USDA, al Doilea Război Mondial, contra țânțarilor) preluat apoi de industria coafurii
 spec("AA_20270102_1726_SprayulDinRazboi", D, "uscator", CI, [
