@@ -1,0 +1,29 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.911,
+ "diferente": [
+  [
+   "contra tantarilor",
+   "contrat intarilor"
+  ],
+  [
+   "stylerul",
+   "styler ul"
+  ],
+  [
+   "atentales punct",
+   "www attentales"
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "direct",
+   0.46
+  ],
+  [
+   "www",
+   0.32
+  ]
+ ],
+ "transcriere": "Tubul de spray s-a născut în război, soldații îl foloseau contraț înțarilor. După război, l-au luat coafezele, coafuri uriașe și nori de fixativ, din cort direct la coafor. Și tu? Uscător, perie, ondulator, toate încurcate, un singur aparat. 7 funcții, două capete pentru bucle și ambalajul e gata de cadou. Alege Styler-ul cu 7 funcții pe www.attentales.ro"
+}
