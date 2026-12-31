@@ -52,3 +52,10 @@ Orele 31.12 (`ore_zilnice`): AA 08:19 / 17:29, AK 08:05 / 17:16.
 - STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
 - Metricool 31.12–02.01: repostările de la 12:40 (YouTube 495721090, Threads 495721117) PUBLISHED → 31.12 08:19 AA acoperit integral; AK 08:05 publicat. AA 17:29, AK 17:16 și 01.01 (AA 08:08 / 17:11, AK 08:25 / 17:29) programate complet, PENDING, fără erori noi.
 - „Mâine” (01.01) e complet pe ambele branduri; 02.01 se produce de la 00:13 pe 01.01. La 20:13: raportul de seară.
+
+## Rularea de 20:13 (31.12) — reparare Threads, raportul de seară; niciun clip nou
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Eroare nouă: 31.12 17:29 AA (488590584, UscatorulDeLaSoba) — Threads „Media container not created by unknown cause” (IG/FB/YT/TikTok/Pinterest publicate). Repostat azi la 20:45 doar pe Threads: 496615625 (textul de Threads din `publicat/`, media Metricool a postării originale, AI bifat). A treia zi la rând cu eroarea Threads la slotul de seară (29, 30, 31.12).
+- AK 31.12 08:05 și 17:16 publicate (TikTok + Facebook). 01.01 programat complet pe ambele branduri (AA 08:08 / 17:11, AK 08:25 / 17:29), toate PENDING.
+- ElevenLabs: ~39 984 credite (estimare `studio.py buget`; soldul real nu se poate citi), `resetare` arată acum 2027-02-01.
+- Raportul de seară trimis lui Mădălin. Următoarea rulare (00:13, 01.01): 02.01 e „mâine” → Atent Ales 02.01 (`python -m povestio.ore_zilnice 2027-01-02`).
