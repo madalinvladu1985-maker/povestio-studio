@@ -1,6 +1,6 @@
 {
   "id": "AA_20270102_0803_AspiratorulCuCai",
-  "v": 1,
+  "v": 2,
   "format": "istoria",
   "spec": "istoria/AA_20270102_0803_AspiratorulCuCai.json",
   "programare": {
@@ -45,10 +45,10 @@
     "Bogdan Gamaleț"
   ],
   "status": "gata_de_programat",
-  "durata_s": 21.15,
+  "durata_s": 20.0,
   "tempo": 1,
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-02/AA_20270102_0803_AspiratorulCuCai.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-02/AA_20270102_0803_AspiratorulCuCai.jpg",
   "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-02/AA_20270102_0803_AspiratorulCuCai.srt",
-  "actualizat": "2026-12-31T22:22:44+00:00"
+  "actualizat": "2026-12-31T22:27:03+00:00"
 }

@@ -1,18 +1,10 @@
 {
- "verdict": "respins",
- "potrivire": 0.862,
+ "verdict": "de_ascultat",
+ "potrivire": 0.905,
  "diferente": [
   [
    "o mie noua sute unu",
    "1901"
-  ],
-  [
-   "furtunurile intrau",
-   "fortunurile intau"
-  ],
-  [
-   "inece",
-   "nece"
   ],
   [
    "sub mobila",
@@ -28,5 +20,5 @@
   ]
  ],
  "incredere_mica": [],
- "transcriere": "Primul aspirator venea cu calul. Londra 1901. O caruta cu motor, la usa. Fortunurile intau pe fereastra. Testul? Cu gura printr-o batista. Era sa se nece cu praf. Si tu? Cauti priza pe submobilă. Aici ai 3 prize, direct in blat. Plus 2 USB-A si 1 USB-C. Iar capacul o ascunde. Gata. Alege priza din blat pe atentales.ro."
+ "transcriere": "Primul aspirator venea cu calul, Londra 1901. O caruta cu motor la usa, furtunul intra pe fereastra, testul cu gura printr-o batista. Aproape s-a sufocat, si tu, cauti priza pe submobilă. Aici ai 3 prize, direct in blat, plus 2 USB-A si 1 USB-C, iar capacul o ascunde. Gata, alege priza din blat pe atentales.ro."
 }
