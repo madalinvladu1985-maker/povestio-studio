@@ -1,0 +1,321 @@
+{
+ "id": "AA_20270102_0803_AspiratorulCuCai",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270102",
+ "personaj": "priza",
+ "voce_nume": "Bogdan Gamaleț",
+ "voce_id": "NKQBjfoAhInP7Bjx6P7l",
+ "titlu_scurt": "Aspiratorul tras de cai",
+ "programare": {
+  "data": "2027-01-02",
+  "ora": "08:03"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul aspirator *venea cu calul!*",
+   "fond": "rosu",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "CU CALUL?!",
+     "la": "calul",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "calul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Londra, {1901.|o mie nouă sute unu.} O căruță cu motor, *la ușă!*",
+   "imagini": [
+    {
+     "f": "img_vac_19012",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1901",
+     "la": null,
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "ușă"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Furtunurile intrau *pe fereastră!*",
+   "imagini": [
+    {
+     "f": "img_vac_furtun2",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PE FEREASTRĂ!",
+     "la": "fereastră",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "fereastră"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Testul? *Cu gura, printr-o batistă!*",
+   "imagini": [
+    {
+     "f": "img_vac_batista1",
+     "cam": [
+      0.5,
+      0.42,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.36,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CU GURA?!",
+     "la": "gura",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "batistă"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Era să se *înece cu praf!*",
+   "fond": "galben",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "titluri": [
+    {
+     "t": "CU PRAF!",
+     "la": "praf",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "praf"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Cauți priza *pe sub mobilă!*",
+   "imagini": [
+    {
+     "f": "img_vac_azi1",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.55,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "UNDE E PRIZA?!",
+     "la": "mobilă",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mobilă"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Aici ai trei prize. *Direct în blat!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_C_2",
+     "box": [
+      0.1,
+      0.32,
+      1.0,
+      0.85
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "3 PRIZE",
+     "eticheta": "rosu",
+     "la": "trei"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Plus două {USB-A|u-se-be A} și *un {USB-C!|u-se-be C!}*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_C_3",
+     "box": [
+      0.15,
+      0.3,
+      1.0,
+      0.95
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 × USB-A + USB-C 18 W",
+     "eticheta": "teal",
+     "la": "Plus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Iar capacul o ascunde. *Gata!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_C_7",
+     "box": [
+      0.2,
+      0.45,
+      0.9,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "CAPAC DE PROTECȚIE",
+     "eticheta": "negru",
+     "la": "capacul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "Gata"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza din blat pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "mov",
+   "f": "poza_C_0",
+   "box": [
+    0.02,
+    0.2,
+    0.98,
+    0.8
+   ],
+   "sus": "Alege priza din blat",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ai fi chemat aspiratorul cu cai? 🐴\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "instagram": {
+   "text": "Primul aspirator nu stătea în debara 🐴 În 1901, la Londra, Hubert Cecil Booth a construit o mașinărie cu motor, trasă de cai. Căruța se oprea în fața casei, iar furtunurile intrau pe fereastră. Ideea o testase întâi cu gura, printr-o batistă, pe tapițeria unui fotoliu. Era să se înece.\nAzi problema din casă e alta: cauți priza pe sub mobilă. Priza ATOMKIT stă direct în blat: 3 prize, 2 porturi USB-A și un USB-C cu încărcare rapidă de 18 W, sub un capac de protecție.\nAlege priza din blat pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "facebook": {
+   "text": "Știai că primul aspirator venea cu calul la ușă? 🐴\nLondra, 1901. Hubert Cecil Booth a pus un motor zgomotos într-o căruță trasă de cai. Căruța rămânea afară, iar furtunurile intrau în casă pe fereastră. Înainte, își testase ideea sugând praful dintr-un fotoliu printr-o batistă.\nAzi cablurile se ascund altfel. Priza încorporabilă în blat ATOMKIT are 3 prize, 2 porturi USB-A și un port USB-C cu încărcare rapidă de 18 W, capac de protecție și protecție pentru copii. Se montează în blatul de birou, de bucătărie sau pe masa de ședință.\nVoi unde aveți priza: la îndemână sau pe sub mobilă?\nAlege priza din blat pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270102_0803_AspiratorulCuCai\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atentales"
+  },
+  "threads": {
+   "text": "Primul aspirator, din 1901, era tras de cai și stătea în fața casei. Furtunurile intrau pe fereastră. Voi unde vă căutați priza azi? 🐴\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul ASPIRATOR era tras de cai: Londra, 1901",
+   "descriere": "1901, Londra: Hubert Cecil Booth construiește un aspirator cu motor, tras de cai, care stă în fața casei; furtunurile intră pe fereastră. Azi: priza încorporabilă în blat ATOMKIT, cu 3 prize, 2 USB-A și USB-C de 18 W, sub capac de protecție. Alege priza din blat pe AtentAles.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270102_0803_AspiratorulCuCai\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "De la aspiratorul tras de cai la priza din blat: priza încorporabilă ATOMKIT cu 3 prize, 2 USB-A, USB-C 18 W și capac de protecție. Alege priza din blat pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270102_0803_AspiratorulCuCai"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-3-prize-usb-a-si-usb-c-18-w-capac-de-protectie-neagra",
+  "fapte_din_fisa": [
+   "3 prize",
+   "2 × USB-A, 1 × USB-C, încărcare rapidă 18 W",
+   "capac de protecție, protecție pentru copii",
+   "montaj discret, încastrat în blat de birou, bucătărie sau masă de ședință"
+  ]
+ },
+ "surse_istorice": [
+  "history.com/articles/vacuum-cleaner-invention (Booth, 1901, brevet 30.08.1901; „pulled by a horse, then parked outside and hoses were fed through the windows”; „Puffing Billy”; motor pe benzină „loud”; testul cu „a cloth filter over his mouth … Booth nearly choked”)",
+  "smithsonianmag.com/smart-news/vacuum-cleaner-was-harder-invent-you-might-think-180964631/ (1901; „the size of a coach and had to be pulled by a horse”; „parked outside”; furtunuri „in through the doors and windows”)",
+  "time.com/5330077/google-doodle-hubert-cecil-booth-vacuum-cleaner (1901; „horses to pull the petrol-powered engine outside a home”; testul cu batista la gură)"
+ ]
+}
