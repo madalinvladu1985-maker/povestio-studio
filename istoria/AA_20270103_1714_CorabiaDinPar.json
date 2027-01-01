@@ -1,0 +1,313 @@
+{
+ "id": "AA_20270103_1714_CorabiaDinPar",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270103",
+ "personaj": "placa",
+ "voce_nume": "Gabriela",
+ "voce_id": "kZXTQfulCLOSFsxuZQHx",
+ "titlu_scurt": "Corabia din păr",
+ "programare": {
+  "data": "2027-01-03",
+  "ora": "17:14"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Pe vremuri, femeile purtau *o corabie în păr!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "O CORABIE?!",
+     "la": "corabie",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "corabie"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Franța, {1778.|o mie șapte sute șaptezeci și opt.} Pentru *o bătălie pe mare!*",
+   "imagini": [
+    {
+     "f": "img_pou_17781",
+     "cam": [
+      0.55,
+      0.42,
+      0.85
+     ],
+     "cam2": [
+      0.52,
+      0.38,
+      0.75
+     ]
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "mare"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Coafezul urca *pe scară!*",
+   "imagini": [
+    {
+     "f": "img_pou_scara2",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.55,
+      0.35,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PE SCARĂ!",
+     "la": "scară",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "scară"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Iar în trăsură? *Părul nu încăpea!*",
+   "imagini": [
+    {
+     "f": "img_pou_caleasca2",
+     "cam": [
+      0.5,
+      0.42,
+      1
+     ],
+     "cam2": [
+      0.52,
+      0.3,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "NU ÎNCAPE!",
+     "la": "încăpea",
+     "px": 150
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "încăpea"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Uită-te! *Mai înaltă decât trăsura!*",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "CE ÎNĂLȚIME!",
+     "la": "trăsura"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "trăsura"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Azi drept, *mâine valuri!*",
+   "imagini": [
+    {
+     "f": "img_pou_azi2",
+     "cam": [
+      0.5,
+      0.4,
+      0.85
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.75
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "DREPT SAU VALURI?",
+     "la": "valuri"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "valuri"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Un singur aparat. *Patru coafuri!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_PL_1",
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "4 STILURI",
+     "eticheta": "rosu",
+     "la": "Patru"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Inclusiv *valuri retro!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_PL_5",
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "VALURI RETRO",
+     "eticheta": "teal",
+     "la": "valuri"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și douăsprezece trepte *de temperatură!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_PL_7",
+     "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "12 TREPTE · 120–230 °C",
+     "eticheta": "negru",
+     "la": "Douăsprezece"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "temperatură"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege placa pentru valuri retro pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_PL_0",
+   "box": [
+    0.02,
+    0.05,
+    0.98,
+    0.98
+   ],
+   "sus": "Alege placa pentru valuri retro",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ai fi purtat corabia în păr? ⛵\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "instagram": {
+   "text": "Pe vremuri, femeile purtau o corabie în păr ⛵ În 1778, în Franța, după o bătălie pe mare, la curte a apărut coafura „à la Belle Poule”: un munte de păr pudrat, cu o machetă de corabie în vârf, cu pânze și steaguri. Coafezii urcau pe scară, iar în trăsură capul ieșea pe geam.\nAzi e mai simplu. Placa și ondulatorul 4 în 1 face păr drept, bucle, creponat sau valuri retro, cu 12 trepte între 120 și 230 °C. Vine în cutia originală, gata de dăruit 🎁\nAlege placa pentru valuri retro pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "facebook": {
+   "text": "Știai că în 1778 era la modă o corabie în păr? ⛵\nDupă o bătălie pe mare dintre o fregată franceză și una englezească, doamnele de la curtea Franței au purtat coafura „à la Belle Poule”: păr pudrat, ridicat cât un turn, cu o machetă de corabie în vârf. Coafurile erau atât de înalte încât coafezii urcau pe scară, iar în trăsură doamnele scoteau capul pe geam.\nAzi ajunge un aparat: placa și ondulatorul 4 în 1, pentru păr drept, bucle, creponat sau valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte de temperatură între 120 și 230 °C, afișaj LED și oprire automată după 60 de minute. Livrat în cutia originală, potrivit pentru cadou.\nVoi ce coafură ați alege: valuri sau drept?\nAlege placa pentru valuri retro pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270103_1714_CorabiaDinPar\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "threads": {
+   "text": "În 1778, în Franța, era la modă o coafură cu o machetă de corabie în vârful părului. În trăsură, doamnele scoteau capul pe geam. Voi ați fi purtat-o? ⛵\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "O CORABIE în păr: coafura la modă în 1778",
+   "descriere": "Franța, 1778: după o bătălie pe mare, doamnele de la curte poartă o machetă de corabie în vârful părului. Azi: placa și ondulatorul 4 în 1, pentru păr drept, bucle, creponat sau valuri retro, cu 12 trepte între 120 și 230 °C, în cutia originală. Alege placa pentru valuri retro pe AtentAles.ro: https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270103_1714_CorabiaDinPar\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Placă și ondulator 4 în 1: drept, bucle, creponat, valuri retro; 12 trepte între 120 și 230 °C; livrat în cutia originală. Alege placa pentru valuri retro pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270103_1714_CorabiaDinPar"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "url": "https://atentales.ro/products/placa-si-ondulator-de-par-4-in-1-cilindru-36-mm",
+  "fapte_din_fisa": [
+   "4 stiluri: îndreptare, ondulare, creponare, valuri retro",
+   "tub de 36 mm cu glazură ceramică",
+   "12 trepte, 120–230 °C, afișaj LED",
+   "oprire automată după 60 de minute",
+   "livrat în cutia originală, potrivit pentru cadou"
+  ]
+ },
+ "surse_istorice": [
+  "encyclopedia.com (À la Belle Poule: coafura „commemorated the victory of a French ship over an English ship in 1778”, decorată cu „an elegant model of the Belle Poule ship, including sails and flags”; coafezii „climbed ladders”, femeile scoteau capul pe geamul trăsurii pentru că părul era „taller than the carriage roof”)",
+  "dawlishchronicles.com/belle-poule-and-hms-arethusa-first-blood-1778/ (17 iunie 1778, Belle Poule vs Arethusa; doamnele de la curte cu „a small model of the ship at the top of a complicated coiffure”)",
+  "blog.americanduchess.com/2012/02/v50-18th-century-hair-of-tall-ships.html (1778, „the tiny galleon perched atop a massive coif”). Cine a purtat-o exact (Maria Antoaneta sau doamnele curții): surse contradictorii → clipul spune doar „femeile”."
+ ]
+}
