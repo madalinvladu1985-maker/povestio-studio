@@ -1,198 +1,78 @@
 {
- "id": "ist_20270102b",
+ "id": "ist_20270102c",
  "voci": {},
  "poze": {},
  "imagini": {
-  "mol_19471": {
+  "cas_azi3": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1947 university laboratory, a gigantic old computer filling a whole room, tall grey cabinets full of switches, blinking lamps and cables, two engineers in white shirts and ties looking confused and scratching their heads, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern living room, a young woman holding a phone with a completely black screen, over-ear headphones around her neck, a closed plain laptop with no logo, a messy tangle of charging cables on the floor, exasperated funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 41
+    "seed": 17
    }
   },
-  "mol_19472": {
+  "cas_azi4": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1947 university laboratory, a gigantic old computer filling a whole room, tall grey cabinets full of switches, blinking lamps and cables, two engineers in white shirts and ties looking confused and scratching their heads, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern living room, a young woman holding a phone with a completely black screen, over-ear headphones around her neck, a closed plain laptop with no logo, a messy tangle of charging cables on the floor, exasperated funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 83
+    "seed": 59
    }
   },
-  "mol_releu1": {
+  "cas_colet3": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. close-up inside an old electromechanical computer, rows of metal relays and wires, a small grey moth stuck between two relay contacts with dizzy cartoon eyes, an engineer's hand holding tweezers reaching for it, a flashlight beam, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1910 post office counter with plain wooden walls, a moustached man in old-fashioned clothes proudly handing a small wooden box tied with string to a surprised postal clerk, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 41
+    "seed": 17
    }
   },
-  "mol_releu2": {
+  "cas_colet4": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. close-up inside an old electromechanical computer, rows of metal relays and wires, a small grey moth stuck between two relay contacts with dizzy cartoon eyes, an engineer's hand holding tweezers reaching for it, a flashlight beam, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1910 post office counter with plain wooden walls, a moustached man in old-fashioned clothes proudly handing a small wooden box tied with string to a surprised postal clerk, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 83
+    "seed": 59
    }
   },
-  "mol_caiet1": {
+  "mol_azi3": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. an engineer in 1940s clothes laughing hard while taping a small dead moth onto the open page of a big paper logbook with a strip of tape, colleagues leaning over his shoulder amazed, office desk with a lamp, funny, blank pages with only wavy lines",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern home office, a young man at a desk glaring furiously at a plain silver laptop with no logo on the lid, a frozen screen, tangled extension cord and chargers under the desk, his finger about to press a big round power button, exaggerated angry face, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 41
+    "seed": 17
    }
   },
-  "mol_caiet2": {
+  "mol_azi4": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. an engineer in 1940s clothes laughing hard while taping a small dead moth onto the open page of a big paper logbook with a strip of tape, colleagues leaning over his shoulder amazed, office desk with a lamp, funny, blank pages with only wavy lines",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern home office, a young man at a desk glaring furiously at a plain silver laptop with no logo on the lid, a frozen screen, tangled extension cord and chargers under the desk, his finger about to press a big round power button, exaggerated angry face, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 83
-   }
-  },
-  "mol_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office, a young man at a desk staring furiously at a frozen laptop and a dead phone, tangled extension cord and chargers under the desk, he is about to press a power button with one finger, exaggerated angry face, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 41
-   }
-  },
-  "mol_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office, a young man at a desk staring furiously at a frozen laptop and a dead phone, tangled extension cord and chargers under the desk, he is about to press a power button with one finger, exaggerated angry face, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 83
-   }
-  },
-  "cas_bucatarie1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 small kitchen in Utah, a man with a moustache and old-fashioned clothes building headphones at the kitchen table among pots, pans and a wood stove, wires, tools and little metal earcups everywhere, his wife staring in disbelief, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 41
-   }
-  },
-  "cas_bucatarie2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 small kitchen in Utah, a man with a moustache and old-fashioned clothes building headphones at the kitchen table among pots, pans and a wood stove, wires, tools and little metal earcups everywhere, his wife staring in disbelief, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 83
-   }
-  },
-  "cas_colet1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 post office counter, the same moustached man proudly handing over a small wooden box tied with string to a surprised postal clerk, a navy ship poster shape on the wall without any text, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 41
-   }
-  },
-  "cas_colet2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 post office counter, the same moustached man proudly handing over a small wooden box tied with string to a surprised postal clerk, a navy ship poster shape on the wall without any text, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 83
-   }
-  },
-  "cas_marina1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 navy ship radio room, a sailor radio operator wearing big old headphones with shocked happy wide eyes, officers crowding around him amazed, old radio equipment with dials, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 41
-   }
-  },
-  "cas_marina2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 navy ship radio room, a sailor radio operator wearing big old headphones with shocked happy wide eyes, officers crowding around him amazed, old radio equipment with dials, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 83
-   }
-  },
-  "cas_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room desk, a young woman wearing wireless headphones with a dead battery icon shape above the phone, pile of tangled charging cables and a crowded extension cord, exasperated funny expression",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 41
-   }
-  },
-  "cas_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room desk, a young woman wearing wireless headphones with a dead battery icon shape above the phone, pile of tangled charging cables and a crowded extension cord, exasperated funny expression",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 83
+    "seed": 59
    }
   }
  }
