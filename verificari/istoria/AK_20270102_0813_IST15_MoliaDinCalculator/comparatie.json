@@ -1,0 +1,25 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.969,
+ "diferente": [
+  [
+   "atentales punct",
+   "www attentales"
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "40",
+   0.39
+  ],
+  [
+   "si",
+   0.45
+  ],
+  [
+   "www",
+   0.25
+  ]
+ ],
+ "transcriere": "Primul bug din calculator a fost o molie reala. Serios! Harvard 40 si 7, calculator cat o camera. Se opreste, o molie intre contacte, au lipit-o in jurnal. Cu banda, uita-te, si tu? Se blocheaza? Stingi si pornesti. Priza asta intra in blat. 2 Shuko, 3 USB si are buton de pornire. Alege priza cu buton de pornire pe www.attentales.ro"
+}
