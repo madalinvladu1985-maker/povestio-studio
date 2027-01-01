@@ -1,0 +1,322 @@
+{
+ "id": "AK_20270102_0813_IST15_MoliaDinCalculator",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270102b",
+ "personaj": "priza",
+ "voce_nume": "Cristi Romana",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "titlu_scurt": "Molia din calculator",
+ "programare": {
+  "data": "2027-01-02",
+  "ora": "08:13"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul bug din calculator a fost *o molie reală!*",
+   "fond": "albastru",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "O MOLIE?!",
+     "la": "molie",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "molie"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Serios!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": -5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Harvard, {1947.|patruzeci și șapte.} *Calculator cât o cameră!*",
+   "imagini": [
+    {
+     "f": "img_mol_19472",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1947",
+     "la": null,
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cameră"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Se oprește. *O molie între contacte!*",
+   "imagini": [
+    {
+     "f": "img_mol_releu1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "MOLIE!",
+     "eticheta": "rosu",
+     "la": "molie",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "contacte"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Au lipit-o în jurnal. *Cu bandă!* Uită-te!",
+   "imagini": [
+    {
+     "f": "img_mol_caiet1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "LIPITĂ ÎN JURNAL",
+     "eticheta": "negru",
+     "la": "lipit",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Se blochează? *Stingi și pornești!*",
+   "imagini": [
+    {
+     "f": "img_mol_azi3",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "OFF / ON",
+     "la": "pornești",
+     "px": 170
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "pornești"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Priza asta intră *în blat!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_O_2",
+     "box": [
+      0.02,
+      0.45,
+      0.98,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ÎN BLAT",
+     "eticheta": "negru",
+     "la": "blat"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "blat"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Două Schuko, *trei {USB!|u-se-be!}*",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_O_5",
+     "box": [
+      0.02,
+      0.28,
+      0.98,
+      0.72
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Două"
+    },
+    {
+     "t": "USB-C + 2 × USB-A",
+     "eticheta": "teal",
+     "la": "trei"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și are *buton de pornire!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_O_4",
+     "box": [
+      0.05,
+      0.72,
+      0.95,
+      0.96
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "BUTON ON/OFF",
+     "eticheta": "negru",
+     "la": "buton"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "pornire"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza cu buton de pornire pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_O_1",
+   "box": [
+    0.0,
+    0.3,
+    1.0,
+    0.7
+   ],
+   "sus": "Alege priza cu buton de pornire",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ce crezi că era primul bug din calculator? 🦋\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Primul „bug” găsit într-un calculator a fost o molie adevărată 🦋\nPe 9 septembrie 1947, la Harvard, calculatorul Mark II, mare cât o cameră, a început să greșească. Inginerii au căutat și au găsit o molie prinsă între contactele unui releu. Au scos-o și au lipit-o cu bandă în jurnalul calculatorului.\nAzi, când se blochează ceva, stingi și pornești. Priza ATOMKIT din clip se montează direct în blat: 2 prize Schuko, USB-C, 2 USB-A și buton ON/OFF pentru întreruperea alimentării.\nAlege priza cu buton de pornire pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Știai că primul „bug” din calculator era o insectă? 🦋\n1. 9 septembrie 1947, Harvard: calculatorul Mark II, mare cât o cameră, nu mai mergea cum trebuie.\n2. Inginerii au găsit cauza: o molie prinsă între contactele unui releu.\n3. Au lipit-o cu bandă în jurnal, cu nota „primul caz real de bug găsit”.\nPentru biroul de azi: priza ATOMKIT din clip se încorporează în blat, cu 2 prize Schuko, USB-C, 2 USB-A și buton ON/OFF pentru întreruperea alimentării.\nVoi ce faceți primul când se blochează ceva: restart sau răbdare?\nAlege priza cu buton de pornire pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270102_0813_IST15_MoliaDinCalculator\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "În 1947, la Harvard, calculatorul Mark II s-a oprit din cauza unei molii prinse într-un releu. Inginerii au lipit-o cu bandă în jurnal. Voi ce aparat stingeți și porniți cel mai des? 🦋\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul BUG din calculator era o MOLIE adevărată (1947)",
+   "descriere": "Pe 9 septembrie 1947, inginerii de la Harvard au găsit o molie prinsă între contactele calculatorului Mark II și au lipit-o cu bandă în jurnal. Priza ATOMKIT din clip se montează în blat: 2 prize Schuko, USB-C, 2 USB-A și buton ON/OFF pentru întreruperea alimentării. Alege priza cu buton de pornire pe atentales.ro: https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270102_0813_IST15_MoliaDinCalculator\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Primul bug din calculator, o molie adevărată (Harvard, 1947). Azi: priză în blat cu 2 Schuko, USB-C, 2 USB-A și buton ON/OFF. Alege priza cu buton de pornire pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270102_0813_IST15_MoliaDinCalculator"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-in-blat-atomkit-2-prize-schuko-2-usb-a-1-usb-c-buton-on-off-neagra",
+  "fapte_din_fisa": [
+   "2 prize Schuko, până la 2400 W",
+   "2 × USB-A 5 V / 2 A, 1 × USB-C",
+   "buton ON/OFF pentru întreruperea alimentării",
+   "doză de încastrare inclusă, cablu 1,8 m, ștecher european",
+   "neagră"
+  ]
+ },
+ "surse_istorice": [
+  "computerhistory.org/tdih/September/9/ („On September 9, 1947, a team of computer scientists and engineers reported a moth caught between the relay contacts of the Harvard Mark II computer”; „They taped the dead moth into the logbook”; „First actual case of bug being found”; termenul „bug” vine de la Edison, anii 1800)",
+  "si.edu/object/log-book-computer-bug:nmah_334663 („engineers working on the Mark II computer at Harvard University”, „a moth stuck in one of the components”, „They taped the insect in their logbook”; Edison vorbea de bugs în anii 1870)",
+  "education.nationalgeographic.org/resource/worlds-first-computer-bug („Sep 9, 1947”, „this was the first bug identified in a computer”; Hopper nu a raportat ea molia). În clip: „primul bug din calculator”, nu „originea cuvântului”; Grace Hopper nenumită."
+ ]
+}
