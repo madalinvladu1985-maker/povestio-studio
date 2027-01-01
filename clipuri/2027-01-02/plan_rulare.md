@@ -30,3 +30,8 @@ Orele 02.01 (`ore_zilnice`): AA 08:03 / 17:26, AK 08:13 / 17:00.
 - Surse: computerhistory.org/tdih/September/9/, si.edu/object/log-book-computer-bug:nmah_334663, education.nationalgeographic.org/resource/worlds-first-computer-bug (cuvântul „bug” exista dinainte, de la Edison → clipul spune „primul bug din calculator”, nu originea cuvântului); ksl.com/article/38518915 și ksl.com/article/42846735 (bucătăria, Marina, „hundreds”), thehenryford.org artifact 234315 (brevet 1910, Salt Lake City). Smithsonian (cifra de 100) nu s-a putut citi → cifra nefolosită.
 - Povești folosite până acum: + molia din calculator (1947), căștile din bucătărie (Baldwin 1910). Nu le repeta.
 - Următoarea rulare (10:13): metrici 24/72 h + `studio.py analiza`; apoi Atent Ales 03.01 (`python -m povestio.ore_zilnice 2027-01-03`). La 20:13: raportul de seară.
+
+## Rularea de 15:13 (01.01) — doar verificări; niciun clip nou (02.01 e complet pe ambele branduri)
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Repostările de la 12:40 (YouTube 497399287, Threads 497399305, BradulCuBecuri) sunt PUBLISHED. AA 17:11 și AK 17:29 (01.01) și tot 02.01 (AA 08:03 / 17:26, AK 08:13 / 17:00) PENDING, fără erori noi.
+- Următoarea rulare (20:13): raportul de seară (de menționat a patra zi cu eroarea YouTube cotă + Threads la slotul AA de dimineață). 00:13 (02.01): Atent Ales 03.01.
