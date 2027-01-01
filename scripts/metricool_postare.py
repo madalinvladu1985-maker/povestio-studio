@@ -66,8 +66,16 @@ if s.get("campanie") == "atomkit_brand":
     if necunoscute: print("# Rețele conectate fără șablon (fă postarea după schema createScheduledPost): " + ",".join(necunoscute), file=sys.stderr)
     raise SystemExit
 assert len(main["text"]) <= 2200
+# 02.01.2027: Threads acceptă max. 500 de caractere → la textele principale mai lungi, Threads căzuse cu
+# „Media container not created” (29.12–01.01). Threads iese din postarea principală și devine postare separată,
+# la aceeași oră, cu textul scurt platforme.threads.text și eticheta AI.
+th = None
+if any(p["network"] == "threads" for p in main["providers"]):
+    main["providers"] = [p for p in main["providers"] if p["network"] != "threads"]; main.pop("threadsData", None)
+    tt = pl.get("threads", {}).get("text") or pl["instagram"]["text"]
+    th = {**baza, "text": tt[:500], "firstCommentText": "", "providers": [{"network": "threads"}], "threadsData": {"isAiGenerated": True}}
 print(dt + "+02:00" + (f"   (TikTok: {data}T{ora_tik}:00+02:00)" if cu_tiktok else ""))
-for p in [main] + ([tik] if cu_tiktok else []) + ([] if s.get("campanie") == "atomkit" else [pin]):
+for p in [main] + ([tik] if cu_tiktok else []) + ([] if s.get("campanie") == "atomkit" else [pin]) + ([th] if th else []):
     print(json.dumps(p, ensure_ascii=False))
 raise SystemExit
 assert len(main["text"]) <= 500
