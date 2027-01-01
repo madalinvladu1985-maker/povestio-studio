@@ -1,207 +1,198 @@
 {
- "id": "ist_20270102",
+ "id": "ist_20270102b",
  "voci": {},
- "poze": {
-  "E_0": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-atomkit-usb-c-20w-neagra-fundal-alb.webp?v=1796571609",
-  "E_1": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-vedere-frontala.webp?v=1796571609",
-  "E_2": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-blat-bucatarie.webp?v=1796571609",
-  "E_3": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-incarcare-telefon-birou.webp?v=1796571609",
-  "E_4": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-detaliu-porturi.webp?v=1796571609",
-  "E_5": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-dimensiuni-decupaj.webp?v=1796571609",
-  "E_6": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-continut-pachet.webp?v=1796571609",
-  "E_7": "https://cdn.shopify.com/s/files/1/1124/6495/3734/files/mv73-priza-incastrabila-neagra-noptiera.webp?v=1796571609"
- },
+ "poze": {},
  "imagini": {
-  "vac_19011": {
+  "mol_19471": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1901 London street, a huge red horse-drawn wagon carrying a big noisy smoking engine parked outside an elegant townhouse, long thick hoses running from the wagon into the open windows of the house, the horse looking shocked, neighbours staring from the pavement, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1947 university laboratory, a gigantic old computer filling a whole room, tall grey cabinets full of switches, blinking lamps and cables, two engineers in white shirts and ties looking confused and scratching their heads, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "vac_19012": {
+  "mol_19472": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1901 London street, a huge red horse-drawn wagon carrying a big noisy smoking engine parked outside an elegant townhouse, long thick hoses running from the wagon into the open windows of the house, the horse looking shocked, neighbours staring from the pavement, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1947 university laboratory, a gigantic old computer filling a whole room, tall grey cabinets full of switches, blinking lamps and cables, two engineers in white shirts and ties looking confused and scratching their heads, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "vac_batista1": {
+  "mol_releu1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. Edwardian drawing room, a mustached man in a suit kneeling by a velvet armchair, pressing a white handkerchief to his mouth and sucking dust from the armchair, a cloud of dust, his face red and coughing, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. close-up inside an old electromechanical computer, rows of metal relays and wires, a small grey moth stuck between two relay contacts with dizzy cartoon eyes, an engineer's hand holding tweezers reaching for it, a flashlight beam, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "vac_batista2": {
+  "mol_releu2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. Edwardian drawing room, a mustached man in a suit kneeling by a velvet armchair, pressing a white handkerchief to his mouth and sucking dust from the armchair, a cloud of dust, his face red and coughing, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. close-up inside an old electromechanical computer, rows of metal relays and wires, a small grey moth stuck between two relay contacts with dizzy cartoon eyes, an engineer's hand holding tweezers reaching for it, a flashlight beam, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "vac_furtun1": {
+  "mol_caiet1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. Edwardian drawing room, a thick hose coming in through the open window sucking a big cloud of dust from a patterned carpet, an astonished elegant lady in a long dress holding a teacup, a little dog hiding under the sofa, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. an engineer in 1940s clothes laughing hard while taping a small dead moth onto the open page of a big paper logbook with a strip of tape, colleagues leaning over his shoulder amazed, office desk with a lamp, funny, blank pages with only wavy lines",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "vac_furtun2": {
+  "mol_caiet2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. Edwardian drawing room, a thick hose coming in through the open window sucking a big cloud of dust from a patterned carpet, an astonished elegant lady in a long dress holding a teacup, a little dog hiding under the sofa, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. an engineer in 1940s clothes laughing hard while taping a small dead moth onto the open page of a big paper logbook with a strip of tape, colleagues leaning over his shoulder amazed, office desk with a lamp, funny, blank pages with only wavy lines",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "vac_azi1": {
+  "mol_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bedroom at night, a young man lying on the floor reaching behind the bed with a flashlight searching for a wall socket, a tangle of plain charging cables and a plain white power strip under the nightstand, a phone with an empty battery on the nightstand, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office, a young man at a desk staring furiously at a frozen laptop and a dead phone, tangled extension cord and chargers under the desk, he is about to press a power button with one finger, exaggerated angry face, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "vac_azi2": {
+  "mol_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bedroom at night, a young man lying on the floor reaching behind the bed with a flashlight searching for a wall socket, a tangle of plain charging cables and a plain white power strip under the nightstand, a phone with an empty battery on the nightstand, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern home office, a young man at a desk staring furiously at a frozen laptop and a dead phone, tangled extension cord and chargers under the desk, he is about to press a power button with one finger, exaggerated angry face, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "spr_soldat1": {
+  "cas_bucatarie1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. World War Two army camp tent at night, a young soldier in uniform spraying a plain unlabelled metal spray can at a swarm of big cartoon mosquitoes, the mosquitoes fleeing in panic, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 small kitchen in Utah, a man with a moustache and old-fashioned clothes building headphones at the kitchen table among pots, pans and a wood stove, wires, tools and little metal earcups everywhere, his wife staring in disbelief, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "spr_soldat2": {
+  "cas_bucatarie2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. World War Two army camp tent at night, a young soldier in uniform spraying a plain unlabelled metal spray can at a swarm of big cartoon mosquitoes, the mosquitoes fleeing in panic, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 small kitchen in Utah, a man with a moustache and old-fashioned clothes building headphones at the kitchen table among pots, pans and a wood stove, wires, tools and little metal earcups everywhere, his wife staring in disbelief, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "spr_salon1": {
+  "cas_colet1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1950s hair salon, a cheerful hairdresser spraying a plain unlabelled spray can over a woman's huge tall beehive hairdo, a big mist cloud, the woman squinting, other ladies under dome hair dryers watching amazed, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 post office counter, the same moustached man proudly handing over a small wooden box tied with string to a surprised postal clerk, a navy ship poster shape on the wall without any text, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "spr_salon2": {
+  "cas_colet2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1950s hair salon, a cheerful hairdresser spraying a plain unlabelled spray can over a woman's huge tall beehive hairdo, a big mist cloud, the woman squinting, other ladies under dome hair dryers watching amazed, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 post office counter, the same moustached man proudly handing over a small wooden box tied with string to a surprised postal clerk, a navy ship poster shape on the wall without any text, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "spr_nor1": {
+  "cas_marina1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1960s living room, a woman with an enormous stiff bouffant hairdo standing in a thick cloud of spray mist, her husband and child coughing and waving their hands, the cat running away, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 navy ship radio room, a sailor radio operator wearing big old headphones with shocked happy wide eyes, officers crowding around him amazed, old radio equipment with dials, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "spr_nor2": {
+  "cas_marina2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1960s living room, a woman with an enormous stiff bouffant hairdo standing in a thick cloud of spray mist, her husband and child coughing and waving their hands, the cat running away, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. 1910 navy ship radio room, a sailor radio operator wearing big old headphones with shocked happy wide eyes, officers crowding around him amazed, old radio equipment with dials, funny",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   },
-  "spr_azi1": {
+  "cas_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom in the morning after New Year's Eve, a tired young woman with very messy hair looking in the mirror, a cluttered counter with a plain hair dryer, a plain round brush and a plain curling iron tangled together, confetti still in her hair, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room desk, a young woman wearing wireless headphones with a dead battery icon shape above the phone, pile of tangled charging cables and a crowded extension cord, exasperated funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 37
+    "seed": 41
    }
   },
-  "spr_azi2": {
+  "cas_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern bathroom in the morning after New Year's Eve, a tired young woman with very messy hair looking in the mirror, a cluttered counter with a plain hair dryer, a plain round brush and a plain curling iron tangled together, confetti still in her hair, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, no text, no letters, no numbers, no logos. modern living room desk, a young woman wearing wireless headphones with a dead battery icon shape above the phone, pile of tangled charging cables and a crowded extension cord, exasperated funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 44
+    "seed": 83
    }
   }
  }
