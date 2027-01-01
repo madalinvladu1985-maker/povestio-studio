@@ -1,22 +1,18 @@
 {
- "verdict": "respins",
- "potrivire": 0.844,
+ "verdict": "de_ascultat",
+ "potrivire": 0.908,
  "diferente": [
   [
-   "email a ajuns",
-   "e mail ujuns"
+   "email",
+   "e mail"
   ],
   [
-   "o mie noua sute saptezeci si unu",
-   "1971"
+   "o mie noua sute saptezeci",
+   "1970"
   ],
   [
    "sub masa",
    "submasa"
-  ],
-  [
-   "pop up",
-   "popup"
   ],
   [
    "punct",
@@ -26,12 +22,16 @@
  "incredere_mica": [
   [
    "e",
-   0.46
+   0.36
   ],
   [
-   "1971.",
-   0.15
+   "și",
+   0.36
+  ],
+  [
+   "pop",
+   0.45
   ]
  ],
- "transcriere": "Primul e-mail ujuns la calculatorul de alături, 1971. Două calculatoare, unul lângă altul. Din primul, direct în al doilea. Ce scria în el? Nici el nu mai știa. Și totuși, a pornit totul. Și tu? Cauți cablul pe submasă. Aici ai curent, internet și HDMI, plus două prize și USB-C. Ai terminat? Dispare în blat. Alege priza PopUp pe atentales.ro."
+ "transcriere": "Primul e-mail s-a dus la calculatorul de alături, 1970 și 1. Două calculatoare, unul lângă altul, din primul, direct în al doilea, ce scria în el, nici el nu mai știa, și totuși, a pornit totul. Și tu, cauți cablul pe submasă, aici ai curent, internet și HDMI, plus două prize și USB-C, ai terminat, dispare în blat, alege priza pop-up, pe atentales.ro."
 }

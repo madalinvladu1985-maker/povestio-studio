@@ -1,11 +1,7 @@
 {
- "verdict": "respins",
- "potrivire": 0.755,
+ "verdict": "de_ascultat",
+ "potrivire": 0.911,
  "diferente": [
-  [
-   "",
-   "femeala lui tata pound zeominia lui soseanu jeanier"
-  ],
   [
    "o mie sapte sute saptezeci si opt",
    "1778"
@@ -15,67 +11,19 @@
    "ati"
   ],
   [
-   "doisprezece",
-   "doi spre zece"
-  ],
-  [
-   "atentales punct",
-   "atent s asta arat daca ai ca ales cancari taitontuants pas"
+   "punct",
+   ""
   ]
  ],
  "incredere_mica": [
   [
-   "Pound,",
-   0.49
-  ],
-  [
-   "zeominia",
-   0.28
-  ],
-  [
-   "Soseanu",
-   0.49
-  ],
-  [
-   "Jeanier,",
-   0.16
-  ],
-  [
    "în",
-   0.1
-  ],
-  [
-   "spre",
    0.25
   ],
   [
-   "S.",
-   0.41
-  ],
-  [
-   "arăt",
-   0.28
-  ],
-  [
-   "dacă",
-   0.49
-  ],
-  [
-   "ca",
-   0.45
-  ],
-  [
-   "căncări.",
-   0.42
-  ],
-  [
-   "Taitontuants",
-   0.25
-  ],
-  [
-   ".pas",
-   0.25
+   "4",
+   0.47
   ]
  ],
- "transcriere": "Pe vremuri femeala lui Tata Pound, zeominia lui Soseanu Jeanier, femeile purtau o corabie în păr. Franța 1778 Pentru o batălie pe mare, coafezul urca pe scară, iar în trăsură, părul nu încăpea. Uită-te, mai înaltă decât trăsura. Și tu, ați drept mâine valuri, un singur aparat. Patru coafuri, inclusiv valuri retro și două spre zece trepte de temperatură. Alege placa pentru valuri retro, pe atent S. Asta arăt dacă ai ca ales căncări. Taitontuants.pas.ro"
+ "transcriere": "Pe vremuri femeile purtau o corabie în păr, Franța 1778. Pentru o bătălie pe mare, coafezul urca pe scară, iar în trăsură părul nu încăpea. Uită-te, mai înaltă decât trăsura. Și tu, ați drept mâine valuri, un singur aparat. 4 coafuri, inclusiv valuri retro și 12 trepte de temperatură. Alege placa pentru valuri retro pe atentales.ro"
 }

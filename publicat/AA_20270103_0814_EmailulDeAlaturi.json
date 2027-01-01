@@ -1,6 +1,6 @@
 {
   "id": "AA_20270103_0814_EmailulDeAlaturi",
-  "v": 1,
+  "v": 2,
   "format": "istoria",
   "spec": "istoria/AA_20270103_0814_EmailulDeAlaturi.json",
   "programare": {
@@ -46,10 +46,10 @@
     "Daniel Mihai"
   ],
   "status": "gata_de_programat",
-  "durata_s": 24.8,
-  "tempo": 1.11,
+  "durata_s": 24.78,
+  "tempo": 1.122,
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-03/AA_20270103_0814_EmailulDeAlaturi.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-03/AA_20270103_0814_EmailulDeAlaturi.jpg",
   "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-03/AA_20270103_0814_EmailulDeAlaturi.srt",
-  "actualizat": "2027-01-01T22:23:08+00:00"
+  "actualizat": "2027-01-01T22:29:00+00:00"
 }
