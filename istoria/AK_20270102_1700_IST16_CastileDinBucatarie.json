@@ -1,0 +1,317 @@
+{
+ "id": "AK_20270102_1700_IST16_CastileDinBucatarie",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270102b",
+ "personaj": "telefon",
+ "voce_nume": "Liviu Mihai",
+ "voce_id": "Q1khAM9K4Mi6p5TK0ueC",
+ "titlu_scurt": "Căștile din bucătărie",
+ "programare": {
+  "data": "2027-01-02",
+  "ora": "17:00"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primele căști au fost făcute *în bucătărie!*",
+   "fond": "galben",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "ÎN BUCĂTĂRIE?!",
+     "la": "bucătărie",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "bucătărie"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Zău!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "{1910.|O mie nouă sute zece.} *Printre oale!*",
+   "imagini": [
+    {
+     "f": "img_cas_bucatarie1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1910",
+     "la": null,
+     "px": 210
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "oale"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Trimite câteva *la Marina americană!*",
+   "imagini": [
+    {
+     "f": "img_cas_colet3",
+     "cam": [
+      0.5,
+      0.55,
+      0.75
+     ],
+     "cam2": [
+      0.5,
+      0.5,
+      0.68
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "COLET!",
+     "eticheta": "teal",
+     "la": "Trimite",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Marina"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Le testează. *Și vor mai multe!* Uită-te!",
+   "imagini": [
+    {
+     "f": "img_cas_marina1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "MAI MULTE!",
+     "eticheta": "negru",
+     "la": "vor",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Căști, telefon. *Toate descărcate!*",
+   "imagini": [
+    {
+     "f": "img_cas_azi4",
+     "cam": [
+      0.38,
+      0.4,
+      0.72
+     ],
+     "cam2": [
+      0.38,
+      0.38,
+      0.66
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "0%?!",
+     "la": "descărcate",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "descărcate"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Ridici capacul. *Două Schuko!*",
+   "fond": "albastru",
+   "cadre": [
+    {
+     "f": "poza_W_3",
+     "box": [
+      0.02,
+      0.45,
+      0.98,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 SCHUKO",
+     "eticheta": "negru",
+     "la": "Schuko"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "capacul"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Pui telefonul pe capac. *Se încarcă!*",
+   "fond": "rosu",
+   "cadre": [
+    {
+     "f": "poza_W_0",
+     "box": [
+      0.0,
+      0.08,
+      1.0,
+      0.62
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS Qi",
+     "eticheta": "rosu",
+     "la": "telefonul"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "încarcă"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Plus trei {USB.|u-se-be.} *Pentru căști!*",
+   "fond": "teal",
+   "cadre": [
+    {
+     "f": "poza_W_5",
+     "box": [
+      0.02,
+      0.6,
+      0.98,
+      0.92
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "USB-C + 2 × USB-A",
+     "eticheta": "negru",
+     "la": "trei"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza albă cu wireless pe {atentales.ro|Atent Ales punct ro}.",
+   "f": "poza_W_1",
+   "box": [
+    0.0,
+    0.3,
+    1.0,
+    0.7
+   ],
+   "sus": "Alege priza albă cu wireless",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Unde crezi că au fost făcute primele căști? 🎧\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "instagram": {
+   "text": "Primele căști moderne au fost făcute într-o bucătărie 🎧\nÎn jurul anului 1910, în Utah, Nathaniel Baldwin le construia pe masa din bucătărie. A trimis câteva Marinei americane, să le testeze. Rezultatul: Marina a cerut mai multe.\nAzi căștile, telefonul și laptopul se descarcă toate odată. Priza ATOMKIT albă din clip se încastrează în blat sau mobilier: 2 prize Schuko, USB-C, 2 USB-A și încărcare wireless Qi, accesibilă și cu capacul închis.\nAlege priza albă cu wireless pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "facebook": {
+   "text": "Ghicește unde au fost făcute primele căști moderne 🎧\nÎntr-o bucătărie. În jurul lui 1910, în Utah, Nathaniel Baldwin le lucra printre oale. A trimis câteva la Marina americană, le-au testat și au cerut mai multe.\nDacă la tine căștile, telefonul și laptopul cer curent toate odată: priza ATOMKIT albă din clip se montează în blat sau mobilier, cu 2 prize Schuko, USB-C, 2 USB-A și încărcare wireless Qi, accesibilă și cu capacul închis.\nVoi cu ce căști ascultați: cu fir sau fără?\nAlege priza albă cu wireless pe atentales.ro: https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270102_1700_IST16_CastileDinBucatarie\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
+  },
+  "threads": {
+   "text": "Primele căști moderne au fost făcute în 1910 într-o bucătărie din Utah, apoi trimise la Marina americană, care a cerut mai multe. Voi unde vă încărcați căștile acasă? 🎧\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primele căști moderne au fost făcute ÎN BUCĂTĂRIE (1910)",
+   "descriere": "În jurul anului 1910, Nathaniel Baldwin din Utah făcea căști pe masa din bucătărie. Le-a trimis Marinei americane, care a cerut mai multe. Priza ATOMKIT albă din clip se încastrează în blat: 2 prize Schuko, USB-C, 2 USB-A și încărcare wireless Qi, accesibilă și cu capacul închis. Alege priza albă cu wireless pe atentales.ro: https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270102_1700_IST16_CastileDinBucatarie\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Primele căști moderne, făcute într-o bucătărie din Utah (1910). Azi: priză albă în blat cu 2 Schuko, USB-C, 2 USB-A și wireless Qi. Alege priza albă cu wireless pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270102_1700_IST16_CastileDinBucatarie"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "url": "https://atentales.ro/products/priza-incastrabila-atomkit-incarcare-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-alba",
+  "fapte_din_fisa": [
+   "2 prize Schuko",
+   "2 × USB-A, 1 × USB-C",
+   "încărcare wireless standard Qi, accesibilă și cu capacul închis",
+   "capac rabatabil, montaj încastrat în blat sau mobilier, cablu 1,8 m",
+   "albă"
+  ]
+ },
+ "surse_istorice": [
+  "ksl.com/article/38518915/utah-inventions-the-birth-of-the-modern-headphone (2016: „By spring 1910, Baldwin had invented the earphone receivers”; „Baldwin was building them in his kitchen!”; a trimis căștile Marinei SUA, care „asked for more to test”)",
+  "ksl.com/article/42846735/the-rise-and-fall-of-a-utah-man-credited-as-the-inventor-of-modern-headphones (2017: „patented in 1910”; „send four headsets, built in his kitchen, to the U.S. Navy for evaluation”; „got orders for hundreds”)",
+  "thehenryford.org/collections/explore/artifact/234315 (inscripția căștilor: „Nathaniel Baldwin Salt Lake City, Utah PAT. May 10, 1910”). Smithsonian (ordinul de 100) necitit → cifra nefolosită; „guffaws” într-o singură sursă → nefolosit."
+ ]
+}
