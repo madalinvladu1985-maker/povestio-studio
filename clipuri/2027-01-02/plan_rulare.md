@@ -35,3 +35,10 @@ Orele 02.01 (`ore_zilnice`): AA 08:03 / 17:26, AK 08:13 / 17:00.
 - STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
 - Repostările de la 12:40 (YouTube 497399287, Threads 497399305, BradulCuBecuri) sunt PUBLISHED. AA 17:11 și AK 17:29 (01.01) și tot 02.01 (AA 08:03 / 17:26, AK 08:13 / 17:00) PENDING, fără erori noi.
 - Următoarea rulare (20:13): raportul de seară (de menționat a patra zi cu eroarea YouTube cotă + Threads la slotul AA de dimineață). 00:13 (02.01): Atent Ales 03.01.
+
+## Rularea de 20:13 (01.01) — verificări + raportul de seară; niciun clip nou (02.01 e complet pe ambele branduri)
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Eroare nouă: 01.01 17:11 AA (489251662, PrimaPlaca) — Threads „Media container not created by unknown cause” (FB/IG/YT/TikTok/Pinterest publicate) → repostat doar pe Threads azi la 20:45 (498118806, textul de Threads din `publicat/`, AI bifat).
+- AK 01.01 08:25 și 17:29 publicate (TikTok + Facebook). Tot 02.01 PENDING: AA 08:03 / 17:26, AK 08:13 / 17:00.
+- ElevenLabs (estimare `studio.py buget`): ~39 984 credite, `resetare` 2027-02-01.
+- Raportul de seară trimis (notificare). Următoarea rulare (00:13, 02.01): Atent Ales 03.01.
