@@ -1,22 +1,10 @@
 {
- "verdict": "respins",
- "potrivire": 0.847,
+ "verdict": "de_ascultat",
+ "potrivire": 0.957,
  "diferente": [
   [
-   "casti",
-   "castii"
-  ],
-  [
-   "o mie noua sute zece printre oale",
-   "1910 prin treoale"
-  ],
-  [
-   "casti",
-   "castii"
-  ],
-  [
-   "casti",
-   "castii"
+   "printre oale",
+   "prin treoale"
   ],
   [
    "punct",
@@ -29,5 +17,6 @@
    0.24
   ]
  ],
- "transcriere": "Primele căștii au fost făcute în bucătărie. Zău, 1910, prin treoale, trimite câteva la marina americană, le testează și vor mai multe, uită-te! Și tu? Căștii, telefon, toate descărcate, ridici capacul, două șuco, pui telefonul pe capac, se încarcă, plus 3 USB. Pentru căștii, alege priza albă cu wireless pe atentales.ro"
+ "transcriere": "Primele căștii au fost făcute în bucătărie. Zău, 1910, prin treoale, trimite câteva la marina americană, le testează și vor mai multe, uită-te! Și tu? Căștii, telefon, toate descărcate, ridici capacul, două șuco, pui telefonul pe capac, se încarcă, plus 3 USB. Pentru căștii, alege priza albă cu wireless pe atentales.ro",
+ "nota": "01.01.2027 05:13: recalculat după corectarea compara_voce.py (căștii→căști, 1910 în litere); rămân doar diferențe de transcriere (aceleași litere, altă despărțire; „punct” din domeniu)"
 }
