@@ -18,11 +18,11 @@ def spec(id, dir, pers, voce, sc, handle, scurt, fapte, surse, ig, fb, th, yt, p
     (RAD / "istoria").mkdir(exist_ok=True); (RAD / "istoria" / f"{id}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
 D = "verificari/demo/ist_20270103"
 AA = "{AtentAles.ro|Atent Ales punct ro}."
-DM = ("Daniel Mihai", "0okaJWIq26j9LWMEOE8N"); GA = ("Gabriela", "kZXTQfulCLOSFsxuZQHx")
+DM = ("Daniel Mihai", "0okaJWIq26j9LWMEOE8N"); ST = ("Stela", "Qweusd8gxjdsP8dWKMSG")
 
 # 1. Atent Ales 08:14 — priză: primul email (Ray Tomlinson, BBN, 1971), trimis între două calculatoare așezate unul lângă altul
 spec("AA_20270103_0814_EmailulDeAlaturi", D, "priza", DM, [
- P("Primul email a ajuns *la calculatorul de alături!*", fond="albastru", marime=[.84, 1.0], titluri=[T("ALĂTURI?!", "alături", px=150)], efecte=[BOOM("alături")]),
+ P("Primul email s-a dus *la calculatorul de alături!*", fond="albastru", marime=[.84, 1.0], titluri=[T("ALĂTURI?!", "alături", px=150)], efecte=[BOOM("alături")]),
  I("{1971.|O mie nouă sute șaptezeci și unu.} Două calculatoare, *unul lângă altul!*", f("img_em_19712", [.5, .45, 1], [.5, .4, .8]), titluri=[T("1971", px=210)], efecte=[dict(e="ding", la="altul")]),
  I("Din primul, *direct în al doilea!*", f("img_em_alaturi2", [.6, .5, .78], [.58, .45, .7]), titluri=[T("UN PAS!", "doilea", px=150)], efecte=[BOOM("doilea")]),
  I("Ce scria în el? *Nici el nu mai știa!*", f("img_em_uitat1", [.55, .55, .8], [.55, .5, .72]), titluri=[T("UITAT!", "știa", px=170)], efecte=[BOOM("știa")]),
@@ -38,10 +38,10 @@ spec("AA_20270103_0814_EmailulDeAlaturi", D, "priza", DM, [
  "Știai că primul email a fost trimis la calculatorul de alături? 💻\n1971, Cambridge. Ray Tomlinson lucra la o firmă care construia rețeaua ARPANET, strămoșul internetului. A trimis un mesaj de test între două calculatoare uriașe așezate unul lângă altul. Ce a scris? Nici el nu mai știa: a spus mai târziu că mesajele au fost de uitat. Semnul @ l-a ales pentru că nu apărea în niciun nume.\nAzi avem alte griji: proiectorul, laptopul și telefonul de la ședință. Priza pop-up ATOMKIT are 2 prize Schuko 16 A, un port USB-A, un port USB-C, port LAN pentru internet prin cablu și port HDMI. Apare cu o mișcare lină când o folosești și dispare complet în blat când ai terminat.\nLa voi unde stă priza în sala de ședințe?",
  "Primul email a fost trimis în 1971 între două calculatoare așezate unul lângă altul. Iar cel care l-a trimis a uitat ce a scris. Voi vă mai amintiți primul vostru email? 💻",
  ("Primul EMAIL a ajuns la calculatorul de alături (1971)", "1971: Ray Tomlinson trimite primul email între două calculatoare așezate unul lângă altul și alege semnul @. Ce scria mesajul? Nici el nu mai știa. Azi: priza pop-up ATOMKIT cu 2 prize Schuko, USB-A, USB-C, LAN și HDMI, care dispare în blat."),
- "De la primul email din 1971 la sala de ședințe de azi: priza pop-up ATOMKIT cu 2 prize Schuko, USB-A, USB-C, LAN și HDMI, care dispare în blat.", "Tu îți mai amintești primul tău email? 💻", "#stiaica #curiozitati #istorie #prizapopup #atentales", "Alege priza pop-up pe AtentAles.ro.")
+ "De la primul email din 1971 la sala de ședințe de azi: priza pop-up ATOMKIT cu 2 prize Schuko, USB-A, USB-C, LAN și HDMI, care dispare în blat.", "Tu îți mai amintești primul tău email? 💻", "#stiaica #curiozitati #istorie #prizapopup #atentales", "Alege priza pop-up pe AtentAles.ro.", v=2)
 
 # 2. Atent Ales 17:14 — cadou: coafura „à la Belle Poule” (Franța, 1778), cu o corabie în vârful părului
-spec("AA_20270103_1714_CorabiaDinPar", D, "placa", GA, [
+spec("AA_20270103_1714_CorabiaDinPar", D, "placa", ST, [
  P("Pe vremuri, femeile purtau *o corabie în păr!*", fond="roz", marime=[.82, .97], titluri=[T("O CORABIE?!", "corabie", px=150)], efecte=[BOOM("corabie")]),
  I("Franța, {1778.|o mie șapte sute șaptezeci și opt.} Pentru *o bătălie pe mare!*", f("img_pou_17781", [.55, .42, .85], [.52, .38, .75]), efecte=[dict(e="ding", la="mare")]),
  I("Coafezul urca *pe scară!*", f("img_pou_scara2", [.5, .4, 1], [.55, .35, .82]), titluri=[T("PE SCARĂ!", "scară", px=150)], efecte=[BOOM("scară")]),
@@ -58,4 +58,4 @@ spec("AA_20270103_1714_CorabiaDinPar", D, "placa", GA, [
  "Știai că în 1778 era la modă o corabie în păr? ⛵\nDupă o bătălie pe mare dintre o fregată franceză și una englezească, doamnele de la curtea Franței au purtat coafura „à la Belle Poule”: păr pudrat, ridicat cât un turn, cu o machetă de corabie în vârf. Coafurile erau atât de înalte încât coafezii urcau pe scară, iar în trăsură doamnele scoteau capul pe geam.\nAzi ajunge un aparat: placa și ondulatorul 4 în 1, pentru păr drept, bucle, creponat sau valuri retro. Tub de 36 mm cu glazură ceramică, 12 trepte de temperatură între 120 și 230 °C, afișaj LED și oprire automată după 60 de minute. Livrat în cutia originală, potrivit pentru cadou.\nVoi ce coafură ați alege: valuri sau drept?",
  "În 1778, în Franța, era la modă o coafură cu o machetă de corabie în vârful părului. În trăsură, doamnele scoteau capul pe geam. Voi ați fi purtat-o? ⛵",
  ("O CORABIE în păr: coafura la modă în 1778", "Franța, 1778: după o bătălie pe mare, doamnele de la curte poartă o machetă de corabie în vârful părului. Azi: placa și ondulatorul 4 în 1, pentru păr drept, bucle, creponat sau valuri retro, cu 12 trepte între 120 și 230 °C, în cutia originală."),
- "Idee de cadou pentru ea 🎁 Placă și ondulator 4 în 1: drept, bucle, creponat, valuri retro; 12 trepte între 120 și 230 °C; livrat în cutia originală.", "Ai fi purtat corabia în păr? ⛵", "#curiozitati #stiaica #ideicadou #cadoupentruea #atentales", "Alege placa pentru valuri retro pe AtentAles.ro.")
+ "Idee de cadou pentru ea 🎁 Placă și ondulator 4 în 1: drept, bucle, creponat, valuri retro; 12 trepte între 120 și 230 °C; livrat în cutia originală.", "Ai fi purtat corabia în păr? ⛵", "#curiozitati #stiaica #ideicadou #cadoupentruea #atentales", "Alege placa pentru valuri retro pe AtentAles.ro.", v=2)

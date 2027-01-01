@@ -1,6 +1,6 @@
 {
  "id": "AA_20270103_0814_EmailulDeAlaturi",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20270103",
  "personaj": "priza",
  "voce_nume": "Daniel Mihai",
@@ -14,7 +14,7 @@
  "scene": [
   {
    "tip": "personaj",
-   "voce": "Primul email a ajuns *la calculatorul de alături!*",
+   "voce": "Primul email s-a dus *la calculatorul de alături!*",
    "fond": "albastru",
    "marime": [
     0.84,
