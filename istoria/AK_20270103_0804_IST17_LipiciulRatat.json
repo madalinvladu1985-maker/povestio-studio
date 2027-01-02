@@ -1,6 +1,6 @@
 {
  "id": "AK_20270103_0804_IST17_LipiciulRatat",
- "v": 2,
+ "v": 3,
  "dir": "verificari/demo/ist_20270103b",
  "personaj": "bec",
  "voce_nume": "Bogdan Gamaleț",
@@ -117,7 +117,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "Colegul cântă în cor. *Îi cad semnele!*",
+   "voce": "Colegul cântă în cor. *Semnele îi zboară!*",
    "imagini": [
     {
      "f": "img_ps_cor2",
@@ -135,16 +135,16 @@
    ],
    "titluri": [
     {
-     "t": "CAD SEMNELE!",
+     "t": "ZBOARĂ!",
      "eticheta": "rosu",
-     "la": "cad",
+     "la": "zboară",
      "y": 1270
     }
    ],
    "efecte": [
     {
      "e": "boom",
-     "la": "semnele"
+     "la": "zboară"
     }
    ]
   },

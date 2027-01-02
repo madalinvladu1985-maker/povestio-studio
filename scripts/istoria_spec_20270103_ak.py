@@ -28,7 +28,7 @@ spec("AK_20270103_0804_IST17_LipiciulRatat", D, "bec", ("Bogdan Gamaleț", "NKQB
  P("*Pe bune!*", fond="rosu", marime=[1.05, 1.3], rot=-5, efecte=[BOOM()]),
  I("{1968.|O mie nouă sute șaizeci și opt.} Un chimist vrea lipici tare. *Nu ține!*", f("img_ps_19682", [.5, .45, 1], [.5, .38, .82]), titluri=[T("1968", px=210)], efecte=[BOOM("ține")]),
  I("*Stă pe raft!*", f("img_ps_raft1", [.68, .55, .6], [.66, .5, .55]), titluri=[E("PE RAFT", "negru", "raft", y=1270)], efecte=[BOOM("raft")]),
- I("Colegul cântă în cor. *Îi cad semnele!*", f("img_ps_cor2", [.5, .45, 1], [.5, .35, .8]), titluri=[E("CAD SEMNELE!", "rosu", "cad", y=1270)], efecte=[BOOM("semnele")]),
+ I("Colegul cântă în cor. *Semnele îi zboară!*", f("img_ps_cor2", [.5, .45, 1], [.5, .35, .8]), titluri=[E("ZBOARĂ!", "rosu", "zboară", y=1270)], efecte=[BOOM("zboară")]),
  I("Hârtie galbenă. *Doar asta aveau!* Uită-te!", f("img_ps_galben1", [.6, .45, .65], [.6, .4, .6]), titluri=[E("HÂRTIE GALBENĂ", "negru", "galbenă", y=1270)], efecte=[BOOM("Uită-te")]),
  I("Și tu? *Cabluri peste tot!*", f("img_ps_azi2", [.5, .5, 1], [.5, .6, .78]), titluri=[T("CABLURI?!", "Cabluri", px=170)], efecte=[BOOM("Cabluri")]),
  dict(tip="card", voce="Pui telefonul. *Se încarcă!*", fond="albastru", cadre=[dict(f="poza_Q_4", box=[.02, .5, .98, .85])], titluri=[E("WIRELESS QI", "teal", "telefonul")], efecte=[dict(e="sus", la="încarcă")]),
@@ -45,7 +45,7 @@ spec("AK_20270103_0804_IST17_LipiciulRatat", D, "bec", ("Bogdan Gamaleț", "NKQB
  "Lipiciul de pe bilețelele galbene a fost inventat în 1968 din greșeală: chimistul voia unul tare și i-a ieșit unul slab. Hârtia e galbenă pentru că doar asta aveau. Voi câte bilețele aveți pe birou? 📒",
  ("Bilețelele galbene au pornit de la un LIPICI RATAT (1968)", "În 1968, un chimist de la 3M voia un lipici puternic și a obținut unul slab. Un coleg l-a pus pe semnele de carte de la cor, iar hârtia a ieșit galbenă pentru că doar asta aveau. Priza ATOMKIT din clip se montează în blat: 2 prize Schuko, USB-C, 2 USB-A, încărcare wireless Qi și capac glisant."),
  "Bilețelele galbene lipicioase au pornit de la un lipici slab (1968). Azi: priză în blat cu 2 Schuko, USB-C, 2 USB-A, wireless Qi și capac glisant.", "De ce crezi că bilețelele sunt galbene? 📒",
- TAGS, "Alege priza cu capac glisant pe atentales.ro.", True, v=2)
+ TAGS, "Alege priza cu capac glisant pe atentales.ro.", True, v=3)
 
 # 2. ATOMKIT 17:28 — John O'Sullivan căuta semnale de la găuri negre care explodează; matematica (Fourier) a folosit-o apoi la Wi-Fi (CSIRO, brevet 1992/1996)
 spec("AK_20270103_1728_IST18_WifiDinGauriNegre", D, "priza", ("Cristi Romana", "sGcPNcpR5PikknzyXcy7"), [
