@@ -1,0 +1,318 @@
+{
+ "id": "AK_20270103_1728_IST18_WifiDinGauriNegre",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270103b",
+ "personaj": "priza",
+ "voce_nume": "Cristi Romana",
+ "voce_id": "sGcPNcpR5PikknzyXcy7",
+ "titlu_scurt": "Wi-Fi-ul din găurile negre",
+ "programare": {
+  "data": "2027-01-03",
+  "ora": "17:28"
+ },
+ "campanie": "atomkit_brand",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "{Wi-Fi-ul|Uai-fai-ul} tău are legătură *cu găurile negre!*",
+   "fond": "albastru",
+   "marime": [
+    0.84,
+    1.0
+   ],
+   "titluri": [
+    {
+     "t": "GĂURI NEGRE?!",
+     "la": "negre",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "negre"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "*Nu glumesc!*",
+   "fond": "rosu",
+   "marime": [
+    1.05,
+    1.3
+   ],
+   "rot": 5,
+   "efecte": [
+    {
+     "e": "boom",
+     "la": null
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Anii {'70.|șaptezeci.} Un inginer *ascultă cerul!*",
+   "imagini": [
+    {
+     "f": "img_wf_19701",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ANII '70",
+     "la": null,
+     "px": 180
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "cerul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Caută găuri negre care explodează. *Nimic!*",
+   "imagini": [
+    {
+     "f": "img_wf_gaura1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "NIMIC!",
+     "eticheta": "rosu",
+     "la": "nimic",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "nimic"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Apoi, *aceeași matematică prinde undele din casă!* Uită-te!",
+   "imagini": [
+    {
+     "f": "img_wf_ecou2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.35,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ACEEAȘI MATEMATICĂ",
+     "eticheta": "negru",
+     "la": "matematică",
+     "y": 1270
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "Uită-te"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? *Telefonul pe zero!*",
+   "imagini": [
+    {
+     "f": "img_wf_azi2",
+     "cam": [
+      0.5,
+      0.5,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.6,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "0%?!",
+     "la": "zero",
+     "px": 200
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "zero"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "*O priză Schuko!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_N_2",
+     "box": [
+      0.0,
+      0.42,
+      1.0,
+      0.86
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1 SCHUKO",
+     "eticheta": "rosu",
+     "la": "Schuko"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus",
+     "la": "Schuko"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Două {USB-A.|u-se-be A.} *Și fără fir!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_N_3",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.9
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "2 × USB-A + WIRELESS",
+     "eticheta": "teal",
+     "la": "Două"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Lângă pat. *Fără prelungitor!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_N_4",
+     "box": [
+      0.0,
+      0.3,
+      1.0,
+      0.9
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "WIRELESS 15 W",
+     "eticheta": "negru",
+     "la": "pat"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "prelungitor"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege priza neagră cu wireless pe {atentales.ro|Atent Ales punct ro}.",
+   "fond": "mov",
+   "f": "poza_N_0",
+   "box": [
+    0.02,
+    0.2,
+    0.98,
+    0.8
+   ],
+   "sus": "Alege priza neagră cu wireless",
+   "jos": "pe atentales.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ce crezi că au găurile negre cu Wi-Fi-ul? 🌌\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizawireless #atomkit"
+  },
+  "instagram": {
+   "text": "Wi-Fi-ul de acasă are legătură cu găurile negre 🌌\nÎn anii '70, inginerul australian John O'Sullivan căuta semnale de la găuri negre care explodează. Nu le-a găsit. Dar matematica folosită atunci a ajutat-o în anii '90, la CSIRO, să rezolve ecoul undelor radio care se lovesc de pereți. Așa a apărut o parte importantă din Wi-Fi.\nPriza ATOMKIT neagră din clip se montează în mobilier: 1 priză Schuko, 2 USB-A și încărcare wireless până la 15 W pentru telefoanele compatibile.\nAlege priza neagră cu wireless pe atentales.ro.\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizawireless #atomkit"
+  },
+  "facebook": {
+   "text": "Ce legătură au găurile negre cu Wi-Fi-ul tău? 🌌\nÎn anii '70, un inginer australian, John O'Sullivan, asculta cerul după semnale de la găuri negre care explodează. N-a găsit nimic. În anii '90 a folosit aceeași matematică pentru undele radio care sar de pereți în casă, iar echipa lui a brevetat tehnologia.\nAi Wi-Fi, dar telefonul e pe zero? Priza ATOMKIT neagră din clip se încorporează în birou, noptieră sau blat: 1 priză Schuko, 2 USB-A și încărcare wireless până la 15 W pentru telefoanele compatibile.\nVoi unde vă încărcați telefonul seara?\nAlege priza neagră cu wireless pe atentales.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270103_1728_IST18_WifiDinGauriNegre\nConținut realizat cu ajutorul AI.\n#stiaica #curiozitati #istorie #prizawireless #atomkit"
+  },
+  "threads": {
+   "text": "Un inginer australian căuta în anii '70 găuri negre care explodează. N-a găsit nimic, dar aceeași matematică l-a ajutat apoi la Wi-Fi. Voi ce faceți întâi când telefonul e pe zero? 🌌\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Wi-Fi-ul are legătură cu GĂURILE NEGRE: povestea lui John O'Sullivan",
+   "descriere": "În anii '70, John O'Sullivan căuta semnale de la găuri negre care explodează. N-a găsit nimic, dar matematica folosită atunci l-a ajutat în anii '90 să rezolve ecoul undelor radio din casă, pentru Wi-Fi. Priza ATOMKIT neagră din clip se montează în mobilier: 1 priză Schuko, 2 USB-A și încărcare wireless până la 15 W. Alege priza neagră cu wireless pe atentales.ro: https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270103_1728_IST18_WifiDinGauriNegre\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Wi-Fi-ul are legătură cu găurile negre (John O'Sullivan, CSIRO). Azi: priză în mobilier cu 1 Schuko, 2 USB-A și încărcare wireless până la 15 W. Alege priza neagră cu wireless pe atentales.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AK_20270103_1728_IST18_WifiDinGauriNegre"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "url": "https://atentales.ro/products/priza-incorporabila-atomkit-incarcare-wireless-1-priza-schuko-2-usb-a-neagra",
+  "fapte_din_fisa": [
+   "1 priză Schuko 16 A",
+   "2 porturi USB-A 5 V / 2,1 A",
+   "încărcare wireless până la 15 W pentru telefoane compatibile",
+   "până la 3 dispozitive la încărcat deodată, plus un aparat în priză",
+   "montaj în birou, noptieră sau blat de bucătărie; placă neagră mată 195 × 60 mm"
+  ]
+ },
+ "surse_istorice": [
+  "stories.scienceinpublic.com.au/2010/astronomy-computer/ („John O'Sullivan's search for exploding black holes led to fast, reliable Wi-Fi”; „didn't find the black holes”; cerere de brevet 1992, brevet SUA 1996)",
+  "nma.gov.au/defining-moments/resources/wi-fi (O'Sullivan, inginer australian în radioastronomie, Olanda, anii 1970; „the Fourier Transform equation that O'Sullivan had worked on in the 1970s” folosită la undele radio de putere mică; echipa nouă în 1990; brevet 1992, SUA 1996)",
+  "csiro.au/en/research/technology-space/it/Wireless-LAN (ecoul undelor care se lovesc de pereți distorsiona semnalul; „Fourier algorithms, the same mathematics used by astronomers… black holes”). Clipul spune „are legătură”, nu „a inventat Wi-Fi-ul”; anul exact din anii '70 și Hawking nefolosite."
+ ]
+}
