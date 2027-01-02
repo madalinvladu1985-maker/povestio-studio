@@ -1,12 +1,12 @@
 {
- "id": "ist_20270103",
+ "id": "ist_20270103b",
  "voci": {},
  "poze": {},
  "imagini": {
-  "em_19711": {
+  "ps_19681": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1971 computer laboratory with plain walls, a bearded young engineer in 1970s clothes and big glasses typing on an old terminal keyboard, two huge refrigerator-sized grey computer cabinets with blinking lights standing right next to each other, funny proud expression",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1968 chemistry laboratory with plain walls, a chemist in a white lab coat and big glasses holding up a sheet of paper that barely sticks to a wall and is peeling off, a beaker of clear goo in his other hand, hugely disappointed funny face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -15,10 +15,10 @@
     "seed": 17
    }
   },
-  "em_19712": {
+  "ps_19682": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1971 computer laboratory with plain walls, a bearded young engineer in 1970s clothes and big glasses typing on an old terminal keyboard, two huge refrigerator-sized grey computer cabinets with blinking lights standing right next to each other, funny proud expression",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1968 chemistry laboratory with plain walls, a chemist in a white lab coat and big glasses holding up a sheet of paper that barely sticks to a wall and is peeling off, a beaker of clear goo in his other hand, hugely disappointed funny face",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -27,10 +27,10 @@
     "seed": 59
    }
   },
-  "em_alaturi1": {
+  "ps_raft1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1971 computer laboratory, the same bearded engineer in 1970s clothes taking one small step sideways from one old computer terminal to an identical terminal right beside it, peeking at its screen with huge surprised eyes, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. a small glass jar of glue sitting alone on a dusty wooden shelf with cobwebs, a sad chemist in a white lab coat walking away with slumped shoulders, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -39,10 +39,10 @@
     "seed": 17
    }
   },
-  "em_alaturi2": {
+  "ps_raft2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1971 computer laboratory, the same bearded engineer in 1970s clothes taking one small step sideways from one old computer terminal to an identical terminal right beside it, peeking at its screen with huge surprised eyes, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. a small glass jar of glue sitting alone on a dusty wooden shelf with cobwebs, a sad chemist in a white lab coat walking away with slumped shoulders, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -51,10 +51,10 @@
     "seed": 59
    }
   },
-  "em_uitat1": {
+  "ps_cor1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1971 computer laboratory, the bearded engineer in 1970s clothes scratching his head with a completely blank confused expression in front of an old terminal with a dark empty screen, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1970s church choir loft with plain walls, a middle-aged man in a suit singing from a plain blank hymn book while small blank paper bookmarks fly out of it in every direction, shocked funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -63,10 +63,10 @@
     "seed": 17
    }
   },
-  "em_uitat2": {
+  "ps_cor2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1971 computer laboratory, the bearded engineer in 1970s clothes scratching his head with a completely blank confused expression in front of an old terminal with a dark empty screen, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1970s church choir loft with plain walls, a middle-aged man in a suit singing from a plain blank hymn book while small blank paper bookmarks fly out of it in every direction, shocked funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -75,10 +75,10 @@
     "seed": 59
    }
   },
-  "em_azi1": {
+  "ps_galben1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern meeting room with a long table, a man in a suit crawling under the conference table with a laptop cable in his hand searching for a socket, colleagues above looking impatient, messy cables, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. plain office, a happy man in a 1970s suit sticking small blank square yellow paper notes everywhere, on a book, on a desk and on his own forehead, proud grinning funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -87,10 +87,10 @@
     "seed": 17
    }
   },
-  "em_azi2": {
+  "ps_galben2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern meeting room with a long table, a man in a suit crawling under the conference table with a laptop cable in his hand searching for a socket, colleagues above looking impatient, messy cables, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. plain office, a happy man in a 1970s suit sticking small blank square yellow paper notes everywhere, on a book, on a desk and on his own forehead, proud grinning funny expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -99,10 +99,10 @@
     "seed": 59
    }
   },
-  "pou_17781": {
+  "ps_azi1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 18th century French palace ballroom, an aristocratic lady in a wide pastel gown with an enormous tall white powdered hairdo, a small wooden model sailing ship with white sails sitting on top of her hair, proud funny expression",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern home office desk covered in small blank yellow square sticky notes and a tangled mess of charging cables and a power strip, a young woman with her head in her hands, funny frustrated expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -111,10 +111,10 @@
     "seed": 17
    }
   },
-  "pou_17782": {
+  "ps_azi2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 18th century French palace ballroom, an aristocratic lady in a wide pastel gown with an enormous tall white powdered hairdo, a small wooden model sailing ship with white sails sitting on top of her hair, proud funny expression",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern home office desk covered in small blank yellow square sticky notes and a tangled mess of charging cables and a power strip, a young woman with her head in her hands, funny frustrated expression",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -123,10 +123,10 @@
     "seed": 59
    }
   },
-  "pou_scara1": {
+  "wf_19701": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 18th century French dressing room, a hairdresser in a powdered wig climbing a tall wooden ladder to style the enormous tower of white powdered hair of a seated aristocratic lady, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1970s night, huge radio telescope dishes in a flat Dutch field under a starry sky, a young engineer with big headphones and 1970s hair listening intently with wide eyes, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -135,10 +135,10 @@
     "seed": 17
    }
   },
-  "pou_scara2": {
+  "wf_19702": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 18th century French dressing room, a hairdresser in a powdered wig climbing a tall wooden ladder to style the enormous tower of white powdered hair of a seated aristocratic lady, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1970s night, huge radio telescope dishes in a flat Dutch field under a starry sky, a young engineer with big headphones and 1970s hair listening intently with wide eyes, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -147,10 +147,10 @@
     "seed": 59
    }
   },
-  "pou_caleasca1": {
+  "wf_gaura1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 18th century horse-drawn carriage on a street, an aristocratic lady inside with her enormous tall white powdered hairdo sticking out of the carriage window because it does not fit under the roof, surprised passers-by, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. cartoon outer space with a small black hole making a tiny sad puff, a young 1970s engineer peeking through a telescope frame in the corner with a very confused disappointed face, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -159,10 +159,10 @@
     "seed": 17
    }
   },
-  "pou_caleasca2": {
+  "wf_gaura2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 18th century horse-drawn carriage on a street, an aristocratic lady inside with her enormous tall white powdered hairdo sticking out of the carriage window because it does not fit under the roof, surprised passers-by, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. cartoon outer space with a small black hole making a tiny sad puff, a young 1970s engineer peeking through a telescope frame in the corner with a very confused disappointed face, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -171,10 +171,10 @@
     "seed": 59
    }
   },
-  "pou_azi1": {
+  "wf_ecou1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern bathroom, a young woman in front of a mirror looking overwhelmed, one side of her hair straight and the other side curly, several plain unbranded hair tools tangled by their cords on the counter, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1990s living room with plain walls, colorful cartoon radio waves bouncing off the walls, ceiling and sofa like ping pong balls, an engineer with a boxy laptop chasing them with a butterfly net, funny",
     "image_size": {
      "width": 768,
      "height": 1344
@@ -183,10 +183,34 @@
     "seed": 17
    }
   },
-  "pou_azi2": {
+  "wf_ecou2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern bathroom, a young woman in front of a mirror looking overwhelmed, one side of her hair straight and the other side curly, several plain unbranded hair tools tangled by their cords on the counter, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1990s living room with plain walls, colorful cartoon radio waves bouncing off the walls, ceiling and sofa like ping pong balls, an engineer with a boxy laptop chasing them with a butterfly net, funny",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 59
+   }
+  },
+  "wf_azi1": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern living room at evening, a young man on a sofa holding a smartphone with a red empty battery icon on the screen, looking around desperately for a socket, funny panicked expression",
+    "image_size": {
+     "width": 768,
+     "height": 1344
+    },
+    "output_format": "jpeg",
+    "seed": 17
+   }
+  },
+  "wf_azi2": {
+   "model": "fal-ai/flux/schnell",
+   "corp": {
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern living room at evening, a young man on a sofa holding a smartphone with a red empty battery icon on the screen, looking around desperately for a socket, funny panicked expression",
     "image_size": {
      "width": 768,
      "height": 1344
