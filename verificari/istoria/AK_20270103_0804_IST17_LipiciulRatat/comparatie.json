@@ -1,22 +1,14 @@
 {
- "verdict": "respins",
- "potrivire": 0.882,
+ "verdict": "de_ascultat",
+ "potrivire": 0.916,
  "diferente": [
   [
    "o mie noua sute saizeci si opt",
    "1968"
   ],
   [
-   "slab",
-   "slap"
-  ],
-  [
-   "doi",
-   "doa"
-  ],
-  [
-   "tragi",
-   "traci"
+   "cad",
+   "cati"
   ],
   [
    "punct",
@@ -25,17 +17,17 @@
  ],
  "incredere_mica": [
   [
-   "slap,",
-   0.46
+   "Pe",
+   0.26
   ],
   [
-   "Doa",
-   0.33
-  ],
-  [
-   "și",
+   "cați",
    0.42
+  ],
+  [
+   "Se",
+   0.2
   ]
  ],
- "transcriere": "Bilețelele galbene au pornit de la un eșec. Pe bune. 1968. Un chimist vrea lipici tare. Iese slap, stă pe raft. Colegul cântă în cor. Îi cad semnele. Hârtie galbenă. Doar asta aveau. Uită-te. Și tu? Cabluri peste tot. Pui telefonul. Se încarcă. Doa șuco, trei USB. Traci capacul și gata. Alege priza cu capac glisant pe atentales.ro."
+ "transcriere": "Bilețelele galbene au pornit de la un eșec. Pe bune? 1968. Un chimist vrea lipici tare. Nu ține. Stă pe raft. Colegul cântă în cor. Îi cați semnele. Hârtie galbenă. Doar asta aveau. Uită-te. Și tu? Cabluri peste tot. Pui telefonul. Se încarcă. Două prize Shuko. Și trei USB. Capacul glisează. Și gata? Alege priza cu capac glisant. Pe atentales.ro."
 }
