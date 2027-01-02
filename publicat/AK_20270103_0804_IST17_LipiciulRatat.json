@@ -1,6 +1,6 @@
 {
   "id": "AK_20270103_0804_IST17_LipiciulRatat",
-  "v": 2,
+  "v": 3,
   "format": "istoria",
   "spec": "istoria/AK_20270103_0804_IST17_LipiciulRatat.json",
   "programare": {
@@ -46,10 +46,10 @@
     "Bogdan Gamaleț"
   ],
   "status": "gata_de_programat",
-  "durata_s": 22.26,
+  "durata_s": 22.98,
   "tempo": 1,
   "video_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-03/AK_20270103_0804_IST17_LipiciulRatat.mp4",
   "coperta_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-03/AK_20270103_0804_IST17_LipiciulRatat.jpg",
   "srt_url": "https://github.com/madalinvladu1985-maker/povestio-studio/releases/download/clipuri-2027-01-03/AK_20270103_0804_IST17_LipiciulRatat.srt",
-  "actualizat": "2027-01-02T03:26:23+00:00"
+  "actualizat": "2027-01-02T03:30:18+00:00"
 }
