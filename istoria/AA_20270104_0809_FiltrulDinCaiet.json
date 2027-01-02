@@ -1,6 +1,6 @@
 {
  "id": "AA_20270104_0809_FiltrulDinCaiet",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20270104",
  "personaj": "priza",
  "voce_nume": "Liviu Mihai",
@@ -36,7 +36,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "{1908.|O mie nouă sute opt.} Cafeaua? *Amară și cu zaț!*",
+   "voce": "{1908.|O mie nouă sute opt.} Cafeaua? Amară. *Cu zaț în dinți!*",
    "imagini": [
     {
      "f": "img_caf_19081",
@@ -62,7 +62,7 @@
    "efecte": [
     {
      "e": "bzz",
-     "la": "zaț"
+     "la": "dinți"
     }
    ]
   },

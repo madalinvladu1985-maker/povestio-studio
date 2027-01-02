@@ -38,7 +38,7 @@ NUMERE = {"0": "zero", "1": "unu", "2": "doi", "3": "trei", "4": "patru", "5": "
 MULTI = {"2500": ["doi", "mii", "cinci", "sute"], "2400": ["doi", "mii", "patru", "sute"], "125": ["o", "suta", "douazeci", "si", "cinci"],
          "120": ["o", "suta", "douazeci"], "225": ["doi", "sute", "douazeci", "si", "cinci"], "106": ["o", "suta", "sase"],
          "235": ["doi", "sute", "treizeci", "si", "cinci"], "75": ["saptezeci", "si", "cinci"], "1500": ["o", "mie", "cinci", "sute"], "600": ["sase", "sute"],
-         "1910": ["o", "mie", "noua", "sute", "zece"]}   # 01.01.2027: anul rostit în litere, Whisper scrie „1910”
+         "1910": ["o", "mie", "noua", "sute", "zece"], "1908": ["o", "mie", "noua", "sute", "opt"]}   # 01.01.2027: anul rostit în litere, Whisper scrie „1910”
 UNIT = {"cm": ["de", "centimetri"], "w": ["de", "wati"], "mm": ["de", "milimetri"], "v": ["de", "volti"], "a": ["de", "amperi"], "g": ["de", "grame"]}   # 07.12: „2A”, „16A”, „600 g” (transcriere)
 
 
@@ -58,7 +58,8 @@ ECHIV = {"doua": "doi", "una": "unu", "o": "o", "douasprezece": "doisprezece",
          "x": "pe",
          "iei": "ei",   # 13.12: „iei” și „ei” se rostesc la fel [jej] (ortografie)   # 13.12: „235 pe 75” — Whisper scrie „x” (ortografie)
          "aier": "aer", "aierul": "aerul",
-         "castii": "casti"}   # 01.01.2027: „căști” transcris „căștii” de 3 ori (ortografie)   # 11.12: „aer” rostit cu glidă [a.jer], Whisper scrie „aier” (ortografie)   # 07.12: „wați” se rostește „vați” (ortografie)   # 07.12: „Schuko” transcris „șuco”   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
+         "castii": "casti",
+         "usbe": "usb"}   # 02.01.2027: „u-se-be” transcris „usbe” (ortografie)   # 01.01.2027: „căști” transcris „căștii” de 3 ori (ortografie)   # 11.12: „aer” rostit cu glidă [a.jer], Whisper scrie „aier” (ortografie)   # 07.12: „wați” se rostește „vați” (ortografie)   # 07.12: „Schuko” transcris „șuco”   # 07.12: „Qi” se rostește „ci” (/tʃi/) — Whisper scrie forma românească (ortografie)   # 06.12: ortografie   # 06.12: Whisper dublează „u” (ortografie)
 
 
 def _cuvinte(text: str):

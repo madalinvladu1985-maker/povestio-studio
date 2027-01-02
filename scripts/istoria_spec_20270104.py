@@ -23,7 +23,7 @@ LM = ("Liviu Mihai", "Q1khAM9K4Mi6p5TK0ueC"); AN = ("Antonia", "3z9q8Y7plHbvhDZe
 # 1. Atent Ales 08:09 — priză: primul filtru de cafea (Melitta Bentz, Dresda, 1908), din sugativa din caietul fiului
 spec("AA_20270104_0809_FiltrulDinCaiet", D, "priza", LM, [
  P("Primul filtru de cafea *era o foaie de caiet!*", fond="galben", marime=[.84, 1.0], titluri=[T("DE CAIET?!", "caiet", px=160)], efecte=[BOOM("caiet")]),
- I("{1908.|O mie nouă sute opt.} Cafeaua? *Amară și cu zaț!*", f("img_caf_19081", [.5, .45, 1], [.5, .4, .8]), titluri=[T("1908", px=210)], efecte=[dict(e="bzz", la="zaț")]),
+ I("{1908.|O mie nouă sute opt.} Cafeaua? Amară. *Cu zaț în dinți!*", f("img_caf_19081", [.5, .45, 1], [.5, .4, .8]), titluri=[T("1908", px=210)], efecte=[dict(e="bzz", la="dinți")]),
  I("Rupe o foaie *din caietul fiului!*", f("img_caf_caiet2", [.55, .5, .85], [.55, .45, .74]), titluri=[T("CAIETUL?!", "fiului", px=160)], efecte=[BOOM("fiului")]),
  I("Găurește un vas. *Gata filtrul!*", f("img_caf_gauri1", [.5, .5, .9], [.5, .55, .76]), titluri=[T("GATA!", "filtrul", px=190)], efecte=[dict(e="ding", la="filtrul")]),
  P("Uită-te! *Și-a făcut firmă!*", fond="mov", marime=[1.05, 1.3], rot=5, titluri=[T("FIRMĂ!", "firmă", px=190)], efecte=[BOOM("firmă")]),
@@ -38,16 +38,15 @@ spec("AA_20270104_0809_FiltrulDinCaiet", D, "priza", LM, [
  "Cum s-a născut filtrul de cafea? ☕\n1. Dresda, 1908: Melitta Bentz bea în fiecare dimineață o cafea amară, cu zaț.\n2. Ia sugativa din caietul de școală al fiului ei și găurește fundul unui vas de alamă.\n3. Pe 20 iunie 1908 primește protecția pentru filtru, iar firma pornește dintr-o cameră de acasă, cu 72 de pfenigi.\nPentru bucătăria de azi: priza ATOMKIT se încorporează în blat, cu 2 prize Schuko, 2 USB-A, un USB-C și buton ON/OFF pentru întreruperea alimentării.\nVoi cum vă faceți cafeaua dimineața: la filtru sau espresso?",
  "În 1908, primul filtru de cafea a fost o foaie de sugativă ruptă din caietul de școală al unui copil, pusă peste un vas de alamă găurit. Voi cum beți cafeaua dimineața? ☕",
  ("Primul FILTRU de cafea era o foaie de CAIET (Dresda, 1908)", "1908, Dresda: Melitta Bentz rupe sugativa din caietul fiului ei și găurește un vas de alamă. Așa apare filtrul de cafea. Azi: priza ATOMKIT din blat, cu 2 prize Schuko, 2 USB-A, un USB-C și buton ON/OFF pentru întreruperea alimentării."),
- "De la filtrul de cafea din caietul unui copil (1908) la priza din blatul de azi: priza ATOMKIT cu 2 Schuko, 2 USB-A, USB-C și buton ON/OFF.", "Ai fi băut cafea prin foaia de caiet? ☕", "#stiaica #curiozitati #istorie #prizaincorporabila #atentales", "Alege priza cu buton pe AtentAles.ro.")
+ "De la filtrul de cafea din caietul unui copil (1908) la priza din blatul de azi: priza ATOMKIT cu 2 Schuko, 2 USB-A, USB-C și buton ON/OFF.", "Ai fi băut cafea prin foaia de caiet? ☕", "#stiaica #curiozitati #istorie #prizaincorporabila #atentales", "Alege priza cu buton pe AtentAles.ro.", v=2)
 
 # 2. Atent Ales 17:19 — cadou: „șamponul” era la început un masaj (Sake Dean Mahomed, Brighton, „shampooing surgeon” al regelui)
 spec("AA_20270104_1719_SamponulFaraPar", D, "uscator", AN, [
  P("Primul șampon *nu avea legătură cu părul!*", fond="roz", marime=[.82, .97], titluri=[T("FĂRĂ PĂR?!", "părul", px=160)], efecte=[BOOM("părul")]),
  I("Anglia, acum {200|două sute} de ani. *Baie cu aburi!*", f("img_sam_brighton2", [.5, .45, 1], [.5, .38, .8]), titluri=[T("BAIE CU ABURI", "aburi", px=120)], efecte=[dict(e="ding", la="aburi")]),
- I("Te băga într-un cort. *Și te masa prin mâneci!*", f("img_sam_cort1", [.5, .4, 1], [.48, .35, .82]), titluri=[T("PRIN MÂNECI?!", "mâneci", px=130)], efecte=[BOOM("mâneci")]),
+ I("Te băga într-un cort. *Și te masa prin mâneci!*", f("img_sam_cortb2", [.5, .4, 1], [.48, .35, .82]), titluri=[T("PRIN MÂNECI?!", "mâneci", px=130)], efecte=[BOOM("mâneci")]),
  P("Asta era *șamponul!* Un masaj!", fond="mov", marime=[1, 1.15], rot=-4, titluri=[T("UN MASAJ!", "masaj")], efecte=[BOOM("masaj")]),
- I("Pe pereți? *Cârje lăsate de clienți!*", f("img_sam_carje1", [.5, .45, .9], [.5, .4, .78]), titluri=[T("CÂRJE!", "clienți", px=180)], efecte=[dict(e="bzz", la="clienți")]),
- I("Și tu? Părul spălat, *iar timpul, zero!*", f("img_sam_azi1", [.5, .45, 1], [.45, .4, .78]), titluri=[T("ZERO TIMP!", "zero")], efecte=[BOOM("zero")]),
+ I("Și tu? Păr ud *și zero timp!*", f("img_sam_azib1", [.5, .45, 1], [.45, .4, .78]), titluri=[T("ZERO TIMP!", "timp")], efecte=[BOOM("timp")]),
  dict(tip="card", voce="Usuci și coafezi *cu același aparat!*", fond="mov", cadre=[dict(f="poza_R_6", box=[.0, .3, .62, 1.0])], titluri=[E("1200 W", "rosu", "Usuci")], efecte=[dict(e="sus")]),
  dict(tip="card", voce="Se rotește singură. *Patru accesorii!*", fond="roz", cadre=[dict(f="poza_R_2", box=[.0, .35, 1.0, 1.0])], titluri=[E("ROTAȚIE AUTOMATĂ", "rosu", "rotește"), E("4 ACCESORII", "negru", "patru", y=1270)]),
  dict(tip="card", voce="Și vine *în cutie de prezentare!*", fond="galben", cadre=[dict(f="poza_R_0", box=[.02, .05, .98, .98])], titluri=[T("DE DĂRUIT!", "cutie", y=420)], efecte=[dict(e="ding", la="cutie")]),
