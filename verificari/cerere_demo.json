@@ -1,198 +1,54 @@
 {
- "id": "ist_20270104",
+ "id": "ist_20270104b",
  "voci": {},
  "poze": {},
  "imagini": {
-  "caf_19081": {
+  "sam_cortb1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1908 cozy kitchen in Dresden with plain walls, a housewife in an Edwardian long dress and hair bun sipping coffee from a porcelain cup, grimacing hugely because the coffee is bitter, dark coffee grounds stuck on her lips and teeth, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. Regency era room with light steam, a fully dressed plump English gentleman in a white shirt sitting on a stool inside a big closed striped fabric tent shaped like a box, only his surprised face poking out through a hole on top, a smiling attendant in a turban standing outside with both arms pushed into two fabric sleeves sewn on the side of the tent, comedy",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 17
+    "seed": 23
    }
   },
-  "caf_19082": {
+  "sam_cortb2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1908 cozy kitchen in Dresden with plain walls, a housewife in an Edwardian long dress and hair bun sipping coffee from a porcelain cup, grimacing hugely because the coffee is bitter, dark coffee grounds stuck on her lips and teeth, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. Regency era room with light steam, a fully dressed plump English gentleman in a white shirt sitting on a stool inside a big closed striped fabric tent shaped like a box, only his surprised face poking out through a hole on top, a smiling attendant in a turban standing outside with both arms pushed into two fabric sleeves sewn on the side of the tent, comedy",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 59
+    "seed": 71
    }
   },
-  "caf_caiet1": {
+  "sam_azib1": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1908 kitchen with plain walls, a determined housewife in an Edwardian dress tearing a blank pink sheet of blotting paper out of a small child's school notebook, the little boy in short trousers shocked with his mouth wide open, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern bathroom with plain tiles, a young woman wearing a thick fluffy pink bathrobe, her long hair wet and dripping, looking at a wall clock in panic, funny surprised face, morning light",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 17
+    "seed": 23
    }
   },
-  "caf_caiet2": {
+  "sam_azib2": {
    "model": "fal-ai/flux/schnell",
    "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1908 kitchen with plain walls, a determined housewife in an Edwardian dress tearing a blank pink sheet of blotting paper out of a small child's school notebook, the little boy in short trousers shocked with his mouth wide open, funny",
+    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern bathroom with plain tiles, a young woman wearing a thick fluffy pink bathrobe, her long hair wet and dripping, looking at a wall clock in panic, funny surprised face, morning light",
     "image_size": {
      "width": 768,
      "height": 1344
     },
     "output_format": "jpeg",
-    "seed": 59
-   }
-  },
-  "caf_gauri1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1908 kitchen table, a determined housewife in an Edwardian dress punching small holes into the bottom of a shiny brass pot with a hammer and a nail, tiny sparks, concentrated funny face, a sheet of pink paper next to it",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 17
-   }
-  },
-  "caf_gauri2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1908 kitchen table, a determined housewife in an Edwardian dress punching small holes into the bottom of a shiny brass pot with a hammer and a nail, tiny sparks, concentrated funny face, a sheet of pink paper next to it",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 59
-   }
-  },
-  "caf_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern kitchen counter in the morning, a sleepy man in pajamas tangled in cables, a coffee machine, a kettle and a phone charger all plugged into one overloaded wall socket, annoyed funny face, plain walls",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 17
-   }
-  },
-  "caf_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern kitchen counter in the morning, a sleepy man in pajamas tangled in cables, a coffee machine, a kettle and a phone charger all plugged into one overloaded wall socket, annoyed funny face, plain walls",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 59
-   }
-  },
-  "sam_brighton1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1815 elegant bath house by the seaside with plain walls, an Indian gentleman in an elegant turban and a dark tailcoat proudly welcoming surprised English ladies and gentlemen in Regency clothes, clouds of steam, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 17
-   }
-  },
-  "sam_brighton2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. 1815 elegant bath house by the seaside with plain walls, an Indian gentleman in an elegant turban and a dark tailcoat proudly welcoming surprised English ladies and gentlemen in Regency clothes, clouds of steam, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 59
-   }
-  },
-  "sam_cort1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. Regency era bath room full of steam, a plump English gentleman sitting inside a closed flannel tent with only his red sweaty head sticking out of the top, two arms of an attendant reaching in through sleeves sewn into the tent walls to massage him, hilarious surprised face",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 17
-   }
-  },
-  "sam_cort2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. Regency era bath room full of steam, a plump English gentleman sitting inside a closed flannel tent with only his red sweaty head sticking out of the top, two arms of an attendant reaching in through sleeves sewn into the tent walls to massage him, hilarious surprised face",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 59
-   }
-  },
-  "sam_carje1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. Regency bath house entrance hall with plain walls covered with many hanging wooden crutches, a happy old gentleman in Regency clothes dancing out of the door without his crutches, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 17
-   }
-  },
-  "sam_carje2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. Regency bath house entrance hall with plain walls covered with many hanging wooden crutches, a happy old gentleman in Regency clothes dancing out of the door without his crutches, funny",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 59
-   }
-  },
-  "sam_azi1": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern bathroom with plain tiles, a young woman with long wet hair wrapped partly in a towel looking at the clock in a hurry in front of the mirror, funny surprised face, morning light",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 17
-   }
-  },
-  "sam_azi2": {
-   "model": "fal-ai/flux/schnell",
-   "corp": {
-    "prompt": "Bold 2D cartoon illustration for an animated comedy video, thick black outlines, flat saturated colors, exaggerated funny expressions, simple shapes, strong contrast, vertical 9:16 composition, absolutely no text, no letters, no numbers, no logos, no signs, no posters. modern bathroom with plain tiles, a young woman with long wet hair wrapped partly in a towel looking at the clock in a hurry in front of the mirror, funny surprised face, morning light",
-    "image_size": {
-     "width": 768,
-     "height": 1344
-    },
-    "output_format": "jpeg",
-    "seed": 59
+    "seed": 71
    }
   }
  }
