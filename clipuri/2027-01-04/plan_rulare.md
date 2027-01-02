@@ -1,0 +1,18 @@
+# Plan rulare 04.01.2027 — „istoria lucrurilor”
+Orele 04.01 (`ore_zilnice`): AA 08:09 / 17:19, AK 08:27 / 17:08.
+
+## Rularea de 10:13 (02.01) — Atent Ales 04.01 complet
+- STOP.txt: nu există. ATOMKIT: rețele neschimbate (facebook, tiktok).
+- Eroare de publicare: 02.01 08:03 AA (498483754, AspiratorulCuCai) — YouTube „Quota exceeded … Video Uploads per day” (IG/FB/TikTok/Pinterest și Threads-ul separat 498483786 publicate — **Threads separat a mers**). Repostat doar pe YouTube azi la 12:40 (499072758, titlul și descrierea din `publicat/`, short, AI bifat). A cincea zi la rând cu cota YouTube la slotul AA de dimineață.
+- Spec: `scripts/istoria_spec_20270104.py`; ilustrații FLUX: `verificari/demo/ist_20270104` (alese: caf_19081, caf_caiet2, caf_gauri1, caf_azi2, sam_brighton2, sam_cortb2 și sam_azib1 din `ist_20270104b`; respinse: caf_gauri2 — text pe vas, sam_cort1/2 — imagini negre (filtru), sam_brighton1 — tablouri, sam_azi1/2 — prosop → refăcute în halat, sam_cortb1 — semnătură, sam_azib2 — cifre pe ceas). Pozele: O din `ist_20261230b` (2, 5, 4; CTA 1), R din `ist_20261231` (6, 2, 0; CTA 0).
+- Voce: 08:09 v1 respins 0,896 (Liviu: „zaț!” → „zați”) → v2 „Amară. Cu zaț în dinți!”: 0,977, doar transcriere; 24,0 s. `povestio/compara_voce.py`: „1908” în MULTI, „usbe” → „usb”. 17:19 v1 0,968 (doar „200”, „punct”), 19,9 s. Planșele `cadre.jpg` verificate: zona sigură ok, produsul pe pozele de pe site în 3 scene + CTA.
+
+| Brand | Ora | Clip (ID) | Produs | Voce | Hook | ID-uri Metricool |
+|---|---|---|---|---|---|---|
+| Atent Ales 8391098 | 08:09 | AA_20270104_0809_FiltrulDinCaiet (v2) | priză în blat ATOMKIT 2 Schuko + 2 USB-A + USB-C, buton ON/OFF, neagră | Liviu Mihai | „Primul filtru de cafea era o foaie de caiet!” (Melitta Bentz, Dresda, 1908; sugativa din caietul fiului, vas de alamă găurit) | 499084696 (IG/FB/YT), 499084720 (TikTok), 499084736 (Pinterest), 499084758 (Threads) |
+| Atent Ales 8391098 | 17:19 | AA_20270104_1719_SamponulFaraPar (v1) | perie rotativă 4 în 1 cu aer cald 1200 W (pool cadouri) | Antonia | „Primul șampon nu avea legătură cu părul!” (Sake Dean Mahomed, Brighton: „shampooing” = masaj, în cort de flanelă, prin mâneci) | 499087569, 499087582, 499087586, 499087602 (Threads) |
+
+- Surse: europeana.eu/en/stories/melitta-bentz-the-woman-who-invented-the-coffee-filter, dpma.de (110jahrekaffeefilter, melittabentz); aramcoworld.com/articles/2018/the-shampooing-surgeon-of-brighton, rcseng.ac.uk (blog Sake Dean Mahomed), brightonmuseums.org.uk. Anul băilor din Brighton (1812 vs 1820) contradictoriu → „acum 200 de ani”.
+- Povești folosite până acum: + filtrul de cafea din caiet (Bentz 1908), șamponul-masaj (Mahomed, Brighton). Nu le repeta.
+- Metrici (`performanta/metrici/2027-01-02.json`, 20 de măsurători): 24 h pentru 01.01 — **AA dimineață și-a revenit** (bradul cu becuri: FB 259, IG 135, skip 42 %; problema de pe 31.12 — FB 1 / IG 5 — n-a continuat); AA placa: FB 197, IG 122, TikTok 79–82; TikTok AK 254 / 257 (timp mediu 6–9 s, For You 96–97 %), FB AK 192–215. 72 h pentru 30.12 — **FB AK cafetiera de pe web 1 362**, primul SMS (31.12) a urcat la **4 887** pe FB; AA deșteptătorul IG 21 (skip 59 %), permanentul IG 132. `studio.py analiza`: țintă 5 000, 0/6 (SMS-ul e cel mai aproape).
+- Următoarea rulare (15:13): ATOMKIT 04.01 (08:27 și 17:08) — `AK_20270104_<HHMM>_IST19/20_…`, voci masculine diferite (nu Cristi Romana, nu Bogdan Gamaleț; ex. Daniel Mihai, Liviu Mihai), povești noi (tech/comunicare cu dată exactă merg pe FB AK), priză ATOMKIT nefolosită pe 03–04.01 (nu blat Qi glisant, nu 1 Schuko wireless neagră, nu blat 2 Schuko ON/OFF). La 20:13: raportul de seară (de spus: Threads separat a mers pe 02.01; YouTube cotă a 5-a zi).
