@@ -1,0 +1,294 @@
+{
+ "id": "AA_20270104_1719_SamponulFaraPar",
+ "v": 1,
+ "dir": "verificari/demo/ist_20270104",
+ "personaj": "uscator",
+ "voce_nume": "Antonia",
+ "voce_id": "3z9q8Y7plHbvhDZehEII",
+ "titlu_scurt": "Șamponul fără păr",
+ "programare": {
+  "data": "2027-01-04",
+  "ora": "17:19"
+ },
+ "campanie": "istoria",
+ "scene": [
+  {
+   "tip": "personaj",
+   "voce": "Primul șampon *nu avea legătură cu părul!*",
+   "fond": "roz",
+   "marime": [
+    0.82,
+    0.97
+   ],
+   "titluri": [
+    {
+     "t": "FĂRĂ PĂR?!",
+     "la": "părul",
+     "px": 160
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "părul"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Anglia, acum {200|două sute} de ani. *Baie cu aburi!*",
+   "imagini": [
+    {
+     "f": "img_sam_brighton2",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.5,
+      0.38,
+      0.8
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "BAIE CU ABURI",
+     "la": "aburi",
+     "px": 120
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "aburi"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Te băga într-un cort. *Și te masa prin mâneci!*",
+   "imagini": [
+    {
+     "f": "img_sam_cortb2",
+     "cam": [
+      0.5,
+      0.4,
+      1
+     ],
+     "cam2": [
+      0.48,
+      0.35,
+      0.82
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "PRIN MÂNECI?!",
+     "la": "mâneci",
+     "px": 130
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "mâneci"
+    }
+   ]
+  },
+  {
+   "tip": "personaj",
+   "voce": "Asta era *șamponul!* Un masaj!",
+   "fond": "mov",
+   "marime": [
+    1,
+    1.15
+   ],
+   "rot": -4,
+   "titluri": [
+    {
+     "t": "UN MASAJ!",
+     "la": "masaj"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "masaj"
+    }
+   ]
+  },
+  {
+   "tip": "imagine",
+   "voce": "Și tu? Păr ud *și zero timp!*",
+   "imagini": [
+    {
+     "f": "img_sam_azib1",
+     "cam": [
+      0.5,
+      0.45,
+      1
+     ],
+     "cam2": [
+      0.45,
+      0.4,
+      0.78
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ZERO TIMP!",
+     "la": "timp"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "boom",
+     "la": "timp"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Usuci și coafezi *cu același aparat!*",
+   "fond": "mov",
+   "cadre": [
+    {
+     "f": "poza_R_6",
+     "box": [
+      0.0,
+      0.3,
+      0.62,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "1200 W",
+     "eticheta": "rosu",
+     "la": "Usuci"
+    }
+   ],
+   "efecte": [
+    {
+     "e": "sus"
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Se rotește singură. *Patru accesorii!*",
+   "fond": "roz",
+   "cadre": [
+    {
+     "f": "poza_R_2",
+     "box": [
+      0.0,
+      0.35,
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "ROTAȚIE AUTOMATĂ",
+     "eticheta": "rosu",
+     "la": "rotește"
+    },
+    {
+     "t": "4 ACCESORII",
+     "eticheta": "negru",
+     "la": "patru",
+     "y": 1270
+    }
+   ]
+  },
+  {
+   "tip": "card",
+   "voce": "Și vine *în cutie de prezentare!*",
+   "fond": "galben",
+   "cadre": [
+    {
+     "f": "poza_R_0",
+     "box": [
+      0.02,
+      0.05,
+      0.98,
+      0.98
+     ]
+    }
+   ],
+   "titluri": [
+    {
+     "t": "DE DĂRUIT!",
+     "la": "cutie",
+     "y": 420
+    }
+   ],
+   "efecte": [
+    {
+     "e": "ding",
+     "la": "cutie"
+    }
+   ]
+  },
+  {
+   "tip": "cta",
+   "voce": "Alege peria cu aer cald pe {AtentAles.ro|Atent Ales punct ro}.",
+   "fond": "roz",
+   "f": "poza_R_0",
+   "box": [
+    0.02,
+    0.05,
+    0.98,
+    0.98
+   ],
+   "sus": "Alege peria cu aer cald",
+   "jos": "pe AtentAles.ro"
+  }
+ ],
+ "platforme": {
+  "tiktok": {
+   "text": "Ai fi intrat în cortul de șampon? 😳\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "instagram": {
+   "text": "Primul „șampon” nu avea nicio legătură cu părul 😳 Acum peste 200 de ani, în Brighton, Anglia, Sake Dean Mahomed a deschis o baie cu aburi. Clientul stătea într-un cort de flanelă, iar maseurul îl masa prin niște mâneci cusute în pereții cortului. Asta se numea „shampooing”, de la un cuvânt hindi pentru masaj. Regele l-a numit „chirurgul lui de șampon”.\nAzi, șamponul e pentru păr, iar după el vine partea grea: uscatul. Peria rotativă 4 în 1 usucă și coafează în același timp, se rotește singură și are 4 accesorii. Vine în cutie de prezentare 🎁\nAlege peria cu aer cald pe AtentAles.ro.\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "facebook": {
+   "text": "Știai că la început „șamponul” era un masaj? 😳\nCuvântul vine din hindi și însemna „a frământa, a masa”. Acum peste 200 de ani, Sake Dean Mahomed a adus obiceiul în Brighton, Anglia: întâi o baie cu aburi și uleiuri, apoi clientul stătea într-un cort de flanelă și era masat prin mâneci cusute în cort. La intrare atârnau cârjele lăsate de clienți, iar regele George al IV-lea l-a numit „shampooing surgeon”. Abia mai târziu cuvântul a ajuns să însemne spălatul părului.\nPentru după duș: peria rotativă 4 în 1 cu aer cald usucă și coafează în același timp. Rotație automată în ambele direcții, 1200 W, 2 trepte de căldură și aer rece, 4 accesorii (duză, perie de îndreptare, perie de volum, perie rotundă). Vine în cutie de prezentare, cu săculeț de depozitare.\nVoi cât timp stați cu uscătorul dimineața?\nAlege peria cu aer cald pe AtentAles.ro: https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=facebook&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270104_1719_SamponulFaraPar\nConținut realizat cu ajutorul AI.\n#curiozitati #stiaica #ideicadou #cadoupentruea #atentales"
+  },
+  "threads": {
+   "text": "La început, „shampooing” însemna masaj: clientul stătea într-un cort de flanelă și era masat prin mâneci cusute în cort. Cuvântul a ajuns abia mai târziu la spălatul părului. Voi știați? 😳\nConținut realizat cu ajutorul AI."
+  },
+  "youtube": {
+   "titlu": "Primul ȘAMPON era un MASAJ într-un cort de flanelă",
+   "descriere": "Acum peste 200 de ani, în Brighton, „shampooing” însemna masaj: clientul stătea într-un cort de flanelă și era masat prin mâneci. Azi: peria rotativă 4 în 1, care usucă și coafează în același timp, cu 4 accesorii, în cutie de prezentare. Alege peria cu aer cald pe AtentAles.ro: https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=youtube&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270104_1719_SamponulFaraPar\nConținut realizat cu ajutorul AI."
+  },
+  "pinterest": {
+   "text": "Idee de cadou pentru ea 🎁 Perie rotativă 4 în 1 cu aer cald: usucă și coafează în același timp, rotație automată, 1200 W, 4 accesorii, cutie de prezentare. Alege peria cu aer cald pe AtentAles.ro. Conținut realizat cu ajutorul AI.",
+   "link": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w?utm_source=pinterest&utm_medium=short&utm_campaign=povestio&utm_content=AA_20270104_1719_SamponulFaraPar"
+  },
+  "first_comment": ""
+ },
+ "produs": {
+  "handle": "perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "url": "https://atentales.ro/products/perie-rotativa-4-in-1-cu-aer-cald-1200-w",
+  "fapte_din_fisa": [
+   "usucă și coafează în același timp",
+   "rotație automată în ambele direcții",
+   "1200 W, 2 trepte de căldură și aer rece",
+   "4 accesorii: duză concentratoare, perie de îndreptare, perie de volum, perie rotundă",
+   "cutie de prezentare și săculeț de depozitare"
+  ]
+ },
+ "surse_istorice": [
+  "aramcoworld.com/articles/2018/the-shampooing-surgeon-of-brighton (cuvântul hindi „chámpná” = „to knead or vigorously massage”; „Only later did 'shampoo' come to mean hair-washing”; baie cu aburi, apoi clientul într-un „flannel tent with sleeves protruding inwards”; la intrare „abandoned crutches”; „shampooing surgeon” al regelui George al IV-lea)",
+  "rcseng.ac.uk/library-and-publications/library/blog/sake-dean-mahomed-and-the-benefits-of-shampooing („'Shampooing', which was actually an invigorating massage”; „Shampooing Surgeon to the King”)",
+  "brightonmuseums.org.uk/discovery/history-stories/sake-dean-mahomed-a-well-dressed-shampooer-in-our-jane-austen-display/ (Mahomed's Baths, Brighton; „shampooing surgeon” pentru George al IV-lea și William al IV-lea). Anul deschiderii: 1812 vs 1820 în surse → clipul spune „acum peste 200 de ani”."
+ ]
+}
