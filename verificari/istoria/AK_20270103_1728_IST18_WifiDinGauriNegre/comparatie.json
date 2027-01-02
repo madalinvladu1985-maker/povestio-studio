@@ -1,0 +1,21 @@
+{
+ "verdict": "de_ascultat",
+ "potrivire": 0.957,
+ "diferente": [
+  [
+   "uai fai",
+   "wi fi"
+  ],
+  [
+   "punct",
+   ""
+  ]
+ ],
+ "incredere_mica": [
+  [
+   "și",
+   0.39
+  ]
+ ],
+ "transcriere": "Wi-Fi-ul tău are legătură cu găurile negre. Nu glumesc! Anii șaptezeci, un inginer ascultă cerul, caută găuri negre care explodează. Nimic, apoi aceeași matematică prinde undele din casă. Uită-te! Și tu, telefonul pe zero, o priză Shuko, două USB-A și fără fir, lângă pat, fără prelungitor, alege priza neagră cu wireless pe atentales.ro"
+}
