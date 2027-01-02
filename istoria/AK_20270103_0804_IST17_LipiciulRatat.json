@@ -1,6 +1,6 @@
 {
  "id": "AK_20270103_0804_IST17_LipiciulRatat",
- "v": 1,
+ "v": 2,
  "dir": "verificari/demo/ist_20270103b",
  "personaj": "bec",
  "voce_nume": "Bogdan Gamaleț",
@@ -52,7 +52,7 @@
   },
   {
    "tip": "imagine",
-   "voce": "{1968.|O mie nouă sute șaizeci și opt.} Un chimist vrea lipici tare. *Iese slab!*",
+   "voce": "{1968.|O mie nouă sute șaizeci și opt.} Un chimist vrea lipici tare. *Nu ține!*",
    "imagini": [
     {
      "f": "img_ps_19682",
@@ -78,7 +78,7 @@
    "efecte": [
     {
      "e": "boom",
-     "la": "slab"
+     "la": "ține"
     }
    ]
   },
@@ -244,7 +244,7 @@
   },
   {
    "tip": "card",
-   "voce": "*Două Schuko, trei {USB!|u-se-be!}*",
+   "voce": "Două prize Schuko. *Și trei {USB!|u-se-be!}*",
    "fond": "rosu",
    "cadre": [
     {
@@ -272,7 +272,7 @@
   },
   {
    "tip": "card",
-   "voce": "Tragi capacul. *Și gata!*",
+   "voce": "Capacul glisează. *Și gata!*",
    "fond": "teal",
    "cadre": [
     {
@@ -289,7 +289,7 @@
     {
      "t": "CAPAC GLISANT",
      "eticheta": "negru",
-     "la": "capacul"
+     "la": "Capacul"
     }
    ],
    "efecte": [

@@ -9,11 +9,11 @@ def f(n, a, b=None, **k): return dict(f=n, cam=a, **({"cam2": b} if b else {}), 
 def T(t, la=None, **k): return dict(t=t, la=la, **k)
 def E(t, c, la=None, **k): return dict(t=t, eticheta=c, la=la, **k)
 BOOM = lambda la=None: dict(e="boom", la=la)
-def spec(id, dir, pers, voce, sc, handle, scurt, fapte, surse, ig, fb, th, yt, pin, tik, tags, cta, atom=False):
+def spec(id, dir, pers, voce, sc, handle, scurt, fapte, surse, ig, fb, th, yt, pin, tik, tags, cta, atom=False, v=1):
     u = f"https://atentales.ro/products/{handle}"; L = lambda r: f"{u}?utm_source={r}&utm_medium=short&utm_campaign=povestio&utm_content={id}"; d = id.split("_")
     pl = {"tiktok": {"text": f"{tik}\n{AI}\n{tags}"}, "instagram": {"text": f"{ig}\n{cta}\n{AI}\n{tags}"}, "facebook": {"text": f"{fb}\n{cta[:-1]}: {L('facebook')}\n{AI}\n{tags}"},
           "threads": {"text": f"{th}\n{AI}"}, "youtube": {"titlu": yt[0], "descriere": f"{yt[1]} {cta[:-1]}: {L('youtube')}\n{AI}"}, "pinterest": {"text": f"{pin} {cta} {AI}", "link": L("pinterest")}, "first_comment": ""}
-    s = dict(id=id, v=1, dir=dir, personaj=pers, voce_nume=voce[0], voce_id=voce[1], titlu_scurt=scurt, programare=dict(data=f"{d[1][:4]}-{d[1][4:6]}-{d[1][6:]}", ora=f"{d[2][:2]}:{d[2][2:]}"),
+    s = dict(id=id, v=v, dir=dir, personaj=pers, voce_nume=voce[0], voce_id=voce[1], titlu_scurt=scurt, programare=dict(data=f"{d[1][:4]}-{d[1][4:6]}-{d[1][6:]}", ora=f"{d[2][:2]}:{d[2][2:]}"),
              campanie="atomkit_brand" if atom else "istoria", scene=sc, platforme=pl, produs=dict(handle=handle, url=u, fapte_din_fisa=fapte), surse_istorice=surse)
     (RAD / "istoria").mkdir(exist_ok=True); (RAD / "istoria" / f"{id}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
 D = "verificari/demo/ist_20270103b"
@@ -26,14 +26,14 @@ TAGS = "#stiaica #curiozitati #istorie #prizaincorporabila #atomkit"
 spec("AK_20270103_0804_IST17_LipiciulRatat", D, "bec", ("Bogdan Gamaleț", "NKQBjfoAhInP7Bjx6P7l"), [
  P("Bilețelele galbene au pornit *de la un eșec!*", fond="galben", marime=[.84, 1.0], titluri=[T("UN EȘEC?!", "eșec", px=170)], efecte=[BOOM("eșec")]),
  P("*Pe bune!*", fond="rosu", marime=[1.05, 1.3], rot=-5, efecte=[BOOM()]),
- I("{1968.|O mie nouă sute șaizeci și opt.} Un chimist vrea lipici tare. *Iese slab!*", f("img_ps_19682", [.5, .45, 1], [.5, .38, .82]), titluri=[T("1968", px=210)], efecte=[BOOM("slab")]),
+ I("{1968.|O mie nouă sute șaizeci și opt.} Un chimist vrea lipici tare. *Nu ține!*", f("img_ps_19682", [.5, .45, 1], [.5, .38, .82]), titluri=[T("1968", px=210)], efecte=[BOOM("ține")]),
  I("*Stă pe raft!*", f("img_ps_raft1", [.68, .55, .6], [.66, .5, .55]), titluri=[E("PE RAFT", "negru", "raft", y=1270)], efecte=[BOOM("raft")]),
  I("Colegul cântă în cor. *Îi cad semnele!*", f("img_ps_cor2", [.5, .45, 1], [.5, .35, .8]), titluri=[E("CAD SEMNELE!", "rosu", "cad", y=1270)], efecte=[BOOM("semnele")]),
  I("Hârtie galbenă. *Doar asta aveau!* Uită-te!", f("img_ps_galben1", [.6, .45, .65], [.6, .4, .6]), titluri=[E("HÂRTIE GALBENĂ", "negru", "galbenă", y=1270)], efecte=[BOOM("Uită-te")]),
  I("Și tu? *Cabluri peste tot!*", f("img_ps_azi2", [.5, .5, 1], [.5, .6, .78]), titluri=[T("CABLURI?!", "Cabluri", px=170)], efecte=[BOOM("Cabluri")]),
  dict(tip="card", voce="Pui telefonul. *Se încarcă!*", fond="albastru", cadre=[dict(f="poza_Q_4", box=[.02, .5, .98, .85])], titluri=[E("WIRELESS QI", "teal", "telefonul")], efecte=[dict(e="sus", la="încarcă")]),
- dict(tip="card", voce="*Două Schuko, trei {USB!|u-se-be!}*", fond="rosu", cadre=[dict(f="poza_Q_3", box=[.0, .55, 1.0, .85])], titluri=[E("2 SCHUKO", "rosu", "Schuko"), E("USB-C + 2 × USB-A", "teal", "trei")]),
- dict(tip="card", voce="Tragi capacul. *Și gata!*", fond="teal", cadre=[dict(f="poza_Q_2", box=[.05, .45, .98, .78])], titluri=[E("CAPAC GLISANT", "negru", "capacul")], efecte=[dict(e="ding", la="gata")]),
+ dict(tip="card", voce="Două prize Schuko. *Și trei {USB!|u-se-be!}*", fond="rosu", cadre=[dict(f="poza_Q_3", box=[.0, .55, 1.0, .85])], titluri=[E("2 SCHUKO", "rosu", "Schuko"), E("USB-C + 2 × USB-A", "teal", "trei")]),
+ dict(tip="card", voce="Capacul glisează. *Și gata!*", fond="teal", cadre=[dict(f="poza_Q_2", box=[.05, .45, .98, .78])], titluri=[E("CAPAC GLISANT", "negru", "Capacul")], efecte=[dict(e="ding", la="gata")]),
  dict(tip="cta", voce=f"Alege priza cu capac glisant pe {DESC}", f="poza_Q_1", box=[.0, .34, 1.0, .64], sus="Alege priza cu capac glisant", jos="pe atentales.ro")],
  "priza-incorporabila-in-blat-atomkit-wireless-qi-2-prize-schuko-2-usb-a-1-usb-c-capac", "Lipiciul ratat",
  ["2 prize Schuko, putere totală 2400 W", "1 × USB-C, 2 × USB-A", "încărcare wireless Qi pentru telefoanele compatibile", "capac glisant care protejează prizele de praf", "cablu 1,8 m, neagră"],
@@ -45,7 +45,7 @@ spec("AK_20270103_0804_IST17_LipiciulRatat", D, "bec", ("Bogdan Gamaleț", "NKQB
  "Lipiciul de pe bilețelele galbene a fost inventat în 1968 din greșeală: chimistul voia unul tare și i-a ieșit unul slab. Hârtia e galbenă pentru că doar asta aveau. Voi câte bilețele aveți pe birou? 📒",
  ("Bilețelele galbene au pornit de la un LIPICI RATAT (1968)", "În 1968, un chimist de la 3M voia un lipici puternic și a obținut unul slab. Un coleg l-a pus pe semnele de carte de la cor, iar hârtia a ieșit galbenă pentru că doar asta aveau. Priza ATOMKIT din clip se montează în blat: 2 prize Schuko, USB-C, 2 USB-A, încărcare wireless Qi și capac glisant."),
  "Bilețelele galbene lipicioase au pornit de la un lipici slab (1968). Azi: priză în blat cu 2 Schuko, USB-C, 2 USB-A, wireless Qi și capac glisant.", "De ce crezi că bilețelele sunt galbene? 📒",
- TAGS, "Alege priza cu capac glisant pe atentales.ro.", True)
+ TAGS, "Alege priza cu capac glisant pe atentales.ro.", True, v=2)
 
 # 2. ATOMKIT 17:28 — John O'Sullivan căuta semnale de la găuri negre care explodează; matematica (Fourier) a folosit-o apoi la Wi-Fi (CSIRO, brevet 1992/1996)
 spec("AK_20270103_1728_IST18_WifiDinGauriNegre", D, "priza", ("Cristi Romana", "sGcPNcpR5PikknzyXcy7"), [
